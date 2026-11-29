@@ -7,7 +7,7 @@ Figure <a class="insideBookFigRef" target="_blank" href="https://aimacode.githu
     independent? Prove this from the numerical semantics and from the
     topological semantics.<br>
 
-2.  If we observe ${Alarm}{{\,=\,}}{true}$, are ${Burglary}$ and
+2.  If we observe ${Alarm}{ {\,=\,}}{true}$, are ${Burglary}$ and
     ${Earthquake}$ independent? Justify your answer by calculating
     whether the probabilities involved satisfy the definition of
     conditional independence.

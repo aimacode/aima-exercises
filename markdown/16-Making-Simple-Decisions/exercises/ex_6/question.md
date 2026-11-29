@@ -20,7 +20,7 @@ Figure <a class="insideExercisesFigRef"  href="#3candy-figure">3candy-figure</a
 2.  Which network is the best representation for this problem?<br>
 
 3.  Does network (i) assert that
-    ${\textbf{P}}(Wrapper|Shape){{\,=\,}}{\textbf{P}}(Wrapper)$?<br>
+    ${\textbf{P}}(Wrapper|Shape){ {\,=\,}}{\textbf{P}}(Wrapper)$?<br>
 
 4.  What is the probability that your candy has a red wrapper?<br>
 

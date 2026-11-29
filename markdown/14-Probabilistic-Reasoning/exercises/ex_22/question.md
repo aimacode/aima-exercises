@@ -15,5 +15,5 @@ distribution for Gibbs sampling methods.<br>
 
 2.  Prove that if each of $q_1$ and $q_2$ has $\pi$ as its stationary
     distribution, then the sequential composition
-    $q {{\,=\,}}q_1 \circ q_2$ also has $\pi$ as its
+    $q { {\,=\,}}q_1 \circ q_2$ also has $\pi$ as its
     stationary distribution.<br>

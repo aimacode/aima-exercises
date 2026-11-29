@@ -31,6 +31,6 @@ sentences already in the KB after iteration $j-1$.<br>
     $\lnot Ancestor(John,John)$ from the original knowledge base?
     Explain how, or why not.<br>
 
-3.  Suppose we add the assertion that $\lnot(Mother(x){{\,=\,}}x)$ and
+3.  Suppose we add the assertion that $\lnot(Mother(x){ {\,=\,}}x)$ and
     augment the resolution algorithm with inference rules for equality.
     Now what is the answer to (b)?<br>

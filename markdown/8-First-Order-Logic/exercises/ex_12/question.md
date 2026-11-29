@@ -34,14 +34,14 @@ valid but does not express the meaning of the English sentence.<br>
 
 4.  Everyone’s zip code within a state has the same first digit.<br>
 
-    1.  ${\forall\,x,s,z_1\;\;} [{State}(s) \land {LivesIn}(x,s) \land {Zip}(x){{\,=\,}}z_1] {\:\;{\Rightarrow}\:\;}{}$\
-        $[{\forall\,y,z_2\;\;} {LivesIn}(y,s) \land {Zip}(y){{\,=\,}}z_2 {\:\;{\Rightarrow}\:\;}{Digit}(1,z_1) {{\,=\,}}{Digit}(1,z_2) ]$.<br>
+    1.  ${\forall\,x,s,z_1\;\;} [{State}(s) \land {LivesIn}(x,s) \land {Zip}(x){ {\,=\,}}z_1] {\:\;{\Rightarrow}\:\;}{}$\
+        $[{\forall\,y,z_2\;\;} {LivesIn}(y,s) \land {Zip}(y){ {\,=\,}}z_2 {\:\;{\Rightarrow}\:\;}{Digit}(1,z_1) { {\,=\,}}{Digit}(1,z_2) ]$.<br>
 
-    2.  ${\forall\,x,s\;\;} [{State}(s) \land {LivesIn}(x,s) \land {\exists\,z_1\;\;} {Zip}(x){{\,=\,}}z_1] {\:\;{\Rightarrow}\:\;}{}$\
-        $ [{\forall\,y,z_2\;\;} {LivesIn}(y,s) \land {Zip}(y){{\,=\,}}z_2 \land {Digit}(1,z_1) {{\,=\,}}{Digit}(1,z_2) ]$.<br>
+    2.  ${\forall\,x,s\;\;} [{State}(s) \land {LivesIn}(x,s) \land {\exists\,z_1\;\;} {Zip}(x){ {\,=\,}}z_1] {\:\;{\Rightarrow}\:\;}{}$\
+        $ [{\forall\,y,z_2\;\;} {LivesIn}(y,s) \land {Zip}(y){ {\,=\,}}z_2 \land {Digit}(1,z_1) { {\,=\,}}{Digit}(1,z_2) ]$.<br>
 
-    3.  ${\forall\,x,y,s\;\;} {State}(s) \land {LivesIn}(x,s) \land {LivesIn}(y,s) {\:\;{\Rightarrow}\:\;}{Digit}(1,{Zip}(x){{\,=\,}}{Zip}(y))$.<br>
+    3.  ${\forall\,x,y,s\;\;} {State}(s) \land {LivesIn}(x,s) \land {LivesIn}(y,s) {\:\;{\Rightarrow}\:\;}{Digit}(1,{Zip}(x){ {\,=\,}}{Zip}(y))$.<br>
 
     4.  ${\forall\,x,y,s\;\;} {State}(s) \land {LivesIn}(x,s) \land {LivesIn}(y,s) {\:\;{\Rightarrow}\:\;}{}$\
-        ${Digit}(1,{Zip}(x)) {{\,=\,}}{Digit}(1,{Zip}(y))$.
+        ${Digit}(1,{Zip}(x)) { {\,=\,}}{Digit}(1,{Zip}(y))$.
 <br>

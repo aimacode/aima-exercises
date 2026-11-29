@@ -24,8 +24,8 @@ $m$ of a random mutation flipping the handedness.<br>
     terms of $s$ and $m$.<br>
 
 5.  Suppose that
-    $P(G_{father}{{\,=\,}}l)=P(G_{mother}{{\,=\,}}l)=q$. In
-    network (a), derive an expression for $P(G_{child}{{\,=\,}}l)$
+    $P(G_{father}{ {\,=\,}}l)=P(G_{mother}{ {\,=\,}}l)=q$. In
+    network (a), derive an expression for $P(G_{child}{ {\,=\,}}l)$
     in terms of $m$ and $q$ only, by conditioning on its parent nodes.<br>
 
 6.  Under conditions of genetic equilibrium, we expect the distribution

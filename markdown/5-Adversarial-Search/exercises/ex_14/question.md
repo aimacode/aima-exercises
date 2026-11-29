@@ -6,7 +6,7 @@ The basic idea is to prune it if and only if the minimax value of $n_1$
 can be shown to be independent of the value of $n_j$.<br>
 
 1.  Mode $n_1$ takes on the minimum value among its children:
-    $n_1 = \min(n_2,n_{{21}},\ldots,n_{2b_2})$. Find a similar
+    $n_1 = \min(n_2,n_{ {21}},\ldots,n_{2b_2})$. Find a similar
     expression for $n_2$ and hence an expression for $n_1$ in terms of
     $n_j$.<br>
 

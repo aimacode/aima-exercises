@@ -6,9 +6,9 @@ you have a random number generator that returns a random number
 uniformly distributed between 0 and 1.<br>
 
 1.  Let $X$ be a discrete variable with
-    $P(X{{\,=\,}}x_i){{\,=\,}}p_i$ for
-    $i{{\,\in\\,}}\{1,\ldots,k\}$. The <b>cumulative distribution</b> of $X$ gives the probability
-    that $X{{\,\in\\,}}\{x_1,\ldots,x_j\}$ for each possible $j$. (See
+    $P(X{ {\,=\,}}x_i){ {\,=\,}}p_i$ for
+    $i{ {\,\in\\,}}\{1,\ldots,k\}$. The <b>cumulative distribution</b> of $X$ gives the probability
+    that $X{ {\,\in\\,}}\{x_1,\ldots,x_j\}$ for each possible $j$. (See
     also Appendix [math-appendix].) Explain how to
     calculate the cumulative distribution in $O(k)$ time and how to
     generate a single sample of $X$ from it. Can the latter be done in

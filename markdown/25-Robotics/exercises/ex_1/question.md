@@ -8,7 +8,7 @@ question, you are asked to quantify this bias.<br>
 
 To simplify, consider a world with four possible robot locations:
 $X=\{x_1,x_2,x_3,x_4\}$. Initially, we
-draw $N\geq {{\rm 1}}$ samples uniformly from among those locations. As
+draw $N\geq { {\rm 1}}$ samples uniformly from among those locations. As
 usual, it is perfectly acceptable if more than one sample is generated
 for any of the locations $X$. Let $Z$ be a Boolean sensor variable
 characterized by the following conditional probabilities:<br>
