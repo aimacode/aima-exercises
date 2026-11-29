@@ -1,10 +1,8 @@
+# `aima-exercises`
 
-
-# AIMA Exercises
-AIMA exercises is an interactive and collaborative platform for digitalizing the exercises of the book Artificial Intelligence: A Modern Approach by Stuart J. Russell and Peter Norvig.<br>
-Exercises for the book [*Artificial Intelligence: A Modern Approach.*](http://aima.cs.berkeley.edu/) The idea is that in the fourth edition of the book, exercises will be online only (they will not appear in the book). This site will showcase the exercises, and will be a platform for students and teachers to add new exercises.
+Exercises for the book *[Artificial Intelligence: A Modern Approach](https://aima.cs.berkeley.edu)*, online at [aimacode.github.io/aima-exercises](https://aimacode.github.io/aima-exercises/). The idea is that in the fourth edition of the book, exercises will be online only (they will not appear in the book). This site will showcase the exercises, and will be a platform for students and teachers to add new exercises.
 <br>
-The present version of AIMA-Exercises uses Jekyll 3 and Ruby 2.5.
+The site is built by GitHub Pages, with Jekyll 3.10.
 
 ## To run the project locally
 
@@ -104,3 +102,6 @@ On Linux, you can use the environment variable `${PWD}`.
 | 27-AI-The-Present-And-Future             |                                                                                                                                             |               |                                                                                                 |
 |  Future Exercises                        | [`future-exercises.tex`](https://github.com/aimacode/aima-exercises/blob/master/latex/future-exercises.tex)                                 | Unimplemented | [`future-exercises.md`](markdown/Future%20Exercises/README.md)                                  |
 
+## Other aimacode projects
+
+[`aima-python`](https://github.com/aimacode/aima-python) · [`aima-java`](https://github.com/aimacode/aima-java) · [`aima-csharp`](https://github.com/aimacode/aima-csharp) · [`aima-scala`](https://github.com/aimacode/aima-scala) · [`aima-julia`](https://github.com/aimacode/aima-julia) · [`aima-lisp`](https://github.com/aimacode/aima-lisp) · [`aima-javascript`](https://github.com/aimacode/aima-javascript) · [`aima-pseudocode`](https://github.com/aimacode/aima-pseudocode) · [`aima-data`](https://github.com/aimacode/aima-data) · [`aima-glossary`](https://github.com/aimacode/aima-glossary)
