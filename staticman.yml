@@ -1,4 +1,4 @@
-ex1ex1:
+ch1ex1:
   allowedFields: ["Name", "Email", "url", "message"]
   branch: "master" 
   commitMessage: "New Answer by {fields.Name} for chapter 1 Exercise 1"
