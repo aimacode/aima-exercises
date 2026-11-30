@@ -1,8 +1,8 @@
-# `aima-exercises`
+# aima-exercises [![license](https://img.shields.io/github/license/aimacode/aima-exercises)](LICENSE.md)
 
 Exercises for the book *[Artificial Intelligence: A Modern Approach](https://aima.cs.berkeley.edu)*, online at [aimacode.github.io/aima-exercises](https://aimacode.github.io/aima-exercises/). The idea is that in the fourth edition of the book, exercises will be online only (they will not appear in the book). This site will showcase the exercises, and will be a platform for students and teachers to add new exercises.
 <br>
-The site is built by GitHub Pages, with Jekyll 3.10.
+The site is built by GitHub Pages; the Gemfile uses the same github-pages gem to build it locally.
 
 ## To run the project locally
 
