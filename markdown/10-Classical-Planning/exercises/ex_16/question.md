@@ -13,10 +13,11 @@ are not satisfied.<br>
 
 2.  Consider a plan $p$ that contains the actions required to achieve a
     goal but also includes illegal actions. Is it the case that
-$$
-initial state \land successor-state axioms \land
-p {\models} goal ?
-$$
+
+    $$
+    \textit{initial state} \land \textit{successor-state axioms} \land
+    p {\models} \textit{goal}\ ?
+    $$
 
 3.  With first-order successor-state axioms in situation calculus, is it
     possible to prove that a plan containing illegal actions will

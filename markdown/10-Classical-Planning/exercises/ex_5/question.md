@@ -1,6 +1,6 @@
 
 
-The original {Strips} planner was designed to control Shakey the robot.
+The original STRIPS planner was designed to control Shakey the robot.
 Figure <a class="insideExercisesFigRef" href="#shakey-figure">shakey-figure</a> shows a version of Shakey’s world
 consisting of four rooms lined up along a corridor, where each room has
 a door and a light switch. The actions in Shakey’s world include moving from place to place,
