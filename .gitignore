@@ -5,3 +5,4 @@ latex/*.aux
 latex/*.log
 latex/main.tex
 Jupyter\ notebook/*.ipynb_checkpointsGemfile.lock
+_site
