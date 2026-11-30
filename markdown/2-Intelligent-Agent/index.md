@@ -68,7 +68,7 @@ breadcrumb: 2-Intelligent-Agent
 <br>
 <div class="card">
     <div class="card-header p-2">
-        <a href='ex_6/' class="p-2">Exercise 6</a>
+        <a href='ex_6/' class="p-2">Exercise 6 (PEAS-exercise)</a>
         <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch2ex6');" href="#"><i id="ch2ex6" class="fas fa-bookmark" style="color:white"></i></button>
     </div>
     <div class="card-body">
@@ -79,7 +79,7 @@ breadcrumb: 2-Intelligent-Agent
 <br>
 <div class="card">
     <div class="card-header p-2">
-        <a href='ex_7/' class="p-2">Exercise 7 (agent-fn-prog-exercise)</a>
+        <a href='ex_7/' class="p-2">Exercise 7</a>
         <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch2ex7');" href="#"><i id="ch2ex7" class="fas fa-bookmark" style="color:white"></i></button>
     </div>
     <div class="card-body">
@@ -90,7 +90,7 @@ breadcrumb: 2-Intelligent-Agent
 <br>
 <div class="card">
     <div class="card-header p-2">
-        <a href='ex_8/' class="p-2">Exercise 8</a>
+        <a href='ex_8/' class="p-2">Exercise 8 (agent-fn-prog-exercise)</a>
         <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch2ex8');" href="#"><i id="ch2ex8" class="fas fa-bookmark" style="color:white"></i></button>
     </div>
     <div class="card-body">
@@ -117,7 +117,7 @@ and agents for the vacuum-cleaner world.
 <br>
 <div class="card">
     <div class="card-header p-2">
-        <a href='ex_10/' class="p-2">Exercise 10 (vacuum-start-exercise)</a>
+        <a href='ex_10/' class="p-2">Exercise 10</a>
         <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch2ex10');" href="#"><i id="ch2ex10" class="fas fa-bookmark" style="color:white"></i></button>
     </div>
     <div class="card-body">
@@ -128,7 +128,7 @@ and agents for the vacuum-cleaner world.
 <br>
 <div class="card">
     <div class="card-header p-2">
-        <a href='ex_11/' class="p-2">Exercise 11</a>
+        <a href='ex_11/' class="p-2">Exercise 11 (vacuum-start-exercise)</a>
         <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch2ex11');" href="#"><i id="ch2ex11" class="fas fa-bookmark" style="color:white"></i></button>
     </div>
     <div class="card-body">
@@ -139,7 +139,7 @@ and agents for the vacuum-cleaner world.
 <br>
 <div class="card">
     <div class="card-header p-2">
-        <a href='ex_12/' class="p-2">Exercise 12 (vacuum-motion-penalty-exercise)</a>
+        <a href='ex_12/' class="p-2">Exercise 12</a>
         <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch2ex12');" href="#"><i id="ch2ex12" class="fas fa-bookmark" style="color:white"></i></button>
     </div>
     <div class="card-body">
@@ -150,7 +150,7 @@ and agents for the vacuum-cleaner world.
 <br>
 <div class="card">
     <div class="card-header p-2">
-        <a href='ex_13/' class="p-2">Exercise 13 (vacuum-unknown-geog-exercise)</a>
+        <a href='ex_13/' class="p-2">Exercise 13 (vacuum-motion-penalty-exercise)</a>
         <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch2ex13');" href="#"><i id="ch2ex13" class="fas fa-bookmark" style="color:white"></i></button>
     </div>
     <div class="card-body">
@@ -161,7 +161,7 @@ and agents for the vacuum-cleaner world.
 <br>
 <div class="card">
     <div class="card-header p-2">
-        <a href='ex_14/' class="p-2">Exercise 14 (vacuum-bump-exercise)</a>
+        <a href='ex_14/' class="p-2">Exercise 14 (vacuum-unknown-geog-exercise)</a>
         <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch2ex14');" href="#"><i id="ch2ex14" class="fas fa-bookmark" style="color:white"></i></button>
     </div>
     <div class="card-body">
@@ -172,7 +172,7 @@ and agents for the vacuum-cleaner world.
 <br>
 <div class="card">
     <div class="card-header p-2">
-        <a href='ex_15/' class="p-2">Exercise 15 (vacuum-finish-exercise)</a>
+        <a href='ex_15/' class="p-2">Exercise 15 (vacuum-bump-exercise)</a>
         <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch2ex15');" href="#"><i id="ch2ex15" class="fas fa-bookmark" style="color:white"></i></button>
     </div>
     <div class="card-body">
@@ -183,7 +183,7 @@ and agents for the vacuum-cleaner world.
 <br>
 <div class="card">
     <div class="card-header p-2">
-        <a href='ex_15/' class="p-2">Exercise 16</a>
+        <a href='ex_16/' class="p-2">Exercise 16 (vacuum-finish-exercise)</a>
         <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch2ex16');" href="#"><i id="ch2ex16" class="fas fa-bookmark" style="color:white"></i></button>
     </div>
     <div class="card-body">

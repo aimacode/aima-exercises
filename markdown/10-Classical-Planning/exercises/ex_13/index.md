@@ -3,7 +3,7 @@ layout: exercise
 title: Exercise 10.13
 permalink: /planning-exercises/ex_13/
 breadcrumb: 10-Classical-Planning
-bookmarkID: ex10.13
+canonical_id: ch10ex13
 ---
 
 {% include mathjax_support %}

@@ -10,7 +10,7 @@ permalink: /philosophy-exercises/
 
 <div class="card">
     <div class="card-header p-2">
-        <a href='ex_1/' class="p-2">Exercise 1</a>
+        <a href='ex_1/' class="p-2">Exercise 1 (disability-exercise)</a>
 
         <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch26ex1');" href="#"><i id="ch26ex1" class="fas fa-bookmark" style="color:white"></i></button>
     </div>
@@ -118,7 +118,7 @@ permalink: /philosophy-exercises/
 
 <div class="card">
     <div class="card-header p-2">
-        <a href='ex_7/' class="p-2">Exercise 10</a>
+        <a href='ex_10/' class="p-2">Exercise 10</a>
         <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch26ex10');" href="#"><i id="ch26ex10" class="fas fa-bookmark" style="color:white"></i></button>
     </div>
     <div class="card-body">

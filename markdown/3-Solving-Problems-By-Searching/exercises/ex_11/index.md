@@ -1,7 +1,7 @@
 ---
 layout: exercise
-title: Exercise 3.12
-permalink: /search-exercises/ex_12/
+title: Exercise 3.11
+permalink: /search-exercises/ex_11/
 breadcrumb: 3-Solving-Problems-By-Searching
 canonical_id: ch3ex11
 ---

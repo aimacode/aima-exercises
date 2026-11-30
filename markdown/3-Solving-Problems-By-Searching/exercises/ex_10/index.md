@@ -2,7 +2,7 @@
 layout: exercise
 title: Exercise 3.10
 permalink: /search-exercises/ex_10/
-breadcrumb: 3-Solving-Problems-By-Searching10
+breadcrumb: 3-Solving-Problems-By-Searching
 canonical_id: ch3ex10
 ---
 

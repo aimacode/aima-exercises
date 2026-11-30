@@ -107,7 +107,7 @@ permalink: /search-exercises/
 <div class="card">
     <div class="card-header p-2">
         <a href='ex_9/' class="p-2">Exercise 9 (path-planning-exercise)</a>
-        <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch3ex1');" href="#"><i id="ch3ex9" class="fas fa-bookmark" style="color:white"></i></button>
+        <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch3ex9');" href="#"><i id="ch3ex9" class="fas fa-bookmark" style="color:white"></i></button>
     </div>
     <div class="card-body">
         <p class="card-text">{% include_relative exercises/ex_9/question.md %}</p>
@@ -142,7 +142,7 @@ permalink: /search-exercises/
 
 <div class="card">
     <div class="card-header p-2">
-        <a href='ex_1/' class="p-2">Exercise 12</a>
+        <a href='ex_12/' class="p-2">Exercise 12</a>
         <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch3ex12');" href="#"><i id="ch3ex12" class="fas fa-bookmark" style="color:white"></i></button>
     </div>
     <div class="card-body">
@@ -329,7 +329,7 @@ permalink: /search-exercises/
 <br>
 <div class="card">
     <div class="card-header p-2">
-        <a href='ex_29/' class="p-2">Exercise 29 (failure-exercise)</a>
+        <a href='ex_29/' class="p-2">Exercise 29 (a*-failure-exercise)</a>
         <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch3ex29');" href="#"><i id="ch3ex29" class="fas fa-bookmark" style="color:white"></i></button>
     </div>
     <div class="card-body">
@@ -362,7 +362,7 @@ permalink: /search-exercises/
 <br>
 <div class="card">
     <div class="card-header p-2">
-        <a href='ex_1/' class="p-2">Exercise 32</a>
+        <a href='ex_32/' class="p-2">Exercise 32</a>
         <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch3ex32');" href="#"><i id="ch3ex32" class="fas fa-bookmark" style="color:white"></i></button>
     </div>
     <div class="card-body">

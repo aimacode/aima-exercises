@@ -10,7 +10,7 @@ permalink: /bayesian-learning-exercises/
 
 <div class="card">
 <div class="card-header p-2">
-<a href='ex_1/' class="p-2">Exercise 1 (bayes-candy-exercise) </a>
+<a href='ex_1/' class="p-2">Exercise 1 (bayes-candy-exercise)</a>
 <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch20ex1');" href="#"><i id="ch20ex1" class="fas fa-bookmark" style="color:white"></i></button>
 </div>
 <div class="card-body">
@@ -20,7 +20,7 @@ permalink: /bayesian-learning-exercises/
 <br>
 <div class="card">
 <div class="card-header p-2">
-<a href='ex_2/' class="p-2">Exercise 2 </a>
+<a href='ex_2/' class="p-2">Exercise 2</a>
 <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch20ex2');" href="#"><i id="ch20ex2" class="fas fa-bookmark" style="color:white"></i></button>
 </div>
 <div class="card-body">
@@ -30,7 +30,7 @@ permalink: /bayesian-learning-exercises/
 <br>
 <div class="card">
 <div class="card-header p-2">
-<a href='ex_3/' class="p-2">Exercise 3 (candy-trade-exercise) </a>
+<a href='ex_3/' class="p-2">Exercise 3 (candy-trade-exercise)</a>
 <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch20ex3');" href="#"><i id="ch20ex3" class="fas fa-bookmark" style="color:white"></i></button>
 </div>
 <div class="card-body">
@@ -40,7 +40,7 @@ permalink: /bayesian-learning-exercises/
 <br>
 <div class="card">
 <div class="card-header p-2">
-<a href='ex_4/' class="p-2">Exercise 4 </a>
+<a href='ex_4/' class="p-2">Exercise 4</a>
 <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch20ex4');" href="#"><i id="ch20ex4" class="fas fa-bookmark" style="color:white"></i></button>
 </div>
 <div class="card-body">
@@ -50,7 +50,7 @@ permalink: /bayesian-learning-exercises/
 <br>
 <div class="card">
 <div class="card-header p-2">
-<a href='ex_5/' class="p-2">Exercise 5 (BNB-exercise) </a>
+<a href='ex_5/' class="p-2">Exercise 5 (BNB-exercise)</a>
 <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch20ex5');" href="#"><i id="ch20ex5" class="fas fa-bookmark" style="color:white"></i></button>
 </div>
 <div class="card-body">
@@ -60,7 +60,7 @@ permalink: /bayesian-learning-exercises/
 <br>
 <div class="card">
 <div class="card-header p-2">
-<a href='ex_6/' class="p-2">Exercise 6 (linear-regression-exercise) </a>
+<a href='ex_6/' class="p-2">Exercise 6 (linear-regression-exercise)</a>
 <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch20ex6');" href="#"><i id="ch20ex6" class="fas fa-bookmark" style="color:white"></i></button>
 </div>
 <div class="card-body">
@@ -70,7 +70,7 @@ permalink: /bayesian-learning-exercises/
 <br>
 <div class="card">
 <div class="card-header p-2">
-<a href='ex_7/' class="p-2">Exercise 7 (noisy-OR-ML-exercise) </a>
+<a href='ex_7/' class="p-2">Exercise 7 (noisy-OR-ML-exercise)</a>
 <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch20ex7');" href="#"><i id="ch20ex7" class="fas fa-bookmark" style="color:white"></i></button>
 </div>
 <div class="card-body">
@@ -80,7 +80,7 @@ permalink: /bayesian-learning-exercises/
 <br>
 <div class="card">
 <div class="card-header p-2">
-<a href='ex_8/' class="p-2">Exercise 8 (beta-integration-exercise) </a>
+<a href='ex_8/' class="p-2">Exercise 8 (beta-integration-exercise)</a>
 <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch20ex8');" href="#"><i id="ch20ex8" class="fas fa-bookmark" style="color:white"></i></button>
 </div>
 <div class="card-body">
@@ -90,7 +90,7 @@ permalink: /bayesian-learning-exercises/
 <br>
 <div class="card">
 <div class="card-header p-2">
-<a href='ex_9/' class="p-2">Exercise 9 (ML-parents-exercise) </a>
+<a href='ex_9/' class="p-2">Exercise 9 (ML-parents-exercise)</a>
 <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch20ex9');" href="#"><i id="ch20ex9" class="fas fa-bookmark" style="color:white"></i></button>
 </div>
 <div class="card-body">
@@ -100,7 +100,7 @@ permalink: /bayesian-learning-exercises/
 <br>
 <div class="card">
 <div class="card-header p-2">
-<a href='ex_10/' class="p-2">Exercise 10 </a>
+<a href='ex_10/' class="p-2">Exercise 10</a>
 <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch20ex10');" href="#"><i id="ch20ex10" class="fas fa-bookmark" style="color:white"></i></button>
 </div>
 <div class="card-body">
@@ -110,7 +110,7 @@ permalink: /bayesian-learning-exercises/
 <br>
 <div class="card">
 <div class="card-header p-2">
-<a href='ex_11/' class="p-2">Exercise 11 </a>
+<a href='ex_11/' class="p-2">Exercise 11</a>
 <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch20ex11');" href="#"><i id="ch20ex11" class="fas fa-bookmark" style="color:white"></i></button>
 </div>
 <div class="card-body">

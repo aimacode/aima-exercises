@@ -5,7 +5,11 @@ permalink: /bookmarks/
 {% include mathjax_support %}
 <script>
     
-    if(localStorage.length == 0)
+    // only the keys written by bookmark(), as chXexY
+    var bookmarked = 0;
+    for (var i = 0; i < localStorage.length; ++i)
+        if (/^ch\d+ex\d+$/.test(localStorage.key(i))) bookmarked++;
+    if(bookmarked == 0)
     {
         document.write("<b>You haven't bookmarked any questions yet. Please go to Chapter mode of different chapters to bookmark your favourite questions</b>")
     }
@@ -16,6 +20,7 @@ permalink: /bookmarks/
     for (var i = 0, len = localStorage.length; i < len; ++i) 
     {
         var key = localStorage.key(i);
+        if (!/^ch\d+ex\d+$/.test(key)) continue;
         var value = localStorage.getItem(key);
         var dotIndex = key.indexOf('e');
         var chapterNumber = key.slice(2, dotIndex);

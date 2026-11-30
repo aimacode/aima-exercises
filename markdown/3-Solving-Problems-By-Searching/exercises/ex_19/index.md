@@ -2,9 +2,8 @@
 layout: exercise
 title: Exercise 3.19
 permalink: /search-exercises/ex_19/
-breadcrumb: 3-Solving-Problems-By-Searching19
+breadcrumb: 3-Solving-Problems-By-Searching
 canonical_id: ch3ex19
-
 ---
 
 {% include mathjax_support %}

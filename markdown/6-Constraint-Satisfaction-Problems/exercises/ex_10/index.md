@@ -1,6 +1,6 @@
 ---
 layout: exercise
-title: Exercise 6.100
+title: Exercise 6.10
 permalink: /csp-exercises/ex_10/
 breadcrumb: 6-Constraint-Satisfaction-Problems
 canonical_id: ch6ex10

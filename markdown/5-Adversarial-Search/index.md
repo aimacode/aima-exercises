@@ -291,7 +291,7 @@ permalink: /game-playing-exercises/
         <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch5ex24');" href="#"><i id="ch5ex24" class="fas fa-bookmark" style="color:white"></i></button>
     </div>
     <div class="card-body">
-        <p class="card-text">{% include_relative exercises/ex_1/question.md %}</p>
+        <p class="card-text">{% include_relative exercises/ex_24/question.md %}</p>
     </div>
 </div>
 
