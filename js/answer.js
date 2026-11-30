@@ -1,6 +1,10 @@
 document.addEventListener("DOMContentLoaded", function(event) {
+    var answersUrl = document.getElementById("link").innerHTML;
+    var loaded = false;
     document.getElementById("viewusersolution").addEventListener("click", function(){
-      url = document.getElementById("link").innerHTML
+      if (loaded) return;
+      loaded = true;
+      url = answersUrl
       console.log(url)
       document.getElementById("content").innerHTML = "No user answers available yet!"
       httpGetAsync(url, parseResponse)
@@ -8,6 +12,8 @@ document.addEventListener("DOMContentLoaded", function(event) {
     
     function parseResponse(o){
       files=  JSON.parse(o)
+      if (files.some(function (file) { return file["name"] != "communityanswer.md"; }))
+        document.getElementById("content").innerHTML = "";
       console.log(files)
       for (file of files){
         f = file["download_url"]

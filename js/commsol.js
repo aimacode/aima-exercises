@@ -1,6 +1,10 @@
 document.addEventListener("DOMContentLoaded", function(event) {
+    var answersUrl = document.getElementById("link2").innerHTML;
+    var loaded = false;
     document.getElementById("viewcommsolution").addEventListener("click", function(){
-      url = document.getElementById("link2").innerHTML
+      if (loaded) return;
+      loaded = true;
+      url = answersUrl
       console.log(url)
       document.getElementById("content2").innerHTML ="No Community answer available yet!";
       httpGetAsync(url, parseResponse)
