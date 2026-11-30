@@ -7,7 +7,7 @@ can go Up and Down as well as Left and Right.)<br>
 1.  Can a simple reflex agent be perfectly rational for this
     environment? Explain.<br>
 
-2.  Can a simple reflex agent with a randomized agent
+2.  Can a simple reflex agent with a <i>randomized</i> agent
     function outperform a simple reflex agent? Design such an agent and
     measure its performance on several environments.<br>
 
