@@ -38,9 +38,9 @@ positive and $n$ of the $N$ are negative.<br>
     -   $n_i^-$ is the count of samples for which $X_i=false$
         and $Y=false$.<br>
 
-    \[<i>Hint</i>: consider first the probability of seeing a
+    [<i>Hint</i>: consider first the probability of seeing a
     single example with specified values for $X_1, X_2,\ldots,X_k$ and
-    $Y$.\]<br>
+    $Y$.]<br>
 
 5.  By differentiating the log likelihood $L$, find the values of
     $\alpha_i$ and $\beta_i$ (in terms of the various counts) that

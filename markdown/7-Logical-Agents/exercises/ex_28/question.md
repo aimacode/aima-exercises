@@ -8,7 +8,7 @@ that are directly or diagonally adjacent. The goal is to probe every
 unmined square.
 
 1.  Let $X_{i,j}$ be true iff square $[i,j]$ contains a mine. Write down
-    the assertion that exactly two mines are adjacent to \[1,1\] as a
+    the assertion that exactly two mines are adjacent to [1,1] as a
     sentence involving some logical combination of
     $X_{i,j}$ propositions.
 

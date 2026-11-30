@@ -10,5 +10,5 @@ in general Bayesian networks:<br>
     one for each clause, and one for the conjunction of clauses.)<br>
 
 2.  The problem of counting the number of satisfying assignments for a
-    3-SAT problem is \#P-complete. Show that exact inference is at least
+    3-SAT problem is #P-complete. Show that exact inference is at least
     as hard as this.<br>

@@ -13,4 +13,4 @@ the link costs of any tree that connects all the cities.<br>
     represented by random points in the unit square.<br>
 
 4.  Find an efficient algorithm in the literature for constructing the
-    MST, and use it with A\* graph search to solve instances of the TSP.
+    MST, and use it with A* graph search to solve instances of the TSP.
