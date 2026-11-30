@@ -9,7 +9,8 @@ Suppose you are given the following axioms:<br>
  5. ${\forall\,x\;\;} \; \; x+0 \leq x$.<br>
  6. ${\forall\,x,y\;\;} \; \; x+y \leq y+x$.<br>
  7. ${\forall\,w,x,y,z\;\;} \; \; w \leq y$ $\wedge$ $x \leq z$ ${\:\;{\Rightarrow}\:\;}$ $w+x \leq y+z$.<br>
- 8. ${\forall\,x,y,z\;\;} \; \; x \leq y \wedge y \leq z \: {\:\;{\Rightarrow}\:\;}\: x \leq z$ <br>
+ 8. ${\forall\,x,y,z\;\;} \; \; x \leq y \wedge y \leq z \: {\:\;{\Rightarrow}\:\;}\: x \leq z$<br>
+
 <br>
 1.  Give a backward-chaining proof of the sentence $7 \leq 3+9$. (Be
     sure, of course, to use only the axioms given here, not anything

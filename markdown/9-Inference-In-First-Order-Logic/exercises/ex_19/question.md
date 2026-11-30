@@ -1,12 +1,12 @@
 
 
-The following Prolog code defines a predicate P. (Remember
+The following Prolog code defines a predicate <code>P</code>. (Remember
 that uppercase terms are variables, not constants, in Prolog.)<br>
 
-        P(X,[X|Y]).<br>
-        P(X,[Y|Z]) :- P(X,Z).<br>
+        P(X,[X|Y]).
+        P(X,[Y|Z]) :- P(X,Z).
 
 1.  Show proof trees and solutions for the queries
-    P(A,[1,2,3]) and P(2,[1,A,3]).<br>
+    <code>P(A,[1,2,3])</code> and <code>P(2,[1,A,3])</code>.<br>
 
-2.  What standard list operation does P represent?<br>
+2.  What standard list operation does <code>P</code> represent?<br>

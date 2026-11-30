@@ -13,7 +13,7 @@ queries Q1–Q4 (assuming normal backward chaining)?<br>
 - <b>S3</b>: an index for each predicate atom.<br>
 - <b>S4</b>: an index for each <i>combination</i> of predicate and first argument.<br>
 - <b>S5</b>: an index for each <i>combination</i> of predicate and second argument and an index for each first argument.<br>
-- <b>Q1</b>: ${Age}(\mbox 443-44-4321,x)$<br>
+- <b>Q1</b>: ${Age}(443-44-4321,x)$<br>
 - <b>Q2</b>: ${ResidesIn}(x,{Houston})$<br>
 - <b>Q3</b>: ${Mother}(x,y)$<br>
 - <b>Q4</b>: ${Age}(x,{34}) \land {ResidesIn}(x,{TinyTownUSA})$<br>

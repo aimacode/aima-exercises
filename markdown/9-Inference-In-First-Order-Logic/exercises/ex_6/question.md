@@ -11,7 +11,7 @@ in Figure <a class="insideBookFigRef" target="_blank" href="https://aimacode.gi
     (“Everyone works for IBM”). Remember to include every kind of query
     that unifies with the sentence.<br>
 
-3.  Assume that indexes each sentence under every node in its
-    subsumption lattice. Explain how should work when some of these
+3.  Assume that STORE indexes each sentence under every node in its
+    subsumption lattice. Explain how FETCH should work when some of these
     sentences contain variables; use as examples the sentences in (a)
     and (b) and the query ${Employs}(x,{Father}(x))$.

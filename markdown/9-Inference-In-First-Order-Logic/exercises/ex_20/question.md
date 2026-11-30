@@ -3,17 +3,17 @@
 This exercise looks at sorting in Prolog.<br>
 
 1.  Write Prolog clauses that define the predicate
-    sorted(L), which is true if and only if list
-    L is sorted in ascending order.<br>
+    <code>sorted(L)</code>, which is true if and only if list
+    <code>L</code> is sorted in ascending order.<br>
 
-2.  Write a Prolog definition for the predicate perm(L,M),
-    which is true if and only if L is a permutation of
-    M.<br>
+2.  Write a Prolog definition for the predicate <code>perm(L,M)</code>,
+    which is true if and only if <code>L</code> is a permutation of
+    <code>M</code>.<br>
 
-3.  Define sort(L,M) (M is a sorted version of
-    L) using perm and sorted.<br>
+3.  Define <code>sort(L,M)</code> (<code>M</code> is a sorted version of
+    <code>L</code>) using <code>perm</code> and <code>sorted</code>.<br>
 
-4.  Run sort on longer and longer lists until you lose
+4.  Run <code>sort</code> on longer and longer lists until you lose
     patience. What is the time complexity of your program?<br>
 
 5.  Write a faster sorting algorithm, such as insertion sort or
