@@ -1,6 +1,6 @@
 ---
 layout: chapter
-title: Making complex Decisions
+title: Making Complex Decisions
 permalink: /complex-decisions-exercises/
 ---
 

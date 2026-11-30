@@ -1,6 +1,6 @@
 ---
 layout: chapter
-title: Reinforcement learning
+title: Reinforcement Learning
 permalink: /reinforcement-learning-exercises/
 ---
 

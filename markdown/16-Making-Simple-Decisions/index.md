@@ -1,6 +1,6 @@
 ---
 layout: chapter
-title: Making simple decisions
+title: Making Simple Decisions
 permalink: /decision-theory-exercises/
 ---
 

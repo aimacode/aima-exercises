@@ -1,6 +1,6 @@
 ---
 layout: chapter
-title: Natural Language For Communication
+title: Natural Language for Communication
 permalink: /nlp-english-exercises/
 ---
 

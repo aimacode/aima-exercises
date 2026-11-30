@@ -1,6 +1,6 @@
 ---
 layout: chapter
-title: Planning and Acting In real life
+title: Planning and Acting in the Real World
 permalink: /advanced-planning-exercises/
 ---
 

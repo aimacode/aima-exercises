@@ -1,12 +1,12 @@
 ---
 layout: chapter
-title: First Order Logic
+title: First-Order Logic
 permalink: /fol-exercises/
 ---
 
 {% include mathjax_support %}
 
-# 8. First Order Logic
+# 8. First-Order Logic
 
 <div class="card">
     <div class="card-header p-2">

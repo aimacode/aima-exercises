@@ -1,9 +1,9 @@
 ---
 layout: chapter
-title: Main
-permalink: #/
+title: "AI: The Present and Future"
+permalink: /future-exercises/
 ---
 
-{% include mathjax_support %}
-
 # 27. AI: The Present and Future
+
+The book has no exercises for this chapter.

@@ -6,7 +6,7 @@ permalink: /probability-exercises/
 
 {% include mathjax_support %}
 
-# 13. Quantifying Uncertainity
+# 13. Quantifying Uncertainty
 
 <div class="card">
 <div class="card-header p-2">

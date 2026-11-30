@@ -1,6 +1,6 @@
 ---
 layout: chapter
-title: Probabilistic Reasoning over time
+title: Probabilistic Reasoning over Time
 permalink: /dbn-exercises/
 ---
 

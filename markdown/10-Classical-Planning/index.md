@@ -6,7 +6,7 @@ permalink: /planning-exercises/
 
 {% include mathjax_support %}
 
-# 10. Classical Planning  
+# 10. Classical Planning
 <div class="card">
 <div class="card-header p-2">
 <a href='ex_1/' class="p-2">Exercise 1</a>

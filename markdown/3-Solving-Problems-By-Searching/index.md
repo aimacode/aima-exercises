@@ -1,12 +1,12 @@
 ---
 layout: chapter
-title: Search Exercises
+title: Solving Problems by Searching
 permalink: /search-exercises/
 ---
 
 {% include mathjax_support %}
 
-# 3. Solving Problems By Searching
+# 3. Solving Problems by Searching
 
 <div class="card">
     <div class="card-header p-2">

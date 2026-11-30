@@ -1,6 +1,6 @@
 ---
 layout: chapter
-title: Intelligent Agent
+title: Intelligent Agents
 permalink: /agents-exercises/
 breadcrumb: 2-Intelligent-Agent
 ---

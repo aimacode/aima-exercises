@@ -1,6 +1,6 @@
 ---
 layout: chapter
-title: Natural language Processing
+title: Natural Language Processing
 permalink: /nlp-communicating-exercises/
 ---
 

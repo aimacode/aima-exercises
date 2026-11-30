@@ -1,6 +1,6 @@
 ---
 layout: chapter
-title: Inference in First Order Logic
+title: Inference in First-Order Logic
 permalink: /logical-inference-exercises/
 ---
 
