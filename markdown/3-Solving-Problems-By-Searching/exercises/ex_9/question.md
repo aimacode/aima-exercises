@@ -15,7 +15,7 @@ solve to navigate in a crowded environment.<br>
     How large is this state space?<br>
 
 3.  Define the necessary functions to implement the search problem,
-    including an function that takes a vertex as input and returns a set
+    including an ACTIONS function that takes a vertex as input and returns a set
     of vectors, each of which maps the current vertex to one of the
     vertices that can be reached in a straight line. (Do not forget the
     neighbors on the same polygon.) Use the straight-line distance for

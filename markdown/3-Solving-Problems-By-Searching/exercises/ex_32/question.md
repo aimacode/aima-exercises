@@ -16,7 +16,7 @@ start state is at the origin, (0,0), and the goal state is at $(x,y)$.<br>
 5.  Is $h = |u-x| + |v-y|$ an admissible heuristic for a state at
     $(u,v)$? Explain.<br>
 
-6.  How many nodes are expanded by A graph search using $h$?<br>
+6.  How many nodes are expanded by A\* graph search using $h$?<br>
 
 7.  Does $h$ remain admissible if some links are removed?<br>
 
