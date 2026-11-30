@@ -14,11 +14,3 @@ Which of the following are true, and which are false?<br>
 
 4.  Straight lines in the image necessarily correspond to straight lines
     in the scene.<br>
-
-
-
-    <figure>
-      <img src="https://aimacode.github.io/aima-exercises/figures/bottle-stereo.svg" alt="bottle-figure" id="bottle-figure" style="width:100%">
-      <figcaption><center><b>Top view of
-      a two-camera vision system observing a bottle with a wall behind it.</b></center></figcaption>
-    </figure>
