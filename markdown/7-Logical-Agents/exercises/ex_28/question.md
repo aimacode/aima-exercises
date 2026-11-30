@@ -15,13 +15,13 @@ unmined square.
 2.  Generalize your assertion from (a) by explaining how to construct a
     CNF sentence asserting that $k$ of $n$ neighbors contain mines.
 
-3.  Explain precisely how an agent can use {DPLL} to prove that a given square
+3.  Explain precisely how an agent can use DPLL to prove that a given square
     does (or does not) contain a mine, ignoring the global constraint
     that there are exactly $M$ mines in all.
 
 4.  Suppose that the global constraint is constructed from your method
     from part (b). How does the number of clauses depend on $M$ and $N$?
-    Suggest a way to modify {DPLL} so that the global constraint does not need
+    Suggest a way to modify DPLL so that the global constraint does not need
     to be represented explicitly.
 
 5.  Are any conclusions derived by the method in part (c) invalidated

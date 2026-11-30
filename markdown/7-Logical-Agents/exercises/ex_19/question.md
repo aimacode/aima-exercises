@@ -10,7 +10,7 @@ CSPs.<br>
 2.  How many solutions are there for this general SAT problem as a
     function of $n$?<br>
 
-3.  Suppose we apply {Backtracking-Search} (page <a class="pageRef" title="" href="#">backtracking-search-algorithm</a>) to find <i>all</i>
+3.  Suppose we apply BACKTRACKING-SEARCH (page <a class="pageRef" title="" href="#">backtracking-search-algorithm</a>) to find <i>all</i>
     solutions to a SAT CSP of the type given in (a). (To find
     <i>all</i> solutions to a CSP, we simply modify the basic
     algorithm so it continues searching after each solution is found.)

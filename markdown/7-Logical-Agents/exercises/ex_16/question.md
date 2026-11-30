@@ -11,7 +11,7 @@ clauses and implication sentences.<br>
     positive literals) can be written in the form
     $(P_1 \land \cdots \land P_m) {\;{\Rightarrow}\;}(Q_1 \lor \cdots \lor Q_n)$,
     where the $P$s and $Q$s are proposition symbols. A knowledge base
-    consisting of such sentences is in implicative normal form or <b>Kowalski
+    consisting of such sentences is in <b>implicative normal form</b> or <b>Kowalski
     form</b> (<a class="paperRef" title="" href="">Kowalski:1979</a>).<br>
 
 3.  Write down the full resolution rule for sentences in implicative
