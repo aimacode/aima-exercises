@@ -1,5 +1,5 @@
 document.addEventListener("DOMContentLoaded", function(event) {
-    document.getElementById("viewusersolution").addEventListener("click", function(){
+    document.getElementById("viewcommsolution").addEventListener("click", function(){
       url = document.getElementById("link2").innerHTML
       console.log(url)
       document.getElementById("content2").innerHTML ="No Community answer available yet!";
