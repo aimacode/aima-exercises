@@ -27,3 +27,9 @@ Consider the Bayes net shown in Figure <a class="insideExercisesFigRef" href="#
 5.  Suppose we want to add the variable
     $P={PresidentialPardon}$ to the network; draw the new
     network and briefly explain any links you add.<br>
+
+<figure>
+  <img src="https://aimacode.github.io/aima-exercises/figures/politics.svg" alt="politics-figure" id="politics-figure" style="width:100%">
+  <figcaption><center><b>A simple Bayes net with
+  Boolean variables B = {BrokeElectionLaw}, I = {Indicted}, M = {PoliticallyMotivatedProsecutor}, G= {FoundGuilty}, J = {Jailed}.</b></center></figcaption>
+</figure>

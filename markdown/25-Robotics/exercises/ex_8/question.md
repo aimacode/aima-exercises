@@ -43,22 +43,22 @@ Figure <a class="insideExercisesFigRef"  href="#FigEx2">FigEx2</a>.
       <figcaption><center><b>(a)</b></center></figcaption>
     </figure>
     <figure>
-      <img src="https://aimacode.github.io/aima-exercises/figures/exerciseRobot3.svg" alt="FigEx2" id="FigEx2" style="width:100%">
+      <img src="https://aimacode.github.io/aima-exercises/figures/exerciseRobot3.svg" alt="FigEx2" style="width:100%">
       <figcaption><center><b>(b)</b></center></figcaption>
     </figure>
     <figure>
-      <img src="https://aimacode.github.io/aima-exercises/figures/exerciseRobot6.svg" alt="FigEx2" id="FigEx2" style="width:100%">
+      <img src="https://aimacode.github.io/aima-exercises/figures/exerciseRobot6.svg" alt="FigEx2" style="width:100%">
       <figcaption><center><b>(c)</b></center></figcaption>
     </figure>
     <figure>
-      <img src="https://aimacode.github.io/aima-exercises/figures/exerciseConf2.svg" alt="FigEx2" id="FigEx2" style="width:100%">
+      <img src="https://aimacode.github.io/aima-exercises/figures/exerciseConf2.svg" alt="FigEx2" style="width:100%">
       <figcaption><center><b>(d)</b></center></figcaption>
     </figure>
     <figure>
-      <img src="https://aimacode.github.io/aima-exercises/figures/exerciseConf4.svg" alt="FigEx2" id="FigEx2" style="width:100%">
+      <img src="https://aimacode.github.io/aima-exercises/figures/exerciseConf4.svg" alt="FigEx2" style="width:100%">
       <figcaption><center><b>(e)</b></center></figcaption>
     </figure>
     <figure>
-      <img src="https://aimacode.github.io/aima-exercises/figures/exerciseConf5.svg" alt="FigEx2" id="FigEx2" style="width:100%">
+      <img src="https://aimacode.github.io/aima-exercises/figures/exerciseConf5.svg" alt="FigEx2" style="width:100%">
       <figcaption><center><b>(f)</b></center></figcaption>
     </figure>

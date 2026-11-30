@@ -16,3 +16,8 @@ where $D(A,B)$ is the distance between the closest points of A and B.<br>
     Add a term that “rewards" the hill climber for moving A out of B’s
     way, even in a case like this where this does not reduce the
     distance from A to B in the above sense.)<br>
+
+<figure>
+  <img src="https://aimacode.github.io/aima-exercises/figures/figRobot2.svg" alt="figRobot2" id="figRobot2" style="width:100%">
+  <figcaption><center><b>A Robot manipulator in two of its possible configurations.</b></center></figcaption>
+</figure>

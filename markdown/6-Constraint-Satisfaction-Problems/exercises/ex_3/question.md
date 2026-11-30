@@ -1,6 +1,6 @@
 
 
-Consider the problem of <a href="#footnote1">constructing</a> (not solving)
+Consider the problem of constructing<sup><a href="#footnote1">1</a></sup> (not solving)
 crossword puzzles: fitting words into a rectangular grid. The grid,
 which is given as part of the problem, specifies which squares are blank
 and which are shaded. Assume that a list of words (i.e., a dictionary)
@@ -15,3 +15,6 @@ any subset of the list. Formulate this problem precisely in two ways:<br>
     or letters?<br>
 
 Which formulation do you think will be better? Why?<br>
+
+<div id="footnote1"><sup>1</sup> <a class="paperRef" title="" href="">Ginsberg+al:1990</a> discuss several methods for constructing crossword puzzles.
+<a class="paperRef" title="" href="">Littman+al:1999</a> tackle the harder problem of solving them.</div>

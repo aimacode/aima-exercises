@@ -12,3 +12,9 @@ example actually reflects many real-world situations in which one must
 weigh the value of an immediate action versus the potential continual
 long-term consequences, such as choosing to dump pollutants into a
 lake.)
+
+<figure>
+  <img src="https://aimacode.github.io/aima-exercises/figures/grid-mdp-figure.svg" alt="grid-mdp-figure" id="grid-mdp-figure" style="width:100%">
+  <figcaption><center><b>(a) $3 \times 3$ world for Exercise <a class="exerciseRef" href="{{ site.baseurl }}/complex-decisions-exercises/ex_10/">3x3-mdp-exercise</a>. The reward for each state is indicated. The upper right square is a terminal state. (b) $101 \times 3$ world for Exercise <a class="exerciseRef" href="{{ site.baseurl }}/complex-decisions-exercises/ex_11/">101x3-mdp-exercise</a> (omitting 93 identical columns in the middle).
+  The start state has reward 0.</b></center></figcaption>
+</figure>
