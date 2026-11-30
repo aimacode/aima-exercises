@@ -2,11 +2,11 @@
 
 source "https://rubygems.org"
 
-git_source(:github) {|repo_name| "https://github.com/#{repo_name}" }
-
-# gem "rails"
+# the same Jekyll and plugins as GitHub Pages, which builds the site
+gem "github-pages", group: :jekyll_plugins
 group :jekyll_plugins do
-   gem "jekyll-paginate"
+  gem "jekyll-paginate"
 end
 
-gem "jekyll", "~> 3.8"
+# needed by jekyll serve on Ruby 3
+gem "webrick"
