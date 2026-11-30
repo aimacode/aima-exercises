@@ -24,6 +24,8 @@ comments: true
     </div>
     <div class="card-body">
         <p class="card-text">{% include_relative question.md %}</p>
+        {% assign e4 = site.data.exercise4e[page.canonical_id] %}
+        {% if e4 %}<p class="ed4"><small>4th edition: {% if e4.names.size > 0 %}Exercise {{ e4.names | join: " = " }}, {% endif %}{% if e4.chapter %}<a href="{{ site.baseurl }}/4e/{{ e4.chapter }}/">chapter {{ e4.chapter }}, {{ e4.title }}</a>{% else %}<a href="{{ site.baseurl }}/4e/other/">no corresponding chapter</a>{% endif %}</small></p>{% endif %}
     </div>
 </div>
 <br>

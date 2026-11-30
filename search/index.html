@@ -11,6 +11,13 @@ breadcrumb: Search Results
 </div>
 <script type="text/javascript">
 	window.aimaBaseURL = "{{ site.baseurl }}"
+	// a name of the 4th edition, such as 6.NARY or "Exercise 6.nary", opens its exercise
+	(function () {
+		var names = {{ site.data.names4e | jsonify }};
+		var m = /[?&]query=([^&]*)/.exec(location.search);
+		var q = m ? decodeURIComponent(m[1].replace(/\+/g, " ")).trim().replace(/^exercise\s+/i, "").toUpperCase() : "";
+		if (names[q]) location.replace(window.aimaBaseURL + names[q].url);
+	})();
 </script>
 <script src="{{ site.baseurl }}/js/lib/lunr.js"></script>
 <script src="{{ site.baseurl }}/js/lib/jquery.js"></script>

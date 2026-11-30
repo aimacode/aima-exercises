@@ -1,0 +1,357 @@
+{
+ "10.ALTM": {
+  "c3": 12,
+  "n": 11,
+  "url": "/kr-exercises/ex_11/"
+ },
+ "10.DECM": {
+  "c3": 12,
+  "n": 10,
+  "url": "/kr-exercises/ex_10/"
+ },
+ "10.NATS": {
+  "c3": 12,
+  "n": 27,
+  "url": "/kr-exercises/ex_27/"
+ },
+ "11.HLAP": {
+  "c3": 11,
+  "n": 5,
+  "url": "/advanced-planning-exercises/ex_5/"
+ },
+ "11.HLAU": {
+  "c3": 11,
+  "n": 3,
+  "url": "/advanced-planning-exercises/ex_3/"
+ },
+ "11.PART": {
+  "c3": 3,
+  "n": 6,
+  "url": "/search-exercises/ex_6/"
+ },
+ "11.SUSS": {
+  "c3": 10,
+  "n": 8,
+  "url": "/planning-exercises/ex_8/"
+ },
+ "12.BAYS": {
+  "c3": 13,
+  "n": 28,
+  "url": "/probability-exercises/ex_28/"
+ },
+ "12.EXEX": {
+  "c3": 13,
+  "n": 5,
+  "url": "/probability-exercises/ex_5/"
+ },
+ "12.INDI": {
+  "c3": 13,
+  "n": 15,
+  "url": "/probability-exercises/ex_15/"
+ },
+ "12.PXYZ": {
+  "c3": 13,
+  "n": 21,
+  "url": "/probability-exercises/ex_21/"
+ },
+ "13.CPTE": {
+  "c3": 14,
+  "n": 3,
+  "url": "/bayes-nets-exercises/ex_3/"
+ },
+ "13.GIBM": {
+  "c3": 14,
+  "n": 23,
+  "url": "/bayes-nets-exercises/ex_23/"
+ },
+ "13.LGEX": {
+  "c3": 14,
+  "n": 11,
+  "url": "/bayes-nets-exercises/ex_11/"
+ },
+ "13.MARB": {
+  "c3": 14,
+  "n": 8,
+  "url": "/bayes-nets-exercises/ex_8/"
+ },
+ "13.PRSA": {
+  "c3": 14,
+  "n": 20,
+  "url": "/bayes-nets-exercises/ex_20/"
+ },
+ "13.VEEX": {
+  "c3": 14,
+  "n": 18,
+  "url": "/bayes-nets-exercises/ex_18/"
+ },
+ "13.WUMD": {
+  "c3": 8,
+  "n": 16,
+  "url": "/fol-exercises/ex_16/"
+ },
+ "14.AUGM": {
+  "c3": 15,
+  "n": 1,
+  "url": "/dbn-exercises/ex_1/"
+ },
+ "14.CONV": {
+  "c3": 15,
+  "n": 2,
+  "url": "/dbn-exercises/ex_2/"
+ },
+ "14.DBNE": {
+  "c3": 15,
+  "n": 20,
+  "url": "/dbn-exercises/ex_20/"
+ },
+ "14.ISLE": {
+  "c3": 15,
+  "n": 3,
+  "url": "/dbn-exercises/ex_3/"
+ },
+ "14.KALM": {
+  "c3": 15,
+  "n": 13,
+  "url": "/dbn-exercises/ex_13/"
+ },
+ "14.KFSW": {
+  "c3": 15,
+  "n": 12,
+  "url": "/dbn-exercises/ex_12/"
+ },
+ "14.LIKL": {
+  "c3": 15,
+  "n": 5,
+  "url": "/dbn-exercises/ex_5/"
+ },
+ "14.VARI": {
+  "c3": 15,
+  "n": 14,
+  "url": "/dbn-exercises/ex_14/"
+ },
+ "14.VITE": {
+  "c3": 15,
+  "n": 4,
+  "url": "/dbn-exercises/ex_4/"
+ },
+ "16.NNVP": {
+  "c3": 16,
+  "n": 24,
+  "url": "/decision-theory-exercises/ex_24/"
+ },
+ "16.STPT": {
+  "c3": 16,
+  "n": 4,
+  "url": "/decision-theory-exercises/ex_4/"
+ },
+ "17.MDPX": {
+  "c3": 17,
+  "n": 1,
+  "url": "/complex-decisions-exercises/ex_1/"
+ },
+ "17.POMD": {
+  "c3": 17,
+  "n": 15,
+  "url": "/complex-decisions-exercises/ex_15/"
+ },
+ "17.THRC": {
+  "c3": 17,
+  "n": 7,
+  "url": "/complex-decisions-exercises/ex_7/"
+ },
+ "18.EQIB": {
+  "c3": 17,
+  "n": 18,
+  "url": "/complex-decisions-exercises/ex_18/"
+ },
+ "19.DLEX": {
+  "c3": 18,
+  "n": 18,
+  "url": "/concept-learning-exercises/ex_18/"
+ },
+ "19.EMBE": {
+  "c3": 18,
+  "n": 33,
+  "url": "/concept-learning-exercises/ex_33/"
+ },
+ "19.GAIN": {
+  "c3": 18,
+  "n": 13,
+  "url": "/concept-learning-exercises/ex_13/"
+ },
+ "19.MISS": {
+  "c3": 18,
+  "n": 12,
+  "url": "/concept-learning-exercises/ex_12/"
+ },
+ "19.NNGA": {
+  "c3": 18,
+  "n": 7,
+  "url": "/concept-learning-exercises/ex_7/"
+ },
+ "19.SVME": {
+  "c3": 18,
+  "n": 21,
+  "url": "/concept-learning-exercises/ex_21/"
+ },
+ "2.PEAS": {
+  "c3": 2,
+  "n": 5,
+  "url": "/agents-exercises/ex_5/"
+ },
+ "2.VACR": {
+  "c3": 2,
+  "n": 2,
+  "url": "/agents-exercises/ex_2/"
+ },
+ "2.VFIN": {
+  "c3": 2,
+  "n": 16,
+  "url": "/agents-exercises/ex_16/"
+ },
+ "20.BNBX": {
+  "c3": 20,
+  "n": 5,
+  "url": "/bayesian-learning-exercises/ex_5/"
+ },
+ "20.LINR": {
+  "c3": 20,
+  "n": 6,
+  "url": "/bayesian-learning-exercises/ex_6/"
+ },
+ "20.MLPA": {
+  "c3": 20,
+  "n": 9,
+  "url": "/bayesian-learning-exercises/ex_9/"
+ },
+ "20.NORX": {
+  "c3": 20,
+  "n": 7,
+  "url": "/bayesian-learning-exercises/ex_7/"
+ },
+ "22.APLM": {
+  "c3": 21,
+  "n": 7,
+  "url": "/reinforcement-learning-exercises/ex_7/"
+ },
+ "22.PRSW": {
+  "c3": 21,
+  "n": 3,
+  "url": "/reinforcement-learning-exercises/ex_3/"
+ },
+ "22.TENX": {
+  "c3": 21,
+  "n": 10,
+  "url": "/reinforcement-learning-exercises/ex_10/"
+ },
+ "23.CNFX": {
+  "c3": 23,
+  "n": 10,
+  "url": "/nlp-english-exercises/ex_10/"
+ },
+ "3.GASC": {
+  "c3": 3,
+  "n": 39,
+  "url": "/search-exercises/ex_39/"
+ },
+ "3.MSTR": {
+  "c3": 3,
+  "n": 38,
+  "url": "/search-exercises/ex_38/"
+ },
+ "3.PART": {
+  "c3": 3,
+  "n": 6,
+  "url": "/search-exercises/ex_6/"
+ },
+ "6.NARY": {
+  "c3": 6,
+  "n": 6,
+  "url": "/csp-exercises/ex_6/"
+ },
+ "7.DEDU": {
+  "c3": 7,
+  "n": 6,
+  "url": "/knowledge-logic-exercises/ex_6/"
+ },
+ "7.DISJ": {
+  "c3": 7,
+  "n": 16,
+  "url": "/knowledge-logic-exercises/ex_16/"
+ },
+ "7.DPLL": {
+  "c3": 7,
+  "n": 30,
+  "url": "/knowledge-logic-exercises/ex_30/"
+ },
+ "7.HYBR": {
+  "c3": 7,
+  "n": 35,
+  "url": "/knowledge-logic-exercises/ex_35/"
+ },
+ "7.KNOW": {
+  "c3": 7,
+  "n": 29,
+  "url": "/knowledge-logic-exercises/ex_29/"
+ },
+ "7.SATP": {
+  "c3": 10,
+  "n": 16,
+  "url": "/planning-exercises/ex_16/"
+ },
+ "7.SSAX": {
+  "c3": 7,
+  "n": 34,
+  "url": "/knowledge-logic-exercises/ex_34/"
+ },
+ "7.TRUV": {
+  "c3": 7,
+  "n": 3,
+  "url": "/knowledge-logic-exercises/ex_3/"
+ },
+ "8.ADDR": {
+  "c3": 8,
+  "n": 33,
+  "url": "/fol-exercises/ex_33/"
+ },
+ "8.EMPT": {
+  "c3": 8,
+  "n": 8,
+  "url": "/fol-exercises/ex_8/"
+ },
+ "8.HILL": {
+  "c3": 8,
+  "n": 9,
+  "url": "/fol-exercises/ex_9/"
+ },
+ "8.KINS": {
+  "c3": 8,
+  "n": 17,
+  "url": "/fol-exercises/ex_17/"
+ },
+ "8.LIST": {
+  "c3": 8,
+  "n": 20,
+  "url": "/fol-exercises/ex_20/"
+ },
+ "8.MCNT": {
+  "c3": 8,
+  "n": 6,
+  "url": "/fol-exercises/ex_6/"
+ },
+ "8.WUMD": {
+  "c3": 8,
+  "n": 16,
+  "url": "/fol-exercises/ex_16/"
+ },
+ "9.DISJ": {
+  "c3": 7,
+  "n": 16,
+  "url": "/knowledge-logic-exercises/ex_16/"
+ },
+ "9.STAN": {
+  "c3": 9,
+  "n": 15,
+  "url": "/logical-inference-exercises/ex_15/"
+ }
+}
