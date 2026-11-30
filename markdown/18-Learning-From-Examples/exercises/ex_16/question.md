@@ -10,7 +10,7 @@ attributes with lower index numbers (e.g., select $A_1$ over $A_2$).<br>
 
 $$
 \begin{array} 
-	{|r|r|}\hline \textbf{Example} & A_1 & A_2 & A_3 & A_4 & y \\ 
+	{|c|c|c|c|c|c|}\hline \textbf{Example} & A_1 & A_2 & A_3 & A_4 & y \\ 
 	\hline \textbf{x}_1 & 1 & 0 & 0 & 0 & 1 \\ 
 	\textbf{x}_2 & 1 & 0 & 1 & 1 & 1 \\ 
 	 \textbf{x}_3 & 0 & 1 & 0 & 0 & 1 \\ 

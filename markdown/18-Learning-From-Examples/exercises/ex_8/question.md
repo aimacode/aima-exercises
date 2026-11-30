@@ -5,7 +5,7 @@ attributes ($A_1, A_2$, and $A_3$) and one binary output:<br>
 
 $$
 \begin{array} 
-	{|r|r|}\hline \textbf{Example} & A_1 & A_2 & A_3 & Output\space y \\ 
+	{|c|c|c|c|c|}\hline \textbf{Example} & A_1 & A_2 & A_3 & Output\space y \\ 
 	\hline \textbf{x}_1 & 1 & 0 & 0 & 0 \\ 
 	\textbf{x}_2 & 1 & 0 & 1 & 0 \\ 
 	 \textbf{x}_3 & 0 & 1 & 0 & 0 \\ 
