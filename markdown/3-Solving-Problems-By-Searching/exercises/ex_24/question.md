@@ -1,6 +1,6 @@
 
 
-Consider the vacuum-world problem defined in .<br>
+Consider the vacuum-world problem defined in Figure <a class="insideBookFigRef" target="_blank" href="https://aimacode.github.io/aima-exercises/figures/vacuum-world-figure.png">vacuum-world-figure</a>.<br>
 
 1.  Which of the algorithms defined in this chapter would be appropriate
     for this problem? Should the algorithm use tree search or graph

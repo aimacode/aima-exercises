@@ -9,7 +9,7 @@ Figure <a class="insideExercisesFigRef"  href="#FigEx2">FigEx2</a>.
     shown in each of the diagrams. Draw the corresponding arm
     configurations in configuration space. (<i>Hint:</i> Each
     arm configuration maps to a single point in configuration space, as
-    illustrated in Figure <a class="insideExercisesFigRef"  href="#FigEx2">FigArm1</a>(b).)<br>
+    illustrated in Figure <a class="insideBookFigRef"  href="#">FigArm1</a>(b).)<br>
 
 2.  Draw the configuration space for each of the workspace diagrams in
     Figure <a class="insideExercisesFigRef"  href="#FigEx2">FigEx2</a>(a)–(c). (<i>Hint:</i> The
@@ -19,7 +19,7 @@ Figure <a class="insideExercisesFigRef"  href="#FigEx2">FigEx2</a>.
     obstacles and the different locations of the obstacles in these
     individual figures.)<br>
 
-3.  For each of the black dots in Figure <a href="#">FigEx2</a>(e)–(f),
+3.  For each of the black dots in Figure <a class="insideExercisesFigRef" href="#FigEx2">FigEx2</a>(e)–(f),
     draw the corresponding configurations of the robot arm in workspace.
     Please ignore the shaded regions in this exercise.<br>
 

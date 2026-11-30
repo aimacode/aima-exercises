@@ -8,4 +8,4 @@ TSPs of the type defined in Exercise <a class="exerciseRef" href="{{ site.baseu
     the MST heuristic (Exercise <a class="exerciseRef" href="{{ site.baseurl }}/search-exercises/ex_38/">tsp-mst-exercise</a>)<br>
 
 2.  Repeat part (a) using a genetic algorithm instead of hill climbing.
-    You may want to consult @Larranaga+al:1999 for some suggestions for representations.
+    You may want to consult <a class="paperRef" title="" href="">Larranaga+al:1999</a> for some suggestions for representations.

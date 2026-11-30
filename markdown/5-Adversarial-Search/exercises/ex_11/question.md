@@ -13,6 +13,6 @@ games.<br>
     effective branching factor come to the ideal case of perfect move
     ordering?<br>
 
-4.  Implement a selective search algorithm, such as B\* <a class="paperRef" title="" href="">Berliner:1979</a>,
-    conspiracy number search @McAllester:1988, or MGSS\*
-    <a class="paperRef" title="" href="">Russell+Wefald:1989</a> and compare its performance to A\*.
+4.  Implement a selective search algorithm, such as B\* (<a class="paperRef" title="" href="">Berliner:1979</a>),
+    conspiracy number search (<a class="paperRef" title="" href="">McAllester:1988</a>), or MGSS\*
+    (<a class="paperRef" title="" href="">Russell+Wefald:1989</a>) and compare its performance to A\*.

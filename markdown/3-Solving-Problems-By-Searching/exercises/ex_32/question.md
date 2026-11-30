@@ -1,6 +1,6 @@
 
 
-Consider the unbounded version of the regular 2D grid shown in . The
+Consider the unbounded version of the regular 2D grid shown in Figure <a class="insideBookFigRef" target="_blank" href="#">graph-separation-property-figure</a>. The
 start state is at the origin, (0,0), and the goal state is at $(x,y)$.<br>
 
 1.  What is the branching factor $b$ in this state space?<br>

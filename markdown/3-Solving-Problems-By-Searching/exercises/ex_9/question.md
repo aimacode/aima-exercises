@@ -2,7 +2,7 @@
 
 Consider the problem of finding the shortest
 path between two points on a plane that has convex polygonal obstacles
-as shown in . This is an idealization of the problem that a robot has to
+as shown in Figure <a class="insideBookFigRef" target="_blank" href="https://aimacode.github.io/aima-exercises/figures/geometric-scene-figure.png">geometric-scene-figure</a>. This is an idealization of the problem that a robot has to
 solve to navigate in a crowded environment.<br>
 
 1.  Suppose the state space consists of all positions $(x,y)$ in

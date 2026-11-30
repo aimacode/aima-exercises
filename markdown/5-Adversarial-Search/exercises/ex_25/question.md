@@ -9,7 +9,7 @@ Exercise <a class="exerciseRef" href="{{ site.baseurl }}/game-playing-exercises
     appropriate modifications to the game-playing environment.<br>
 
 2.  For which would the scheme described in
-    Exercise <a href="#ex5.21">game-playing-monte-carlo-exercise</a> be
+    Exercise <a class="exerciseRef" href="{{ site.baseurl }}/game-playing-exercises/ex_21/">game-playing-monte-carlo-exercise</a> be
     appropriate?<br>
 
 3.  Discuss how you might deal with the fact that in some of the games,

@@ -1,7 +1,7 @@
 
 
 A basic wooden railway set contains the pieces shown in
-. The task is to connect these pieces into a railway that has no
+Figure <a class="insideExercisesFigRef" href="https://aimacode.github.io/aima-exercises/figures/brio.svg">brio-figure</a>. The task is to connect these pieces into a railway that has no
 overlapping tracks and no loose ends where a train could run off onto
 the floor.<br>
 
