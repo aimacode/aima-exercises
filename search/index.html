@@ -10,7 +10,7 @@ breadcrumb: Search Results
 <ul id="search_results"></ul>
 </div>
 <script type="text/javascript">
-	window.aimaBaseURL = "{{ site.baseurl }}"
+	window.aimaBaseURL = "{{ site.baseurl }}";
 	// a name of the 4th edition, such as 6.NARY or "Exercise 6.nary", opens its exercise
 	(function () {
 		var names = {{ site.data.names4e | jsonify }};
