@@ -23,7 +23,7 @@ give an example or explain why this is impossible.<br>
     possible in a max tree? Give an example, or explain why not.<br>
 
 6.  If leaf values are all in the range $[0,1]$, is pruning ever
-    possible in an expectimax tree?1<br>
+    possible in an expectimax tree?<br>
 
 7.  Consider the outcomes of a chance node in an expectimax tree. Which
     of the following evaluation orders is most likely to yield pruning
