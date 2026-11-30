@@ -1,0 +1,10 @@
+- **Agent:** anything that perceives its environment through sensors and acts on it through actuators.
+- **Agent function:** the abstract mathematical description of an agent's behavior: a mapping from every possible percept sequence to the action the agent takes.
+- **Agent program:** the concrete program, running on some physical architecture, that implements the agent function; it receives the current percept and returns an action, keeping whatever memory it needs.
+- **Rationality:** the property of choosing, for every percept sequence, the action that maximizes the expected value of the performance measure, given the percepts and the agent's built-in knowledge.
+- **Autonomy:** the extent to which an agent's behavior is determined by its own experience rather than by the knowledge built in by its designer; an autonomous agent can learn to compensate for incomplete or wrong prior knowledge.
+- **Reflex agent:** an agent that selects its action on the basis of the current percept only, through condition-action rules, ignoring the history.
+- **Model-based agent:** an agent that keeps an internal state summarizing the unobserved aspects of the world, updated using a model of how the world evolves and how its actions affect it, and chooses actions based on that state.
+- **Goal-based agent:** an agent that has explicit information about desirable situations (goals) and chooses actions by considering their future consequences, e.g., by search or planning, so as to reach a goal.
+- **Utility-based agent:** an agent with a utility function that measures how desirable each state is, which chooses the action with the highest expected utility; it can trade off conflicting goals and the likelihood of success.
+- **Learning agent:** an agent that improves its performance over time: a learning element uses feedback from a critic (judging behavior against a performance standard) to modify the performance element, and a problem generator suggests exploratory actions.

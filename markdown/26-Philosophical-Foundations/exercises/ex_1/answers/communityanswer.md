@@ -1,0 +1,16 @@
+Turing's list: be kind, resourceful, beautiful, friendly, have initiative, have a sense of humor, tell right from wrong, make mistakes, fall in love, enjoy strawberries and cream, make someone fall in love with it, learn from experience, use words properly, be the subject of its own thought, have as much diversity of behavior as man, do something really new. The classification below is a judgment call, and depends on whether each item is read behaviorally (does the machine act so?) or as requiring an inner experience.
+
+**Achieved.**
+
+- *Make mistakes*: trivially, as every user knows; and programs that reason under uncertainty or generalize from data make "honest" mistakes of the human kind.
+- *Learn from experience*: machine learning is a whole field; programs improve their play, speech recognition or translation from data and from their own trials.
+- *Be resourceful*: planners and game programs find unexpected solutions, and agents use tools, search and recombine methods to reach a goal.
+- *Use words properly*: large language models write grammatical, fluent and mostly appropriate text in many languages, though they still make errors of fact and of reference.
+- *Be the subject of its own thought*: metareasoning systems reason about their own computations (e.g., deciding which part of a search tree to expand), and programs can inspect and explain their reasoning or estimate their own confidence.
+- *Make someone fall in love with it*: people become strongly attached to chatbots, virtual pets and robots (even to teddy bears, which require no AI at all).
+- *Do something really new*: programs have found new proofs, designed antennas, found new protein structures and drugs, discovered strategies in Go unknown to human players, and produced new artistic styles.
+- *Be beautiful*: a matter of design, not of AI; and generative programs produce works that many find beautiful.
+
+**Achievable in principle, partly achieved behaviorally.** *Be kind*, *be friendly*, *have a sense of humor*, *have initiative*, *tell right from wrong*, *have as much diversity of behavior as man*. A program can behave kindly and in a friendly way, make (and sometimes understand) jokes, act on its own goals without being prompted, and follow and discuss moral rules; current systems do all of these to some degree. What is still missing is mostly breadth and reliability: a human-like range of behavior in an open world, real judgment in new moral situations, humor that does not fall flat. Nothing in principle prevents a program from reaching these standards, if they are judged by behavior.
+
+**Still problematic because they seem to require conscious mental states.** *Fall in love* and *enjoy strawberries and cream* refer to feelings and experiences, i.e., to qualia: a robot can have a taste sensor and a preference for strawberries, and act as if in love, but whether it *enjoys* or *loves* anything is exactly the question of machine consciousness, which no behavioral test settles. The same question can be raised about the inner side of kindness, humor or moral understanding (does the program care, is it amused, does it grasp why something is wrong?), and on that reading these items move to this group too.

@@ -1,0 +1,5 @@
+**a.** False in general, true when $P(a \land b \land c) > 0$. By the definition of conditional probability, $P(a \mid b,c) = P(a,b,c)/P(b,c)$ and $P(b \mid a,c) = P(a,b,c)/P(a,c)$. If $P(a,b,c) > 0$, equality of the two gives $P(b,c) = P(a,c)$, and dividing by $P(c)$ gives $P(b \mid c) = P(a \mid c)$. If $P(a,b,c) = 0$ both conditionals are 0 and nothing follows. Counterexample: $a$ and $b$ mutually exclusive with $P(a) = 0.3$, $P(b) = 0.5$, and $c$ always true; then $P(a \mid b,c) = P(b \mid a,c) = 0$, but $P(a \mid c) = 0.3 \neq 0.5 = P(b \mid c)$.
+
+**b.** False. Let $a$ be the outcome of a fair coin, independent of everything else, and let $b$ and $c$ be the same event, the outcome of a second fair coin. Then $P(a \mid b,c) = P(a) = 0.5$, but $P(b \mid c) = 1 \neq 0.5 = P(b)$.
+
+**c.** False: independence of $a$ and $b$ does not imply their conditional independence given $c$. Let $a$ and $b$ be independent fair coins ("heads") and $c$ the event that exactly one of them is heads. Then $P(a \mid b) = P(a) = 0.5$ and $P(a \mid c) = 0.5$, but $P(a \mid b,c) = 0$, since if $b$ is heads and exactly one coin is heads, $a$ is tails.

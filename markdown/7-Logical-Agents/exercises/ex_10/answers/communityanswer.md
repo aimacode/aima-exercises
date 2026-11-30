@@ -1,0 +1,5 @@
+**1.** Yes. Exclusive or ($A \oplus B$, true when exactly one argument is true) is useful, for instance in circuits and parity constraints. NAND ($\lnot(A \land B)$) and NOR ($\lnot(A \lor B)$) are useful because each of them alone can express every Boolean function, and they are the basic gates of digital hardware.
+
+**2.** A binary connective is a truth table with $2^2 = 4$ rows, and each row can have output $true$ or $false$, so there are $2^4 = 16$ binary connectives.
+
+**3.** Six of them do not really depend on both arguments: the constants $True$ and $False$ ignore both, and $A$, $B$, $\lnot A$, $\lnot B$ ignore one argument. Of the remaining 10, several are just a known connective with the arguments swapped or with a negation added ($A \Leftarrow B$ is $B \Rightarrow A$; $A \land \lnot B$ is $\lnot(A \Rightarrow B)$; $A \oplus B$ is $\lnot(A \Leftrightarrow B)$), so they add notation but no expressive power. In general, $\lnot$ together with $\land$ (or with $\lor$) already expresses everything, so extra connectives are only conveniences.

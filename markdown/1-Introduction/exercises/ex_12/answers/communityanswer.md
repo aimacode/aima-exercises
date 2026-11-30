@@ -1,0 +1,7 @@
+This is a judgment call; my answer is that the focus was partly misplaced, but not wrong.
+
+**Arguments that it was misplaced.** Moravec's paradox: tasks that are hard for humans (chess, theorem proving) proved easy for computers, and tasks that every child does (recognizing objects, walking, grasping) proved very hard. This suggests that perception and motor control are where most of the computational difficulty of intelligence lies, as the long evolutionary history of these abilities also suggests. Symbolic systems working on hand-given abstractions also suffered from the symbol grounding problem: their symbols meant something only to the programmer. Brooks's behavior-based robotics and, later, deep learning made progress precisely by working from raw perception upwards.
+
+**Arguments that it was reasonable.** The abilities that distinguish humans from other animals are the "higher" ones: language, abstract reasoning, planning far ahead, mathematics. Studying them in isolation, with perception assumed solved, was a sensible way to make early progress, and the results (search, logic, planning, probabilistic reasoning) are now used inside systems that also perceive and act. The claim that higher capacities are "simple add-ons" is also doubtful: perception is shaped by expectations and knowledge, and reasoning and perception interact in both directions.
+
+So the right conclusion is that both are needed and must be integrated; the historical mistake was assuming that perception and action were the easy, peripheral part, not studying reasoning.
