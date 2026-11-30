@@ -838,3 +838,6 @@ display: none;
   list-style: disc;
   padding-left: 2em;
 }
+#content li, #content2 li {
+  list-style: inherit;
+}
