@@ -1,4 +1,4 @@
 
 
-Try to ascertain which of the search engines from the previous exercise
-are using case folding, stemming, synonyms, and spelling correction.
+Estimate how much storage space is necessary for the index to a 100
+billion-page corpus of Web pages. Show the assumptions you made.

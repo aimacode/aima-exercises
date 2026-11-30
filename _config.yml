@@ -6,9 +6,12 @@ permalink:           pretty
 title:               Artificial Intelligence
 tagline:             'AIMA Exercises '
 description:         'AIMA Exercises: Exercises for the book Artificial Intelligence: A Modern Approach'
-url:                 https://aimacode.github.io/aima-exercises/
+url:                 https://aimacode.github.io
 baseurl:             '/aima-exercises'
 incremental: true
+# old URLs of renumbered exercises
+plugins:
+  - jekyll-redirect-from
 # About/contact
 author:
   name:              Sachin Chopra

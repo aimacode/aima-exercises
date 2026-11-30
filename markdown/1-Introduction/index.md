@@ -51,7 +51,7 @@ book.
 <div class="card">
     <div class="card-header p-2">
         <a href='ex_4/' class="p-2">Exercise 4</a>
-        <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch1ex1');" href="#"><i id="ch1ex4" class="fas fa-bookmark" style="color:white"></i></button>
+        <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch1ex4');" href="#"><i id="ch1ex4" class="fas fa-bookmark" style="color:white"></i></button>
     </div>
     <div class="card-body">
         <p class="card-text">{% include_relative exercises/ex_4/question.md %}</p>
@@ -106,7 +106,7 @@ book.
 <div class="card">
     <div class="card-header p-2">
         <a href='ex_9/' class="p-2">Exercise 9</a>
-        <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch1ex1');" href="#"><i id="ch1ex9" class="fas fa-bookmark" style="color:white"></i></button>
+        <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch1ex9');" href="#"><i id="ch1ex9" class="fas fa-bookmark" style="color:white"></i></button>
     </div>
     <div class="card-body">
         <p class="card-text">{% include_relative exercises/ex_9/question.md %}</p>
@@ -172,7 +172,7 @@ book.
 <div class="card">
     <div class="card-header p-2">
         <a href='ex_15/' class="p-2">Exercise 15</a>
-        <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch1ex1');" href="#"><i id="ch1ex15" class="fas fa-bookmark" style="color:white"></i></button>
+        <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch1ex15');" href="#"><i id="ch1ex15" class="fas fa-bookmark" style="color:white"></i></button>
     </div>
     <div class="card-body">
         <p class="card-text">{% include_relative exercises/ex_15/question.md %}</p>
@@ -220,17 +220,6 @@ book.
     </div>
     <div class="card-body">
         <p class="card-text">{% include_relative exercises/ex_19/question.md %}</p>
-    </div>
-</div>
-
-<br>
-<div class="card">
-    <div class="card-header p-2">
-        <a href='ex_20/' class="p-2">Exercise 20</a>
-        <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch1ex20');" href="#"><i id="ch1ex20" class="fas fa-bookmark" style="color:white"></i></button>
-    </div>
-    <div class="card-body">
-        <p class="card-text">{% include_relative exercises/ex_20/question.md %}</p>
     </div>
 </div>
 

@@ -1,5 +1,6 @@
 
 
-Modify and extend the Bayesian network code in the code repository to
-provide for creation and evaluation of decision networks and the
-calculation of information value.
+For either of the airport-siting diagrams from Exercises
+<a class="exerciseRef" href="{{ site.baseurl }}/decision-theory-exercises/ex_21/" >airport-id-exercise</a> and <a class="exerciseRef" href="{{ site.baseurl }}/decision-theory-exercises/ex_18/">airport-au-id-exercise</a>, to which
+conditional probability table entry is the utility most sensitive, given
+the available evidence?
