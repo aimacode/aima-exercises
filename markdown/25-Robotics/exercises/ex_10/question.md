@@ -32,3 +32,8 @@ worlds with a valid path from the start to the goal location.<br>
     within sensor range), or moving obstacles. For each condition and
     each controller, give an example of a situation where the robot
     fails (or explain why it cannot fail).<br>
+
+<figure>
+  <img src="http://aimacode.github.io/aima-exercises/figures/robotics-pic7.svg" alt="FigEx3" id="FigEx3" style="width:100%">
+    <figcaption><center><b>Simplified robot in a maze. See Exercise <a class="exerciseRef" href="{{ site.baseurl }}/robotics-exercises/ex_10/">robot-exploration-exercise</a></b></center></figcaption>
+</figure>

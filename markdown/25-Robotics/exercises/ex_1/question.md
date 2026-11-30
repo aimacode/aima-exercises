@@ -15,10 +15,10 @@ characterized by the following conditional probabilities:<br>
 
 
 $$\begin{aligned}
-P(z | x_1) = 0.8 \qquad\qquad P(z | x_1) = 0.2  \\
-P(z | x_2) = 0.4 \qquad\qquad P(z | x_2) = 0.6  \\
-P(z | x_3) = 0.1 \qquad\qquad P(z | x_3) = 0.9  \\
-P(z | x_4) = 0.1 \qquad\qquad P(z | x_4) = 0.9 
+P(z | x_1) = 0.8 \qquad\qquad P(\lnot z | x_1) = 0.2  \\
+P(z | x_2) = 0.4 \qquad\qquad P(\lnot z | x_2) = 0.6  \\
+P(z | x_3) = 0.1 \qquad\qquad P(\lnot z | x_3) = 0.9  \\
+P(z | x_4) = 0.1 \qquad\qquad P(\lnot z | x_4) = 0.9 
 \end{aligned}$$
 
 

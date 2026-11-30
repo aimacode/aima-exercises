@@ -11,3 +11,8 @@ pair ${\langle}x,y{\rangle}$ where $x$ is the x-coordinate of the center
 of manipulator A and where $y$ is the y-coordinate of the center of
 manipulator B. Draw the configuration space for this robot, indicating
 the permitted and excluded zones.
+
+<figure>
+  <img src="https://aimacode.github.io/aima-exercises/figures/figRobot2.svg" alt="figRobot2" id="figRobot2" style="width:100%">
+  <figcaption><center><b>A Robot manipulator in two of its possible configurations.</b></center></figcaption>
+</figure>
