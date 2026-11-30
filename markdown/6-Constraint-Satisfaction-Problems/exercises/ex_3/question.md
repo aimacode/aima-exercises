@@ -1,7 +1,7 @@
 
 
 Consider the problem of <a href="#footnote1">constructing</a> (not solving)
-crossword puzzles fitting words into a rectangular grid. The grid,
+crossword puzzles: fitting words into a rectangular grid. The grid,
 which is given as part of the problem, specifies which squares are blank
 and which are shaded. Assume that a list of words (i.e., a dictionary)
 is provided and that the task is to fill in the blank squares by using
