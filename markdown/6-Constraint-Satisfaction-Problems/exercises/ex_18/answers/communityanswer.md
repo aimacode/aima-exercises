@@ -1,0 +1,11 @@
+- **Constraint:** a restriction on the values that a set of variables may take together, given as the list of allowed combinations or as a test that a combination must pass (e.g. $SA \ne WA$, or $A + B = C$). Its *arity* is the number of variables it involves.
+
+- **Commutativity:** a problem is commutative if the order in which a set of actions is applied does not matter for the result. CSPs are commutative: assigning $WA = red$ and then $NT = green$ gives the same partial assignment as the reverse order. This is why backtracking search needs to consider only one variable at each node of the search tree, which reduces the number of leaves from $n!\,d^n$ to $d^n$.
+
+- **Arc consistency:** a variable $X$ is arc-consistent with respect to $Y$ if for every value in the domain of $X$ there is some value in the domain of $Y$ that satisfies the constraint between them; a CSP is arc-consistent if this holds for every ordered pair of constrained variables. Values without such support can be deleted, since they cannot appear in any solution (algorithm AC-3).
+
+- **Backjumping:** when a variable has no consistent value left, instead of going back to the most recently assigned variable (chronological backtracking), the search goes back to the most recent variable that is actually responsible for the failure, i.e., one in the *conflict set* of the failed variable. *Conflict-directed* backjumping also passes the conflict set up to the variable it jumps to, so that further jumps remain correct.
+
+- **Min-conflicts:** a local search heuristic for CSPs. Start from a complete assignment, pick a variable that violates some constraint, and give it the value that violates the fewest constraints given the other variables; repeat until no constraint is violated or a step limit is reached. It is very effective on large problems where solutions are dense, such as $n$-queens.
+
+- **Cycle cutset:** a set $S$ of variables whose removal leaves the constraint graph a tree (or forest). Trying every consistent assignment of $S$ and solving the remaining tree-structured problem in linear time (after removing from the domains of the other variables the values inconsistent with $S$) gives an algorithm that runs in $O(d^c \cdot (n - c)\, d^2)$ for a cutset of size $c$, which is efficient when $c$ is small.
