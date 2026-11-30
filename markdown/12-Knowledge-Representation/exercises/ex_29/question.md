@@ -24,6 +24,6 @@ $$
 Here, ${Category}$ names a product category, ${Attribute}$ is some
 feature such as “CPU” or “price,” and ${Value}$ is the target value
 for the attribute. So the query “computer with at least a 2.5 GHz CPU
-for under 500” must be re-expressed as “computer with CPU $>$ 2.5 GHz
-and price $<$ 500.” Implement a shopping agent that accepts descriptions
+for under \$500” must be re-expressed as “computer with CPU $>$ 2.5 GHz
+and price $<$ \$500.” Implement a shopping agent that accepts descriptions
 in this language.
