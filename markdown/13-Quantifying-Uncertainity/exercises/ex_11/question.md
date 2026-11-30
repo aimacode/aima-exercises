@@ -2,22 +2,22 @@
 
 Deciding to put probability theory to good use, we encounter a slot
 machine with three independent wheels, each producing one of the four
-symbols bar, bell, lemon, or
-cherry with equal probability. The slot machine has the
+symbols BAR, BELL, LEMON, or
+CHERRY with equal probability. The slot machine has the
 following payout scheme for a bet of 1 coin (where “?” denotes that we
 don’t care what comes up for that wheel): <br>
 
-> bar/bar/bar pays 20 coins<br>
+> BAR/BAR/BAR pays 20 coins<br>
 
-> bell/bell/bell pays 15 coins<br>
+> BELL/BELL/BELL pays 15 coins<br>
 
-> lemon/lemon/lemon pays 5 coins<br>
+> LEMON/LEMON/LEMON pays 5 coins<br>
 
-> cherry/cherry/cherry pays 3 coins<br>
+> CHERRY/CHERRY/CHERRY pays 3 coins<br>
 
-> cherry/cherry/? pays 2 coins<br>
+> CHERRY/CHERRY/? pays 2 coins<br>
 
-> cherry/?/? pays 1 coin<br>
+> CHERRY/?/? pays 1 coin<br>
 
 1.  Compute the expected “payback” percentage of the machine. In other
     words, for each coin played, what is the expected coin return?<br>

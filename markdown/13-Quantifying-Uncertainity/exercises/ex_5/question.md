@@ -4,7 +4,7 @@ This question deals with the properties
 of possible worlds, defined on page <a class="pageRef" title="" href="#">possible-worlds-page</a> as assignments to all
 random variables. We will work with propositions that correspond to
 exactly one possible world because they pin down the assignments of all
-the variables. In probability theory, such propositions are called <b>atomic event</b>. For
+the variables. In probability theory, such propositions are called <b>atomic events</b>. For
 example, with Boolean variables $X_1$, $X_2$, $X_3$, the proposition
 $x_1\land \lnot x_2 \land \lnot x_3$ fixes the assignment of the
 variables; in the language of propositional logic, we would say it has
