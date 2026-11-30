@@ -1,0 +1,518 @@
+[
+ {
+  "name": "2.PEAS",
+  "c3": 2,
+  "n": 5,
+  "variant": 6
+ },
+ {
+  "name": "2.VACR",
+  "c3": 2,
+  "n": 2,
+  "variant": null
+ },
+ {
+  "name": "2.VFIN",
+  "c3": 2,
+  "n": 16,
+  "variant": null
+ },
+ {
+  "name": "3.GASC",
+  "c3": 3,
+  "n": 39,
+  "variant": null
+ },
+ {
+  "name": "3.MSTR",
+  "c3": 3,
+  "n": 38,
+  "variant": null
+ },
+ {
+  "name": "3.PART",
+  "c3": 3,
+  "n": 6,
+  "variant": null
+ },
+ {
+  "name": "6.NARY",
+  "c3": 6,
+  "n": 6,
+  "variant": null
+ },
+ {
+  "name": "7.DEDU",
+  "c3": 7,
+  "n": 6,
+  "variant": null
+ },
+ {
+  "name": "7.DISJ",
+  "c3": 7,
+  "n": 16,
+  "variant": null
+ },
+ {
+  "name": "7.DPLL",
+  "c3": 7,
+  "n": 30,
+  "variant": null
+ },
+ {
+  "name": "7.HYBR",
+  "c3": 7,
+  "n": 35,
+  "variant": null
+ },
+ {
+  "name": "7.KNOW",
+  "c3": 7,
+  "n": 29,
+  "variant": null
+ },
+ {
+  "name": "7.SATP",
+  "c3": 10,
+  "n": 16,
+  "variant": null
+ },
+ {
+  "name": "7.SSAX",
+  "c3": 7,
+  "n": 34,
+  "variant": null
+ },
+ {
+  "name": "7.TRUV",
+  "c3": 7,
+  "n": 3,
+  "variant": null
+ },
+ {
+  "name": "8.ADDR",
+  "c3": 8,
+  "n": 33,
+  "variant": null
+ },
+ {
+  "name": "8.EMPT",
+  "c3": 8,
+  "n": 8,
+  "variant": null
+ },
+ {
+  "name": "8.HILL",
+  "c3": 8,
+  "n": 9,
+  "variant": null
+ },
+ {
+  "name": "8.KINS",
+  "c3": 8,
+  "n": 17,
+  "variant": null
+ },
+ {
+  "name": "8.LIST",
+  "c3": 8,
+  "n": 20,
+  "variant": null
+ },
+ {
+  "name": "8.MCNT",
+  "c3": 8,
+  "n": 6,
+  "variant": null
+ },
+ {
+  "name": "8.WUMD",
+  "c3": 8,
+  "n": 16,
+  "variant": null
+ },
+ {
+  "name": "9.DISJ",
+  "c3": 7,
+  "n": 16,
+  "variant": null
+ },
+ {
+  "name": "9.STAN",
+  "c3": 9,
+  "n": 15,
+  "variant": null
+ },
+ {
+  "name": "10.ALTM",
+  "c3": 12,
+  "n": 11,
+  "variant": null
+ },
+ {
+  "name": "10.DECM",
+  "c3": 12,
+  "n": 10,
+  "variant": null
+ },
+ {
+  "name": "10.NATS",
+  "c3": 12,
+  "n": 27,
+  "variant": null
+ },
+ {
+  "name": "11.HLAP",
+  "c3": 11,
+  "n": 5,
+  "variant": null
+ },
+ {
+  "name": "11.HLAU",
+  "c3": 11,
+  "n": 3,
+  "variant": null
+ },
+ {
+  "name": "11.PART",
+  "c3": 3,
+  "n": 6,
+  "variant": null
+ },
+ {
+  "name": "11.SUSS",
+  "c3": 10,
+  "n": 8,
+  "variant": null
+ },
+ {
+  "name": "12.BAYS",
+  "c3": 13,
+  "n": 28,
+  "variant": null
+ },
+ {
+  "name": "12.EXEX",
+  "c3": 13,
+  "n": 5,
+  "variant": null
+ },
+ {
+  "name": "12.INDI",
+  "c3": 13,
+  "n": 15,
+  "variant": null
+ },
+ {
+  "name": "12.PXYZ",
+  "c3": 13,
+  "n": 21,
+  "variant": null
+ },
+ {
+  "name": "13.CPTE",
+  "c3": 14,
+  "n": 3,
+  "variant": null
+ },
+ {
+  "name": "13.GIBM",
+  "c3": 14,
+  "n": 23,
+  "variant": null
+ },
+ {
+  "name": "13.LGEX",
+  "c3": 14,
+  "n": 11,
+  "variant": null
+ },
+ {
+  "name": "13.MARB",
+  "c3": 14,
+  "n": 8,
+  "variant": null
+ },
+ {
+  "name": "13.PRSA",
+  "c3": 14,
+  "n": 20,
+  "variant": null
+ },
+ {
+  "name": "13.VEEX",
+  "c3": 14,
+  "n": 18,
+  "variant": null
+ },
+ {
+  "name": "13.WMCX",
+  "c3": null,
+  "n": null,
+  "variant": null
+ },
+ {
+  "name": "13.WUMD",
+  "c3": 8,
+  "n": 16,
+  "variant": null
+ },
+ {
+  "name": "14.AUGM",
+  "c3": 15,
+  "n": 1,
+  "variant": null
+ },
+ {
+  "name": "14.BATT",
+  "c3": null,
+  "n": null,
+  "variant": null
+ },
+ {
+  "name": "14.CONV",
+  "c3": 15,
+  "n": 2,
+  "variant": null
+ },
+ {
+  "name": "14.DBNE",
+  "c3": 15,
+  "n": 20,
+  "variant": null
+ },
+ {
+  "name": "14.ISLE",
+  "c3": 15,
+  "n": 3,
+  "variant": null
+ },
+ {
+  "name": "14.KALM",
+  "c3": 15,
+  "n": 13,
+  "variant": null
+ },
+ {
+  "name": "14.KFSW",
+  "c3": 15,
+  "n": 12,
+  "variant": null
+ },
+ {
+  "name": "14.LIKL",
+  "c3": 15,
+  "n": 5,
+  "variant": null
+ },
+ {
+  "name": "14.RAOB",
+  "c3": null,
+  "n": null,
+  "variant": null
+ },
+ {
+  "name": "14.RBPF",
+  "c3": null,
+  "n": null,
+  "variant": null
+ },
+ {
+  "name": "14.VARI",
+  "c3": 15,
+  "n": 14,
+  "variant": null
+ },
+ {
+  "name": "14.VITE",
+  "c3": 15,
+  "n": 4,
+  "variant": null
+ },
+ {
+  "name": "15.HAMD",
+  "c3": null,
+  "n": null,
+  "variant": null
+ },
+ {
+  "name": "16.NNVP",
+  "c3": 16,
+  "n": 24,
+  "variant": null
+ },
+ {
+  "name": "16.OFFS",
+  "c3": null,
+  "n": null,
+  "variant": null
+ },
+ {
+  "name": "16.STPT",
+  "c3": 16,
+  "n": 4,
+  "variant": null
+ },
+ {
+  "name": "16.VPIX",
+  "c3": null,
+  "n": null,
+  "variant": null
+ },
+ {
+  "name": "17.KATV",
+  "c3": null,
+  "n": null,
+  "variant": null
+ },
+ {
+  "name": "17.MDPX",
+  "c3": 17,
+  "n": 1,
+  "variant": 2
+ },
+ {
+  "name": "17.POMC",
+  "c3": null,
+  "n": null,
+  "variant": null
+ },
+ {
+  "name": "17.POMD",
+  "c3": 17,
+  "n": 15,
+  "variant": null
+ },
+ {
+  "name": "17.SELC",
+  "c3": null,
+  "n": null,
+  "variant": null
+ },
+ {
+  "name": "17.THRC",
+  "c3": 17,
+  "n": 7,
+  "variant": null
+ },
+ {
+  "name": "17.UCTT",
+  "c3": null,
+  "n": null,
+  "variant": null
+ },
+ {
+  "name": "18.EQIB",
+  "c3": 17,
+  "n": 18,
+  "variant": null
+ },
+ {
+  "name": "19.DLEX",
+  "c3": 18,
+  "n": 18,
+  "variant": null
+ },
+ {
+  "name": "19.EMBE",
+  "c3": 18,
+  "n": 33,
+  "variant": null
+ },
+ {
+  "name": "19.GAIN",
+  "c3": 18,
+  "n": 13,
+  "variant": null
+ },
+ {
+  "name": "19.MISS",
+  "c3": 18,
+  "n": 12,
+  "variant": null
+ },
+ {
+  "name": "19.NNGA",
+  "c3": 18,
+  "n": 7,
+  "variant": null
+ },
+ {
+  "name": "19.SVME",
+  "c3": 18,
+  "n": 21,
+  "variant": null
+ },
+ {
+  "name": "20.BNBX",
+  "c3": 20,
+  "n": 5,
+  "variant": null
+ },
+ {
+  "name": "20.LINR",
+  "c3": 20,
+  "n": 6,
+  "variant": null
+ },
+ {
+  "name": "20.MLPA",
+  "c3": 20,
+  "n": 9,
+  "variant": null
+ },
+ {
+  "name": "20.NORX",
+  "c3": 20,
+  "n": 7,
+  "variant": null
+ },
+ {
+  "name": "21.BPRE",
+  "c3": null,
+  "n": null,
+  "variant": null
+ },
+ {
+  "name": "21.SMSG",
+  "c3": null,
+  "n": null,
+  "variant": null
+ },
+ {
+  "name": "21.SOFG",
+  "c3": null,
+  "n": null,
+  "variant": null
+ },
+ {
+  "name": "22.APLM",
+  "c3": 21,
+  "n": 7,
+  "variant": null
+ },
+ {
+  "name": "22.EPOM",
+  "c3": null,
+  "n": null,
+  "variant": null
+ },
+ {
+  "name": "22.PRSW",
+  "c3": 21,
+  "n": 3,
+  "variant": null
+ },
+ {
+  "name": "22.TENX",
+  "c3": 21,
+  "n": 10,
+  "variant": null
+ },
+ {
+  "name": "23.CNFX",
+  "c3": 23,
+  "n": 10,
+  "variant": null
+ }
+]
