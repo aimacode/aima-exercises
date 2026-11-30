@@ -4,7 +4,6 @@ document.addEventListener("DOMContentLoaded", function(event) {
       console.log(url)
       document.getElementById("content2").innerHTML ="No Community answer available yet!";
       httpGetAsync(url, parseResponse)
-      document.getElementById("link2").innerHTML = ""
     });
     
     function parseResponse(o)

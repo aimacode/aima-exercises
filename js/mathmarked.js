@@ -14,7 +14,8 @@ function renderMarkdownMath(text, node) {
              .replace(/(^|[^\\$])(\$(?:\\.|[^$\\\n])+?\$)/g, function (all, pre, m) {
                return pre + stash(m);
              });
-  var html = marked(text).replace(/@@MATH(\d+)@@/g, function (all, i) {
+  var md = typeof marked === "function" ? marked : marked.parse;
+  var html = md(text).replace(/@@MATH(\d+)@@/g, function (all, i) {
     return escapeHtml(math[Number(i)]);
   });
   node.innerHTML = html;

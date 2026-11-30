@@ -4,7 +4,6 @@ document.addEventListener("DOMContentLoaded", function(event) {
       console.log(url)
       document.getElementById("content").innerHTML = "No user answers available yet!"
       httpGetAsync(url, parseResponse)
-      document.getElementById("link").innerHTML = ""
     });
     
     function parseResponse(o){
