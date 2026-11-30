@@ -22,6 +22,6 @@ $M$, But this course has an open-book final—so having the book helps.<br>
 1.  Draw the decision network for this problem.<br>
 
 2.  Compute the expected utility of buying the book and of not
-    buying it.
-<br>
+    buying it.<br>
+
 3.  What should Sam do?
