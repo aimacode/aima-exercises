@@ -16,7 +16,7 @@ The site is built by GitHub Pages, with Jekyll 3.10.
 4. Clone the project locally.
 5. Go to the folder directory where you cloned the project in the terminal.
 6. `bundle install`
-7. `bundle exec Jekyll serve`
+7. `bundle exec jekyll serve`
 
 ### Option 2: Use Docker
 
