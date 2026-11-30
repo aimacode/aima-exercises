@@ -48,7 +48,7 @@ positive and $n$ of the $N$ are negative.<br>
     values represent.<br>
 
 6.  Let $k = 2$, and consider a data set with 4 all four possible
-    examples of thexor function. Compute the maximum
+    examples of the XOR function. Compute the maximum
     likelihood estimates of $\pi$, $\alpha_1$, $\alpha_2$, $\beta_1$,
     and $\beta_2$.<br>
 
