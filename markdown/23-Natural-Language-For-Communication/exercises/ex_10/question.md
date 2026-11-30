@@ -1,6 +1,6 @@
 
 
-In this exercise you will transform $\large \varepsilon_0$  into
+In this exercise you will transform $\mathcal{E}_0$  into
 Chomsky Normal Form (CNF). There are five steps: (a) Add a new start
 symbol, (b) Eliminate $\epsilon$ rules, (c) Eliminate multiple words on
 right-hand sides, (d) Eliminate rules of the form
@@ -14,7 +14,7 @@ right-hand sides, (d) Eliminate rules of the form
     ${ {\;}}\rightarrow{ {\;}}$${\it S'}$.<br>
 
 2.  The empty string, $\epsilon$ cannot appear on the right-hand side
-    in CNF. $\large \varepsilon_0$ does not have any rules with $\epsilon$, so this is not
+    in CNF. $\mathcal{E}_0$ does not have any rules with $\epsilon$, so this is not
     an issue.<br>
 
 3.  A word can appear on the right-hand side in a rule only of the form

@@ -2,15 +2,15 @@
 
 Consider the following simple PCFG for noun phrases:<br>
 
-> 0.6: NP $\rightarrow$ Det\ AdjString\ Noun<br>
+> 0.6: NP $\rightarrow$ Det AdjString Noun<br>
 
-> 0.4: NP $\rightarrow$ Det\ NounNounCompound<br>
+> 0.4: NP $\rightarrow$ Det NounNounCompound<br>
 
-> 0.5: AdjString $\rightarrow$ Adj\ AdjString<br>
+> 0.5: AdjString $\rightarrow$ Adj AdjString<br>
 
 > 0.5: AdjString $\rightarrow$ $\Lambda$<br>
 
-> 1.0: NounNounCompound $\rightarrow$ Noun<br>
+> 1.0: NounNounCompound $\rightarrow$ Noun Noun<br>
 
 > 0.8: Det $\rightarrow$ <b>the</b><br>
 
