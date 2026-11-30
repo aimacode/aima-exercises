@@ -10,9 +10,3 @@ observed.<br>
 
 2.  Discuss whether we can remove $Y$ if we are planning to use (i)
     rejection sampling and (ii) likelihood weighting.<br>
-
-
-    <figure>
-      <img src="https://aimacode.github.io/aima-exercises/figures/handedness1.svg" alt="handedness-figure" id="handedness-figure" style="width:100%">
-      <figcaption><center><b>Three possible structures for a Bayesian network describing genetic inheritance of handedness.</b></center></figcaption>
-    </figure>

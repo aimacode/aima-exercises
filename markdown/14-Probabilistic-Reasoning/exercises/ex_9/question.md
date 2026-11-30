@@ -18,3 +18,8 @@ Figure <a class="insideExercisesFigRef" href="#car-starts-figure">car-starts-fi
 5.  The conditional distribution for ${Starts}$ could be described as
     a <b>noisy-AND</b> distribution. Define this
     family in general and relate it to the noisy-OR distribution.
+
+<figure>
+  <img src="https://aimacode.github.io/aima-exercises/figures/car-starts.svg" alt="car-starts-figure" id="car-starts-figure" style="width:100%">
+    <figcaption><center><b>A Bayesian network describing some features of a car's electrical system and engine. Each variable is Boolean, and the <i>true</i> value indicates that the corresponding aspect of the vehicle is in working order.</b></center></figcaption>
+</figure>

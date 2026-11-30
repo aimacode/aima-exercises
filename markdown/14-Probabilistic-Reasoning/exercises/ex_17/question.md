@@ -2,8 +2,8 @@
 
 Consider the Bayes net shown in Figure <a class="insideExercisesFigRef" href="#politics-figure">politics-figure</a>.<br>
 
-1.  Which of the following are asserted by the network
-    <i>structure</i>?<br>
+1.  Which, if any, of the following are asserted by the network
+    <i>structure</i> (ignoring the CPTs for now)?<br>
 
     1.  ${\textbf{P}}(B,I,M) = {\textbf{P}}(B){\textbf{P}}(I){\textbf{P}}(M)$.<br>
 
@@ -11,7 +11,7 @@ Consider the Bayes net shown in Figure <a class="insideExercisesFigRef" href="#
 
     3.  ${\textbf{P}}(M|G,B,I) = {\textbf{P}}(M|G,B,I,J)$.<br>
 
-2.  Calculate the value of $P(b,i,\lnot m,g,j)$.<br>
+2.  Calculate the value of $P(b,i,m,\lnot g,j)$.<br>
 
 3.  Calculate the probability that someone goes to jail given that they
     broke the law, have been indicted, and face a politically

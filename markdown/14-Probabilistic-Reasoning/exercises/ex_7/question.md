@@ -33,3 +33,8 @@ $m$ of a random mutation flipping the handedness.<br>
     the value of $q$, and, given what you know about handedness in
     humans, explain why the hypothesis described at the beginning of
     this question must be wrong.<br>
+
+<figure>
+  <img src="https://aimacode.github.io/aima-exercises/figures/handedness1.svg" alt="handedness-figure" id="handedness-figure" style="width:100%">
+  <figcaption><center><b>Three possible structures for a Bayesian network describing genetic inheritance of handedness.</b></center></figcaption>
+</figure>
