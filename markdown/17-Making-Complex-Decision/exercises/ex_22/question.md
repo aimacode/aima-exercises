@@ -4,13 +4,15 @@ The following payoff matrix, from <a class="paperRef" title="" href="">Blinder:1
 politicians and the Federal Reserve.<br>
 
 $$
-\begin{array} 
-	{|r|r|}\hline  & Fed: contract & Fed: do nothing & Fed: expand \\ 
+\begin{array}
+	{|l|c|c|c|}\hline  & \text{Fed: contract} & \text{Fed: do nothing} & \text{Fed: expand} \\
 	\hline
-		Pol: contract & F=7, P=1 & F=9, P=4 & F=6, P=6 \\ 
-		Pol: do nothing & F=8, P=2 & F=5, P=5 & F=4, P=9 \\ 
-		Pol: expand & F=3, P=3 & F=2, P=7 & F=1, P=8\\ 
-	\hline  
+		\text{Pol: contract} & F=7, P=1 & F=9, P=4 & F=6, P=6 \\
+	\hline
+		\text{Pol: do nothing} & F=8, P=2 & F=5, P=5 & F=4, P=9 \\
+	\hline
+		\text{Pol: expand} & F=3, P=3 & F=2, P=7 & F=1, P=8\\
+	\hline
 \end{array}
 $$
 
