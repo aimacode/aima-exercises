@@ -47,7 +47,7 @@ document.addEventListener("DOMContentLoaded", function(event) {
       contentArea = document.getElementById("content2");
       
       var node = document.createElement("div");// Create a <div> node
-      node.innerHTML = marked(data)    //Set inner HTML
+      renderMarkdownMath(data, node)
       contentArea.appendChild(node);
       
     }

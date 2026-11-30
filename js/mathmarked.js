@@ -1,0 +1,23 @@
+// Renders markdown with TeX math: the math is taken out before marked (which
+// would eat its backslashes and underscores), put back after, and typeset by
+// MathJax, since the answers are loaded after the page.
+function renderMarkdownMath(text, node) {
+  var math = [];
+  var escapeHtml = function (s) {
+    return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  };
+  var stash = function (m) {
+    math.push(m);
+    return "@@MATH" + (math.length - 1) + "@@";
+  };
+  text = text.replace(/\$\$[\s\S]+?\$\$/g, stash)
+             .replace(/(^|[^\\$])(\$(?:\\.|[^$\\\n])+?\$)/g, function (all, pre, m) {
+               return pre + stash(m);
+             });
+  var html = marked(text).replace(/@@MATH(\d+)@@/g, function (all, i) {
+    return escapeHtml(math[Number(i)]);
+  });
+  node.innerHTML = html;
+  if (window.MathJax && MathJax.Hub)
+    MathJax.Hub.Queue(["Typeset", MathJax.Hub, node]);
+}
