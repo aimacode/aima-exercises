@@ -20,5 +20,5 @@ Figure <a class="insideBookFigRef" target="_blank" href="https://aimacode.githu
 4.  Is there some $k$ for which the new algorithm is guaranteed to
     escape from local minima?<br>
 
-5.  Explain how LRTA enables the agent to escape from local minima in
+5.  Explain how LRTA\* enables the agent to escape from local minima in
     this case.<br>

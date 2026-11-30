@@ -9,6 +9,6 @@ partially observable environments.<br>
 2.  Explain in detail how to modify graph search for sensorless problems
     to take advantage of your answers in (a).<br>
 
-3.  Explain in detail how to modify and–or search for
+3.  Explain in detail how to modify AND–OR search for
     partially observable problems, beyond the modifications you describe
     in (b).<br>
