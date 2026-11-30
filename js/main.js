@@ -10,7 +10,7 @@ if (x.style.display === "none") {
 
 function myFunction2() {
 var y = document.getElementById("hideandviewcommunitysolution");
-if (y.style.display === "none") {
+if (getComputedStyle(y).display === "none") {
   y.style.display = "block";
 } else {
   y.style.display = "none";
@@ -18,7 +18,7 @@ if (y.style.display === "none") {
 };
 function myFunction4()  {
   var z = document.getElementById("hideandviewusersolution");
-  if (z.style.display === "none") {
+  if (getComputedStyle(z).display === "none") {
     z.style.display = "block";
   } else {
     z.style.display = "none";
