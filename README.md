@@ -22,7 +22,7 @@ then open http://localhost:4000/aima-exercises/.
 - `markdown/<n>-<chapter>/`: one chapter of the 3rd edition, with its page `index.md` and one folder `exercises/ex_<k>/` per exercise: `question.md` (the text, included as HTML), `index.md` (its page) and `answers/communityanswer.md` (the answer, when there is one).
 - `markdown/4e-*.md`, `_includes/toc4e.html`, `_data/`: the pages of the 4th edition, generated.
 - `figures/`: the figures of the exercises; `crossref.json`: the numbers that the references of the exercises show (figures, sections, pages, exercises, papers).
-- `tools/`: `chapter_pages.py` keeps the exercise pages, the chapter pages, the question bank and the exercise references consistent with the folders and `latex/`; `fourth_edition.py` builds the pages of the 4th edition from `tools/names4e.json`. Run both, in this order, after adding or moving an exercise.
+- `tools/`: the two scripts that regenerate the pages after an exercise is added or moved (`chapter_pages.py` first, then `fourth_edition.py`).
 
 ## Contributing
 
