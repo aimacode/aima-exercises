@@ -43,7 +43,7 @@ class RealTimeGameEnvironment:
         return [-1 if p == loser else 1 / (n - 1) for p in range(n)]
 ```
 
-**Players.** A player that knows its remaining time must manage it. A simple and effective scheme allocates to each move a slice of the remaining time, e.g. $t = T/m$, where $T$ is the time left and $m$ an estimate of the number of moves still to play (say $m = 30$), and uses an anytime search, such as iterative deepening alpha–beta, that returns the best move found when the slice expires:
+**Players.** A player that knows its remaining time must manage it. A simple and effective scheme allocates to each move a slice of the remaining time, e.g. $t = T/m$, where $T$ is the time left and $m$ an estimate of the number of moves still to play (say $m = 30$), and uses an anytime search, such as iterative deepening alpha–beta, that returns the best move found when the slice expires (the aima-python function checks the time only between iterations, so the last iteration can overrun the slice, and the slice must leave a margin on the clock):
 
 ```python
 from aima.games import iterative_deepening_alpha_beta_search
