@@ -1,4 +1,4 @@
-Let $V(n)$ be the expectiminimax value of node $n$ with the original leaf values, and $V'(n)$ the value with the leaf values transformed by $x \mapsto ax+b$, $a>0$. We show by induction on the height of $n$ that $V'(n) = a V(n) + b$ for every node.
+Let $V(n)$ be the expectiminimax value of node $n$ with the original leaf values, and $V'(n)$ the value with the leaf values transformed by $x \mapsto ax+b$, $a>0$. I show by induction on the height of $n$ that $V'(n) = a V(n) + b$ for every node.
 
 - **Leaf:** $V'(n) = aV(n) + b$ by definition.
 - **MAX node:** $V'(n) = \max_c V'(c) = \max_c \,(aV(c) + b) = a \max_c V(c) + b = aV(n) + b$, because $x \mapsto ax + b$ is strictly increasing for $a>0$ and so preserves the maximum.

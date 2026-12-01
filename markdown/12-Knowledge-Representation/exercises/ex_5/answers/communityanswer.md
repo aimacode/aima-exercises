@@ -1,4 +1,4 @@
-We use the situation-calculus language of the previous exercise: $\mathit{IsDisplayed}(w,s)$, the edge coordinates $\mathit{Left}$, $\mathit{Right}$, $\mathit{Bottom}$, $\mathit{Top}$ (with $y$ growing upward), $\mathit{InFront}(w_1,w_2,s)$, $\mathit{Overlap}(w_1,w_2,s)$, the actions $\mathit{Create}(w)$ and $\mathit{Minimize}(w)$, and $\mathit{Poss}$ and $\mathit{Result}$.
+I use the situation-calculus language of the previous exercise: $\mathit{IsDisplayed}(w,s)$, the edge coordinates $\mathit{Left}$, $\mathit{Right}$, $\mathit{Bottom}$, $\mathit{Top}$ (with $y$ growing upward), $\mathit{InFront}(w_1,w_2,s)$, $\mathit{Overlap}(w_1,w_2,s)$, the actions $\mathit{Create}(w)$ and $\mathit{Minimize}(w)$, and $\mathit{Poss}$ and $\mathit{Result}$.
 
 **a.** $W_1$ is behind $W_2$, the two overlap, and $W_1$ extends beyond $W_2$ on both sides:
 

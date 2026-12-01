@@ -1,4 +1,4 @@
-Both proofs apply the definition of conditional probability, $P(\alpha \mid \beta) = P(\alpha \land \beta)/P(\beta)$ for $P(\beta) > 0$, to each combination of values of the variables; we write them for given values $x$, $y$ and assume that the probabilities conditioned on are positive.
+Both proofs apply the definition of conditional probability, $P(\alpha \mid \beta) = P(\alpha \land \beta)/P(\beta)$ for $P(\beta) > 0$, to each combination of values of the variables; I write them for given values $x$, $y$ and assume that the probabilities conditioned on are positive.
 
 **a.**
 $$

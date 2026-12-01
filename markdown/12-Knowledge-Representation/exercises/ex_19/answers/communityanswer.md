@@ -1,4 +1,4 @@
-In the chapter a fluent such as $\mathit{Location}(x)$ is an object whose value changes over time, and $T(\mathit{Equals}(f, v), t)$ says that fluent $f$ has value $v$ at time $t$ (as in $T(\mathit{Equals}(\mathit{President}(\mathit{USA}), \mathit{GeorgeWashington}), \ldots)$). A fluent is fixed if it has the same value at all times, so we can define $\mathit{Fixed}$ for any fluent and obtain the location as a special case:
+In the chapter a fluent such as $\mathit{Location}(x)$ is an object whose value changes over time, and $T(\mathit{Equals}(f, v), t)$ says that fluent $f$ has value $v$ at time $t$ (as in $T(\mathit{Equals}(\mathit{President}(\mathit{USA}), \mathit{GeorgeWashington}), \ldots)$). A fluent is fixed if it has the same value at all times, so one can define $\mathit{Fixed}$ for any fluent and obtain the location as a special case:
 
 $$
 \forall\,f\ \ \mathit{Fixed}(f) \Leftrightarrow \exists\,v\ \forall\,t\ \ T(\mathit{Equals}(f, v), t),

@@ -1,4 +1,4 @@
-We use the straight-line distances to Bucharest of the book: $h$(Lugoj) $= 244$, $h$(Mehadia) $= 241$, $h$(Drobeta) $= 242$, $h$(Craiova) $= 160$, $h$(Timisoara) $= 329$, $h$(Pitesti) $= 100$, $h$(Rimnicu Vilcea) $= 193$ and $h$(Arad) $= 366$. A* with graph search expands the nodes in the following order (the last column gives the nodes added to the frontier by each expansion):
+I use the straight-line distances to Bucharest of the book: $h$(Lugoj) $= 244$, $h$(Mehadia) $= 241$, $h$(Drobeta) $= 242$, $h$(Craiova) $= 160$, $h$(Timisoara) $= 329$, $h$(Pitesti) $= 100$, $h$(Rimnicu Vilcea) $= 193$ and $h$(Arad) $= 366$. A* with graph search expands the nodes in the following order (the last column gives the nodes added to the frontier by each expansion):
 
 | Expanded | $g$ | $h$ | $f$ | Nodes added to the frontier ($f = g + h$) |
 |---|---|---|---|---|

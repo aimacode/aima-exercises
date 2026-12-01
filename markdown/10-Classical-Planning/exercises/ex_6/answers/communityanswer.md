@@ -1,6 +1,6 @@
-Let the tape have cells $c_1, \ldots, c_n$, let $\Sigma$ be the set of symbols and $Q$ the set of states of the machine, with accept state $q_A$. The objects of the planning problem are the cells, the symbols and the states, and we use the fluents $\mathit{HeadAt}(c)$, $\mathit{Contains}(c, \sigma)$ and $\mathit{State}(q)$, and the static predicate $\mathit{Next}(c, c')$ (cell $c'$ is immediately to the right of $c$).
+Let the tape have cells $c_1, \ldots, c_n$, let $\Sigma$ be the set of symbols and $Q$ the set of states of the machine, with accept state $q_A$. The objects of the planning problem are the cells, the symbols and the states, and I use the fluents $\mathit{HeadAt}(c)$, $\mathit{Contains}(c, \sigma)$ and $\mathit{State}(q)$, and the static predicate $\mathit{Next}(c, c')$ (cell $c'$ is immediately to the right of $c$).
 
-For each entry of the program that allows, in state $q$ and reading symbol $\sigma$, the action of writing $\sigma'$, going to state $q'$ and moving the head to the right, we write the schema
+For each entry of the program that allows, in state $q$ and reading symbol $\sigma$, the action of writing $\sigma'$, going to state $q'$ and moving the head to the right, I write the schema
 
 $$
 \begin{aligned}

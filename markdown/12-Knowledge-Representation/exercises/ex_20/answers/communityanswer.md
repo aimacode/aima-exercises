@@ -1,4 +1,4 @@
-We use event categories as in the chapter: $e \in \mathit{Give}(a, b, x)$ means that $e$ is an event in which agent $a$ gives object $x$ to agent $b$, with the effect
+I use event categories as in the chapter: $e \in \mathit{Give}(a, b, x)$ means that $e$ is an event in which agent $a$ gives object $x$ to agent $b$, with the effect
 
 $$
 e \in \mathit{Give}(a, b, x) \land \mathit{Happens}(e, t_1, t_2) \Rightarrow \mathit{Terminates}(e, \mathit{Owns}(a, x), t_2) \land \mathit{Initiates}(e, \mathit{Owns}(b, x), t_2),

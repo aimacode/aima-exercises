@@ -5,7 +5,7 @@ Vocabulary: $\mathit{Student}(x)$, $\mathit{Person}(x)$, $\mathit{Man}(x)$, $\ma
 3. $\exists\,x\ \ \mathit{Student}(x) \land \mathit{Takes}(x,\mathit{Greek},\mathit{Spring2001}) \land \forall\,y\ \bigl(\mathit{Student}(y) \land \mathit{Takes}(y,\mathit{Greek},\mathit{Spring2001}) \Rightarrow y = x\bigr)$.
 4. $\forall\,s\ \ \bigl(\exists\,y\ \mathit{Takes}(y,\mathit{Greek},s)\bigr) \Rightarrow \exists\,x\ \ \mathit{Takes}(x,\mathit{Greek},s) \land \forall\,y\ \bigl(\mathit{Takes}(y,\mathit{French},s) \Rightarrow \mathit{Score}(x,\mathit{Greek},s) > \mathit{Score}(y,\mathit{French},s)\bigr)$.
 
-   Some student of Greek has a score higher than all the scores in French of the same semester, which is equivalent to saying that the best score in Greek is higher than the best in French. The premise limits the claim to the semesters in which Greek is taught (we read "always" as "in every semester").
+   Some student of Greek has a score higher than all the scores in French of the same semester, which is equivalent to saying that the best score in Greek is higher than the best in French. The premise limits the claim to the semesters in which Greek is taught (I read "always" as "in every semester").
 5. $\forall\,x, p, y\ \ \mathit{Person}(x) \land \mathit{Policy}(p) \land \mathit{Buys}(x,p,y) \Rightarrow \mathit{Smart}(x)$.
 6. $\forall\,x, p, y\ \ \mathit{Person}(x) \land \mathit{Policy}(p) \land \mathit{Expensive}(p) \Rightarrow \lnot\mathit{Buys}(x,p,y)$.
 7. $\exists\,x\ \ \mathit{Agent}(x) \land \forall\,p, y\ \bigl(\mathit{Policy}(p) \land \mathit{Sells}(x,p,y) \Rightarrow \mathit{Person}(y) \land \lnot\mathit{Insured}(y)\bigr)$.
@@ -14,7 +14,7 @@ Vocabulary: $\mathit{Student}(x)$, $\mathit{Person}(x)$, $\mathit{Man}(x)$, $\ma
 10. $\forall\,x\ \ \mathit{Person}(x) \land \lnot\mathit{Born}(x,\mathit{UK}) \land \exists\,y\ \bigl(\mathit{Parent}(y,x) \land \mathit{Citizen}(y,\mathit{UK},\mathit{Birth})\bigr) \Rightarrow \mathit{Citizen}(x,\mathit{UK},\mathit{Descent})$.
 11. $\forall\,x\ \ \mathit{Politician}(x) \Rightarrow \bigl[\exists\,y\ \forall\,t\ \ \mathit{Person}(y) \land \mathit{Fools}(x,y,t)\bigr] \land \bigl[\exists\,t\ \forall\,y\ \ \mathit{Person}(y) \Rightarrow \mathit{Fools}(x,y,t)\bigr] \land \lnot\bigl[\forall\,t\ \forall\,y\ \ \mathit{Person}(y) \Rightarrow \mathit{Fools}(x,y,t)\bigr]$.
 
-    We read "some of the people all of the time" as "the same people at every time" ($\exists\,y\,\forall\,t$) and "all of the people some of the time" as "at some time, everybody" ($\exists\,t\,\forall\,y$); the other readings, with the quantifiers swapped, are weaker and also plausible.
+    I read "some of the people all of the time" as "the same people at every time" ($\exists\,y\,\forall\,t$) and "all of the people some of the time" as "at some time, everybody" ($\exists\,t\,\forall\,y$); the other readings, with the quantifiers swapped, are weaker and also plausible.
 12. $\exists\,l\ \forall\,x\ \ \mathit{Greek}(x) \Rightarrow \mathit{Speaks}(x,l)$.
 
     That is, there is a language that every Greek speaks. Another reading, that all Greeks speak the same languages, is $\forall\,x, y, l\ \ \mathit{Greek}(x) \land \mathit{Greek}(y) \land \mathit{Speaks}(x,l) \Rightarrow \mathit{Speaks}(y,l)$.
