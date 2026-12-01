@@ -5,10 +5,12 @@ Hierarchy (each line is a subcategory of the one above it with less indentation;
 ```
 Anything
   AbstractObjects
+    Sets
+      Categories (Food, Carpets)
     Numbers
-    Measurements
-      Times (7:00, 30 minutes)   Weights (one pound)   MonetaryValues ($7)
     RepresentationalObjects
+      Measurements
+        Times (7:00, 30 minutes)   Weights (one pound)   MonetaryValues ($7)
       Sentences
       Documents
         Newspapers (the daily newspaper)   News items
