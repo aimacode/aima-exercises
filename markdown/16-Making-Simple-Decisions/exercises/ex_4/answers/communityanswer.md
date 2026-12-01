@@ -26,4 +26,4 @@ def max_price(k, terms=200):
     return brentq(eu, 0, k + 1.999)
 ```
 
-(At $c = k + 2$ the first term is $\log_2 0$; the upper end of the bracket stays a fixed distance below it, since for $k = 10^9$ a margin like $10^{-9}$ is lost in floating point.)
+(At $c = k + 2$ the first term is $\log_2 0$, and hence the bracket ends at a fixed distance below $k + 2$; indeed, for $k = 10^9$ a margin of $10^{-9}$ is lost in floating point.)
