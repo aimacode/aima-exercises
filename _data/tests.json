@@ -869,6 +869,36 @@
    "url": "https://github.com/aimacode/aima-lisp/blob/master/uncertainty/test-exercises-ch13.lisp"
   }
  ],
+ "ch13ex31": [
+  {
+   "lang": "Python",
+   "url": "https://github.com/aimacode/aima-python/blob/master/tests/test_exercises_ch13.py"
+  },
+  {
+   "lang": "Java",
+   "url": "https://github.com/aimacode/aima-java/blob/master/aima-core/src/test/java/aima/test/core/unit/exercises/Exercises13Test.java"
+  },
+  {
+   "lang": "JavaScript",
+   "url": "https://github.com/aimacode/aima-javascript/blob/master/aima/test/exercises_ch13.test.js"
+  },
+  {
+   "lang": "C#",
+   "url": "https://github.com/aimacode/aima-csharp/blob/master/aima.Tests/Exercises13Test.cs"
+  },
+  {
+   "lang": "Scala",
+   "url": "https://github.com/aimacode/aima-scala/blob/master/core/src/test/scala/aima/core/exercises/Exercises13Spec.scala"
+  },
+  {
+   "lang": "Julia",
+   "url": "https://github.com/aimacode/aima-julia/blob/master/test/run_exercises_ch13_tests.jl"
+  },
+  {
+   "lang": "Lisp",
+   "url": "https://github.com/aimacode/aima-lisp/blob/master/uncertainty/test-exercises-ch13.lisp"
+  }
+ ],
  "ch13ex8": [
   {
    "lang": "Python",
@@ -1860,6 +1890,96 @@
   }
  ],
  "ch15ex6": [
+  {
+   "lang": "Python",
+   "url": "https://github.com/aimacode/aima-python/blob/master/tests/test_exercises_ch15.py"
+  },
+  {
+   "lang": "Java",
+   "url": "https://github.com/aimacode/aima-java/blob/master/aima-core/src/test/java/aima/test/core/unit/exercises/Exercises15Test.java"
+  },
+  {
+   "lang": "JavaScript",
+   "url": "https://github.com/aimacode/aima-javascript/blob/master/aima/test/exercises_ch15.test.js"
+  },
+  {
+   "lang": "C#",
+   "url": "https://github.com/aimacode/aima-csharp/blob/master/aima.Tests/Exercises15Test.cs"
+  },
+  {
+   "lang": "Scala",
+   "url": "https://github.com/aimacode/aima-scala/blob/master/core/src/test/scala/aima/core/exercises/Exercises15Spec.scala"
+  },
+  {
+   "lang": "Julia",
+   "url": "https://github.com/aimacode/aima-julia/blob/master/test/run_exercises_ch15_tests.jl"
+  },
+  {
+   "lang": "Lisp",
+   "url": "https://github.com/aimacode/aima-lisp/blob/master/uncertainty/test-exercises-ch15.lisp"
+  }
+ ],
+ "ch15ex7": [
+  {
+   "lang": "Python",
+   "url": "https://github.com/aimacode/aima-python/blob/master/tests/test_exercises_ch15.py"
+  },
+  {
+   "lang": "Java",
+   "url": "https://github.com/aimacode/aima-java/blob/master/aima-core/src/test/java/aima/test/core/unit/exercises/Exercises15Test.java"
+  },
+  {
+   "lang": "JavaScript",
+   "url": "https://github.com/aimacode/aima-javascript/blob/master/aima/test/exercises_ch15.test.js"
+  },
+  {
+   "lang": "C#",
+   "url": "https://github.com/aimacode/aima-csharp/blob/master/aima.Tests/Exercises15Test.cs"
+  },
+  {
+   "lang": "Scala",
+   "url": "https://github.com/aimacode/aima-scala/blob/master/core/src/test/scala/aima/core/exercises/Exercises15Spec.scala"
+  },
+  {
+   "lang": "Julia",
+   "url": "https://github.com/aimacode/aima-julia/blob/master/test/run_exercises_ch15_tests.jl"
+  },
+  {
+   "lang": "Lisp",
+   "url": "https://github.com/aimacode/aima-lisp/blob/master/uncertainty/test-exercises-ch15.lisp"
+  }
+ ],
+ "ch15ex8": [
+  {
+   "lang": "Python",
+   "url": "https://github.com/aimacode/aima-python/blob/master/tests/test_exercises_ch15.py"
+  },
+  {
+   "lang": "Java",
+   "url": "https://github.com/aimacode/aima-java/blob/master/aima-core/src/test/java/aima/test/core/unit/exercises/Exercises15Test.java"
+  },
+  {
+   "lang": "JavaScript",
+   "url": "https://github.com/aimacode/aima-javascript/blob/master/aima/test/exercises_ch15.test.js"
+  },
+  {
+   "lang": "C#",
+   "url": "https://github.com/aimacode/aima-csharp/blob/master/aima.Tests/Exercises15Test.cs"
+  },
+  {
+   "lang": "Scala",
+   "url": "https://github.com/aimacode/aima-scala/blob/master/core/src/test/scala/aima/core/exercises/Exercises15Spec.scala"
+  },
+  {
+   "lang": "Julia",
+   "url": "https://github.com/aimacode/aima-julia/blob/master/test/run_exercises_ch15_tests.jl"
+  },
+  {
+   "lang": "Lisp",
+   "url": "https://github.com/aimacode/aima-lisp/blob/master/uncertainty/test-exercises-ch15.lisp"
+  }
+ ],
+ "ch15ex9": [
   {
    "lang": "Python",
    "url": "https://github.com/aimacode/aima-python/blob/master/tests/test_exercises_ch15.py"
@@ -3689,6 +3809,36 @@
    "url": "https://github.com/aimacode/aima-lisp/blob/master/learning/test-exercises-ch21.lisp"
   }
  ],
+ "ch21ex9": [
+  {
+   "lang": "Python",
+   "url": "https://github.com/aimacode/aima-python/blob/master/tests/test_exercises_ch21.py"
+  },
+  {
+   "lang": "Java",
+   "url": "https://github.com/aimacode/aima-java/blob/master/aima-core/src/test/java/aima/test/core/unit/exercises/Exercises21Test.java"
+  },
+  {
+   "lang": "JavaScript",
+   "url": "https://github.com/aimacode/aima-javascript/blob/master/aima/test/exercises_ch21.test.js"
+  },
+  {
+   "lang": "C#",
+   "url": "https://github.com/aimacode/aima-csharp/blob/master/aima.Tests/Exercises21Test.cs"
+  },
+  {
+   "lang": "Scala",
+   "url": "https://github.com/aimacode/aima-scala/blob/master/core/src/test/scala/aima/core/exercises/Exercises21Spec.scala"
+  },
+  {
+   "lang": "Julia",
+   "url": "https://github.com/aimacode/aima-julia/blob/master/test/run_exercises_ch21_tests.jl"
+  },
+  {
+   "lang": "Lisp",
+   "url": "https://github.com/aimacode/aima-lisp/blob/master/learning/test-exercises-ch21.lisp"
+  }
+ ],
  "ch22ex1": [
   {
    "lang": "Python",
@@ -3837,6 +3987,36 @@
   {
    "lang": "Lisp",
    "url": "https://github.com/aimacode/aima-lisp/blob/master/language/test-exercises-ch22.lisp"
+  }
+ ],
+ "ch23ex10": [
+  {
+   "lang": "Python",
+   "url": "https://github.com/aimacode/aima-python/blob/master/tests/test_exercises_ch23.py"
+  },
+  {
+   "lang": "Java",
+   "url": "https://github.com/aimacode/aima-java/blob/master/aima-core/src/test/java/aima/test/core/unit/exercises/Exercises23Test.java"
+  },
+  {
+   "lang": "JavaScript",
+   "url": "https://github.com/aimacode/aima-javascript/blob/master/aima/test/exercises_ch23.test.js"
+  },
+  {
+   "lang": "C#",
+   "url": "https://github.com/aimacode/aima-csharp/blob/master/aima.Tests/Exercises23Test.cs"
+  },
+  {
+   "lang": "Scala",
+   "url": "https://github.com/aimacode/aima-scala/blob/master/core/src/test/scala/aima/core/exercises/Exercises23Spec.scala"
+  },
+  {
+   "lang": "Julia",
+   "url": "https://github.com/aimacode/aima-julia/blob/master/test/run_exercises_ch23_tests.jl"
+  },
+  {
+   "lang": "Lisp",
+   "url": "https://github.com/aimacode/aima-lisp/blob/master/language/test-exercises-ch23.lisp"
   }
  ],
  "ch23ex11": [
@@ -4049,6 +4229,36 @@
    "url": "https://github.com/aimacode/aima-lisp/blob/master/language/test-exercises-ch23.lisp"
   }
  ],
+ "ch23ex21": [
+  {
+   "lang": "Python",
+   "url": "https://github.com/aimacode/aima-python/blob/master/tests/test_exercises_ch23.py"
+  },
+  {
+   "lang": "Java",
+   "url": "https://github.com/aimacode/aima-java/blob/master/aima-core/src/test/java/aima/test/core/unit/exercises/Exercises23Test.java"
+  },
+  {
+   "lang": "JavaScript",
+   "url": "https://github.com/aimacode/aima-javascript/blob/master/aima/test/exercises_ch23.test.js"
+  },
+  {
+   "lang": "C#",
+   "url": "https://github.com/aimacode/aima-csharp/blob/master/aima.Tests/Exercises23Test.cs"
+  },
+  {
+   "lang": "Scala",
+   "url": "https://github.com/aimacode/aima-scala/blob/master/core/src/test/scala/aima/core/exercises/Exercises23Spec.scala"
+  },
+  {
+   "lang": "Julia",
+   "url": "https://github.com/aimacode/aima-julia/blob/master/test/run_exercises_ch23_tests.jl"
+  },
+  {
+   "lang": "Lisp",
+   "url": "https://github.com/aimacode/aima-lisp/blob/master/language/test-exercises-ch23.lisp"
+  }
+ ],
  "ch23ex3": [
   {
    "lang": "Python",
@@ -4230,6 +4440,36 @@
   }
  ],
  "ch25ex2": [
+  {
+   "lang": "Python",
+   "url": "https://github.com/aimacode/aima-python/blob/master/tests/test_exercises_ch25.py"
+  },
+  {
+   "lang": "Java",
+   "url": "https://github.com/aimacode/aima-java/blob/master/aima-core/src/test/java/aima/test/core/unit/exercises/Exercises25Test.java"
+  },
+  {
+   "lang": "JavaScript",
+   "url": "https://github.com/aimacode/aima-javascript/blob/master/aima/test/exercises_ch25.test.js"
+  },
+  {
+   "lang": "C#",
+   "url": "https://github.com/aimacode/aima-csharp/blob/master/aima.Tests/Exercises25Test.cs"
+  },
+  {
+   "lang": "Scala",
+   "url": "https://github.com/aimacode/aima-scala/blob/master/core/src/test/scala/aima/core/exercises/Exercises25Spec.scala"
+  },
+  {
+   "lang": "Julia",
+   "url": "https://github.com/aimacode/aima-julia/blob/master/test/run_exercises_ch25_tests.jl"
+  },
+  {
+   "lang": "Lisp",
+   "url": "https://github.com/aimacode/aima-lisp/blob/master/robotics/test-exercises-ch25.lisp"
+  }
+ ],
+ "ch25ex4": [
   {
    "lang": "Python",
    "url": "https://github.com/aimacode/aima-python/blob/master/tests/test_exercises_ch25.py"
@@ -5340,6 +5580,36 @@
   }
  ],
  "ch4ex11": [
+  {
+   "lang": "Python",
+   "url": "https://github.com/aimacode/aima-python/blob/master/tests/test_exercises_ch04.py"
+  },
+  {
+   "lang": "Java",
+   "url": "https://github.com/aimacode/aima-java/blob/master/aima-core/src/test/java/aima/test/core/unit/exercises/Exercises04Test.java"
+  },
+  {
+   "lang": "JavaScript",
+   "url": "https://github.com/aimacode/aima-javascript/blob/master/aima/test/exercises_ch04.test.js"
+  },
+  {
+   "lang": "C#",
+   "url": "https://github.com/aimacode/aima-csharp/blob/master/aima.Tests/Exercises04Test.cs"
+  },
+  {
+   "lang": "Scala",
+   "url": "https://github.com/aimacode/aima-scala/blob/master/core/src/test/scala/aima/core/exercises/Exercises04Spec.scala"
+  },
+  {
+   "lang": "Julia",
+   "url": "https://github.com/aimacode/aima-julia/blob/master/test/run_exercises_ch04_tests.jl"
+  },
+  {
+   "lang": "Lisp",
+   "url": "https://github.com/aimacode/aima-lisp/blob/master/search/test-exercises-ch04.lisp"
+  }
+ ],
+ "ch4ex12": [
   {
    "lang": "Python",
    "url": "https://github.com/aimacode/aima-python/blob/master/tests/test_exercises_ch04.py"
@@ -6930,6 +7200,36 @@
   }
  ],
  "ch7ex33": [
+  {
+   "lang": "Python",
+   "url": "https://github.com/aimacode/aima-python/blob/master/tests/test_exercises_ch07.py"
+  },
+  {
+   "lang": "Java",
+   "url": "https://github.com/aimacode/aima-java/blob/master/aima-core/src/test/java/aima/test/core/unit/exercises/Exercises07Test.java"
+  },
+  {
+   "lang": "JavaScript",
+   "url": "https://github.com/aimacode/aima-javascript/blob/master/aima/test/exercises_ch07.test.js"
+  },
+  {
+   "lang": "C#",
+   "url": "https://github.com/aimacode/aima-csharp/blob/master/aima.Tests/Exercises07Test.cs"
+  },
+  {
+   "lang": "Scala",
+   "url": "https://github.com/aimacode/aima-scala/blob/master/core/src/test/scala/aima/core/exercises/Exercises07Spec.scala"
+  },
+  {
+   "lang": "Julia",
+   "url": "https://github.com/aimacode/aima-julia/blob/master/test/run_exercises_ch07_tests.jl"
+  },
+  {
+   "lang": "Lisp",
+   "url": "https://github.com/aimacode/aima-lisp/blob/master/logic/test-exercises-ch07.lisp"
+  }
+ ],
+ "ch7ex35": [
   {
    "lang": "Python",
    "url": "https://github.com/aimacode/aima-python/blob/master/tests/test_exercises_ch07.py"
