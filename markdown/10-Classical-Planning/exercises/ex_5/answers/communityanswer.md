@@ -1,4 +1,4 @@
-**Actions.** We use the predicates $At(o, x)$ (object or robot $o$ at location $x$), $In(x, r)$ (location $x$ is in room $r$, a door being in both its rooms), $Box(b)$, $On(o, b)$ (Shakey on a box, or on the $Floor$), $Switch(s)$ and $TurnedOn(s)$:
+**Actions.** I use the predicates $At(o, x)$ (object or robot $o$ at location $x$), $In(x, r)$ (location $x$ is in room $r$, a door being in both its rooms), $Box(b)$, $On(o, b)$ (Shakey on a box, or on the $Floor$), $Switch(s)$ and $TurnedOn(s)$:
 
 - $Action(Go(x, y, r),\ \textsc{Precond}: At(Shakey, x) \land In(x, r) \land In(y, r) \land On(Shakey, Floor),\ \textsc{Effect}: At(Shakey, y) \land \lnot At(Shakey, x))$;
 - $Action(Push(b, x, y, r),\ \textsc{Precond}: At(Shakey, x) \land At(b, x) \land Box(b) \land In(x, r) \land In(y, r) \land On(Shakey, Floor),\ \textsc{Effect}: At(b, y) \land At(Shakey, y) \land \lnot At(b, x) \land \lnot At(Shakey, x))$;

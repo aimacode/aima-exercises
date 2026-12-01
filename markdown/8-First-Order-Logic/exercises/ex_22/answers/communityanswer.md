@@ -1,4 +1,4 @@
-We use $\mathit{At}(\mathit{Wumpus}, l)$ for the (fixed) location $l$ of the wumpus, the predicate $\mathit{Adjacent}$ of the chapter, $\mathit{Square}(l)$ for the squares of the cave, $\mathit{Smelly}(l)$ for "there is a stench in $l$", and $\mathit{At}(\mathit{Agent}, l, t)$ and $\mathit{Percept}([s, b, g, u, c], t)$ as in the chapter.
+I use $\mathit{At}(\mathit{Wumpus}, l)$ for the (fixed) location $l$ of the wumpus, the predicate $\mathit{Adjacent}$ of the chapter, $\mathit{Square}(l)$ for the squares of the cave, $\mathit{Smelly}(l)$ for "there is a stench in $l$", and $\mathit{At}(\mathit{Agent}, l, t)$ and $\mathit{Percept}([s, b, g, u, c], t)$ as in the chapter.
 
 1. There is a wumpus, and it is in a square of the cave other than $[1,1]$:
    $$\exists\,l\ \ \mathit{At}(\mathit{Wumpus}, l), \qquad \forall\,l\ \ \mathit{At}(\mathit{Wumpus}, l) \Rightarrow \mathit{Square}(l) \land l \ne [1,1].$$

@@ -1,4 +1,4 @@
-Consider a game tree of uniform branching factor $b$ and depth $m$ in which the moves are perfectly ordered, i.e., at each MAX node the children are sorted by decreasing minimax value and at each MIN node by increasing value, so that the first child of every node has the value of the node. We use the version of the book, in which MAX-VALUE returns as soon as $v \ge \beta$ and MIN-VALUE as soon as $v \le \alpha$. We use the following property of alpha–beta, which is the basis of its correctness: if a node of minimax value $V$ is searched with window $(\alpha,\beta)$, the value $v$ returned satisfies $v \le \alpha$ if $V \le \alpha$, $v \ge \beta$ if $V \ge \beta$, and $v = V$ otherwise.
+Consider a game tree of uniform branching factor $b$ and depth $m$ in which the moves are perfectly ordered, i.e., at each MAX node the children are sorted by decreasing minimax value and at each MIN node by increasing value, so that the first child of every node has the value of the node. I use the version of the book, in which MAX-VALUE returns as soon as $v \ge \beta$ and MIN-VALUE as soon as $v \le \alpha$. I rely on the following property of alpha–beta, which is the basis of its correctness: if a node of minimax value $V$ is searched with window $(\alpha,\beta)$, the value $v$ returned satisfies $v \le \alpha$ if $V \le \alpha$, $v \ge \beta$ if $V \ge \beta$, and $v = V$ otherwise.
 
 Every node searched falls in one of three cases, according to the position of its value $V$ with respect to its window:
 
@@ -6,7 +6,7 @@ Every node searched falls in one of three cases, according to the position of it
 - CUT: the value is beyond the bound of the player to move, i.e., $V \ge \beta$ at a MAX node or $V \le \alpha$ at a MIN node;
 - ALL: the value is beyond the bound of the opponent, i.e., $V \le \alpha$ at a MAX node or $V \ge \beta$ at a MIN node.
 
-The root is searched with $(-\infty, +\infty)$ and is therefore PV. We claim that, below a node of each case, alpha–beta searches the following children (we argue for a MAX node; the MIN case is symmetric).
+The root is searched with $(-\infty, +\infty)$ and is therefore PV. I claim that, below a node of each case, alpha–beta searches the following children (the argument is for a MAX node; the MIN case is symmetric).
 
 - PV node: its first child has value $V$ (by the ordering) and the same window, hence is PV, and returns $V$; then $\alpha$ becomes $V$, and every other child, a MIN node of value $V' \le V = \alpha$, is CUT. All $b$ children are searched, since no child returns a value $\ge \beta > V$.
 - CUT node ($V \ge \beta$): its first child has value $V \ge \beta$ and window $(\alpha,\beta)$; as a MIN node it is ALL, and by the property above it returns a value $\ge \beta$, after which the node returns at once. Only one child is searched.

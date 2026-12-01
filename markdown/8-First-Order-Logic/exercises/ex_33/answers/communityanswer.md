@@ -1,4 +1,4 @@
-**Numbers.** An $n$-bit binary number is represented as a list of bits, least significant first, built with $Nil$ and $Cons$ (e.g., 11, i.e., $1011$ in binary, is $Cons(1, Cons(1, Cons(0, Cons(1, Nil))))$). We extend the vocabulary of the chapter with the predicate $Add(x, y, c, z)$, meaning that the list $z$ is the binary sum of the numbers $x$ and $y$ (of the same length) plus the carry bit $c$; it is defined by recursion on the length, with a one-bit addition at each step:
+**Numbers.** An $n$-bit binary number is represented as a list of bits, least significant first, built with $Nil$ and $Cons$ (e.g., 11, i.e., $1011$ in binary, is $Cons(1, Cons(1, Cons(0, Cons(1, Nil))))$). I extend the vocabulary of the chapter with the predicate $Add(x, y, c, z)$, meaning that the list $z$ is the binary sum of the numbers $x$ and $y$ (of the same length) plus the carry bit $c$; it is defined by recursion on the length, with a one-bit addition at each step:
 
 $$\forall c\;\; Add(Nil, Nil, c, Cons(c, Nil)),$$
 

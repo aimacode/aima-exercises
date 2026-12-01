@@ -1,4 +1,4 @@
-In the meningitis example $P(s \mid m) = 0.7$ and $P(m) = 1/50000$; we take $P(s \mid \lnot m) = 0.01$ (one person in a hundred without meningitis has a stiff neck). Ignoring $P(s)$, Bayes' rule gives the unnormalized values
+In the meningitis example $P(s \mid m) = 0.7$ and $P(m) = 1/50000$; I take $P(s \mid \lnot m) = 0.01$ (one person in a hundred without meningitis has a stiff neck). Ignoring $P(s)$, Bayes' rule gives the unnormalized values
 
 $$P(m \mid s) \propto P(s \mid m) P(m) = 0.7 \cdot 0.00002 = 0.000014,$$
 

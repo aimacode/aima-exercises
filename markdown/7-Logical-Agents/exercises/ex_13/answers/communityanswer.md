@@ -1,4 +1,4 @@
-A sentence is valid if it is true in all the rows of its truth table, unsatisfiable if it is true in none, and neither otherwise; we give for each sentence the number of rows in which it is true.
+A sentence is valid if it is true in all the rows of its truth table, unsatisfiable if it is true in none, and neither otherwise; I give for each sentence the number of rows in which it is true.
 
 **a.** $Smoke \Rightarrow Smoke$ is valid (2 rows out of 2): it is equivalent to $\lnot Smoke \lor Smoke$.
 

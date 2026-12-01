@@ -3,7 +3,7 @@
 1. $\lnot C \lor A$, 2. $\lnot E \lor A$, 3. $C \lor E \lor \lnot A$ (from S1),
 4. $D \lor \lnot E$ (S2), 5. $\lnot C \lor \lnot B \lor \lnot F$ (S3), 6. $C \lor \lnot E$ (S4), 7. $F \lor \lnot C$ (S5), 8. $B \lor \lnot C$ (S6).
 
-**DPLL trace.** We follow the DPLL of the chapter: at each call it looks for a pure symbol, then for a unit clause (scanning the clauses in the order above), and otherwise it branches on the first unassigned symbol in alphabetical order, trying $true$ first.
+**DPLL trace.** I follow the DPLL of the chapter: at each call it looks for a pure symbol, then for a unit clause (scanning the clauses in the order above), and otherwise it branches on the first unassigned symbol in alphabetical order, trying $true$ first.
 
 1. $D$ occurs only positively (in 4): set $D = true$. No other symbol is pure, there is no unit clause, and DPLL branches on $A = true$, which satisfies 1 and 2 and reduces 3 to $C \lor E$. No pure symbol and no unit clause: branch on $B = true$, which satisfies 8.
    1. Branch on $C = true$: clauses 5 and 7 become the unit clauses $\lnot F$ and $F$. The first gives $F = false$, which falsifies 7: fail.

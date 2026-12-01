@@ -7,7 +7,7 @@ $$U(s) = \max_{a\in A(s)} \sum_{s'} P(s' \mid s,a)\,\big[ R(s,a,s') + \gamma\, U
 $$R'(s,a) = \sum_{s'} P(s' \mid s,a)\, R(s,a,s').$$
 Then $\sum_{s'} P(s' \mid s,a)[R(s,a,s') + \gamma U(s')] = R'(s,a) + \gamma\sum_{s'}P(s' \mid s,a)U(s')$ for every $U$, so the two MDPs have the same Bellman equations, hence the same utility function and the same Q-values $Q(s,a)$, and therefore the same optimal policies. (More generally, the expected discounted reward of every policy is the same in the two MDPs, since by linearity of expectation only the expected reward of each step matters.)
 
-**c.** An $R(s,a)$ cannot be expressed as a function of $s$ alone on the same states, so we add states. For each pair $(s,a)$ add a new state $s_a$ ("in $s$, having committed to $a$"). In the new MDP:
+**c.** An $R(s,a)$ cannot be expressed as a function of $s$ alone on the same states, so I add states. For each pair $(s,a)$ add a new state $s_a$ ("in $s$, having committed to $a$"). In the new MDP:
 - in an original state $s$, $R'(s)=0$, and action $a$ leads deterministically to $s_a$;
 - in $s_a$, $R'(s_a) = R(s,a)$, there is a single action, and it leads to $s'$ with probability $P(s' \mid s,a)$;
 - the discount factor is $\gamma' = \sqrt{\gamma}$, since each original step now takes two steps.

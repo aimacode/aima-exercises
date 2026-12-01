@@ -1,4 +1,4 @@
-We use the complete-state formulation, in which a state is a tour (a permutation of the cities) and its value is minus the length of the tour.
+I use the complete-state formulation, in which a state is a tour (a permutation of the cities) and its value is minus the length of the tour.
 
 **a.** For hill climbing, the neighbors of a tour are those obtained by reversing a segment of it (the 2-opt move, which replaces two edges of the tour with two others), and steepest-ascent hill climbing moves to the best neighbor until no neighbor is shorter:
 

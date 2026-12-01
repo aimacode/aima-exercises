@@ -1,9 +1,9 @@
-We use the situation calculus, with the ontology of situations, actions, integers (screen coordinates) and windows, plus the three constants for the states of a window. The screen has $x$ growing to the right and $y$ growing upward, so that the top edge of a window has a larger $y$ than its bottom edge.
+I use the situation calculus, with the ontology of situations, actions, integers (screen coordinates) and windows, plus the three constants for the states of a window. The screen has $x$ growing to the right and $y$ growing upward, so that the top edge of a window has a larger $y$ than its bottom edge.
 
 Language:
 
 - $S_0$ (constant): the initial situation; $\mathit{Result}(a, s)$: the situation after doing action $a$ in situation $s$; $\mathit{Poss}(a, s)$: $a$ can be done in $s$ (all symbols of the text).
-- $\mathit{Minimized}$, $\mathit{Displayed}$, $\mathit{Nonexistent}$ (constants): the three possible states of a window; $\mathit{State}(w, st, s)$: window $w$ is in state $st$ in situation $s$; we abbreviate $\mathit{State}(w, \mathit{Displayed}, s)$ as $\mathit{IsDisplayed}(w, s)$.
+- $\mathit{Minimized}$, $\mathit{Displayed}$, $\mathit{Nonexistent}$ (constants): the three possible states of a window; $\mathit{State}(w, st, s)$: window $w$ is in state $st$ in situation $s$; I abbreviate $\mathit{State}(w, \mathit{Displayed}, s)$ as $\mathit{IsDisplayed}(w, s)$.
 - $\mathit{Active}(w, s)$: $w$ is the active window in $s$ (at most one window is active).
 - $\mathit{Left}(w, s)$, $\mathit{Right}(w, s)$, $\mathit{Bottom}(w, s)$, $\mathit{Top}(w, s)$ (functions to integers): the coordinates of the edges of $w$ in $s$; $L_0, R_0, B_0, T_0$ (constants): the default position of a new window.
 - $\mathit{InFront}(w_1, w_2, s)$: $w_1$ and $w_2$ are both displayed in $s$ and $w_1$ is in front of $w_2$ (a strict total order on the displayed windows, which matters only where they overlap).
@@ -20,7 +20,7 @@ $$
 \end{aligned}
 $$
 
-Successor-state axioms (each assumes $\mathit{Poss}(a, s)$); we write $\mathit{ToFront}(a, w)$ for $a = \mathit{Create}(w) \lor a = \mathit{Restore}(w) \lor a = \mathit{BringToFront}(w)$, the actions that put $w$ in front of all the others and make it active:
+Successor-state axioms (each assumes $\mathit{Poss}(a, s)$); I write $\mathit{ToFront}(a, w)$ for $a = \mathit{Create}(w) \lor a = \mathit{Restore}(w) \lor a = \mathit{BringToFront}(w)$, the actions that put $w$ in front of all the others and make it active:
 
 $$
 \begin{aligned}
