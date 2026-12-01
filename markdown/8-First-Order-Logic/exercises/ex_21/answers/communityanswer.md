@@ -1,6 +1,6 @@
 The sentence has three defects.
 
-- It is an implication in disguise: it lists some pairs of adjacent squares but never says that other pairs are not adjacent, so one cannot prove, e.g., $\lnot\mathit{Adjacent}([1,1],[3,3])$.
+- It is not a definition, since it lists some pairs of adjacent squares but never says that the other pairs are not adjacent (a definition needs a biconditional), so one cannot prove, e.g., $\lnot\mathit{Adjacent}([1,1],[3,3])$.
 - It is not symmetric: it gives $\mathit{Adjacent}([x,y],[x+1,y])$ but not $\mathit{Adjacent}([x+1,y],[x,y])$, so the square to the left and the one below are not adjacent to $[x,y]$ according to it.
 - It holds for all $x$ and $y$, so it also makes adjacent squares outside the cave, such as $[4,1]$ and $[5,1]$ (and, if the domain contains objects that are not numbers, it applies $+$ to them).
 
