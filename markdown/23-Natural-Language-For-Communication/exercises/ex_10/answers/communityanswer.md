@@ -39,3 +39,5 @@ PP &\rightarrow Preposition\ NP \\
 RelClause &\rightarrow That\ VP
 \end{aligned}$$
 and the lexical rules of $NP$ (17 words), $VP$ (12 words), $That$, and of the categories $Noun$, $Adjective$, $Adverb$, $Article$, $Preposition$, $Conjunction$ and $Digit$ of the original lexicon. In this grammar the start symbol $S$ occurs on no right-hand side, and the new grammar generates the same sentences as $\mathcal{E}_0$.
+
+I have written the rules and the lexicon (and hence the counts of 17 and 12 words) as in the version of $\mathcal{E}_0$ in aima-python, which leaves out two rules of the grammar of the book, $NP \rightarrow Article\ Adjs\ Noun$ and $Adjs \rightarrow Adjective \mid Adjective\ Adjs$. With them, step (d) replaces the unit rule $Adjs \rightarrow Adjective$ by a lexical rule $Adjs \rightarrow word$ for each adjective, and step (e) splits $NP \rightarrow Article\ Adjs\ Noun$ into $NP \rightarrow Article\ AdjsNoun$ and $AdjsNoun \rightarrow Adjs\ Noun$; since $Adjs \rightarrow Adjective\ Adjs$ is already binary, the final grammar has 18 binary rules instead of 15.

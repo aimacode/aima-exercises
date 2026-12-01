@@ -2,7 +2,7 @@
 
 1. "I have never seen a better programming language";
 2. "John loves Mary", or equally "Mary loves John";
-3. "communication is the intentional exchange of information brought about by the production and perception of signs drawn from a shared system of conventional signs";
+3. "communication is the intentional exchange of information brought about by the production and perception of signs drawn from a shared system of conventional signs" (this order uses the same words as the list, but it splits its phrase "and signs", and I found no order that keeps that phrase whole and still reads as a grammatical sentence);
 4. "we hold these truths to be self-evident, that all men are created equal".
 
 For an English speaker the first and the fourth are "easy", the fourth because it is a famous sentence that one recognizes from a few of its phrases. In the second, two orders are equally grammatical, and no amount of syntax decides between them: only the source sentence, i.e., the knowledge that the translation model is supposed to carry, does. The third is the hardest, being long and technical. With some effort one gets a grammatical order, but several others are also possible ("the production and perception of" and "a shared system of conventional signs" can be rearranged in more than one way), and the order above is the one that also makes sense as a definition. In all cases, the knowledge used goes well beyond bigrams: syntax (subject, verb, object; prepositions before noun phrases; "brought about by" as a unit), semantics (who can love whom, what communication is), knowledge of the world and, for the fourth, memory of the text itself.
