@@ -63,7 +63,7 @@ def nilsson(s):
 
 With aima-python, each heuristic is used as `astar_search(EightPuzzle(state, GOAL), lambda n: h(n.state))`.
 
-**Admissibility.** A breadth-first search from the goal gives the exact distance of all 181440 solvable states (the farthest are at 30 moves). Misplaced tiles, Manhattan, Gaschnig and linear conflict never overestimate; on average they equal 33%, 68%, 37% and 73% of the true distance. Nilsson's score overestimates on all states but the goal and 3 others, on average by a factor of 2.5.
+**Admissibility.** A breadth-first search from the goal gives the exact distance of all 181440 solvable states (the farthest are at 30 moves). Misplaced tiles, Manhattan, Gaschnig and linear conflict never overestimate; on average they equal 34%, 69%, 38% and 74% of the true distance. Nilsson's score overestimates on all states but the goal and 3 others, on average by a factor of 2.6.
 
 **Results.** For each solution length $d$ I took 50 random solvable instances whose optimal solution has length $d$. The table gives the average number of nodes expanded by A* and, for Nilsson's score, the average ratio between the length of the solution found and the optimal one (in parentheses, the worst excess in moves).
 
