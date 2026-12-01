@@ -1,0 +1,11 @@
+The assessment uses the normalized utilities of section 16.3: with $M_2$ the largest amount of interest, one sets $U(0)=0$ and $U(M_2)=1$, and for each $M_1$ between them looks for the probability $p$ at which the sure $M_1$ and the lottery $[p, M_2; 1-p, 0]$ are equally attractive; at indifference $U(M_1) = pU(M_2) + (1-p)U(0) = p$. In practice the search for $p$ is best done by bisection, starting from questions far from indifference (e.g., $p=0.9$ and $p=0.1$) and narrowing down, and each point should be asked a second time later in the session, in the reverse order of presentation, since the difference between the two answers measures how reliable the curve is (Exercise 16.5 automates this procedure).
+
+A utility curve is personal. Hence, the answers below are hypothetical, chosen to show what the assessment of a typical risk-averse respondent looks like, with $M_2 = 10{,}000$ dollars (an amount large with respect to a monthly income, small with respect to savings):
+
+| $M_1$ (dollars) | 0 | 500 | 1000 | 2000 | 3000 | 5000 | 7500 | 10,000 |
+|---|---|---|---|---|---|---|---|---|
+| $p$ at indifference | 0 | 0.10 | 0.20 | 0.36 | 0.50 | 0.71 | 0.89 | 1 |
+
+Plotted against $M_1$, the points lie on a concave curve, well above the straight line $U(M_1)=M_1/M_2$ (the line of a risk-neutral agent): the certainty equivalent of the even lottery $[0.5, 10{,}000; 0.5, 0]$ is about 3000 dollars, against an expected monetary value of 5000, and therefore the respondent is risk averse over this range, with a risk premium of about 2000 dollars. The exponential utility $U(x) = (1-e^{-x/R})/(1-e^{-M_2/R})$ of Exercise 16.14 fits these points for $R\approx 5550$ dollars (the value for which the certainty equivalent of the even lottery is 3000).
+
+Two features of such assessments are typical. The answers for small $M_1$ are the least reliable, since a respondent finds it hard to distinguish $p=0.05$ from $p=0.1$, and a repeated question may well give a value that differs by 0.05 or more. Also, the curve depends on $M_2$, since repeating the assessment with $M_2 = 1000$ gives an almost straight line (people are nearly risk neutral for amounts that are small with respect to their wealth, as the book remarks about the utility of money near the current wealth).
