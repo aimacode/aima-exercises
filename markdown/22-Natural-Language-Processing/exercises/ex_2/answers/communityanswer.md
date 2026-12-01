@@ -29,7 +29,7 @@ def segment(text, P, max_len=20):
     return words
 ```
 
-(aima-python has the same algorithm, with probabilities instead of logarithms, as `viterbi_segment(text, P)` with a `UnigramWordModel`.) Trained on about 820,000 words of English text (the novels and essays in aima-data), it gives
+(aima-python has the same algorithm, with probabilities instead of logarithms, as `viterbi_segment(text, P)` with a `UnigramWordModel`.) Trained on about 820,000 words of English text (the novels and essays in `EN-text` of aima-data, i.e., `flatland`, `pride`, `sense`, `federalist` and `zola`, together with the e-mails of `spam.txt`), it gives
 
 ```
 thelongestlistofthelongeststuffatthelongestdomainnameatlonglast
@@ -40,4 +40,4 @@ choosespain                       -> choose spain
 expertsexchange                   -> expert s exchange
 ```
 
-The last example shows the limits of a unigram model and of a small corpus: "experts" never occurs in the training text and "expert" only once, while "s" is frequent (from tokens like "it's" split at the apostrophe), so "expert s exchange" wins; with a larger corpus the answer would be "experts exchange", although "expert sex change" is also a valid reading. A bigram model, $P(w_1\ldots w_k) = \prod_i P(w_i \mid w_{i-1})$, fixes many such errors; the dynamic program is the same except that the state must also record the last word, i.e., the table is indexed by (position, last word), exactly as in the Viterbi algorithm for HMMs. For the ".com" in the URL one first strips the known suffix, which is not a word to be segmented.
+The last example shows the limits of a unigram model and of a small corpus: neither "experts" nor "expert" occurs in the training text, and since the probability of an unknown word decreases with its length, while "s" is frequent (from tokens like "it's" split at the apostrophe), "expert s exchange" wins; without `spam.txt` (about 630,000 words) the segmentation is "experts exchange", although "expert sex change" is also a valid reading. A bigram model, $P(w_1\ldots w_k) = \prod_i P(w_i \mid w_{i-1})$, fixes many such errors; the dynamic program is the same except that the state must also record the last word, i.e., the table is indexed by (position, last word), exactly as in the Viterbi algorithm for HMMs. For the ".com" in the URL one first strips the known suffix, which is not a word to be segmented.

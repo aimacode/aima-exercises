@@ -1,4 +1,4 @@
-The second column of the sensor table should read $P(\neg z \mid x_i)$. I assume that the robot observes $z$, so the particle weights are $w = (0.8, 0.4, 0.1, 0.1)$ for $x_1, \ldots, x_4$. With the uniform prior, the true posterior is
+I assume that the robot observes $z$, so the particle weights are $w = (0.8, 0.4, 0.1, 0.1)$ for $x_1, \ldots, x_4$. With the uniform prior, the true posterior is
 $$P(x_i \mid z) = \frac{w_i}{\sum_j w_j} = \left(\tfrac{4}{7}, \tfrac{2}{7}, \tfrac{1}{14}, \tfrac{1}{14}\right) = (0.5714,\ 0.2857,\ 0.0714,\ 0.0714)\ .$$
 
 **a.** Let $n_i$ be the number of the $N$ initial particles at $x_i$; $(n_1,\ldots,n_4)$ is multinomial with parameters $N$ and $\frac{1}{4}$ each. Given the counts, the resampled particle is at $x_i$ with probability $n_i w_i / \sum_j n_j w_j$, so

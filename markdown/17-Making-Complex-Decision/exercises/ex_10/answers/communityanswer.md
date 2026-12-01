@@ -1,4 +1,4 @@
-The value iteration below uses the transition model of the $4\times3$ world (0.8 in the intended direction, 0.1 at each right angle, bumping into the outer walls leaves the agent in place) and the $R(s)$ convention $U(s) = R(s) + \gamma\max_a\sum_{s'}P(s' \mid s,a)U(s')$. (aima-python's `GridMDP` cannot be used as is for $r=0$, because it treats a cell with a falsy reward as an obstacle; hence the small standalone version.)
+The value iteration below uses the transition model of the $4\times3$ world (0.8 in the intended direction, 0.1 at each right angle, bumping into the outer walls leaves the agent in place) and the $R(s)$ convention $U(s) = R(s) + \gamma\max_a\sum_{s'}P(s' \mid s,a)U(s')$. The code below is self-contained, so that every step of the computation can be seen; `GridMDP` and `value_iteration` of aima-python give the same policies and utilities.
 
 ```python
 ACTIONS = {'^': (0, 1), 'v': (0, -1), '<': (-1, 0), '>': (1, 0)}
