@@ -43,7 +43,7 @@ class RealTimeGameEnvironment:
         return [-1 if p == loser else 1 / (n - 1) for p in range(n)]
 ```
 
-**Players.** A player that knows its remaining time must manage it. A simple and effective scheme allocates to each move a slice of the remaining time, e.g. $t = T/m$, where $T$ is the time left and $m$ an estimate of the number of moves still to play (say $m = 30$), and uses an anytime search, such as iterative deepening alpha–beta, that returns the best move found when the slice expires (the aima-python function checks the time only between iterations, so the last iteration can overrun the slice, and the slice must leave a margin on the clock):
+**Players.** A player that knows its remaining time must manage it. A simple and effective scheme allocates to each move a slice of the remaining time, e.g. $t = T/m$, where $T$ is the time left and $m$ an estimate of the number of moves still to play (say $m = 30$), and uses an anytime search, such as iterative deepening alpha–beta, that returns the best move found when the slice expires:
 
 ```python
 from aima.games import iterative_deepening_alpha_beta_search
@@ -53,6 +53,6 @@ def timed_alpha_beta_player(game, state, time_left, moves_left=30):
                                                  time_limit=0.9 * time_left / moves_left)
 ```
 
-Better schemes spend more time on moves where the best move changes between iterations, and less when one move is clearly best.
+Note that the aima-python function checks the time only between iterations, and therefore the last iteration may overrun the slice (which should leave some margin on the clock). Better schemes spend more time on moves where the best move changes between iterations, and less when one move is clearly best.
 
 **Variants.** In a *truly* real-time game the world does not wait for the players: the environment advances in ticks of fixed duration, every player may submit an action at any time (in its own process), and at each tick the environment applies the actions received, with a default no-op for the players that sent nothing. The same structure applies, with the clock replaced by the global time, which is again part of the environment state; the players must then reason about what the world will look like when their action takes effect.
