@@ -1,0 +1,13 @@
+Let $q(\textbf{x}\rightarrow\textbf{x}')$ denote the probability that a transition distribution $q$ moves the chain from state $\textbf{x}$ to state $\textbf{x}'$; $q$ is in detailed balance with $\pi$ if $\pi(\textbf{x})q(\textbf{x}\rightarrow\textbf{x}') = \pi(\textbf{x}')q(\textbf{x}'\rightarrow\textbf{x})$ for every pair of states, and $\pi$ is stationary for $q$ if $\sum_{\textbf{x}}\pi(\textbf{x})q(\textbf{x}\rightarrow\textbf{x}') = \pi(\textbf{x}')$ for every $\textbf{x}'$.
+
+**a.** By definition of the convex composition, the probability of moving from $\textbf{x}$ to $\textbf{x}'$ is $q(\textbf{x}\rightarrow\textbf{x}') = \alpha q_1(\textbf{x}\rightarrow\textbf{x}') + (1-\alpha)q_2(\textbf{x}\rightarrow\textbf{x}')$, since the first step chooses $q_1$ or $q_2$ independently of the state. Multiplying by $\pi(\textbf{x})$ and using the detailed balance of $q_1$ and of $q_2$ term by term gives
+
+$$\pi(\textbf{x})q(\textbf{x}\rightarrow\textbf{x}') = \alpha\pi(\textbf{x}')q_1(\textbf{x}'\rightarrow\textbf{x}) + (1-\alpha)\pi(\textbf{x}')q_2(\textbf{x}'\rightarrow\textbf{x}) = \pi(\textbf{x}')q(\textbf{x}'\rightarrow\textbf{x})\ ,$$
+
+which is the detailed balance of the composition. Applied to the kernels $q_i$ that resample the variable $X_i$ (each of which is in detailed balance with $P(\textbf{x}|\textbf{e})$, cf. section 14.5), with $n$ kernels mixed by induction on $n$, this shows that the variant of GIBBS-ASK that picks the variable to sample uniformly at random has the posterior as its stationary distribution.
+
+**b.** The sequential composition first applies $q_1$, reaching some intermediate state $\textbf{y}$, and then applies $q_2$ from $\textbf{y}$; hence $q(\textbf{x}\rightarrow\textbf{x}') = \sum_{\textbf{y}} q_1(\textbf{x}\rightarrow\textbf{y})q_2(\textbf{y}\rightarrow\textbf{x}')$. Exchanging the two finite sums and using first the stationarity of $\pi$ for $q_1$, then that for $q_2$, one has
+
+$$\sum_{\textbf{x}}\pi(\textbf{x})q(\textbf{x}\rightarrow\textbf{x}') = \sum_{\textbf{y}}\Big[\sum_{\textbf{x}}\pi(\textbf{x})q_1(\textbf{x}\rightarrow\textbf{y})\Big]q_2(\textbf{y}\rightarrow\textbf{x}') = \sum_{\textbf{y}}\pi(\textbf{y})q_2(\textbf{y}\rightarrow\textbf{x}') = \pi(\textbf{x}')\ .$$
+
+Note that the stronger property of part (a) does not carry over: the time reversal of $q_1\circ q_2$ is $q_2\circ q_1$, so the sequential composition of two reversible kernels is usually not in detailed balance with $\pi$. Stationarity is all that GIBBS-ASK with a fixed order of the variables needs, since it is the composition of the single-variable kernels, each of which leaves the posterior stationary.

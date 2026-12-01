@@ -1,0 +1,7 @@
+**a.** False. Finding corresponding points is the hardest phase of stereo: once the correspondences are known, depth follows from the disparity by a simple formula, while matching must cope with regions without texture, repeated patterns, occlusions (points visible in one image only) and differences of appearance between the two views.
+
+**b.** False. Projecting a grid of light stripes onto the scene and measuring their deformation is structured light, an active ranging method in which the depth is computed by triangulation between the projector and the camera. Shape from texture is a passive method, which infers the orientation of surfaces from the distortion (foreshortening and change of density) of a texture that the surfaces already have. These two methods are related, since a projected grid is a texture whose undistorted form is known, but the term "shape from texture" does not refer to it.
+
+**c.** False. Equal lengths project to different lengths when the segments are at different distances (the image size scales as $1/Z$) or at different angles to the line of sight (foreshortening); railway sleepers of equal length look shorter as they recede.
+
+**d.** False. A straight line in the scene projects to a straight line, but the converse fails: any curve that lies in a plane through the center of projection projects to (part of) a straight line, e.g., a circle seen edge-on, or a curved wire that happens to lie in such a plane. A straight line in the image is evidence of a straight line in the scene only under the assumption of a generic viewpoint.
