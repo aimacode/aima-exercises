@@ -4,7 +4,7 @@ Each determination $P \succ Q$ is written, as in section 19.4, as the first-orde
 
 $$ZipCode(x,z)\wedge ZipCode(y,z)\wedge State(x,s) \Rightarrow State(y,s)\ ,$$
 
-for addresses $x$ and $y$ in the U.S. It holds (almost) because of how ZIP codes are assigned: the first digit identifies a group of states and the first three digits a sectional center inside one state, i.e., a code is (in principle) a subdivision of a single state. It is not strictly true, since codes are assigned to delivery areas and a handful of them (e.g., around military bases or remote places on a border) are known to straddle a state line. For those the determination fails, and a learner that relies on it would mislabel the corresponding addresses.
+for addresses $x$ and $y$ in the U.S. It holds (almost) because of how ZIP codes are assigned: the first digit identifies a group of states and the first three digits a sectional center inside one state, i.e., a code is (in principle) a subdivision of a single state. It is not strictly true, since codes are assigned to delivery areas and a handful of them straddle a state line, e.g., 42223, the code of the Fort Campbell army base, which lies across the Kentucky–Tennessee border. For those the determination fails, and a learner that relies on it would mislabel the corresponding addresses.
 
 **b.** $Design(x,d)\wedge Denomination(x,v) \succ Mass(x,m)$, i.e.,
 
