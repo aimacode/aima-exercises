@@ -1,4 +1,4 @@
-As corpus we took *Pride and Prejudice* (the file `EN-text/pride.txt` of aima-data), tokenized by `words` of aima-python, which lowercases the text and keeps the maximal runs of letters and digits (and therefore drops punctuation and formatting). This gives $N = 122826$ tokens of $V = 6325$ distinct words; the most frequent are *the* (4330), *to* (4162), *of* (3609), *and* (3585) and *her* (2228), and 2425 words occur only once.
+As corpus I took *Pride and Prejudice* (the file `EN-text/pride.txt` of aima-data), tokenized by `words` of aima-python, which lowercases the text and keeps the maximal runs of letters and digits (and therefore drops punctuation and formatting). This gives $N = 122826$ tokens of $V = 6325$ distinct words; the most frequent are *the* (4330), *to* (4162), *of* (3609), *and* (3585) and *her* (2228), and 2425 words occur only once.
 
 Since Zipf's law is a straight line of slope $-1$ on the log-log graph, a natural error measure is the squared distance between the two lines in logarithmic scale,
 $$E(\alpha) = \sum_{I} \big(\log f_I - \log(\alpha/I)\big)^2\ ,$$

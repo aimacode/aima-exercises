@@ -1,4 +1,4 @@
-The grammar $\mathcal{E}_1$ already carries the case of pronouns as an argument ($Sbj$ or $Obj$); we add a second argument $pn$, the person and number of a noun phrase, with values $1S, 2S, 3S, 1P, 2P, 3P$, and require the $VP$ to have the same $pn$ as its subject. In DCG notation,
+The grammar $\mathcal{E}_1$ already carries the case of pronouns as an argument ($Sbj$ or $Obj$); I add a second argument $pn$, the person and number of a noun phrase, with values $1S, 2S, 3S, 1P, 2P, 3P$, and require the $VP$ to have the same $pn$ as its subject. In DCG notation,
 $$\begin{aligned}
 S &\rightarrow NP(Sbj, pn)\ VP(pn) \mid S\ Conjunction\ S \\
 NP(c, pn) &\rightarrow Pronoun(c, pn) \\

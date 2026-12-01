@@ -39,7 +39,7 @@ class PrioritizedSweepingADPAgent(PassiveADPAgent):
         return self.a
 ```
 
-**b.** We ran the agent on the $4\times 3$ world of the chapter ($R = -0.04$, $\gamma = 1$) with the optimal policy, on the same 150 trials (seed 3 of Python's `random`) as the full ADP agent. This agent calls `policy_evaluation` after each percept, with 20 sweeps over the known states, i.e., up to about 200 Bellman updates per step instead of $B$. After 150 trials the utilities are
+**b.** I ran the agent on the $4\times 3$ world of the chapter ($R = -0.04$, $\gamma = 1$) with the optimal policy, on the same 150 trials (seed 3 of Python's `random`) as the full ADP agent. This agent calls `policy_evaluation` after each percept, with 20 sweeps over the known states, i.e., up to about 200 Bellman updates per step instead of $B$. After 150 trials the utilities are
 
 | state | true $U$ | full ADP | $B = 8$ |
 |---|---|---|---|
@@ -49,7 +49,7 @@ class PrioritizedSweepingADPAgent(PassiveADPAgent):
 | $(2,3)$ | 0.8678 | 0.8627 | 0.8626 |
 | $(3,3)$ | 0.9178 | 0.9136 | 0.9135 |
 
-and therefore, with a budget 25 times smaller, the approximate agent stays within $4 \cdot 10^{-4}$ of the full one. The distance of both from the true values (about 0.005) comes from the estimated model, and the evaluation adds almost nothing to it. Even $B = 1$ ends within about 0.002 of the full agent. Hence, the budget matters early, when the model changes at each step and a single update cannot carry the change of a state back to the states that lead to it. To see this we compared the ordering by $\Delta(x)\,P(x \mid p, \pi(p))$ with a plain first-in first-out (FIFO) queue, measuring the largest gap from the full ADP agent over the five states above after $n$ trials:
+and therefore, with a budget 25 times smaller, the approximate agent stays within $4 \cdot 10^{-4}$ of the full one. The distance of both from the true values (about 0.005) comes from the estimated model, and the evaluation adds almost nothing to it. Even $B = 1$ ends within about 0.002 of the full agent. Hence, the budget matters early, when the model changes at each step and a single update cannot carry the change of a state back to the states that lead to it. To see this I compared the ordering by $\Delta(x)\,P(x \mid p, \pi(p))$ with a plain first-in first-out (FIFO) queue, measuring the largest gap from the full ADP agent over the five states above after $n$ trials:
 
 | ordering | $B$ | $n = 5$ | $n = 10$ | $n = 20$ | $n = 50$ |
 |---|---|---|---|---|---|

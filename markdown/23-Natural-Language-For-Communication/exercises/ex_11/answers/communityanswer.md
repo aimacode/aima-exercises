@@ -11,7 +11,7 @@
 ```
 No other tree exists: "in" needs an $NP$ after it, so "streams" cannot be a verb, and "and" can only coordinate two $NP$s inside the $PP$ or two $VP$s after it ("Sally" cannot be coordinated with anything, being the first word), which gives exactly these two cases.
 
-**b.** CYK needs a grammar in Chomsky Normal Form, and we use the one obtained with the steps of exercise 23.10: the word "and" becomes the category $And$, the unit rules $NP \rightarrow Noun$ and $VP \rightarrow Verb$ are replaced by lexical rules for $NP$ and $VP$, and the ternary rules are split with $NP \rightarrow NP\ AndNP$, $AndNP \rightarrow And\ NP$, and the same for $VP$ with $AndVP$. Numbering the words from 0 to 5, the parser makes the following 22 entries (span of words, then the categories found for it), shortest spans first:
+**b.** CYK needs a grammar in Chomsky Normal Form, and I use the one obtained with the steps of exercise 23.10: the word "and" becomes the category $And$, the unit rules $NP \rightarrow Noun$ and $VP \rightarrow Verb$ are replaced by lexical rules for $NP$ and $VP$, and the ternary rules are split with $NP \rightarrow NP\ AndNP$, $AndNP \rightarrow And\ NP$, and the same for $VP$ with $AndVP$. Numbering the words from 0 to 5, the parser makes the following 22 entries (span of words, then the categories found for it), shortest spans first:
 
 | span | words | categories |
 |---|---|---|

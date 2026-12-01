@@ -10,7 +10,7 @@ whose conjunctive normal form is the single clause
 
 $$\lnot Nationality(x,n) \lor \lnot Nationality(y,n) \lor \lnot Language(x,l) \lor Language(y,l)\;. \qquad (1)$$
 
-Fernando's observation gives the two unit clauses $Nationality(Fernando,Brazil)$ (2) and $Language(Fernando,Portuguese)$ (3). To prove the conclusion by refutation, we add its negation $\exists x\; Nationality(x,Brazil) \land \lnot Language(x,Portuguese)$; Skolemization (with a new constant $S$, an arbitrary Brazilian) turns it into the clauses $Nationality(S,Brazil)$ (4) and $\lnot Language(S,Portuguese)$ (5). The refutation then takes four binary resolution steps:
+Fernando's observation gives the two unit clauses $Nationality(Fernando,Brazil)$ (2) and $Language(Fernando,Portuguese)$ (3). To prove the conclusion by refutation, one adds its negation $\exists x\; Nationality(x,Brazil) \land \lnot Language(x,Portuguese)$; Skolemization (with a new constant $S$, an arbitrary Brazilian) turns it into the clauses $Nationality(S,Brazil)$ (4) and $\lnot Language(S,Portuguese)$ (5). The refutation then takes four binary resolution steps:
 
 1. (5) with (1), unifier $\{y/S,\, l/Portuguese\}$: $\lnot Nationality(x,n) \lor \lnot Nationality(S,n) \lor \lnot Language(x,Portuguese)$;
 2. this with (4), unifier $\{n/Brazil\}$: $\lnot Nationality(x,Brazil) \lor \lnot Language(x,Portuguese)$;

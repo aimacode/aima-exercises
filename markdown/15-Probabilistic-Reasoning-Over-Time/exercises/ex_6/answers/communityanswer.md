@@ -1,4 +1,4 @@
-Yes, for a fixed observation sequence $\mathbf{e}_{1:t}$. We write the noisy filtered probability of location $x$ as a sum over the state paths $x_{0:t}$ that end in $x$,
+Yes, for a fixed observation sequence $\mathbf{e}_{1:t}$. I write the noisy filtered probability of location $x$ as a sum over the state paths $x_{0:t}$ that end in $x$,
 $$P(X_t = x \mid \mathbf{e}_{1:t}) = \alpha \sum_{x_{0:t}:\ x_t = x} P(x_0)\prod_{k=1}^t P(x_k \mid x_{k-1})\,\epsilon^{d_k}(1-\epsilon)^{4-d_k}\ ,$$
 where $d_k$ is the number of bits of $\mathbf{e}_k$ that are wrong for location $x_k$. Paths consistent with all observations ($d_k = 0$ for all $k$) are those with nonzero probability under perfect sensing, and by hypothesis they all end in the same location $x^*$; their total weight is $c\,(1-\epsilon)^{4t}$, with $c > 0$ independent of $\epsilon$. Any other path has at least one wrong bit. Since the paths are finitely many, their total weight is at most $C\epsilon$ for some constant $C$, and hence
 $$P(X_t = x^* \mid \mathbf{e}_{1:t}) \ge \frac{c(1-\epsilon)^{4t}}{c(1-\epsilon)^{4t} + C\epsilon}\ ,$$

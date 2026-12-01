@@ -1,4 +1,4 @@
-We take the alphabet $\{a, b\}$; with more letters, the rules that mention a letter are simply repeated for each of them.
+I take the alphabet $\{a, b\}$; with more letters, the rules that mention a letter are simply repeated for each of them.
 
 **a.** Each application of the recursive rule puts one $a$ on the left and one $b$ on the right of what is still to be generated:
 $$S \rightarrow a\ S\ b \mid a\ b\ .$$
@@ -8,7 +8,7 @@ This gives $a^n b^n$ for $n \ge 1$; adding $S \rightarrow \epsilon$ (or replacin
 $$S \rightarrow a\ S\ a \mid b\ S\ b \mid \epsilon$$
 generates the strings $w\, w^R$, whose second half is the reverse of the first: each step writes the same letter at both ends. If odd-length palindromes are wanted too (with a middle letter that belongs to neither half), it suffices to add $S \rightarrow a \mid b$.
 
-**c.** The language $\{ww\}$ is not context-free, and the grammar has to move information across the string. We generate the first copy of $w$ interleaved with uppercase "shadows" of its letters, move the shadows to the right of all the lowercase letters, and then turn them back into letters from right to left. The last shadow, $A_E$ or $B_E$, also marks the end of the string, and a hat marks the leftmost letter of the second copy produced so far:
+**c.** The language $\{ww\}$ is not context-free, and the grammar has to move information across the string. The grammar generates the first copy of $w$ interleaved with uppercase "shadows" of its letters, moves the shadows to the right of all the lowercase letters, and then turns them back into letters from right to left. The last shadow, $A_E$ or $B_E$, also marks the end of the string, and a hat marks the leftmost letter of the second copy produced so far:
 $$\begin{aligned}
 S &\rightarrow a\ A\ S \mid b\ B\ S \mid a\ A_E \mid b\ B_E \\
 X\ y &\rightarrow y\ X \qquad X \in \{A, B\},\ y \in \{a, b\} \\

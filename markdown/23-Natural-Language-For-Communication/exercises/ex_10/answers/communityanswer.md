@@ -1,4 +1,4 @@
-We start from the rules of $\mathcal{E}_0$,
+I start from the rules of $\mathcal{E}_0$,
 $$\begin{aligned}
 S &\rightarrow NP\ VP \mid S\ Conjunction\ S \\
 NP &\rightarrow Pronoun \mid Name \mid Noun \mid Article\ Noun \mid Digit\ Digit \mid NP\ PP \mid NP\ RelClause \\
