@@ -1,0 +1,9 @@
+In the noisy-OR model $P(fever \mid \text{the causes } C \text{ that are true}) = 1 - \prod_{C\ true} q_C$, where $q_C$ is the probability that the cause $C$ is inhibited, i.e., that it does not produce the fever by itself (e.g., $q_{cold} = 0.6$, $q_{flu} = 0.2$, $q_{malaria} = 0.1$ in the book).
+
+**Network.** For each cause $C \in \{Cold, Flu, Malaria\}$ we add (i) a root variable $I_C$, the inhibition event, with $P(I_C = true) = q_C$, independent of everything else, and (ii) a variable $E_C$, the fever-inducing event, with parents $C$ and $I_C$ and the deterministic CPT $E_C = C \land \lnot I_C$. $Fever$ has the parents $E_{Cold}$, $E_{Flu}$, $E_{Malaria}$ and the deterministic CPT $Fever = E_{Cold} \lor E_{Flu} \lor E_{Malaria}$. The roots $Cold$, $Flu$, $Malaria$ keep their priors. All the CPTs except those of the roots are deterministic.
+
+**Equivalence.** The two networks have the same roots $Cold$, $Flu$, $Malaria$, with the same priors, and the new variables are added only between them and $Fever$; hence they define the same joint distribution over $Cold$, $Flu$, $Malaria$, $Fever$ if the new network gives the same $\textbf{P}(Fever \mid Cold, Flu, Malaria)$. Given values of the causes, $Fever$ is false if and only if every $E_C$ is false, i.e., if and only if every true cause is inhibited (a false cause gives $E_C$ false whatever $I_C$); since the $I_C$ are independent,
+
+$$P(\lnot fever \mid causes) = \prod_{C\ true} P(I_C = true) = \prod_{C\ true} q_C,$$
+
+which is the noisy-OR. For instance, with cold and flu but no malaria, $P(fever) = 1 - 0.6 \cdot 0.2 = 0.88$ in both networks. (The book's leak node, if present, is handled in the same way, as an extra cause that is always true.) Summing out the auxiliary variables, every query on the original variables gets the same answer in the two networks.

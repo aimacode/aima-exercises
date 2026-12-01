@@ -1,0 +1,7 @@
+**a.** Given a 3-SAT problem with symbols $X_1, \ldots, X_n$ and clauses $C_1, \ldots, C_m$, build the network with a root node for each symbol, with prior $P(X_i = true) = \frac{1}{2}$, a node for each clause, whose parents are the three symbols of the clause and whose CPT is deterministic (it is true if and only if one of its literals is true), and a node $All$, whose parents are the clause nodes and whose CPT is the deterministic conjunction. The network has size polynomial in $n$ and $m$ (each CPT has at most 8 rows, except that of $All$, which can be written as a chain of binary conjunctions to keep it small). Then
+
+$$P(All = true) = \sum_{x_1, \ldots, x_n} 2^{-n}\, [x_1, \ldots, x_n \text{ satisfy all the clauses}] = \frac{\#\text{models}}{2^n},$$
+
+so the formula is satisfiable if and only if $P(All = true) > 0$. Hence an algorithm for exact inference in Bayesian networks decides 3-SAT, which is NP-complete, and exact inference is NP-hard.
+
+**b.** The same network gives the number of models as $2^n P(All = true)$, so exact inference (computing a probability, not just deciding whether it is positive) can count the satisfying assignments of any 3-SAT problem, with polynomial overhead. Since this counting problem is #P-complete, exact inference is #P-hard, i.e., at least as hard as counting the models of 3-SAT. For instance, the clauses $(X_1 \lor X_2 \lor \lnot X_3)$ and $(\lnot X_1 \lor X_2 \lor X_3)$ over the symbols $X_0, \ldots, X_3$ have 12 models, and the network gives $P(All = true) = 12/16 = 0.75$.
