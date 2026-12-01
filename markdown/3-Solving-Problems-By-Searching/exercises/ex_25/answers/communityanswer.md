@@ -1,0 +1,7 @@
+All three statements are true, in the sense that in each case one algorithm is obtained from the other by a particular choice of costs or of evaluation function (and of the tie-breaking rule).
+
+**a.** Uniform-cost search expands nodes in increasing order of the path cost $g(n)$. If all step costs are equal to the same positive constant $c$, then $g(n) = c\cdot \mathit{depth}(n)$, and therefore uniform-cost search expands all nodes of depth $d$ before any node of depth $d+1$, which is the order of breadth-first search. With ties broken in first-in first-out order the two algorithms expand the same nodes in the same order. (The book's breadth-first search applies the goal test when a node is generated and uniform-cost search when it is expanded, so that the former may stop earlier, but both return a solution of minimum depth.)
+
+**b.** Best-first search expands the node with the lowest value of $f(n)$; with $f(n) = -\mathit{depth}(n)$ the deepest node of the frontier is expanded first, and if ties among the children of the same node are broken in last-in first-out order (or by the order of the actions), the frontier behaves as the stack of depth-first search, so that best-first tree search becomes depth-first tree search.
+
+**c.** A\* search expands the node with the lowest $f(n) = g(n) + h(n)$; with $h(n) = 0$ for every node (a trivially admissible and consistent heuristic) one has $f(n) = g(n)$, which is uniform-cost search.
