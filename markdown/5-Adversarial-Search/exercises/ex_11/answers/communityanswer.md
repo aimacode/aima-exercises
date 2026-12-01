@@ -64,10 +64,10 @@ class Othello(Game):
         return not self.actions(state)
 
 
-def disc_eval(state, player):
+def disc_eval(game, state, player):
     """Naive evaluation: disc difference, scaled to (-1, 1)."""
-    if not Othello().actions(state):
-        return Othello().utility(state, player)
+    if game.terminal_test(state):
+        return game.utility(state, player)
     return (state.board.count(player) - state.board.count(other(player))) / 64
 
 

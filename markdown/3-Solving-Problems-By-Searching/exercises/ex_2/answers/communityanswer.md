@@ -30,7 +30,7 @@ For this particular initial string the goal is not reachable, even if the equali
 - *Transition model:* $Paint$ adds $p$ to $P$; $Move(d)$ sets $p = q$.
 - *Goal test:* $P = F$. *Path cost:* 1 per action.
 
-Since one can only step onto unpainted squares, a solution paints the square under it and then moves on: it is a Hamiltonian path through $F$ starting at $p_0$, so many instances have no solution, and every solution has cost $2|F| - 1$.
+Since a painted square can no longer be entered, the squares must be painted in an order that keeps the unpainted ones reachable, e.g., the leaves of a spanning tree of $F$ rooted at $p_0$ first and $p_0$ last (removing a leaf leaves the rest of the tree connected, and the agent walks to the next leaf through unpainted squares); hence an instance has a solution if and only if $F$ is connected. A solution paints $|F|$ squares and enters each square but $p_0$ at least once, and therefore costs at least $2|F| - 1$, with equality when the squares are painted along a Hamiltonian path of $F$ starting at $p_0$.
 
 **d.** Stacks are indexed by $(r, c)$ with $1 \le r, c \le 13$.
 
