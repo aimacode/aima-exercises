@@ -23,5 +23,7 @@ from scipy.optimize import brentq
 
 def max_price(k, terms=200):
     eu = lambda c: sum(2**-n * log2(k - c + 2**n) for n in range(1, terms)) - log2(k)
-    return brentq(eu, 0, k + 2 - 1e-9)
+    return brentq(eu, 0, k + 1.999)
 ```
+
+(At $c = k + 2$ the first term is $\log_2 0$, and hence the bracket ends at a fixed distance below $k + 2$; indeed, for $k = 10^9$ a margin of $10^{-9}$ is lost in floating point.)

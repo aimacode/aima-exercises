@@ -53,6 +53,6 @@ def timed_alpha_beta_player(game, state, time_left, moves_left=30):
                                                  time_limit=0.9 * time_left / moves_left)
 ```
 
-Better schemes spend more time on moves where the best move changes between iterations, and less when one move is clearly best.
+Note that the aima-python function checks the time only between iterations, and therefore the last iteration may overrun the slice (which should leave some margin on the clock). Better schemes spend more time on moves where the best move changes between iterations, and less when one move is clearly best.
 
 **Variants.** In a *truly* real-time game the world does not wait for the players: the environment advances in ticks of fixed duration, every player may submit an action at any time (in its own process), and at each tick the environment applies the actions received, with a default no-op for the players that sent nothing. The same structure applies, with the clock replaced by the global time, which is again part of the environment state; the players must then reason about what the world will look like when their action takes effect.

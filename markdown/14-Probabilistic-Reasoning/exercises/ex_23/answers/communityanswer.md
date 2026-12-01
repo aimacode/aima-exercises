@@ -1,0 +1,11 @@
+**a.** A Gibbs step on $X_i$ proposes a state $\textbf{x}'$ that agrees with $\textbf{x}$ on every variable except (possibly) $X_i$, drawing $x'_i$ from the distribution of $X_i$ given the other variables, denoted by $\textbf{x}_{-i}$; hence $q(\textbf{x}'|\textbf{x}) = \pi(x'_i|\textbf{x}_{-i})$, and symmetrically $q(\textbf{x}|\textbf{x}') = \pi(x_i|\textbf{x}_{-i})$, since $\textbf{x}'_{-i} = \textbf{x}_{-i}$. By the product rule $\pi(\textbf{x}) = \pi(x_i|\textbf{x}_{-i})\pi(\textbf{x}_{-i})$ and $\pi(\textbf{x}') = \pi(x'_i|\textbf{x}_{-i})\pi(\textbf{x}_{-i})$, so that the ratio in the acceptance probability is
+
+$$\frac{\pi(\textbf{x}')q(\textbf{x}|\textbf{x}')}{\pi(\textbf{x})q(\textbf{x}'|\textbf{x})} = \frac{\pi(x'_i|\textbf{x}_{-i})\pi(\textbf{x}_{-i})\pi(x_i|\textbf{x}_{-i})}{\pi(x_i|\textbf{x}_{-i})\pi(\textbf{x}_{-i})\pi(x'_i|\textbf{x}_{-i})} = 1\ ,$$
+
+and therefore $\alpha(\textbf{x}'|\textbf{x}) = \min(1,1) = 1$. (All the factors are positive: the chain only visits states with $\pi(\textbf{x}) > 0$, and $x'_i$ is drawn with positive probability.) The Gibbs step is thus a Metropolis–Hastings step whose proposals are never rejected.
+
+**b.** For $\textbf{x}'\neq\textbf{x}$ the chain moves from $\textbf{x}$ to $\textbf{x}'$ only if $\textbf{x}'$ is proposed and accepted, with transition probability $T(\textbf{x}\rightarrow\textbf{x}') = q(\textbf{x}'|\textbf{x})\alpha(\textbf{x}'|\textbf{x})$. Multiplying by $\pi(\textbf{x})$ and taking $\pi(\textbf{x})q(\textbf{x}'|\textbf{x})$ inside the minimum gives
+
+$$\pi(\textbf{x})T(\textbf{x}\rightarrow\textbf{x}') = \min\big(\pi(\textbf{x})q(\textbf{x}'|\textbf{x}),\ \pi(\textbf{x}')q(\textbf{x}|\textbf{x}')\big)\ ,$$
+
+an expression that is symmetric in $\textbf{x}$ and $\textbf{x}'$; it is therefore also equal to $\pi(\textbf{x}')T(\textbf{x}'\rightarrow\textbf{x})$, which is the detailed balance equation. For $\textbf{x}'=\textbf{x}$ (the self-loop, which collects the probability of all the rejections) the equation reads $\pi(\textbf{x})T(\textbf{x}\rightarrow\textbf{x}) = \pi(\textbf{x})T(\textbf{x}\rightarrow\textbf{x})$ and holds trivially; hence the two-step process is in detailed balance with $\pi$, and $\pi$ is its stationary distribution.

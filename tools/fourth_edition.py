@@ -93,8 +93,8 @@ breadcrumb: 4th edition
 for c,t,p in CH4:
     prev=f'<a href="{{{{ site.baseurl }}}}/4e/{c-1}/">&larr; Chapter {c-1}</a>' if c>1 else ''
     nxt=f'<a href="{{{{ site.baseurl }}}}/4e/{c+1}/">Chapter {c+1} &rarr;</a>' if c<28 else ''
-    intro=('The exercises of this chapter of the 4th edition. Each card links to its page, which keeps its '
-           '3rd-edition number; the exercises that the book cites by name show that name. '
+    intro=(f'The exercises of chapter {c} of the 4th edition: each card links to the page of the exercise, which '
+           'keeps its 3rd-edition number, and shows the name under which the book cites it, if any. '
            f'<a href="{{{{ site.baseurl }}}}/4e/">All chapters</a>. {prev} {nxt}')
     page(f'4e-{c}.md',f'/4e/{c}/',f'{c}. {t}',intro,groups[c])
 page('4e-other.md','/4e/other/','Exercises without a 4th-edition chapter',
@@ -140,9 +140,9 @@ title: 4th edition
 permalink: /4e/
 ---
 
-The exercises arranged by the chapters of the 4th edition, with the number of exercises of each chapter.
-The pages keep their 3rd-edition numbers; the [names cited in the 4th edition]({{ site.baseurl }}/4e/names/)
-lead to the same pages.
+This page arranges the exercises by the chapters of the 4th edition, with the number of exercises of each
+chapter in parentheses; the pages keep their 3rd-edition numbers, and the
+[names cited in the 4th edition]({{ site.baseurl }}/4e/names/) lead to the same pages.
 
 {% include toc4e.html %}
 ''')

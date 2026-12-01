@@ -1,4 +1,4 @@
-In the table the columns $A_1,\ldots,A_{14}$ are the 14 examples and the rows $\textbf{x}_1,\ldots,\textbf{x}_6$ are the six inputs, with $\textbf{T}$ the target. Read column by column, the data are:
+In the table the 14 columns are the examples and the rows $I_1,\ldots,I_6$ are the six inputs, written $x_1,\ldots,x_6$ below, with $T$ the target. Read column by column, the data are:
 
 | Example | $x_1$ | $x_2$ | $x_3$ | $x_4$ | $x_5$ | $x_6$ | $T$ |
 |---|---|---|---|---|---|---|---|

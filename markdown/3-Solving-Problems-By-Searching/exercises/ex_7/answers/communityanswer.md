@@ -1,6 +1,6 @@
 In the efficient incremental formulation, a state is an arrangement of $k$ queens, one in each of the leftmost $k$ columns, with no two attacking each other, and an action places a queen in the leftmost empty column on a square that is not attacked.
 
-**Lower bound on the branching factor.** A queen attacks at most 3 squares of any other column: one in its row and one on each of its two diagonals. When we place the queen in column $k+1$, the $k$ queens already placed attack at most $3k$ of its $n$ squares, so there are at least $n - 3k$ possible placements.
+**Lower bound on the branching factor.** A queen attacks at most 3 squares of any other column: one in its row and one on each of its two diagonals. When one places the queen in column $k+1$, the $k$ queens already placed attack at most $3k$ of its $n$ squares, so there are at least $n - 3k$ possible placements.
 
 **Lower bound on the number of states.** Every sequence of choices gives a different state, so the number of states with $k$ queens is at least $\prod_{i=0}^{k-1} (n - 3i)$, and in particular the state space has at least
 $$S = n\,(n-3)\,(n-6) \cdots \quad \text{(for all factors } n - 3i \ge 1\text{)}$$

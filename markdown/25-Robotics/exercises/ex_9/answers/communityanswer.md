@@ -1,0 +1,17 @@
+**a.** After $Rotate(60^\circ)$ the orientation is $60^\circ$, and $Roll(1)$ moves the robot to $(\cos 60^\circ, \sin 60^\circ) = (0.5, 0.866)$; after $Rotate(25^\circ)$ the orientation is $85^\circ$, and $Roll(2)$ adds $(2\cos 85^\circ, 2\sin 85^\circ) = (0.174, 1.992)$. The final state is
+
+$$\langle 0.5 + 2\cos 85^\circ,\ \sin 60^\circ + 2\sin 85^\circ,\ 85^\circ\rangle \approx \langle 0.674,\ 2.858,\ 85^\circ\rangle\ .$$
+
+**b.** Let $\phi_1\in[50^\circ, 70^\circ]$ be the actual orientation after the first rotation and $\phi_2 = \phi_1 + \theta_2$, with $\theta_2\in[15^\circ, 35^\circ]$, the one after the second; the final state is $\langle\cos\phi_1 + 2\cos\phi_2,\ \sin\phi_1+2\sin\phi_2,\ \phi_2\rangle$, and $(\phi_1,\phi_2)$ ranges over a parallelogram, with $\phi_2\in[65^\circ, 105^\circ]$.
+
+- Orientation: the minimum is $65^\circ$ and the maximum is $105^\circ$.
+- $x$: both cosines decrease on $[50^\circ, 105^\circ]$, so that $x$ is largest for the smallest angles, $\phi_1 = 50^\circ$ and $\phi_2 = 65^\circ$, giving $x_{\max} = \cos 50^\circ + 2\cos 65^\circ \approx 1.488$, and smallest for the largest ones, $\phi_1 = 70^\circ$ and $\phi_2 = 105^\circ$, giving $x_{\min} = \cos 70^\circ + 2\cos 105^\circ \approx -0.176$.
+- $y$: $\sin\phi_1$ increases on $[50^\circ, 70^\circ]$, and $\sin\phi_2$ is largest at $90^\circ$, which is reachable with $\phi_1 = 70^\circ$; hence $y_{\max} = \sin 70^\circ + 2 \approx 2.940$. The minimum is at a corner of the parallelogram, and the four corners give $2.579$ ($50^\circ, 65^\circ$), $2.758$ ($50^\circ, 85^\circ$), $2.932$ ($70^\circ, 85^\circ$) and $2.872$ ($70^\circ, 105^\circ$); hence $y_{\min} = \sin 50^\circ + 2\sin 65^\circ \approx 2.579$.
+
+The final position thus lies in the box $[-0.176, 1.488]\times[2.579, 2.940]$, whose width in $x$ (about 1.66) is much larger than the error of $\pm 10^\circ$ suggests, because the 2 units of the second roll multiply the angular error. Note that the extremes are not attained together (e.g., $x_{\max}$ and $y_{\min}$ come from the same pair of angles, but $x_{\min}$ and $y_{\max}$ do not). Hence, the set of reachable positions is a curved region inside this box, not the whole box.
+
+**c.** After the rotation, the orientation $\theta$ is a Gaussian random variable with mean $90^\circ$ and standard deviation $10^\circ$, and $Roll(1)$ brings the robot to $(\cos\theta, \sin\theta)$, a point of the unit circle centered at the start.
+
+(a) The expected location is the average of points of the unit circle, weighted by the distribution of $\theta$. Since the circle bounds a strictly convex disc and the distribution is not concentrated on a single point, this average lies strictly inside the disc, whereas the result of rotating exactly $90^\circ$ and rolling 1, the point $(0, 1)$, lies on the circle. Hence, the two differ (by symmetry, the expected location is on the $y$ axis, at distance less than 1 from the start).
+
+(b) All the possible final locations lie on the unit circle, a curve of zero area, and therefore the distribution of the location has no density in the plane. A two-dimensional Gaussian, instead, either has a density on the whole plane or, if degenerate, is concentrated on a straight line (or a point), never on a circle. Hence, the distribution of the end location is not Gaussian, although for a small angular error it is close to a Gaussian concentrated along the tangent to the circle at $(0,1)$.

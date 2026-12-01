@@ -1,12 +1,20 @@
-**1.** The network has the decision node $B$, the chance nodes $M$ and $P$ and the utility node $U$, with arcs
-- $B\to M$, since buying the book makes mastery more likely;
-- $B\to P$ and $M\to P$, since passing depends on mastery and, the final being open-book, on having the book;
-- $B\to U$ (the price of the book) and $P\to U$ (the value of passing).
+**a.** The decision node $B$ is a parent of both chance nodes, since the book makes mastery more likely and, the final being open-book, also helps to pass for a given level of mastery; $M$ is a parent of $P$, and the utility node $U$ has parents $B$ (the price of the book) and $P$ (the reward for passing):
 
-**2.** First the probability of passing in each case, summing out $M$:
-$$P(p|b) = P(p|b,m)P(m|b) + P(p|b,\lnot m)P(\lnot m|b) = 0.9\times 0.9 + 0.5\times 0.1 = 0.86\ ,$$
-$$P(p|\lnot b) = P(p|\lnot b,m)P(m|\lnot b) + P(p|\lnot b,\lnot m)P(\lnot m|\lnot b) = 0.8\times 0.7 + 0.3\times 0.3 = 0.65\ .$$
-With the additive utility,
-$$EU(b) = -100 + 2000\times 0.86 = 1620\ ,\qquad EU(\lnot b) = 2000\times 0.65 = 1300\ .$$
+```
+   B -----> M
+   | \      |
+   |  \     v
+   |   `--> P
+   |        |
+   v        v
+   U <------'
+```
 
-**3.** Sam should buy the book: it raises the probability of passing by 0.21, that is, $0.21\times 2000 = 420$ dollars in expectation, more than its price of 100 dollars.
+i.e., the arcs are $B\rightarrow M$, $B\rightarrow P$, $M\rightarrow P$, $B\rightarrow U$ and $P\rightarrow U$, with $U(B,P) = -100\,[B] + 2000\,[P]$.
+
+**b.** Summing out $M$ gives the probability of passing for each decision,
+$$P(p \mid b) = 0.9\times0.9 + 0.1\times0.5 = 0.86, \qquad P(p \mid \lnot b) = 0.7\times0.8 + 0.3\times0.3 = 0.65,$$
+and therefore
+$$EU(b) = -100 + 2000\times0.86 = 1620, \qquad EU(\lnot b) = 2000\times0.65 = 1300.$$
+
+**c.** Sam should buy the book, since its expected utility is higher by 320; in fact, buying it would still pay at any price below 420, which is the gain $2000\times(0.86-0.65)$ in the expected reward for passing.

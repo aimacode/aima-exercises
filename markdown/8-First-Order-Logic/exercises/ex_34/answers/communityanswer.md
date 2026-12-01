@@ -4,8 +4,8 @@
 - $\mathit{OR}(0,0,0)$, $\mathit{OR}(0,1,1)$, $\mathit{OR}(1,0,1)$, $\mathit{OR}(1,1,1)$;
 - $\mathit{XOR}(0,0,0)$, $\mathit{XOR}(0,1,1)$, $\mathit{XOR}(1,0,1)$, $\mathit{XOR}(1,1,0)$.
 
-**One-bit adder.** In the full adder of the chapter, inputs $i_1, i_2$ and carry-in $c$ produce the sum $s$ and carry-out $c'$: $X_1$ computes $x = i_1 \oplus i_2$, $X_2$ computes $s = x \oplus c$, $A_1$ computes $a_1 = x \land c$, $A_2$ computes $a_2 = i_1 \land i_2$, and $O_1$ computes $c' = a_1 \lor a_2$. Each internal wire becomes a shared variable:
-$$\forall i_1, i_2, c, s, c', x, a_1, a_2 \ \mathit{XOR}(i_1, i_2, x) \land \mathit{XOR}(x, c, s) \land \mathit{AND}(x, c, a_1) \land \mathit{AND}(i_1, i_2, a_2) \land \mathit{OR}(a_1, a_2, c') \Rightarrow \mathit{Adder}(i_1, i_2, c, s, c') .$$
+**One-bit adder.** In the full adder of the chapter, inputs $i_1, i_2$ and carry-in $c$ produce the sum $s$ and carry-out $c'$: $X_1$ computes $x = i_1 \oplus i_2$, $X_2$ computes $s = x \oplus c$, $A_1$ computes $a_1 = i_1 \land i_2$, $A_2$ computes $a_2 = x \land c$, and $O_1$ computes $c' = a_2 \lor a_1$. Each internal wire becomes a shared variable:
+$$\forall i_1, i_2, c, s, c', x, a_1, a_2 \ \mathit{XOR}(i_1, i_2, x) \land \mathit{XOR}(x, c, s) \land \mathit{AND}(i_1, i_2, a_1) \land \mathit{AND}(x, c, a_2) \land \mathit{OR}(a_2, a_1, c') \Rightarrow \mathit{Adder}(i_1, i_2, c, s, c') .$$
 
 **Four-bit adder.** The four one-bit adders are chained through their carries; the first has carry-in 0 and the carry-out of the last is $z_4$:
 $$\forall x_0, \ldots, x_3, y_0, \ldots, y_3, z_0, \ldots, z_4, c_1, c_2, c_3 \ \mathit{Adder}(x_0, y_0, 0, z_0, c_1) \land \mathit{Adder}(x_1, y_1, c_1, z_1, c_2) \land \mathit{Adder}(x_2, y_2, c_2, z_2, c_3) \land \mathit{Adder}(x_3, y_3, c_3, z_3, z_4)$$
