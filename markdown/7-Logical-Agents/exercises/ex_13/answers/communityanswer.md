@@ -4,7 +4,7 @@ A sentence is valid if it is true in all the rows of its truth table, unsatisfia
 
 **b.** $Smoke \Rightarrow Fire$ is neither (3 rows out of 4): it is false only when $Smoke$ is true and $Fire$ false.
 
-**c.** $(Smoke \Rightarrow Fire) \Rightarrow (\lnot Smoke \Rightarrow \lnot Fire)$ is neither (3 rows out of 4): it is false when $Smoke$ is false and $Fire$ true, since then the premise is true and the conclusion false. In fact, $\lnot Smoke \Rightarrow \lnot Fire$ is the converse $Fire \Rightarrow Smoke$ of the premise, which does not follow from it.
+**c.** $(Smoke \Rightarrow Fire) \Rightarrow (\lnot Smoke \Rightarrow \lnot Fire)$ is neither (3 rows out of 4): it is false when $Smoke$ is false and $Fire$ true, since then the premise is true and the conclusion false. In fact, $\lnot Smoke \Rightarrow \lnot Fire$ is the inverse of the premise, equivalent to its converse $Fire \Rightarrow Smoke$, which does not follow from it.
 
 **d.** $Smoke \lor Fire \lor \lnot Fire$ is valid (4 rows out of 4), since it contains $Fire \lor \lnot Fire$.
 

@@ -14,7 +14,7 @@ $$\textbf{P}(B \mid j, m) = \alpha \langle 0.000592, 0.001492 \rangle \approx \l
 
 which is the answer of the book (and of enumeration).
 
-**b.** Counting the lookups of CPT entries, which dominate the cost, `enumeration_ask` of aima-python makes 30 of them on this query and `elimination_ask` 16. The saving comes from computing the factor of $A$ once, while enumeration recomputes $P(j \mid a) P(m \mid a)$ for each value of $B$ and $E$; on such a small network the difference is a factor of about 2, and it grows exponentially with the size of the network.
+**b.** Counting the lookups of CPT entries, which dominate the cost, `enumeration_ask` of aima-python makes 30 of them on this query and `elimination_ask` 16. The saving comes from computing the factor of $A$ once, while enumeration recomputes $P(j \mid a) P(m \mid a)$ for each value of $B$ and $E$; on such a small network the difference is a factor of about 2, and it can grow exponentially with the size of the network (e.g., on the chain of (c)).
 
 **c.** For a chain $X_1 \to \cdots \to X_n$ and the query $\textbf{P}(X_1 \mid X_n = true)$, enumeration sums over all the $2^{n-2}$ values of $X_2, \ldots, X_{n-1}$, so it takes time $O(2^n)$; variable elimination sums out $X_{n-1}, X_{n-2}, \ldots, X_2$ one at a time, each step producing a factor over one variable from a factor of two, so it takes time $O(n)$. With the CPT lookups as the measure, enumeration makes $3 \cdot 2^{n-1} - 2$ of them (22, 46, 94, 190, 382, 766 for $n = 4, \ldots, 9$), which doubles at each step, while elimination makes $4n - 4$ (12, 16, ..., 32), which grows by 4.
 
