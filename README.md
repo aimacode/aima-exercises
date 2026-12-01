@@ -30,7 +30,7 @@ Answers and fixes are welcome as pull requests: an answer goes in `answers/commu
 
 ## Authors
 
-In order of the lines they wrote in the current files: Sachin Chopra, Donato Meoli, Nalin Chhibber; see also [all the contributors](https://github.com/aimacode/aima-exercises/graphs/contributors).
+In order of the lines they wrote in the current files: [Sachin Chopra](https://github.com/sachin10101998), [Donato Meoli](https://github.com/dmeoli), [Nalin Chhibber](https://github.com/Nalinc); see also [all the contributors](https://github.com/aimacode/aima-exercises/graphs/contributors).
 
 ## Other aimacode projects
 
