@@ -1,4 +1,4 @@
-Twice the Manhattan distance, $h = 2 h_2$, overestimates the cost of every state that is not the goal, and it leads A* astray. For instance, from
+Twice the Manhattan distance, $h = 2 h_2$, overestimates the cost of every state whose optimal cost is less than twice its Manhattan distance (e.g., of every state one move from the goal, for which $h = 2$), and it leads A* astray. For instance, from
 
 $$\begin{array}{ccc} 4 & 3 & \_ \\ 5 & 2 & 8 \\ 7 & 6 & 1 \end{array}$$
 

@@ -8,7 +8,7 @@ The sentences of Exercise 9.7, in order, are: $Horse(Bluebeard)$; $Parent(Bluebe
     - $Offspring(h, y)$, by the rule $Parent(y, h) \Rightarrow Offspring(h, y)$:
       - $Parent(y, h)$ matches the fact $Parent(Bluebeard, Charlie)$, with $y = Bluebeard$, $h = Charlie$;
     - $Horse(Bluebeard)$ matches the fact: second answer, $h = Charlie$;
-    - on backtracking, $Parent(y, h)$ is tried with the rule $Offspring(h, y) \Rightarrow Parent(y, h)$, whose subgoal $Offspring(h, y)$ is the goal we started from, and with $Mammal(h) \Rightarrow Parent(G(h), h)$, whose subgoal $Mammal(h)$ leads to $Horse(h)$ again; both branches repeat goals already on the path, and the search never ends.
+    - on backtracking, $Parent(y, h)$ is tried with the rule $Offspring(h, y) \Rightarrow Parent(y, h)$, whose subgoal $Offspring(h, y)$ repeats the goal that this rule was called to prove, and with $Mammal(h) \Rightarrow Parent(G(h), h)$, whose subgoal $Mammal(h)$ leads to $Horse(h)$ again; both branches repeat goals already on the path, and the search never ends.
 
 **b.** The domain is full of cycles: $Offspring$ and $Parent$ are defined in terms of each other, $Horse$ is defined in terms of $Horse$, and $Mammal$ leads back to $Horse$ through $Parent$. A depth-first backward chainer therefore goes into an infinite loop after the first answers, without ever proving that there are no others.
 
