@@ -1,0 +1,9 @@
+**a.** A literal $P(u,v)$ is determined, up to the names of the new variables, by saying for each of its two arguments either which of the 5 old variables it is or that it is new; FOIL requires at least one old variable, and, since with two arguments at most one of them can be new, the new variable never repeats. Hence there are $5^2 = 25$ literals with two old variables and $2 \cdot 5 = 10$ with one old and one new variable, i.e., 35 functionally different literals (70 if the negated literals $\lnot P(u,v)$ are counted too, and more if equality literals between old variables are also allowed).
+
+**b.** With arity $r$ and $n$ old variables, a literal is obtained by choosing the set of $k$ argument positions holding new variables ($\binom{r}{k}$ ways, with $k \le r-1$ since at least one argument must be old) and filling the other $r-k$ positions with old variables ($n^{r-k}$ ways). It remains to decide which of the $k$ new positions share the same new variable, i.e., up to renaming, to choose a partition of the $k$ positions, counted by the Bell number $B_k$ ($B_0 = B_1 = 1$, $B_2 = 2$, $B_3 = 5$). Hence the number of functionally different literals is
+
+$$\sum_{k=0}^{r-1} \binom{r}{k}\, n^{r-k}\, B_k\;,$$
+
+which gives $25 + 10 = 35$ for $r = 2$, $n = 5$, and $125 + 75 + 30 = 230$ for $r = 3$, $n = 5$; dropping the condition $k \le r-1$ adds the $B_r$ literals made of new variables only.
+
+**c.** A literal whose variables are all new is not connected to the bindings of the clause built so far. Whether it can be satisfied does not depend on the example (it only holds if the relation $P$ holds for some tuple), and therefore it is true for all the examples or for none. Such a literal cannot separate positive from negative examples, and its information gain is zero (or it kills all the examples); allowing it would only enlarge the search space with useless candidates.
