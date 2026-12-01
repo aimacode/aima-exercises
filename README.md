@@ -28,6 +28,10 @@ then open http://localhost:4000/aima-exercises/.
 
 Answers and fixes are welcome as pull requests: an answer goes in `answers/communityanswer.md` of its exercise, in Markdown with LaTeX math between `$` signs.
 
+## Authors
+
+In order of the lines they wrote in the current files: Sachin Chopra, Donato Meoli, Nalin Chhibber; see also [all the contributors](https://github.com/aimacode/aima-exercises/graphs/contributors).
+
 ## Other aimacode projects
 
 [`aima-python`](https://github.com/aimacode/aima-python) · [`aima-java`](https://github.com/aimacode/aima-java) · [`aima-csharp`](https://github.com/aimacode/aima-csharp) · [`aima-scala`](https://github.com/aimacode/aima-scala) · [`aima-julia`](https://github.com/aimacode/aima-julia) · [`aima-lisp`](https://github.com/aimacode/aima-lisp) · [`aima-javascript`](https://github.com/aimacode/aima-javascript) · [`aima-pseudocode`](https://github.com/aimacode/aima-pseudocode) · [`aima-data`](https://github.com/aimacode/aima-data) · [`aima-glossary`](https://github.com/aimacode/aima-glossary)
