@@ -26,3 +26,5 @@
 def solve(goal):
     return ['Left' if bit == '0' else 'Right' for bit in bin(goal)[3:]]
 ```
+
+*A remark on the answer of Angelo Huang:* the branching factor of the bidirectional search is 2 forward but 1 backward, since each state $k > 1$ has the single predecessor $\lfloor k/2 \rfloor$; the 3 neighbours of a node in the drawing are its parent and its two children. Part (d) rests on this asymmetry.
