@@ -21,7 +21,7 @@ In the table the 14 columns are the examples and the rows $I_1,\ldots,I_6$ are t
 
 $$w_0 = 0,\ w_1 = 2,\ w_2 = 0,\ w_3 = 1,\ w_4 = -1,\ w_5 = -2,\ w_6 = 1\ ,$$
 
-i.e., $T = 1$ iff $2x_1 + x_3 - x_4 - 2x_5 + x_6 > 0$, which classifies all 14 examples correctly. Other learning rates, initial weights or orders give different (but also consistent) weights; for example, $\alpha = 0.1$ converges after 10 epochs to $(-0.1, 0.4, 0, 0.2, -0.1, -0.3, 0.1)$.
+i.e., $T = 1$ iff $2x_1 + x_3 - x_4 - 2x_5 + x_6 > 0$, which classifies all 14 examples correctly. From zero initial weights the learning rate only scales the weights (each update adds $\pm\alpha\,\mathbf{x}$, and the sign of $\mathbf{w}\cdot\mathbf{x}$ does not change when $\mathbf{w}$ is multiplied by $\alpha$), so that $\alpha = 0.1$ also takes 4 epochs and gives one tenth of these weights, $(0, 0.2, 0, 0.1, -0.1, -0.2, 0.1)$. In floating-point arithmetic, however, the code below takes 10 epochs with $\alpha = 0.1$, because in the fourth epoch rounding leaves $\mathbf{w}\cdot\mathbf{x}$ at about $3 \cdot 10^{-17}$ for an example where it should be 0. Other initial weights or orders give different (but also consistent) weights.
 
 ```python
 def perceptron(examples, alpha=1.0):
