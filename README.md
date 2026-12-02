@@ -26,7 +26,7 @@ then open http://localhost:4000/aima-exercises/.
 
 ## Contributing
 
-Answers and fixes are welcome as pull requests: an answer goes in `answers/communityanswer.md` of its exercise, in Markdown with LaTeX math between `$` signs (see [CONTRIBUTING.md](CONTRIBUTING.md)).
+Answers are welcome: the *Submit on GitHub* button at the bottom of each exercise page opens an issue form, and a workflow turns the issue into a pull request that adds `answers/answer-<username>.md` to the exercise. Fixes, and changes to `answers/communityanswer.md`, are welcome as pull requests; answers are in Markdown with LaTeX math between `$` signs (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 
 ## Authors
 

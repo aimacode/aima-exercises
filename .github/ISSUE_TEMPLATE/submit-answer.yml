@@ -1,0 +1,35 @@
+# The Submit button of the exercise pages (_includes/submit-answer.html) opens
+# this form with the exercise and the title filled in. The workflow
+# .github/workflows/answer-from-issue.yml turns the issue into a pull request:
+# tools/answer_from_issue.py reads the body by the labels of the fields, so
+# keep them and their order in step with it.
+name: Submit an answer
+description: Submit your answer to an exercise; a pull request adds it to the site.
+title: "Answer to Exercise "
+labels: ["answer"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Your answer becomes a pull request that adds it to the answers of the exercise. Once a maintainer merges it, it shows under Student Answers on the exercise page. Editing this issue before then updates the pull request.
+  - type: input
+    id: exercise
+    attributes:
+      label: Exercise
+      description: Filled in by the Submit button of the exercise page, such as `ch3ex2`; leave it as it is.
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Display name
+      description: The name shown with your answer. Leave it empty to show your GitHub username.
+    validations:
+      required: false
+  - type: textarea
+    id: answer
+    attributes:
+      label: Answer
+      description: Markdown, with math between `$` signs (`$$` for a displayed formula).
+    validations:
+      required: true

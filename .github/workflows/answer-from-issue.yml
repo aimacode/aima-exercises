@@ -1,0 +1,105 @@
+# Turns an issue opened with the "Submit an answer" form
+# (.github/ISSUE_TEMPLATE/submit-answer.yml) into a pull request that adds the
+# answer to the answers folder of the exercise, on the branch answer/issue-<n>.
+# Editing the issue updates the pull request; adding the label "answer" to an
+# issue runs it again. The issue is user input: it reaches the steps only
+# through env and is read by tools/answer_from_issue.py, never by the shell.
+# It needs the label "answer" in the repository (the form cannot apply a label
+# that does not exist) and the setting "Allow GitHub Actions to create and
+# approve pull requests" (Settings > Actions > General).
+name: Answer from issue
+
+on:
+  issues:
+    types: [opened, edited, labeled]
+
+permissions: {}
+
+jobs:
+  answer:
+    if: >-
+      github.event.issue.state == 'open' &&
+      contains(github.event.issue.labels.*.name, 'answer') &&
+      (github.event.action != 'labeled' || github.event.label.name == 'answer')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      issues: write
+      pull-requests: write
+    concurrency:
+      group: answer-issue-${{ github.event.issue.number }}
+      cancel-in-progress: false
+    defaults:
+      run:
+        shell: bash
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      ISSUE_NUMBER: ${{ github.event.issue.number }}
+      BRANCH: answer/issue-${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: master
+
+      - name: Write the answer file
+        id: answer
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+        run: python3 -I tools/answer_from_issue.py "$RUNNER_TEMP"
+
+      # Once per problem: opening the issue also labels it, which runs this
+      # workflow twice, and an edit may leave the same problem.
+      - name: Say why there is no pull request
+        if: steps.answer.outputs.result == 'invalid'
+        run: |
+          last=$(gh api "repos/$GH_REPO/issues/$ISSUE_NUMBER/comments?per_page=100" \
+            --jq '[.[] | select(.user.login == "github-actions[bot]")] | last | .body // ""')
+          if [ "$last" != "$(cat "$RUNNER_TEMP/comment.md")" ]; then
+            gh issue comment "$ISSUE_NUMBER" --body-file "$RUNNER_TEMP/comment.md"
+          fi
+
+      - name: Commit, push and open the pull request
+        if: steps.answer.outputs.result == 'ok'
+        env:
+          AUTHOR_LOGIN: ${{ github.event.issue.user.login }}
+          AUTHOR_ID: ${{ github.event.issue.user.id }}
+          ANSWER_PATH: ${{ steps.answer.outputs.path }}
+          TITLE: ${{ steps.answer.outputs.title }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898276+github-actions[bot]@users.noreply.github.com'
+          git switch -q -c "$BRANCH"
+          git add -- "$ANSWER_PATH"
+          git commit -q -m "$TITLE" \
+            --author "$AUTHOR_LOGIN <$AUTHOR_ID+$AUTHOR_LOGIN@users.noreply.github.com>"
+          # An edit that leaves the answer as it is, such as of the title,
+          # pushes nothing.
+          pushed=
+          if git fetch -q --depth=2 origin "refs/heads/$BRANCH" 2>/dev/null &&
+             [ "$(git diff-tree -r --no-commit-id FETCH_HEAD)" = "$(git diff-tree -r --no-commit-id HEAD)" ]; then
+            echo "$BRANCH already holds this answer."
+          else
+            git push -q --force origin "HEAD:refs/heads/$BRANCH"
+            pushed=1
+          fi
+          # --head matches the branch name of forks too.
+          pr=$(gh pr list --head "$BRANCH" --state open --json url,isCrossRepository \
+                 --jq '[.[] | select(.isCrossRepository | not)][0].url // empty')
+          if [ -n "$pr" ]; then
+            echo "Pull request: $pr"
+            # The edit may have changed the exercise.
+            if [ -n "$pushed" ]; then
+              gh pr edit "$pr" --title "$TITLE" --body-file "$RUNNER_TEMP/pr-body.md"
+            fi
+          elif pr=$(gh pr create --base master --head "$BRANCH" --title "$TITLE" \
+                      --body-file "$RUNNER_TEMP/pr-body.md"); then
+            gh issue comment "$ISSUE_NUMBER" --body "Thanks! Your answer is now $pr: a maintainer will review it. Editing this issue updates the pull request."
+          else
+            # For example when the setting "Allow GitHub Actions to create and
+            # approve pull requests" is off.
+            gh issue comment "$ISSUE_NUMBER" --body "Your answer is on the branch \`$BRANCH\`, but the pull request could not be opened. A maintainer can open it from $GITHUB_SERVER_URL/$GH_REPO/compare/master...$BRANCH"
+            exit 1
+          fi
