@@ -26,11 +26,11 @@ then open http://localhost:4000/aima-exercises/.
 
 ## Contributing
 
-Answers and fixes are welcome as pull requests: an answer goes in `answers/communityanswer.md` of its exercise, in Markdown with LaTeX math between `$` signs.
+Answers and fixes are welcome as pull requests: an answer goes in `answers/communityanswer.md` of its exercise, in Markdown with LaTeX math between `$` signs (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 
 ## Authors
 
-In order of the lines they wrote in the current files: [Sachin Chopra](https://github.com/sachin10101998), [Donato Meoli](https://github.com/dmeoli), [Nalin Chhibber](https://github.com/Nalinc); see also [all the contributors](https://github.com/aimacode/aima-exercises/graphs/contributors).
+In order of the lines they wrote in the current files: [Donato Meoli](https://github.com/dmeoli), [Peter Norvig](https://github.com/norvig), [Nalin Chhibber](https://github.com/Nalinc), [Sachin Chopra](https://github.com/sachin10101998); see also [all the contributors](https://github.com/aimacode/aima-exercises/graphs/contributors).
 
 ## Other aimacode projects
 
