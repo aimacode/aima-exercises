@@ -16,11 +16,11 @@ The present version of AIMA-Exercises uses Jekyll 3 and ruby 2.5.
 7. `bundle exec jekyll serve`
 
 **The directory structure is as follows:**
-* `_includes` - The include tag allows you to include the content from another file stored in the `_includes` folder and contains reusable files like `staticman_comments.html` which is the form used for submitting answers. Sidebar templates, head.html and breadcrumb.
-* `_layouts` - They allow you to have the source code for project template in one place so you don’t have to repeat things like your navigation and footer on every page. The layouts folder has default layout, homepage layout, exercise layout, answersubmitted layout and others.
+* `_includes` - The include tag allows you to include the content from another file stored in the `_includes` folder and contains reusable files like `submit-answer.html` which is the button that opens the form for submitting answers. Sidebar templates, head.html and breadcrumb.
+* `_layouts` - They allow you to have the source code for project template in one place so you don’t have to repeat things like your navigation and footer on every page. The layouts folder has default layout, homepage layout, exercise layout and others.
 * `_site` - This is where the generated site is placed (by default) once Jekyll is done transforming it. While contributing, don't change files in the `_site` directory as Github Pages is compatible with Jekyll and `_site` folder is updated everytime the root directory folders are changed.
 * `figures` - The figures folder contains figures for all the exercises.
-* `js` - The JS folder contains the javascript codes for all the features. answer.js, bookmark.js , search.js , commsol.js, forms.js.
+* `js` - The JS folder contains the javascript codes for all the features. answer.js, bookmark.js , search.js , commsol.js.
 * `latex` - Latex folder contains latex files for all the exercises.
 * `markdown` - `Markdown` folder contains markdown format of all the exercises along with the index.md files for generating the exercises pages and the answers folder (if any answer is present for that particular exercise). Each exercise has it's own `answers` folder.
 * `public` - Public folder contains css files and fonts for the project.
@@ -34,7 +34,7 @@ The present version of AIMA-Exercises uses Jekyll 3 and ruby 2.5.
 * `_config.yml` - Configuration file used by jekyll for building the site.
 * `index.html`- The front page of the aima exercises project.
 * `search_data.json` - Search data used by lunr.js for searching through the exercises. It's a script which takes into account all the exercises.
-* `staticman.yml` - Staticman configuration file for sending automated Pull requests whenever a user submits an answer.
+* `.github` - The issue form for submitting answers (`ISSUE_TEMPLATE/submit-answer.yml`) and the workflow that turns each such issue into a Pull request (`workflows/answer-from-issue.yml`, with `tools/answer_from_issue.py`).
 
 **Contributions to the project can be made in following ways:**
 1. *Contribution towards building features for the project.*
@@ -45,9 +45,9 @@ The present version of AIMA-Exercises uses Jekyll 3 and ruby 2.5.
     - Feature to extract a few questions in PDF format/Latex or markdown format.
 2. *Submitting answers to various exercises.*
  - Answer submission through the website itself.
-   - Fill the form on various exercise layout pages.
-   - ![Screenshot from 2019-08-13 05-11-53](https://user-images.githubusercontent.com/34926285/62905620-f1b6c600-bd88-11e9-8421-c0aa4c0b2570.png)
-   - Filling the form will automatically send a Pull Request using @staticmanaima and if merged the answer would be visible under User answers column.
+   - Click *Submit on GitHub* at the bottom of the exercise page. It opens an issue form on GitHub, with the exercise filled in; you need a GitHub account.
+   - Write your answer in Markdown, with math between `$` signs, and optionally the name to show with it (your GitHub username otherwise).
+   - A workflow turns the issue into a Pull Request that adds `answers/answer-{Your-Github-Username}.md` to the exercise; editing the issue updates the Pull Request. If merged, the answer is visible under the Student Answers column.
    - `Community answer` is the answer provided by admin/moderators and is a verified solution. Community solution can be requested through the the exercise layout page and will be made available under special cases only.
  - Answer submission through Github:
    - Go to the exercise folder of the exercise which you are interested in submitting an answer for.
@@ -64,11 +64,9 @@ The present version of AIMA-Exercises uses Jekyll 3 and ruby 2.5.
    - Note: If you are submitting a second answer through github make sure to add the answer number along with your Github username to avoid duplicate name files.
    - For example, if I am submitting a second answer to same question my file name would be `answer-sachin10101998-2.md`.
    - Your answer must have a specific template as mentioned below to get merged. make sure to follow the template while submitting the answer.
-    ![Screenshot from 2019-08-13 05-33-00](https://user-images.githubusercontent.com/34926285/62906352-da2d0c80-bd8b-11e9-8e5d-cdeb3912f3ae.png)
    - The template is as follows:
       `---`
       `Name: Your name`
-      `Email: Your email`
       `---`
      `Your answer here.`
 
