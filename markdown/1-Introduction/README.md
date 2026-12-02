@@ -21,4 +21,3 @@
 | 17 | Unanswered | [`Question`](exercises/ex_17/question.md)|
 | 18 | Unanswered | [`Question`](exercises/ex_18/question.md)|
 | 19 | Unanswered | [`Question`](exercises/ex_19/question.md)|
-| 20 | Unanswered | [`Question`](exercises/ex_20/question.md)|

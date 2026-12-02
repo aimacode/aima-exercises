@@ -12,4 +12,3 @@
 | 8 | Unanswered | [`Question`](exercises/ex_8/question.md)|
 | 9 | Unanswered | [`Question`](exercises/ex_9/question.md)|
 | 10 | Unanswered | [`Question`](exercises/ex_10/question.md)|
-| 11 | Unanswered | [`Question`](exercises/ex_11/question.md)|
