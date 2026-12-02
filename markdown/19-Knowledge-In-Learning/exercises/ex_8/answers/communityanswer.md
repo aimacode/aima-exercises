@@ -24,4 +24,8 @@ $$Ancestor(x,y) \Leftarrow Parent(x,z) \land Parent(z,w) \land Parent(u,y)\;,$$
 
 which on this three-generation tree covers the 8 grandparent pairs and no other ("$x$ is a grandparent and $y$ has a parent") but is of course not a definition of $Ancestor$ (it fails on a deeper tree). In fact, the gain rewards a literal that multiplies the positive bindings, and on so few examples this is enough to beat the literal that excludes all the negatives at once.
 
-Both outcomes appear in aima-python, whose `FOILContainer.foil` breaks the tie of the second clause in the order in which `new_literals` generates the candidates; this order follows the iteration over a set of variables, and therefore it changes from run to run (with the hash seed). In all the runs, the two learned clauses derive the 20 positive pairs and none of the negative ones.
+In aima-python, `FOILContainer.foil` breaks the tie of the second clause in the order in which `new_literals` generates the candidates, which does not depend on the run and puts $Ancestor(x,z)$ first. Since the known $Ancestor$ facts are the parent pairs, the search then follows the second outcome with $Ancestor$ in place of $Parent$ in each literal, and the learned clause is
+
+$$Ancestor(x,y) \Leftarrow Ancestor(x,z) \land Ancestor(z,w) \land Ancestor(u,y)\;.$$
+
+Together with the first clause it derives the 20 positive pairs and none of the negative ones.
