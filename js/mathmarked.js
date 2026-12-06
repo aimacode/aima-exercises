@@ -1,7 +1,14 @@
 // Renders markdown with TeX math: the math is taken out before marked (which
 // would eat its backslashes and underscores), put back after, and typeset by
 // MathJax, since the answers are loaded after the page.
+// Anyone can submit an answer, and marked keeps raw HTML and javascript:
+// links, so the HTML goes through DOMPurify; without it the answer shows as
+// plain text.
 function renderMarkdownMath(text, node) {
+  if (!window.DOMPurify) {
+    node.textContent = text;
+    return;
+  }
   var math = [];
   var escapeHtml = function (s) {
     return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -18,7 +25,7 @@ function renderMarkdownMath(text, node) {
   var html = md(text).replace(/@@MATH(\d+)@@/g, function (all, i) {
     return escapeHtml(math[Number(i)]);
   });
-  node.innerHTML = html;
+  node.innerHTML = DOMPurify.sanitize(html);
   if (window.MathJax && MathJax.Hub)
     MathJax.Hub.Queue(["Typeset", MathJax.Hub, node]);
 }
