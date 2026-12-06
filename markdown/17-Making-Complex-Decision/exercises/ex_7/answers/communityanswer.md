@@ -1,7 +1,9 @@
 The world is undiscounted ($\gamma=1$), the terminal states have rewards $+1$ and $-1$, and every other state has reward $R$.
 
 **Linearity.** For a fixed policy $\pi$ that reaches a terminal state with probability 1 (a proper policy), the utilities satisfy $\mathbf{U}^\pi = R\,\mathbf{1} + \mathbf{r} + \mathbf{P}_\pi \mathbf{U}^\pi$ on the nonterminal states, where $\mathbf{P}_\pi$ is the transition matrix among nonterminal states and $\mathbf{r}$ the expected terminal reward collected in one step. Hence
+
 $$\mathbf{U}^\pi = (\mathbf{I}-\mathbf{P}_\pi)^{-1}(\mathbf{r} + R\,\mathbf{1}),$$
+
 which is linear in $R$; the slope of $U^\pi(s)$ is minus the expected number of steps before termination from $s$. The optimal utility $U^*(s) = \max_\pi U^\pi(s)$ is the maximum of finitely many linear functions, hence piecewise linear and convex in $R$, and the optimal policy changes exactly at the breakpoints, where two policies have equal value. They can be found by computing the optimal policy (policy iteration with exact evaluation) on a fine grid of values of $R$ and then locating each change by bisection, or exactly by intersecting the lines of the two adjacent policies.
 
 **Thresholds.** For $R\ge 0$ the problem is degenerate: with $R>0$ the best thing is never to terminate (infinite utility), so the agent avoids both exits, and $R=0$ is a threshold. For $R<0$ my computation gives the following regimes, writing the policy in the states (1,1), (2,1), (3,1), (4,1), (1,2), (3,2), (1,3), (2,3), (3,3) (the last four never change: $Up$ in (1,2), $Right$ in (1,3), (2,3), (3,3)):

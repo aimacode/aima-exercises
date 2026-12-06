@@ -2,7 +2,9 @@
 
 - *Base* ($i = k$): $h(n_k) = h(G) = 0 = h^*(G)$.
 - *Step:* assume $h(n_{i+1}) \le h^*(n_{i+1})$. By consistency,
+
 $$h(n_i) \le c(n_i, a_i, n_{i+1}) + h(n_{i+1}) \le c(n_i, a_i, n_{i+1}) + h^*(n_{i+1}) = h^*(n_i),$$
+
 where the last equality holds because a suffix of an optimal path is optimal.
 
 So $h(n) \le h^*(n)$ for every $n$: $h$ is admissible.

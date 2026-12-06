@@ -7,6 +7,7 @@
 ```
 
 The CPTs are
+
 $$P(Coin=a)=P(Coin=b)=P(Coin=c)=1/3,$$
 
 | $Coin$ | $P(X_i = heads \mid Coin)$ |
@@ -18,7 +19,9 @@ $$P(Coin=a)=P(Coin=b)=P(Coin=c)=1/3,$$
 and the same table is shared by $X_1$, $X_2$ and $X_3$.
 
 **b.** By Bayes' rule, for a coin with heads probability $p$ and any particular order of two heads and one tail,
+
 $$P(Coin \mid 2\ heads, 1\ tail) = \alpha\, P(Coin)\, p^2(1-p).$$
+
 The prior is uniform and the number of orderings (3) is the same for every coin, so both cancel in the normalization:
 
 | $Coin$ | $p^2(1-p)$ | posterior |

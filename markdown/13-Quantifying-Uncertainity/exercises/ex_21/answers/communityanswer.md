@@ -1,4 +1,5 @@
 By the product rule, for all values with $P(Y,Z) > 0$,
+
 $$\textbf{P}(X,Y \mid Z) = \textbf{P}(X \mid Y,Z)\,\textbf{P}(Y \mid Z).$$
 
 - If $\textbf{P}(X \mid Y,Z) = \textbf{P}(X \mid Z)$, substituting gives $\textbf{P}(X,Y \mid Z) = \textbf{P}(X \mid Z)\,\textbf{P}(Y \mid Z)$.

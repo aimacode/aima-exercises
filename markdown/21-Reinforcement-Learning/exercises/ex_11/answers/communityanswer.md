@@ -1,5 +1,7 @@
 **Setup.** The $4\times 3$ world of Chapter 17 (reward $-0.04$ in nonterminal states, $\gamma = 1$, start state $(1,1)$, written $(0,0)$ in the 0-based coordinates of the code). As the policy family I use a tabular softmax: one parameter $\theta_{s,a}$ per state and action, and
+
 $$\pi_\theta(s,a) = \frac{e^{\theta_{s,a}}}{\sum_{a'} e^{\theta_{s,a'}}}\ ,$$
+
 which contains (in the limit) every deterministic policy, including the optimal one, whose value from the start state is $0.705$. The uniformly random policy ($\theta = 0$) has value $-1.587$. Policies are compared by their exact value $\rho(\theta)$ from the start, computed by solving the linear policy-evaluation equations, which the learning algorithms do not see.
 
 ```python

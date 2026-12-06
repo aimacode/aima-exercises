@@ -1,12 +1,15 @@
 I read the hop rule as follows: a vehicle that is next to a vehicle staying put may jump over it, landing on the square just beyond (two squares away in a straight line); each staying vehicle can be jumped by at most one vehicle in a time step, and two adjacent vehicles cannot swap squares (they would pass through each other).
 
 **a.** A state assigns a distinct square to each of the $n$ (distinguishable) vehicles, so there are
+
 $$n^2 (n^2 - 1) \cdots (n^2 - n + 1) = \frac{(n^2)!}{(n^2 - n)!}$$
+
 states.
 
 **b.** Each vehicle has 5 choices (four moves or stay), so a joint action is one of at most $5^n$ combinations; hops add at most 4 more options for a vehicle that is next to a stationary one, so there are at most $9^n$ combinations. Many of them are illegal (two vehicles on the same square, moves off the grid), but the branching factor remains exponential in $n$, roughly $5^n$ in the middle of the grid.
 
 **c.** Alone on the grid, a vehicle cannot hop, and each move changes one coordinate by 1, so the Manhattan distance to its goal is admissible:
+
 $$h_i = |x_i - (n - i + 1)| + |y_i - n|.$$
 
 **d.** In the full problem all vehicles move in parallel, and a vehicle can cover 2 squares in one step by hopping, so a vehicle can reach its goal in fewer than $h_i$ steps.

@@ -8,10 +8,13 @@ The requirements below are those of a typical three-year computer science degree
 - $Offered(c,t)$: course $c$ is taught in term $t$; terms are ordered by $<$; $MaxCredits = 30$ per term;
 - $Taken(st,c)$: student $st$ has already passed $c$ (or an equivalent), asserted from the student's answers when the system starts;
 - a program $p$ is a set of pairs $\langle c,t \rangle$, and $Done(st,c,p,t)$ means $c$ (or an equivalent) is passed before term $t$:
+
 $$Done(st,c,p,t) \Leftrightarrow \exists\,d\;\, (d = c \lor Equivalent(c,d)) \land \big(Taken(st,d) \lor \exists\,t'\;\, \langle d,t' \rangle \in p \land t' < t\big)$$
+
 with $Done(st,c,p,\infty)$ meaning "by the end".
 
 **Legal programs.**
+
 $$\begin{array}{rl}
 Legal(st,p) \Leftrightarrow & \forall\,c,t\;\, \langle c,t \rangle \in p \Rightarrow Offered(c,t) \land \lnot Done(st,c,p,t) \land \forall\,d\;\, (Prereq(d,c) \Rightarrow Done(st,d,p,t)) \\
 \land & \forall\,t\;\, \textstyle\sum_{\langle c,t \rangle \in p} Credits(c) \leq MaxCredits \\
@@ -19,6 +22,7 @@ Legal(st,p) \Leftrightarrow & \forall\,c,t\;\, \langle c,t \rangle \in p \Righta
 \land & \forall\,a\;\, |\{c : Area(c,a) \land Done(st,c,p,\infty)\}| \geq ElectivesNeeded(a) \\
 \land & \textstyle\sum_{c\,:\,Done(st,c,p,\infty)} Credits(c) \geq TotalCredits
 \end{array}$$
+
 The clause $\lnot Done(st,c,p,t)$ is what prevents repeating a course the student has already taken, or an equivalent one.
 
 **Query.** For a student $Ann$, after asserting her $Taken$ facts: $\exists\,p\;\; Legal(Ann,p)$. The binding of $p$ is a program of study. In practice this is a constraint satisfaction problem (one variable per course, whose value is a term or "not taken"), and a logic programming system with constraints, or a CSP solver, finds solutions efficiently; naive backward chaining over sets of pairs would be very slow.

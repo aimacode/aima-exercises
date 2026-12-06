@@ -20,5 +20,7 @@ The set has 32 pieces: 12 straight, 16 curved, 2 forks of the first kind and 2 o
 - *Pieces:* at step $k$ ($k = 1, \dots, 31$) there are $32 - k$ unused pieces.
 
 So the branching factor at step $k$ is at most $6 \cdot 4 \cdot (32 - k)$, and the number of nodes at depth 31, which dominates the size of the space, is at most
+
 $$\prod_{k=1}^{31} 24\,(32 - k) = 24^{31} \cdot 31! \approx 6 \times 10^{42} \cdot 8 \times 10^{33} \approx 5 \times 10^{76}.$$
+
 Pieces of the same kind are in fact identical: permuting the 12 straight pieces, the 16 curved ones, and the two forks of each kind among themselves does not change the layout, so the count can be divided by $12!\,16!\,2!\,2! \approx 4 \times 10^{22}$, giving an upper bound of about $10^{54}$ states. Both bounds are loose: the first piece is fixed, most connectors cannot accept most pieces, and overlaps prune the vast majority of these branches.

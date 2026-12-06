@@ -1,6 +1,7 @@
 **1.** $\exists x \ \mathit{Parent}(\mathit{Joan}, x) \land \mathit{Female}(x)$.
 
 **2.** $\exists^1 x \ \mathit{Parent}(\mathit{Joan}, x) \land \mathit{Female}(x)$, which without the abbreviation is
+
 $$\exists x \ \mathit{Parent}(\mathit{Joan}, x) \land \mathit{Female}(x) \land \forall y \ (\mathit{Parent}(\mathit{Joan}, y) \land \mathit{Female}(y) \Rightarrow y = x) .$$
 
 **3.** $\exists x \ \mathit{Parent}(\mathit{Joan}, x) \land \mathit{Female}(x) \land \forall y \ (\mathit{Parent}(\mathit{Joan}, y) \Rightarrow y = x)$.

@@ -17,11 +17,15 @@ Improvement:
 The policy is unchanged, so policy iteration stops: the optimal policy is $\pi(1)=b$, $\pi(2)=a$, with $U(1)=-10$ and $U(2)=-12.5$.
 
 **c.** With $\pi=(a,a)$ the agent moves back and forth between states 1 and 2 and never reaches the terminal state, so in the undiscounted problem both utilities are $-\infty$. The evaluation equations
+
 $$U_1 = -1 + 0.2U_1 + 0.8U_2, \qquad U_2 = -2 + 0.8U_1 + 0.2U_2$$
+
 have no solution: adding them gives $0 = -3$. So the policy-evaluation step fails (the linear system is singular), and policy iteration cannot proceed; with iterative evaluation the values just keep decreasing.
 
 Discounting fixes this: with $\gamma<1$ every policy has finite utilities, the system $(\mathbf{I}-\gamma\mathbf{P}_\pi)\mathbf{U}=\mathbf{R}$ is always nonsingular, and policy iteration from $(a,a)$ converges (for $\gamma=0.9$, for instance, $(a,a)$ gives $U=(-14.68,-15.32)$, the first improvement step yields $(b,b)$ and the second one $(b,a)$).
 
 Here the optimal policy does not depend on $\gamma$. Under $(b,a)$,
+
 $$U_1 = \frac{-1}{1-0.9\gamma}, \qquad U_2 = \frac{-2+0.8\gamma U_1}{1-0.2\gamma} = \frac{-(2-\gamma)}{(1-0.9\gamma)(1-0.2\gamma)},$$
+
 and the policy is greedy with respect to its own utilities if $0.9U_1 \ge 0.8U_2+0.2U_1$ (state 1) and $0.8U_1+0.2U_2 \ge 0.9U_2$ (state 2), i.e., $U_2 \le \frac{7}{8}U_1$ and $U_2 \le \frac{8}{7}U_1$. Since $U_1<0$, the second condition is the stronger one, and it reduces to $\frac{2-\gamma}{1-0.2\gamma} \ge \frac{8}{7}$, i.e., $14-7\gamma \ge 8-1.6\gamma$, i.e., $\gamma \le 1.11$. So $(b,a)$ is optimal for every $\gamma \in (0,1]$. In general, of course, the optimal policy can depend on $\gamma$, since $\gamma$ sets how much future costs weigh against immediate ones.

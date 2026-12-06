@@ -1,7 +1,11 @@
 **An improper learned model.** Take the $4\times 3$ world with the optimal policy, which in the start state $(1,1)$ says *Up*. The true outcome is $(1,2)$ with probability 0.8, $(2,1)$ with 0.1, and, with probability 0.1, the move to the left bumps into the wall and the agent stays in $(1,1)$. The true policy is proper. Suppose that the first transition the passive ADP agent observes is this bump. After one step its estimated model has
+
 $$\hat P\big((1,1) \mid (1,1), Up\big) = \frac{N_{s'|sa}}{N_{sa}} = \frac{1}{1} = 1\ ,$$
+
 so in the learned model the policy loops forever in $(1,1)$ and never reaches a terminal state: $\pi$ is improper for the learned model. If POLICY-EVALUATION is now run with $\gamma = 1$, the equation for this state is
+
 $$U(1,1) = R(1,1) + U(1,1)\ ,$$
+
 which has no solution because $R(1,1) = -0.04 \ne 0$ (the linear system is singular, and iterative evaluation makes $U(1,1)$ decrease without bound). Any state whose observed transitions so far form a closed loop, which is common early in a trial, causes the same failure.
 
 **No problem at the end of a trial.** Consider the learned model after a number of complete trials, each of which ended in a terminal state. Every state $s$ that has a learned model was visited in some trial; after the last visit to $s$ in that trial, the agent followed observed transitions $s = s_0 \to s_1 \to \cdots \to s_k$ to a terminal state $s_k$. Each of these transitions was observed at least once, so its estimated probability $N_{s'|sa}/N_{sa}$ is positive, and every intermediate state $s_i$ was also visited and has a model. Hence in the learned Markov chain induced by $\pi$, every state has a path of positive probability to a terminal state. In a finite Markov chain in which a terminal (absorbing) state is reachable from every state, absorption happens with probability 1: from any state, within $n$ steps (with $n$ the number of states) the terminal is reached with probability at least some $p > 0$, so the probability of not having reached it after $tn$ steps is at most $(1-p)^t \to 0$. Thus $\pi$ is proper for the learned model, the system $U = R + P_\pi U$ restricted to the nonterminal states has the unique solution $U = (I - P_\pi)^{-1}R$, and POLICY-EVALUATION is well defined even with $\gamma = 1$. (States never visited have no model and are simply not evaluated.)

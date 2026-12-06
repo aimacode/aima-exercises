@@ -4,10 +4,15 @@ I take as an example the rules for a first passport of the United States, as des
 2. Assemble the relevant knowledge. A passport is issued only to a U.S. national, who must apply in person with evidence of citizenship and of identity. A person is a citizen if born in the United States, if naturalized, or if born abroad to a citizen parent who meets some residence conditions. An applicant under 16 needs the consent of both parents (or of the one with sole custody). A passport may not be issued to people who owe more than \$2,500 of child support or who are certified by the tax authority as having a seriously delinquent tax debt, and it may be refused (at the discretion of the Department of State) to people subject to an outstanding arrest warrant for a felony or to a criminal court order forbidding them to leave the country.
 3. Decide on a vocabulary: $\mathit{Person}(p)$; $\mathit{BornIn}(p, c)$; $\mathit{Naturalized}(p, c)$; $\mathit{Parent}(q, p)$; $\mathit{Citizen}(p, c)$; $\mathit{MeetsResidence}(q, p)$ (parent $q$ meets the residence conditions to transmit citizenship to $p$); $\mathit{Age}(p,t)$; $\mathit{Consents}(q, p, t)$; $\mathit{SoleCustody}(q, p)$; $\mathit{ChildSupportArrears}(p,t)$ (an amount in dollars); $\mathit{DelinquentTaxDebt}(p,t)$; $\mathit{FelonyWarrant}(p,t)$; $\mathit{DepartureBan}(p,t)$; $\mathit{EvidenceOfCitizenship}(p)$; $\mathit{EvidenceOfIdentity}(p)$; $\mathit{AppliesInPerson}(p, t)$; the constant $\mathit{US}$.
 4. Encode the general knowledge:
+
    $$\forall\,p\ \ \mathit{BornIn}(p,\mathit{US}) \lor \mathit{Naturalized}(p,\mathit{US}) \lor \exists\,q\ \bigl(\mathit{Parent}(q,p) \land \mathit{Citizen}(q,\mathit{US}) \land \mathit{MeetsResidence}(q,p)\bigr) \Rightarrow \mathit{Citizen}(p,\mathit{US}),$$
+
    $$\forall\,p,t\ \ \mathit{ConsentOK}(p,t) \Leftrightarrow \mathit{Age}(p,t) \ge 16 \lor \exists\,q\ \bigl(\mathit{SoleCustody}(q,p) \land \mathit{Consents}(q,p,t)\bigr) \lor \forall\,q\ \bigl(\mathit{Parent}(q,p) \Rightarrow \mathit{Consents}(q,p,t)\bigr),$$
+
    $$\forall\,p,t\ \ \mathit{Barred}(p,t) \Leftrightarrow \mathit{ChildSupportArrears}(p,t) > 2500 \lor \mathit{DelinquentTaxDebt}(p,t),$$
+
    $$\forall\,p,t\ \ \mathit{MayBeRefused}(p,t) \Leftrightarrow \mathit{FelonyWarrant}(p,t) \lor \mathit{DepartureBan}(p,t),$$
+
    $$\forall\,p,t\ \ \mathit{Eligible}(p,t) \Leftrightarrow \mathit{Citizen}(p,\mathit{US}) \land \mathit{EvidenceOfCitizenship}(p) \land \mathit{EvidenceOfIdentity}(p) \land \mathit{AppliesInPerson}(p,t) \land \mathit{ConsentOK}(p,t) \land \lnot\mathit{Barred}(p,t).$$
 
    Since the grounds in $\mathit{MayBeRefused}$ leave the decision to the Department, the knowledge base can only bound it: $\forall\,p,t\ \mathit{Issued}(p,t) \Rightarrow \mathit{Eligible}(p,t)$ and $\forall\,p,t\ \mathit{Eligible}(p,t) \land \lnot\mathit{MayBeRefused}(p,t) \Rightarrow \mathit{Issued}(p,t)$, with no conclusion on $\mathit{Issued}$ for an eligible applicant with a warrant or a court order.

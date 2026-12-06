@@ -1,8 +1,11 @@
 With "mortal" meaning "not immortal", the statements are
 
 $$\mathit{Mythical} \Rightarrow \mathit{Immortal}$$
+
 $$\lnot \mathit{Mythical} \Rightarrow (\lnot \mathit{Immortal} \land \mathit{Mammal})$$
+
 $$(\mathit{Immortal} \lor \mathit{Mammal}) \Rightarrow \mathit{Horned}$$
+
 $$\mathit{Horned} \Rightarrow \mathit{Magical}$$
 
 **Mythical: cannot be proved.** The model $\mathit{Mythical} = \mathit{Immortal} = false$, $\mathit{Mammal} = \mathit{Horned} = \mathit{Magical} = true$ satisfies all four sentences, so the KB does not entail $\mathit{Mythical}$. Its negation is not entailed either: $\mathit{Mythical} = \mathit{Immortal} = \mathit{Horned} = \mathit{Magical} = true$ (any value of $\mathit{Mammal}$) is also a model.

@@ -1,12 +1,14 @@
 I use the event calculus of the chapter: events are objects with times, $Happens(e,i)$ says that event $e$ occupies interval $i$, and fluents hold at times through $T(f,t)$.
 
 **The scenario.**
+
 $$\begin{array}{l}
 E_1 \in Buyings \land Buyer(E_1) = John \land Seller(E_1) = SF \land Location(E_1) = SF \land Happens(E_1, I_1) \land During(I_1, Yesterday) \\
 SF \in Supermarkets \land SF \in SafewayStores \land In(SF, NorthBerkeley) \\
 Item(E_1, T_s) \land T_s \subseteq Tomatoes \land Weight(BunchOf(T_s)) = Pounds(2) \\
 Item(E_1, G) \land G \in GroundBeef \land Weight(G) = Pounds(1)
 \end{array}$$
+
 ($T_s$ is the set of tomatoes bought; the tomatoes and the beef are the items of the purchase.)
 
 **Background knowledge**, written generally and only as detailed as the questions require:

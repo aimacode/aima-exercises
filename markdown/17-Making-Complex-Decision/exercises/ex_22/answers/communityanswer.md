@@ -3,7 +3,9 @@ Best responses (payoffs written as $(F, P)$, rows for the politicians, columns f
 - The Fed's best response to Pol *contract* is *do nothing* ($F=9$ against 7 and 6); to Pol *do nothing* it is *contract* ($F=8$ against 5 and 4); to Pol *expand* it is *contract* ($F=3$ against 2 and 1).
 
 The only cell where each side is playing a best response to the other is
+
 $$(\text{Pol: expand},\ \text{Fed: contract}) \text{ with payoffs } (F=3, P=3),$$
+
 so this is the unique pure-strategy Nash equilibrium. From every other cell at least one side gains by deviating; e.g., from (do nothing, do nothing) the politicians move to *expand* and get 7 instead of 5.
 
 It is not Pareto optimal. Four outcomes are better for both sides: (contract, do nothing) gives $(9,4)$, (do nothing, do nothing) gives $(5,5)$, (contract, expand) gives $(6,6)$ and (do nothing, expand) gives $(4,9)$, all of which dominate $(3,3)$. The situation resembles the prisoner's dilemma: each side would like the other to take the unpopular role (contraction for the Fed, fiscal restraint for the politicians), and the equilibrium is expansionary fiscal policy offset by tight monetary policy, which both sides rank near the bottom.

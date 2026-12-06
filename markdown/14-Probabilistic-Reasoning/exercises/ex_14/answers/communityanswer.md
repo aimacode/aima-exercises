@@ -17,7 +17,9 @@ Network (i) is not correct. For example, it asserts that $M_1$ and $M_2$ are ind
 (For $N=3$ an undercount by three or more stars gives 0.) Each row sums to 1. If instead $e$ is read as the total probability of an error, split equally between the two directions, each $e$ above becomes $e/2$ and each $1-2e$ becomes $1-e$.
 
 **d.** $M_1=1$ is possible if telescope 1 is in focus and $N\in\{0,1,2\}$, or if it is out of focus and $N\ge 4$ (an undercount by at least 3 that leaves 1). $M_2=3$ is possible if telescope 2 is in focus and $N\in\{2,3,4\}$, or out of focus and $N\ge 6$. The intersection is
+
 $$N \in \{2, 4\} \cup \{6, 7, 8, \ldots\}.$$
+
 $N=2$ means both in focus, $N=4$ telescope 1 out of focus and telescope 2 in focus with an undercount of one, $N\ge 6$ both out of focus.
 
 **e.** The posterior is $P(N \mid M_1=1, M_2=3) \propto P(N)\,P(M_1=1 \mid N)\,P(M_2=3 \mid N)$, and the likelihoods are

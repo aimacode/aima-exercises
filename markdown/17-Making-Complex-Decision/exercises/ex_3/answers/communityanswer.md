@@ -7,6 +7,7 @@ With $R(s) = 0.5$ in each nonterminal state (and, say, $\gamma = 0.9$) a policy 
 Note that the squares next to a terminal choose an action whose two slips are both harmless: from (3,2) $Left$ bumps into the obstacle and may slip to (3,3) or (3,1), from (3,3) $Left$ may slip to (3,2) or bump into the top wall, and from (4,1) $Down$ bumps into the wall and may slip to (3,1) or bump into the right wall.
 
 Restricted to the squares reachable from (1,1), the transition matrix of this policy is
+
 $$
 \begin{array}{c|ccccc}
  & (1,1) & (2,1) & (1,2) & (1,3) & (2,3) \\ \hline
@@ -17,4 +18,5 @@ $$
 (2,3) & 0 & 0 & 0 & 0.8 & 0.2
 \end{array}
 $$
+
 (e.g., from (1,1) the move $Right$ succeeds with probability 0.8, the slip $Up$ leads to (1,2) and the slip $Down$ bumps into the wall). These five squares form a closed class, since from (2,1) and (2,3) the action $Left$ can only slip into the obstacle or into a wall. Their stationary distribution $\pi$ solves $\pi = \pi P$ with $\sum_s \pi(s) = 1$; the balance equations of (2,1) and (2,3) give $\pi(2,1) = \pi(1,1)$ and $\pi(2,3) = \pi(1,3)$. Then the balance equation of (1,1), $0.9\,\pi(1,1) = 0.8\,\pi(2,1) + 0.1\,\pi(1,2)$, gives $\pi(1,2) = \pi(1,1)$, and that of (1,2), $0.2\,\pi(1,2) = 0.1\,\pi(1,1) + 0.1\,\pi(1,3)$, gives $\pi(1,3) = \pi(1,1)$. Therefore, in the limit, the agent spends a fraction $1/5$ of the time in each of (1,1), (2,1), (1,2), (1,3) and (2,3), and no time in the other squares. Since the chain is also aperiodic (it has self-loops), the distribution of the state also converges to this vector (cf. Exercise markov-convergence-exercise). Finally, the squares (3,1), (3,2), (3,3) and (4,1) are transient under this policy (each of them eventually leaks into the closed class through (2,1) or (2,3)), and therefore the same limit holds whatever the starting square.

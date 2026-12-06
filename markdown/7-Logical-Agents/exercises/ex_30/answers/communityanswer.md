@@ -1,4 +1,5 @@
 The KB of the figure is $P \Rightarrow Q$, $L \land M \Rightarrow P$, $B \land L \Rightarrow M$, $A \land P \Rightarrow L$, $A \land B \Rightarrow L$, $A$, $B$. DPLL proves $Q$ by refutation, so it runs on the clauses of $KB \land \lnot Q$:
+
 $$(\lnot P \lor Q),\ (\lnot L \lor \lnot M \lor P),\ (\lnot B \lor \lnot L \lor M),\ (\lnot A \lor \lnot P \lor L),\ (\lnot A \lor \lnot B \lor L),\ (A),\ (B),\ (\lnot Q) .$$
 
 **DPLL trace** (pure symbols first, then unit clauses, then branching):

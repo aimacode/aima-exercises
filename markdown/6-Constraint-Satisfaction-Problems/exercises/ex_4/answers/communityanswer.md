@@ -2,7 +2,9 @@
 - *Variables:* the positions $(x_i, y_i)$ of the lower-left corner of each $R_i$ (and, if rotations by $90^\circ$ are allowed, a Boolean $o_i$ that swaps $w_i$ and $h_i$).
 - *Domains:* $x_i \in \{0, \ldots, W - w_i\}$, $y_i \in \{0, \ldots, H - h_i\}$, which already keeps each rectangle inside the large one.
 - *Constraints:* for every pair $i \ne j$, the rectangles do not overlap, i.e., one is to the left, to the right, below or above the other:
+
 $$x_i + w_i \le x_j \ \vee\ x_j + w_j \le x_i \ \vee\ y_i + h_i \le y_j \ \vee\ y_j + h_j \le y_i.$$
+
 Further requirements (some rooms adjacent, minimum distances, a room against the outer wall) are added as further constraints on the same variables.
 
 **b. Class scheduling.** Given professors $P$, classrooms $R$, time slots $T$, classes $C$, and for each professor the set of classes he or she can teach:

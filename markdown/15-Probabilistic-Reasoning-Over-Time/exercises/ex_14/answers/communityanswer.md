@@ -1,5 +1,7 @@
 The variance update is
+
 $$\sigma_{t+1}^2 = g(\sigma_t^2), \qquad g(v) = \frac{(v+\sigma_x^2)\,\sigma_z^2}{v+\sigma_x^2+\sigma_z^2},$$
+
 and, unlike the mean, it does not depend on the observations.
 
 **a.** The sequence can be computed and plotted with a few lines:
@@ -32,11 +34,17 @@ With $\sigma_0^2=1$ the first values are
 The variance converges quickly and monotonically, except when $\sigma_x^2$ is much smaller than $\sigma_z^2$, where it decreases slowly.
 
 **b.** A fixed point satisfies $\sigma^2 = g(\sigma^2)$, i.e., $\sigma^2(\sigma^2+\sigma_x^2+\sigma_z^2) = (\sigma^2+\sigma_x^2)\sigma_z^2$, i.e.,
+
 $$\sigma^4 + \sigma_x^2\sigma^2 - \sigma_x^2\sigma_z^2 = 0,$$
+
 whose only nonnegative root is
+
 $$\sigma^2 = \frac{-\sigma_x^2 + \sqrt{\sigma_x^4 + 4\sigma_x^2\sigma_z^2}}{2}.$$
+
 (For $\sigma_x^2=\sigma_z^2=1$ this is $(\sqrt5-1)/2 \approx 0.618$.) Convergence from any $\sigma_0^2 \ge 0$ follows because $g$ is a contraction on $[0,\infty)$ when $\sigma_x^2>0$:
+
 $$g'(v) = \frac{\sigma_z^4}{(v+\sigma_x^2+\sigma_z^2)^2} \le \left(\frac{\sigma_z^2}{\sigma_x^2+\sigma_z^2}\right)^2 < 1,$$
+
 so $|\sigma_{t+1}^2-\sigma^2| = |g(\sigma_t^2)-g(\sigma^2)| \le \left(\frac{\sigma_z^2}{\sigma_x^2+\sigma_z^2}\right)^2 |\sigma_t^2-\sigma^2|$, and the error decreases geometrically. Since $g$ is increasing, the sequence is moreover monotone (decreasing if $\sigma_0^2>\sigma^2$, increasing if $\sigma_0^2<\sigma^2$).
 
 **c.** As $\sigma_x^2\rightarrow 0$, $\sigma^2 \approx \sigma_x\sigma_z \rightarrow 0$: the state hardly moves, so every new observation is another measurement of (almost) the same quantity, and averaging more and more observations makes the estimate exact. With $\sigma_x^2=0$ exactly, $\sigma_t^2 = \sigma_0^2\sigma_z^2/(\sigma_z^2+t\sigma_0^2)$, the variance of an average of $t$ readings, which tends to 0 only as $1/t$; this is also why the contraction factor tends to 1 and convergence becomes slow.

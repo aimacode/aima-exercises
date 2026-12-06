@@ -1,5 +1,7 @@
 Consider bidders with private values $v_1 \ge v_2 \ge \cdots$. In a standard ascending-bid auction each bidder stays in until the price reaches its value, so the bidder with the highest value wins and pays (essentially) the second-highest value $v_2$, plus the bid increment; the expected revenue is $E[v_2]$.
 
 In the modified auction the winner pays $b_{max}/2$. A rational bidder with value $v$ therefore stays in as long as the price $b$ satisfies $b/2 \le v$, i.e., until $b = 2v$: dropping out earlier could only lose an auction that would be profitable, and staying beyond $2v$ could only win at a loss. This is a dominant strategy, as in the ordinary ascending auction, with every bid scaled by 2. The bidder with the highest value still wins (the one with $2v_1$ outlasts everybody), the bidding stops when the second-highest bidder drops out at $2v_2$, and the winner pays
+
 $$b_{max}/2 = 2v_2/2 = v_2.$$
+
 So the outcome is the same as in the standard ascending-bid auction: the same winner and the same payment, hence the same expected revenue $E[v_2]$ (up to the bid increment, which is effectively halved). Rational agents undo the discount by doubling their bids. This is an instance of the revenue equivalence theorem: any mechanism that allocates the item to the bidder with the highest value and gives zero expected utility to a bidder with the lowest possible value yields the same expected revenue.

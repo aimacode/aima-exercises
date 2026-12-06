@@ -1,5 +1,7 @@
 By Bayes' rule,
+
 $$\textbf{P}(H \mid e_1,e_2) = \frac{\textbf{P}(e_1,e_2 \mid H)\,\textbf{P}(H)}{P(e_1,e_2)} = \alpha\,\textbf{P}(e_1,e_2 \mid H)\,\textbf{P}(H),$$
+
 where $P(e_1,e_2) = 1/\alpha$ can also be obtained by normalization, as $\sum_h P(e_1,e_2 \mid h)P(h)$.
 
 **a.**

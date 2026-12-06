@@ -1,4 +1,5 @@
 The HMM must start in Onset, and each state can only stay or move to the next one. Since $C_1, C_2$ are emitted only by Onset and $C_6, C_7$ only by End, the only freedom is where the two transitions Onset→Mid and Mid→End take place among steps 3 to 5. The Viterbi algorithm keeps, for each step $t$ and state $s$, the probability $m_t(s)$ of the best path that ends in $s$ at $t$ and emits the first $t$ outputs:
+
 $$m_{t}(s) = P(C_{(t)} \mid s)\,\max_{s'} m_{t-1}(s')\,P(s \mid s')\ .$$
 
 | $t$ | output | Onset | Mid | End |

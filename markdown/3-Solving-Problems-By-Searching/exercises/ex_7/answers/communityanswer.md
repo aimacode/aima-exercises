@@ -3,7 +3,9 @@ In the efficient incremental formulation, a state is an arrangement of $k$ queen
 **Lower bound on the branching factor.** A queen attacks at most 3 squares of any other column: one in its row and one on each of its two diagonals. When one places the queen in column $k+1$, the $k$ queens already placed attack at most $3k$ of its $n$ squares, so there are at least $n - 3k$ possible placements.
 
 **Lower bound on the number of states.** Every sequence of choices gives a different state, so the number of states with $k$ queens is at least $\prod_{i=0}^{k-1} (n - 3i)$, and in particular the state space has at least
+
 $$S = n\,(n-3)\,(n-6) \cdots \quad \text{(for all factors } n - 3i \ge 1\text{)}$$
+
 states. Now compare $S^3$ with $n!$: write $n! = [n(n-1)(n-2)]\,[(n-3)(n-4)(n-5)] \cdots$ in groups of three consecutive factors; the group starting with $n - 3i$ is at most $(n-3i)^3$. Hence $n! \le S^3$, i.e., $S \ge \sqrt[3]{n!}$.
 
 **Largest feasible $n$.** Suppose a fast program generates about $10^7$ states per second; then $10^{10}$ states take about 20 minutes and $10^{12}$ states about a day. The bound $\sqrt[3]{n!}$ is $6.7 \times 10^9$ for $n = 28$, $6.4 \times 10^{10}$ for $n = 30$ and $6.4 \times 10^{11}$ for $n = 32$, so the bound alone says that exhaustive exploration is infeasible beyond $n \approx 30$.
