@@ -12,15 +12,21 @@ Each wheel shows each symbol with probability $1/4$, independently, so each of t
 | cherry/not cherry/? | $\frac{1}{4}\cdot\frac{3}{4} = 12/64$ | 1 |
 
 The expected return per coin is
+
 $$\frac{20 + 15 + 5 + 3 + 3 \cdot 2 + 12 \cdot 1}{64} = \frac{61}{64} \approx 0.953,$$
+
 i.e., a payback of about 95.3%.
 
 **b.** A win is any of the outcomes above:
+
 $$P(\text{win}) = \frac{1+1+1+1+3+12}{64} = \frac{19}{64} \approx 0.297.$$
+
 (If a payout of 1 coin, which only gives the stake back, is not counted as a win, the probability is $7/64 \approx 0.109$.)
 
 **c.** Each play changes the number of coins by the payout minus 1, i.e., on average by $61/64 - 1 = -3/64$, and it can decrease it by at most 1, so the player goes broke exactly at 0 coins. By Wald's identity the expected number of plays is then exactly
+
 $$E[N] = \frac{10}{3/64} = \frac{640}{3} \approx 213.$$
+
 The distribution is very skewed, though: a simulation of 200000 games starting with 10 coins gives a mean of about 215 plays, in agreement with the value above, but a median of only 21 plays. Most players go broke quickly, and a few lucky ones, after a big win, play for a very long time.
 
 ```python

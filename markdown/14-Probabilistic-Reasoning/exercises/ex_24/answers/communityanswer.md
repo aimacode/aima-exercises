@@ -1,6 +1,9 @@
 **a.** The relational model has one class $Team$, with the basic random variable $Quality(t) \in \{0,1,2,3\}$, and one class $Match$ with arguments $t_1, t_2$ and the random variable $Result(t_1,t_2) \in \{win, draw, loss\}$ (from the point of view of $t_1$):
+
 $$Quality(t) \sim \langle 0.25, 0.25, 0.25, 0.25 \rangle,$$
+
 $$Result(t_1,t_2) \sim R(Quality(t_1) - Quality(t_2)),$$
+
 where, for $d = Quality(t_1)-Quality(t_2)$, I take
 
 | $d$ | $-3$ | $-2$ | $-1$ | $0$ | $1$ | $2$ | $3$ |
@@ -24,6 +27,7 @@ The table is symmetric ($P(win \mid d) = P(loss \mid -d)$), so the model is cons
 i.e., $Q(A),Q(B)\rightarrow R(A,B)$, $Q(B),Q(C)\rightarrow R(B,C)$, $Q(A),Q(C)\rightarrow R(A,C)$, all with the CPT above.
 
 **c.** With so few variables, exact enumeration over the 64 joint values of the qualities is simplest:
+
 $$\mathbf{P}(R(B,C) \mid R(A,B)=win, R(A,C)=draw) = \alpha \sum_{q_A,q_B,q_C} P(q_A)P(q_B)P(q_C)\,P(win \mid q_A-q_B)\,P(draw \mid q_A-q_C)\,\mathbf{P}(R(B,C) \mid q_B-q_C).$$
 
 ```python

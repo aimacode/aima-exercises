@@ -7,7 +7,9 @@
 - **Path cost:** $1$ per move.
 
 **b.** From any configuration exactly half of the $9!$ configurations are reachable (the other half have the wrong permutation parity), i.e., $9!/2 = 181\,440$. The two puzzles are independent, so the reachable state space has
+
 $$\left(\frac{9!}{2}\right)^2 = 181\,440^2 = 32\,920\,473\,600$$
+
 states.
 
 **c.** The coin flip makes it a game of chance: each turn is a chance node (which puzzle) followed by a choice of the player to move, so the algorithm is **expectiminimax** (with a depth cutoff and an evaluation function in practice, e.g. based on the distances of the two puzzles from their goals).

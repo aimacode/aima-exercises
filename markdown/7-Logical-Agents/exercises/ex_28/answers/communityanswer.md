@@ -1,6 +1,9 @@
 **a.** The neighbors of [1,1] are [1,2], [2,1] and [2,2]. Exactly two of them contain mines:
+
 $$(X_{1,2} \land X_{2,1} \land \lnot X_{2,2}) \lor (X_{1,2} \land \lnot X_{2,1} \land X_{2,2}) \lor (\lnot X_{1,2} \land X_{2,1} \land X_{2,2}) .$$
+
 In CNF the same assertion is "at least two" and "at most two":
+
 $$(X_{1,2} \lor X_{2,1}) \land (X_{1,2} \lor X_{2,2}) \land (X_{2,1} \lor X_{2,2}) \land (\lnot X_{1,2} \lor \lnot X_{2,1} \lor \lnot X_{2,2}) .$$
 
 **b.** "Exactly $k$ of the $n$ neighbors" is "at least $k$" and "at most $k$":

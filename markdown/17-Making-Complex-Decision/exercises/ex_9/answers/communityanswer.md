@@ -1,6 +1,9 @@
 **a.** Let $A(s)$ and $B(s)$ be the moves available to each player and $P(s' \mid s,a)$ the transition model (deterministic in a game like that of part (c)). For a terminal state $U_A(s)=U_B(s)=R(s)$; otherwise
+
 $$U_A(s) = R(s) + \max_{a\in A(s)} \sum_{s'} P(s' \mid s,a)\, U_B(s'),$$
+
 $$U_B(s) = R(s) + \min_{b\in B(s)} \sum_{s'} P(s' \mid s,b)\, U_A(s'),$$
+
 since after $A$ moves it is $B$'s turn, and vice versa, and $B$ minimizes $A$'s reward. (A discount factor $\gamma$ can multiply the sums if the game may go on for ever.)
 
 **b.** Start with $U_A=U_B=0$ on the nonterminal states and $U_A=U_B=R(s)$ on the terminal ones, and at each iteration compute new $U_A$ from the old $U_B$ and new $U_B$ from the old $U_A$, using the two equations above (or alternate the two updates, using the latest values, as in Gauss–Seidel). After iteration $k$ the values are the minimax values of the game truncated to $k$ moves. Since the game is deterministic with rewards only at the end, the values are integers and stop changing after finitely many iterations, so the natural termination criterion is that no value changes in a whole iteration. In the general (stochastic or discounted) case, stop when the largest change $\max_s \max(|U_A'(s)-U_A(s)|, |U_B'(s)-U_B(s)|)$ falls below $\epsilon(1-\gamma)/\gamma$, as in one-player value iteration; the update is still a contraction with factor $\gamma$, because max and min are both non-expansive.

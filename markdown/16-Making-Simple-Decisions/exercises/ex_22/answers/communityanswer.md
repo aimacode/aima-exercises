@@ -14,7 +14,9 @@
 | $S_3$ | 2600 | 100 | 1000 |
 
 The utility is additive and linear in money:
+
 $$U = -(Cost + 10\cdot Deaths + 10\cdot Noise),$$
+
 i.e., a value of a statistical life of 10 million dollars and 10,000 dollars of compensation for each seriously affected resident. (A risk-averse utility could be used instead; linearity keeps the computation simple, since then only expected values matter.)
 
 **b.** With $E[traffic]=190$, the expected cost, deaths and noise of each site give

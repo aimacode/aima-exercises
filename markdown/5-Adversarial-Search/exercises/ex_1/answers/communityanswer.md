@@ -4,7 +4,9 @@ With the oracle the opponent becomes part of a deterministic environment, and th
 - **Initial state:** the initial position of the game (if the opponent moves first, the state $\textsc{Result}(s_0, OM(s_0))$).
 - **Actions:** $\textsc{Actions}(s)$, MAX's legal moves.
 - **Transition model:** MAX's move followed by the predicted reply,
+
 $$\textsc{Result}'(s,a) = \begin{cases} s' & \text{if } s' = \textsc{Result}(s,a) \text{ is terminal},\\ \textsc{Result}(s', OM(s')) & \text{otherwise.}\end{cases}$$
+
 - **Goal test:** $\textsc{Terminal-Test}$.
 - **Objective:** there is no step cost; the quality of a path is the utility $\textsc{Utility}(s,\textit{MAX})$ of the terminal state where it ends, to be maximized.
 

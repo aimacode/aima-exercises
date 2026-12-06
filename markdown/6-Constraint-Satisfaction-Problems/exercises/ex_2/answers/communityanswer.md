@@ -3,7 +3,9 @@
 **b.** Each $K_i$ takes values in the set of squares $\{(r,c) : 1 \le r, c \le n\}$, i.e., $n^2$ values.
 
 **c.** Every pair of knights $K_i, K_j$, $i \ne j$, is constrained: they must be on different squares, and not a knight's move apart:
+
 $$K_i = (r_i, c_i),\ K_j = (r_j, c_j): \quad (r_i, c_i) \ne (r_j, c_j) \ \text{ and } \ \{|r_i - r_j|, |c_i - c_j|\} \ne \{1, 2\}.$$
+
 The knights are interchangeable, so to avoid exploring the same placement $k!$ times one can add the symmetry-breaking constraints $K_1 < K_2 < \cdots < K_k$ in some order of the squares (e.g. row by row).
 
 With one Boolean variable $X_{r,c}$ per square, the binary constraints are $\neg(X_{r,c} \wedge X_{r',c'})$ for every pair of squares a knight's move apart, plus the global constraint $\sum_{r,c} X_{r,c} = k$.

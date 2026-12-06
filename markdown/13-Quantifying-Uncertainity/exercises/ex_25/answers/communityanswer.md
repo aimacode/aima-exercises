@@ -10,6 +10,7 @@ i.e., $a = P(x, y, z)$, $b = P(x, y, \lnot z)$, $c = P(x, \lnot y, z)$, $d = P(x
 $$
 a(a + c + e + g) = (a + c)(a + e), \quad c(a + c + e + g) = (a + c)(c + g),
 $$
+
 $$
 e(a + c + e + g) = (e + g)(a + e), \quad g(a + c + e + g) = (e + g)(c + g),
 $$

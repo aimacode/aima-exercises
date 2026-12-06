@@ -1,7 +1,11 @@
 **Ternary constraint $A + B = C$.** Introduce an auxiliary variable $X$ whose domain is the set of triples that satisfy the constraint:
+
 $$D_X = \{(a, b, c) : a \in D_A,\ b \in D_B,\ c \in D_C,\ a + b = c\}$$
+
 (finite, since the domains are finite). Replace the ternary constraint by three binary constraints between $X$ and the original variables:
+
 $$\textit{first}(X) = A, \qquad \textit{second}(X) = B, \qquad \textit{third}(X) = C.$$
+
 Any solution of the original constraint $(a, b, c)$ gives a solution of the new ones with $X = (a,b,c)$, and conversely, if the three binary constraints hold, then $(A, B, C) = X$, which is a triple with $A + B = C$. So the two problems have the same solutions on $A$, $B$, $C$.
 
 (The hint's version with pairs works the same way: let $X$ range over pairs $(a, b)$ with $a + b \in D_C$, and use the binary constraints "$A$ is the first element of $X$", "$B$ is the second element of $X$" and "$C$ is the sum of the elements of $X$".)

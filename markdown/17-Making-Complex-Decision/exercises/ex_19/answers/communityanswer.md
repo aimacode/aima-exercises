@@ -14,7 +14,9 @@ Since the game is symmetric, its value is 0, and a mixed strategy is an equilibr
 - W loses to R, P and S and beats F, so W earns $f - 3p$.
 
 The mix is an equilibrium if none of these is positive: $w \le f$, $3p \le w$, $f \le 3p$, which together force $f = w = 3p$. With $3p+f+w=1$ this gives
+
 $$p = \tfrac19, \qquad f = w = \tfrac13,$$
+
 i.e., play rock, paper and scissors with probability $1/9$ each, and fire and water with probability $1/3$ each. Every pure strategy then earns exactly 0 against it, so the value of the game is 0. Solving the linear program of the game confirms that this is the unique equilibrium strategy.
 
 Intuitively, fire is the strongest single move (it beats three of the five), but water exists only to beat fire; the equilibrium therefore plays fire and its only counter, water, as often as the whole rock–paper–scissors block together.

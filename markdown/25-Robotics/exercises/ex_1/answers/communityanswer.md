@@ -1,8 +1,11 @@
 I assume that the robot observes $z$, so the particle weights are $w = (0.8, 0.4, 0.1, 0.1)$ for $x_1, \ldots, x_4$. With the uniform prior, the true posterior is
+
 $$P(x_i \mid z) = \frac{w_i}{\sum_j w_j} = \left(\tfrac{4}{7}, \tfrac{2}{7}, \tfrac{1}{14}, \tfrac{1}{14}\right) = (0.5714,\ 0.2857,\ 0.0714,\ 0.0714)\ .$$
 
 **a.** Let $n_i$ be the number of the $N$ initial particles at $x_i$; $(n_1,\ldots,n_4)$ is multinomial with parameters $N$ and $\frac{1}{4}$ each. Given the counts, the resampled particle is at $x_i$ with probability $n_i w_i / \sum_j n_j w_j$, so
+
 $$Q_N(x_i) = \sum_{n_1+\cdots+n_4 = N} \frac{N!}{n_1!\cdots n_4!}\,\frac{1}{4^N}\ \frac{n_i w_i}{\sum_j n_j w_j}\ .$$
+
 For $N = 1$ the single particle is resampled whatever its weight, so $Q_1$ is uniform. Evaluating the sum exactly:
 
 | $N$ | $Q_N(x_1)$ | $Q_N(x_2)$ | $Q_N(x_3)$ | $Q_N(x_4)$ | $KL(Q_N, P)$ | $KL(P, Q_N)$ |

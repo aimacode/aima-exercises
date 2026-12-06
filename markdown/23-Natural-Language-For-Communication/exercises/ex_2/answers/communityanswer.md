@@ -11,7 +11,9 @@ X &\rightarrow w & &[P(W = w \mid X)\,P(STOP \mid X)]
 for all state values $X, Y$ and words $w$. The rules for each left-hand side have probabilities summing to 1: for $S$ because the prior is a distribution, and for $X$ because $\sum_w P(w \mid X)\big(\sum_Y P(Y\mid X) + P(STOP\mid X)\big) = 1$.
 
 A derivation has the form $S \Rightarrow X_0 \Rightarrow w_0\,X_1 \Rightarrow w_0 w_1 X_2 \Rightarrow \cdots \Rightarrow w_0 \ldots w_T$, so there is a one-to-one correspondence between parse trees of a sentence and state sequences $X_0, \ldots, X_T$ that generate it, and the probability of the tree is
+
 $$P(X_0)\prod_{t=0}^{T-1} P(w_t \mid X_t)\,P(X_{t+1}\mid X_t)\cdot P(w_T \mid X_T)\,P(STOP \mid X_T) = P(X_{0:T}, w_{0:T}, \text{stop after } T)\ ,$$
+
 the HMM probability of that state sequence and sentence. Summing over trees, the PCFG gives every sentence the same probability as the HMM, and the most probable parse is the Viterbi state sequence. (If the HMM has no stop state and is used for sentences of a given length $T$, the same construction works with nonterminals indexed by the number of words still to generate, $X_k \rightarrow w\ Y_{k-1}$ and $X_0 \rightarrow w$, a finite grammar for each $T$.)
 
 The rules can also be put in Chomsky normal form by separating emission and transition: $X \rightarrow W_X\ Y$ with probability $P(Y \mid X)$, $X \rightarrow W_X$ with probability $P(STOP \mid X)$ (a unit rule, which can be folded into the next level), and $W_X \rightarrow w$ with probability $P(w \mid X)$.

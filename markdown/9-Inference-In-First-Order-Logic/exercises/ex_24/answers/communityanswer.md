@@ -1,7 +1,9 @@
 **a.**
+
 $$\exists\,p\;\forall\,q\;\; S(p,q) \Leftrightarrow \lnot S(q,q)$$
 
 **b.** Skolemizing $p$ with a constant $P$ and splitting the biconditional:
+
 $$S(P,q) \lor S(q,q) \qquad\qquad \lnot S(P,q) \lor \lnot S(q,q)$$
 
 **c.**

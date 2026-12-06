@@ -1,7 +1,9 @@
 The man is the speaker's son.
 
 Write $Me$ for the speaker and $M$ for the man, and use the family axioms: a father is a male parent, a son is a male child ($Child(c,p) \Leftrightarrow Parent(p,c)$), and
+
 $$Sibling(x,y) \Leftrightarrow x \neq y \land \exists\,p\;Parent(p,x) \land Parent(p,y).$$
+
 The riddle gives
 
 1. $\lnot\exists\,s\;Sibling(s,Me)$ ("brothers and sisters have I none");

@@ -1,5 +1,7 @@
 The problem is $TWO + TWO = FOUR$, with variables $F, T, U, W, R, O \in \{0,\ldots,9\}$, carries $C_1, C_2, C_3 \in \{0,1\}$, and constraints
+
 $$O + O = R + 10 C_1, \quad C_1 + W + W = U + 10 C_2, \quad C_2 + T + T = O + 10 C_3, \quad C_3 = F,$$
+
 plus $\textit{Alldiff}(F,T,U,W,R,O)$ and $F \ne 0$, $T \ne 0$ (no leading zeros), which are applied to the initial domains.
 
 The column constraints are not binary, so forward checking is applied in its natural generalization: after each assignment, every constraint that contains the assigned variable removes from the domains of its unassigned variables the values that can no longer satisfy it, and *Alldiff* removes the assigned digit from the other letters. MRV ties are broken by the degree heuristic (most constraints on unassigned variables), and values are tried in least-constraining order (the value that leaves the largest total number of values in the other domains first).
@@ -17,5 +19,7 @@ The column constraints are not binary, so forward checking is applied in its nat
 10. **Choose $W$:** $W = 3$. All variables are assigned.
 
 The solution is $F=1$, $T=7$, $U=6$, $W=3$, $R=8$, $O=4$ (with $C_1=0$, $C_2=0$, $C_3=1$):
+
 $$734 + 734 = 1468.$$
+
 Only one backtrack was needed. Other orders of the ties lead to other solutions; the puzzle has $7$ in all ($734$, $765$, $836$, $846$, $867$, $928$, $938$ for $TWO$).

@@ -1,7 +1,9 @@
 I take the subset of the family tree made of Elizabeth and Philip, their children Anne and Andrew with their spouses Mark and Sarah, and the grandchildren Peter, Zara, Beatrice and Eugenie, i.e., the 10 people related by the 12 facts
 
 $$Parent(Elizabeth,Anne),\ Parent(Elizabeth,Andrew),\ Parent(Philip,Anne),\ Parent(Philip,Andrew),$$
+
 $$Parent(Anne,Peter),\ Parent(Anne,Zara),\ Parent(Mark,Peter),\ Parent(Mark,Zara),$$
+
 $$Parent(Andrew,Beatrice),\ Parent(Andrew,Eugenie),\ Parent(Sarah,Beatrice),\ Parent(Sarah,Eugenie)\;.$$
 
 Of the ordered pairs, the positive examples of $Ancestor(x,y)$ are the 20 pairs in which $y$ descends from $x$ (the 12 parent pairs and the 8 pairs grandparent-grandchild), and the negative examples are the other 80 ordered pairs of the 10 people (the pairs with $x = y$ included). As in the chapter, the gain of a literal $L$ added to a clause $R$ is

@@ -1,5 +1,7 @@
 The rule is **Existential Introduction**:
+
 $$\frac{\alpha}{\exists\,v\;\alpha'}$$
+
 where $\alpha'$ is obtained from $\alpha$ by replacing one or more occurrences of a ground term $g$ by the variable $v$. The conditions are:
 
 - $g$ is a ground term (it contains no variables), so that no quantifier in $\alpha$ binds anything inside it;

@@ -1,6 +1,7 @@
 I use the predicates $At(o,l)$, $Height(o,h)$, $On(m,b)$ and $Holding(m,o)$, and give each place and object its type through static predicates.
 
 **a.**
+
 $$\begin{array}{l}
 At(Monkey,A) \land At(Bananas,B) \land At(Box,C) \land \\
 Height(Monkey,Low) \land Height(Box,Low) \land Height(Bananas,High) \land \\
@@ -19,7 +20,9 @@ Pushable(Box) \land Climbable(Box) \land Location(A) \land Location(B) \land Loc
 For simplicity the schemas do not move a held object together with the monkey; a more faithful model would add, e.g., a conditional effect to $Go$ and $Push$.
 
 **c.** In situation calculus, with fluents taking a situation argument:
+
 $$\exists\,s\;\exists\,x\;\; At(Box,x,S_0) \land Holding(Monkey,Bananas,s) \land At(Box,x,s).$$
+
 A classical planner cannot express this goal directly, because a classical goal is a condition on the final state only, while this one relates the final state to the initial one. If the initial state is known, as here, the planner can of course be given the goal $Holding(Monkey,Bananas) \land At(Box,C)$; to keep it general one can record the initial position in a static predicate $InitialAt(Box,C)$, which no action changes, and use the goal $InitialAt(Box,x) \land At(Box,x) \land Holding(Monkey,Bananas)$. A solution is then $[Go(A,C), Push(Box,C,B), ClimbUp(Box,B), Grasp(Bananas,B,High), ClimbDown(Box), Push(Box,B,C)]$.
 
 **d.** Add a static predicate $Heavy$ and make the effect on the object conditional, so that pushing a heavy object leaves everything where it is:

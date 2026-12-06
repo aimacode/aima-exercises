@@ -1,5 +1,7 @@
 **a.** The approximate ADP agent keeps the model update of the passive ADP agent (the counts $N_{sa}$ and $N_{s'|sa}$ and the estimates $P(s' \mid s, a) = N_{s'|sa}/N_{sa}$), and replaces the full policy evaluation after each percept by at most $B$ Bellman updates
+
 $$U(x) \leftarrow R(x) + \gamma \sum_{x'} P(x' \mid x, \pi(x))\, U(x')\ ,$$
+
 taken from a priority queue. The queue is initialized with the state $s$ from which the last transition was made, since its model is the only one that has changed. When a state $x$ is updated and its utility moves by $\Delta(x)$, each predecessor $p$ of $x$ (i.e., each state with $P(x \mid p, \pi(p)) > 0$ in the learned model) is pushed with priority $\Delta(x)\, P(x \mid p, \pi(p))$, a bound on the change that the update of $x$ may cause in $U(p)$. In aima-python this can be written as a subclass of `PassiveADPAgent`:
 
 ```python

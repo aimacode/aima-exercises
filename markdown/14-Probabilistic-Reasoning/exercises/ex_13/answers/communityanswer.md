@@ -33,6 +33,8 @@ i.e., the arcs are $T\rightarrow G$, $T\rightarrow F_G$, $F_G\rightarrow G$, $G\
 | $high$ | $t$ | 0 |
 
 **e.** Given $\lnot f_A$, the alarm sounds iff $G=high$, so the evidence $a, \lnot f_A, \lnot f_G$ is equivalent to $G=high, \lnot f_G$ (and $F_A$ is independent of $T$). Write $p=P(T=high)$, $g_h = P(f_G \mid T=high)$, $g_n = P(f_G \mid T=normal)$. Then
+
 $$P(T=high \mid a, \lnot f_A, \lnot f_G) = \frac{P(T=high)P(\lnot f_G \mid T=high)P(G=high \mid T=high,\lnot f_G)}{\sum_{t} P(t)P(\lnot f_G \mid t)P(G=high \mid t,\lnot f_G)}
 = \frac{p\,(1-g_h)\,x}{p\,(1-g_h)\,x + (1-p)\,(1-g_n)\,(1-x)}.$$
+
 The terms $P(a \mid G=high,\lnot f_A)=1$ and $P(\lnot f_A)$ appear in both numerator and denominator and cancel. Note that $y$ does not appear, since the gauge is known to be working.

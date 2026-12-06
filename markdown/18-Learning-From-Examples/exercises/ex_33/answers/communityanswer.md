@@ -3,7 +3,9 @@ Two facts do all the work. A labeling is realized by a linear separator iff ther
 **Lemma 1 (independent points can always be separated).** If $\mathbf{x}_1,\ldots,\mathbf{x}_N \in \mathbb{R}^d$ are affinely independent, then $N \le d+1$, and for any labels $y_i \in \{+1,-1\}$ the linear system $\mathbf{w}\cdot\mathbf{x}_i + b = y_i$, $i = 1,\ldots,N$, has a solution: its matrix has rows $(\mathbf{x}_i, 1)$, which are linearly independent exactly because the points are affinely independent, so the $N$ equations in the $d+1$ unknowns $(\mathbf{w}, b)$ are consistent. The resulting $\mathbf{w}, b$ separate the points as required.
 
 **Lemma 2 (Radon).** Any $d+2$ points in $\mathbb{R}^d$ can be split into two groups whose convex hulls intersect. Indeed, $d+2$ points in $\mathbb{R}^d$ are affinely dependent: there are $\lambda_i$, not all zero, with $\sum_i \lambda_i \mathbf{x}_i = \mathbf{0}$ and $\sum_i \lambda_i = 0$. Let $P = \{i : \lambda_i > 0\}$ and $Q = \{i : \lambda_i < 0\}$ (both nonempty) and $s = \sum_{i\in P}\lambda_i = \sum_{i\in Q}(-\lambda_i)$; then
+
 $$\mathbf{p} = \sum_{i\in P}\frac{\lambda_i}{s}\,\mathbf{x}_i = \sum_{i\in Q}\frac{-\lambda_i}{s}\,\mathbf{x}_i$$
+
 lies in both convex hulls. If the points in $P$ are labeled positive and those in $Q$ negative, no separator exists: $\mathbf{w}\cdot\mathbf{x}+b$ is an affine function, so its value at $\mathbf{p}$ is the same convex combination of its values at the points, which would have to be both $> 0$ (from $P$) and $< 0$ (from $Q$).
 
 **a.** Three non-collinear points in the plane are affinely independent, so Lemma 1 with $d = 2$ applies. Concretely: if all labels are equal, any line with all points on one side works; otherwise one point has a label different from the other two, and a line parallel to the segment joining those two, placed between it and the odd point, separates them (it exists because the odd point is not on the line through the other two).

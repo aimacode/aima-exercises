@@ -1,7 +1,9 @@
 In the $4\times3$ world each action moves in the intended direction with probability 0.8 and at right angles with probability 0.1 each; a move into a wall or into the obstacle at (2,2) leaves the agent where it is. I treat the two terminal states (4,3) and (4,2) as absorbing: once the agent enters one, the remaining actions have no effect.
 
 Let $\mathbf{b}_k$ be the distribution of the state after $k$ actions, with $\mathbf{b}_0$ concentrated on (1,1). Then
+
 $$b_{k+1}(s') = \sum_s P(s' \mid s, a_{k+1})\, b_k(s).$$
+
 After $Up$, $b_1$: (1,2) 0.8, (1,1) 0.1, (2,1) 0.1. After the second $Up$: (1,3) 0.64, (1,2) 0.24, (2,1) 0.09, (1,1) 0.02, (3,1) 0.01; and so on; carrying the computation through the five actions (exactly, the probabilities are multiples of $10^{-5}$) gives
 
 | state | (1,1) | (1,2) | (1,3) | (2,1) | (2,3) | (3,1) | (3,2) | (3,3) | (4,1) | (4,2) | (4,3) |
