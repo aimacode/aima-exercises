@@ -5,7 +5,9 @@ Figure <a class="insideBookFigRef" target="_blank" href="https://aimacode.githu
 
 1.  Section <a class="sectionRef" title="" href="#">exact-inference-section</a> applies variable
     elimination to the query
+
     $${\textbf{P}}({Burglary}{ {\,|\,}}{JohnCalls}{ {\,=\,}}{true},{MaryCalls}{ {\,=\,}}{true})\ .$$
+
     Perform the calculations indicated and check that the answer
     is correct.<br>
 

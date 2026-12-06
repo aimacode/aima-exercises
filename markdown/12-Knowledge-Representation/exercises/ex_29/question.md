@@ -11,12 +11,15 @@ must use the following grammar for product descriptions:<br>
 $$
 Description \rightarrow Category \space [Connector \space Modifier]*
 $$
+
 $$
 Connector \rightarrow "with" \space | "and" | ","
 $$
+
 $$
 Modifier \rightarrow Attribute \space |\space Attribute \space Op \space Value
 $$
+
 $$
 Op \rightarrow "=" | "\gt" | "\lt"
 $$
