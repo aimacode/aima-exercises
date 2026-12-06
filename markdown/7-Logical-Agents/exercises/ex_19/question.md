@@ -4,7 +4,9 @@ This question considers representing satisfiability (SAT) problems as
 CSPs.<br>
 
 1.  Draw the constraint graph corresponding to the SAT problem
+
     $$(\lnot X_1 \lor X_2) \land (\lnot X_2 \lor X_3) \land \ldots \land (\lnot X_{n-1} \lor X_n)$$
+
     for the particular case $n{ {\,=\,}}4$.<br>
 
 2.  How many solutions are there for this general SAT problem as a

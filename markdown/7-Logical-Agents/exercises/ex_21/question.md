@@ -2,8 +2,9 @@
 
 A propositional <i>2-CNF</i> expression is a conjunction of
 clauses, each containing <i>exactly 2</i> literals, e.g.,
+
 $$(A\lor B) \land (\lnot A \lor C) \land (\lnot B \lor D) \land (\lnot
-  C \lor G) \land (\lnot D \lor G)\ .$$<br>
+  C \lor G) \land (\lnot D \lor G)\ .$$
 
 1.  Prove using resolution that the above sentence entails $G$.<br>
 

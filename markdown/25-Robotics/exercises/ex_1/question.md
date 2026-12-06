@@ -37,7 +37,10 @@ probability distribution over $X$.<br>
 
 2.  The difference between two probability distributions $P$ and $Q$ can
     be measured by the KL divergence, which is defined as
-    $${KL}(P,Q) = \sum_i P(x_i)\log\frac{P(x_i)}{Q(x_i)}\ .$$ What are
+
+    $${KL}(P,Q) = \sum_i P(x_i)\log\frac{P(x_i)}{Q(x_i)}\ .$$
+
+    What are
     the KL divergences between the distributions in (a) and the true
     posterior?<br>
 

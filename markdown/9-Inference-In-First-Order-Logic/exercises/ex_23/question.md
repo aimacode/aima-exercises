@@ -6,6 +6,7 @@ clauses:<br>
 $$
 Ancestor(Mother(x),x)
 $$
+
 $$
 Ancestor(x,y) \land Ancestor(y,z) \implies Ancestor(x,z)
 $$
