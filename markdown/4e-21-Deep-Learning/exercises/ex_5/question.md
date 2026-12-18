@@ -13,25 +13,25 @@ $$y_1 = \frac{exp(s_1)}{exp(s_1) + exp(s_2)} \qquad y_2 = \frac{exp(s_2)}{exp(s_
 
 1.  Forward propagation: suppose for this part only, $x_1 = 3, x_2 = 5, w_{11} = -10, w_{12} = 7, w_{21} = 2, w_{22} = 5, w_{31} = 4, w_{32} = -4$. What are the values of the internal nodes? Please simplify any fractions.<br>
 
-    1.  $h_1$
+    1.  $h_1$<br>
 
-    2.  $s_1$
+    2.  $s_1$<br>
 
     3.  $y_2$<br>
 
 2.  Back-propagation: compute the following gradients analytically in terms of the variables in the network ($x_1, x_2, h_1, h_2, h_3, r_1, r_2, r_3, s_1, s_2, y_1, y_2$) or the weights $w_{11}, w_{12}, w_{21}, w_{22}, w_{31}, w_{32}$. In some cases, the gradient depends on the value of nodes which may cause some of the ReLU nodes to be active (linear region) or inactive (flat region). In such cases, list each possible expression for the derivative and the conditions under which it is valid.<br>
 
-    1.  $\frac{\partial h_2}{\partial x_1}$
+    1.  $\frac{\partial h_2}{\partial x_1}$<br>
 
-    2.  $\frac{\partial h_1}{\partial w_{21}}$
+    2.  $\frac{\partial h_1}{\partial w_{21}}$<br>
 
-    3.  $\frac{\partial r_3}{\partial w_{31}}$
+    3.  $\frac{\partial r_3}{\partial w_{31}}$<br>
 
-    4.  $\frac{\partial s_1}{\partial r_1}$
+    4.  $\frac{\partial s_1}{\partial r_1}$<br>
 
-    5.  $\frac{\partial s_1}{\partial x_1}$
+    5.  $\frac{\partial s_1}{\partial x_1}$<br>
 
-    6.  $\frac{\partial y_2}{\partial s_2}$
+    6.  $\frac{\partial y_2}{\partial s_2}$<br>
 
     7.  $\frac{\partial y_1}{\partial x_1}$<br>
 
