@@ -5,7 +5,8 @@ permalink: /4e/names/
 ---
 
 The 4th edition refers to its online exercises by names such as Exercise 6.NARY, where the number is the
-chapter. This table gives the page of each name that the book cites; the search box accepts these names too.
+chapter. This table gives the page of each name that the book cites, or that the authors' exercise files give;
+the search box accepts these names too.
 
 | Name | Exercise (3rd-edition number) |
 |------|-------------------------------|
@@ -87,9 +88,19 @@ chapter. This table gives the page of each name that the book cites; the search 
 | 20.LINR | [20.6]({{ site.baseurl }}/bayesian-learning-exercises/ex_6/) |
 | 20.MLPA | [20.9]({{ site.baseurl }}/bayesian-learning-exercises/ex_9/) |
 | 20.NORX | [20.7]({{ site.baseurl }}/bayesian-learning-exercises/ex_7/) |
-| 21.BPRE | not on this site yet |
-| 21.SMSG | not on this site yet |
-| 21.SOFG | not on this site yet |
+| 21.188-BAPR | [new in the 4th edition]({{ site.baseurl }}/4e/21/188-BAPR/) |
+| 21.188-GENA | [new in the 4th edition]({{ site.baseurl }}/4e/21/188-GENA/) |
+| 21.188-LOFU | [new in the 4th edition]({{ site.baseurl }}/4e/21/188-LOFU/) |
+| 21.188-MTXB | [new in the 4th edition]({{ site.baseurl }}/4e/21/188-MTXB/) |
+| 21.188-OFUF | [new in the 4th edition]({{ site.baseurl }}/4e/21/188-OFUF/) |
+| 21.BPRE | [new in the 4th edition]({{ site.baseurl }}/4e/21/BPRE/) |
+| 21.LNNE | [18.29]({{ site.baseurl }}/concept-learning-exercises/ex_29/) |
+| 21.NNDS | [new in the 4th edition]({{ site.baseurl }}/4e/21/NNDS/) |
+| 21.NNRE | [18.32]({{ site.baseurl }}/concept-learning-exercises/ex_32/) |
+| 21.NXOR | [18.24]({{ site.baseurl }}/concept-learning-exercises/ex_24/) |
+| 21.SMSG | [new in the 4th edition]({{ site.baseurl }}/4e/21/SMSG/) |
+| 21.SOFG | [new in the 4th edition]({{ site.baseurl }}/4e/21/SOFG/) |
+| 21.TSOH | [18.31]({{ site.baseurl }}/concept-learning-exercises/ex_31/) |
 | 22.APLM | [21.7]({{ site.baseurl }}/reinforcement-learning-exercises/ex_7/) |
 | 22.EPOM | not on this site yet |
 | 22.PRSW | [21.3]({{ site.baseurl }}/reinforcement-learning-exercises/ex_3/) |

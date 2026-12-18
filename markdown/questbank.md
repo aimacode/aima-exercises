@@ -6111,3 +6111,102 @@ breadcrumb: questionbank
         <p class="card-text">{% include_relative 26-Philosophical-Foundations/exercises/ex_12/question.md %}</p>
     </div>
 </div>
+
+<br>
+<div class="card">
+    <div class="card-header p-2">
+        <a href='{{ site.baseurl }}/4e/21/188-LOFU/' class="p-2">Exercise 21.188-LOFU (new in the 4th edition)</a>
+        <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch4e21ex1');" href="#"><i id="ch4e21ex1" class="fas fa-bookmark" style="color:white"></i></button>
+    </div>
+    <div class="card-body">
+        <p class="card-text">{% include_relative 4e-21-Deep-Learning/exercises/ex_1/question.md %}</p>
+    </div>
+</div>
+
+<br>
+<div class="card">
+    <div class="card-header p-2">
+        <a href='{{ site.baseurl }}/4e/21/SOFG/' class="p-2">Exercise 21.SOFG (new in the 4th edition)</a>
+        <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch4e21ex2');" href="#"><i id="ch4e21ex2" class="fas fa-bookmark" style="color:white"></i></button>
+    </div>
+    <div class="card-body">
+        <p class="card-text">{% include_relative 4e-21-Deep-Learning/exercises/ex_2/question.md %}</p>
+    </div>
+</div>
+
+<br>
+<div class="card">
+    <div class="card-header p-2">
+        <a href='{{ site.baseurl }}/4e/21/SMSG/' class="p-2">Exercise 21.SMSG (new in the 4th edition)</a>
+        <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch4e21ex3');" href="#"><i id="ch4e21ex3" class="fas fa-bookmark" style="color:white"></i></button>
+    </div>
+    <div class="card-body">
+        <p class="card-text">{% include_relative 4e-21-Deep-Learning/exercises/ex_3/question.md %}</p>
+    </div>
+</div>
+
+<br>
+<div class="card">
+    <div class="card-header p-2">
+        <a href='{{ site.baseurl }}/4e/21/NNDS/' class="p-2">Exercise 21.NNDS (new in the 4th edition)</a>
+        <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch4e21ex4');" href="#"><i id="ch4e21ex4" class="fas fa-bookmark" style="color:white"></i></button>
+    </div>
+    <div class="card-body">
+        <p class="card-text">{% include_relative 4e-21-Deep-Learning/exercises/ex_4/question.md %}</p>
+    </div>
+</div>
+
+<br>
+<div class="card">
+    <div class="card-header p-2">
+        <a href='{{ site.baseurl }}/4e/21/188-BAPR/' class="p-2">Exercise 21.188-BAPR (new in the 4th edition)</a>
+        <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch4e21ex5');" href="#"><i id="ch4e21ex5" class="fas fa-bookmark" style="color:white"></i></button>
+    </div>
+    <div class="card-body">
+        <p class="card-text">{% include_relative 4e-21-Deep-Learning/exercises/ex_5/question.md %}</p>
+    </div>
+</div>
+
+<br>
+<div class="card">
+    <div class="card-header p-2">
+        <a href='{{ site.baseurl }}/4e/21/188-MTXB/' class="p-2">Exercise 21.188-MTXB (new in the 4th edition)</a>
+        <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch4e21ex6');" href="#"><i id="ch4e21ex6" class="fas fa-bookmark" style="color:white"></i></button>
+    </div>
+    <div class="card-body">
+        <p class="card-text">{% include_relative 4e-21-Deep-Learning/exercises/ex_6/question.md %}</p>
+    </div>
+</div>
+
+<br>
+<div class="card">
+    <div class="card-header p-2">
+        <a href='{{ site.baseurl }}/4e/21/BPRE/' class="p-2">Exercise 21.BPRE (new in the 4th edition)</a>
+        <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch4e21ex7');" href="#"><i id="ch4e21ex7" class="fas fa-bookmark" style="color:white"></i></button>
+    </div>
+    <div class="card-body">
+        <p class="card-text">{% include_relative 4e-21-Deep-Learning/exercises/ex_7/question.md %}</p>
+    </div>
+</div>
+
+<br>
+<div class="card">
+    <div class="card-header p-2">
+        <a href='{{ site.baseurl }}/4e/21/188-GENA/' class="p-2">Exercise 21.188-GENA (new in the 4th edition)</a>
+        <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch4e21ex8');" href="#"><i id="ch4e21ex8" class="fas fa-bookmark" style="color:white"></i></button>
+    </div>
+    <div class="card-body">
+        <p class="card-text">{% include_relative 4e-21-Deep-Learning/exercises/ex_8/question.md %}</p>
+    </div>
+</div>
+
+<br>
+<div class="card">
+    <div class="card-header p-2">
+        <a href='{{ site.baseurl }}/4e/21/188-OFUF/' class="p-2">Exercise 21.188-OFUF (new in the 4th edition)</a>
+        <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch4e21ex9');" href="#"><i id="ch4e21ex9" class="fas fa-bookmark" style="color:white"></i></button>
+    </div>
+    <div class="card-body">
+        <p class="card-text">{% include_relative 4e-21-Deep-Learning/exercises/ex_9/question.md %}</p>
+    </div>
+</div>

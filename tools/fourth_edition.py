@@ -33,7 +33,7 @@ def strip_ignore(t):
         while dep: dep+={'{':1,'}':-1}.get(t[j],0); j+=1
         t=t[:i]+t[j:]
 chapters=[]
-for d in sorted([x for x in glob.glob(MD+'/[0-9]*-*') if os.path.isdir(x)],key=lambda x:int(os.path.basename(x).split('-')[0])):
+for d in sorted([x for x in glob.glob(MD+'/[0-9]*-*') if os.path.isdir(x) and re.match(r'\d+-',os.path.basename(x))],key=lambda x:int(os.path.basename(x).split('-')[0])):
     C=int(os.path.basename(d).split('-')[0])
     idx=open(d+'/index.md').read()
     perm=re.search(r'permalink: */([^/]+)/',idx).group(1)
@@ -59,6 +59,16 @@ for C,t3,exs in chapters:
         c4=int(nm[0].split('.')[0]) if nm else SEC.get(e['sec'],MAP[C])
         e['names']=nm; e['c4']=c4
         (groups[c4] if c4 else orphans).append(e)
+# the exercises that only the 4th edition has, from latex/<perm>.tex, one folder
+# markdown/4e-<n>-<Title> per chapter; they have no 3rd-edition number, only
+# the name of the authors' source (\begin{exercise}{NAME})
+NEW={21:('4e-21-Deep-Learning','deep-learning-exercises')}
+newex={}
+for c,(d,tex) in NEW.items():
+    nm4=re.findall(r'\\begin\{exercise\}\{([^}]*)\}',open(f'{R}/latex/{tex}.tex').read())
+    assert len(nm4)==len(os.listdir(f'{MD}/{d}/exercises')),d
+    for k,n in enumerate(nm4,1):
+        e=dict(c4=c,k=k,dir=d,name=f'{c}.{n}',url=f'/4e/{c}/{n}/'); groups[c].append(e); newex[e['name']]=e
 
 CARD="""<br>
 <div class="card">
@@ -71,11 +81,22 @@ CARD="""<br>
     </div>
 </div>
 """
+CARD4="""<br>
+<div class="card">
+    <div class="card-header p-2">
+        <a href='{{{{ site.baseurl }}}}{url}' class="p-2">Exercise {name} (new in the 4th edition)</a>
+        <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch4e{c4}ex{k}');" href="#"><i id="ch4e{c4}ex{k}" class="fas fa-bookmark" style="color:white"></i></button>
+    </div>
+    <div class="card-body">
+        <p class="card-text">{{% include_relative {dir}/exercises/ex_{k}/question.md %}}</p>
+    </div>
+</div>
+"""
 def head(e):
     old=f'{e["c3"]}.{e["n"]} in the 3rd edition'
     return f'Exercise {" = ".join(e["names"])} ({old})' if e['names'] else f'Exercise {old}'
 def page(fname,perm,title,intro,exs):
-    body=''.join(CARD.format(head=head(e),**e) for e in exs)
+    body=''.join(CARD4.format(**e) if 'k' in e else CARD.format(head=head(e),**e) for e in exs)
     if not exs: body='\n<p>No exercises for this chapter yet.</p>\n'
     open(f'{MD}/{fname}','w').write(f"""---
 layout: chapter
@@ -94,7 +115,8 @@ for c,t,p in CH4:
     prev=f'<a href="{{{{ site.baseurl }}}}/4e/{c-1}/">&larr; Chapter {c-1}</a>' if c>1 else ''
     nxt=f'<a href="{{{{ site.baseurl }}}}/4e/{c+1}/">Chapter {c+1} &rarr;</a>' if c<28 else ''
     intro=(f'The exercises of chapter {c} of the 4th edition: each card links to the page of the exercise, which '
-           'keeps its 3rd-edition number, and shows the name under which the book cites it, if any. '
+           'keeps its 3rd-edition number, and shows the name under which the book cites it, if any'
+           +('; the exercises new in the 4th edition have only their name. ' if any('k' in e for e in groups[c]) else '. ')+
            f'<a href="{{{{ site.baseurl }}}}/4e/">All chapters</a>. {prev} {nxt}')
     page(f'4e-{c}.md',f'/4e/{c}/',f'{c}. {t}',intro,groups[c])
 page('4e-other.md','/4e/other/','Exercises without a 4th-edition chapter',
@@ -110,10 +132,13 @@ for c,t,p in CH4:
 toc.append('    </ul>\n  </li>\n  <li><a href="{{ site.baseurl }}/4e/other/">Exercises without a 4th-edition chapter</a> ('+str(len(orphans))+')</li>\n</ul>')
 open(R+'/_includes/toc4e.html','w').write('\n'.join(toc)+'\n')
 rows=[]
-for e in sorted(names,key=lambda e:(int(e['name'].split('.')[0]),e['name'])):
+cited={e['name'] for e in names}
+for e in sorted(names+[dict(name=n) for n in newex if n not in cited],key=lambda e:(int(e['name'].split('.')[0]),e['name'])):
     if e.get('c3'):
         ch=[x for x in chapters if x[0]==e['c3']][0][2][e['n']-1]
         rows.append(f"| {e['name']} | [{e['c3']}.{e['n']}]({{{{ site.baseurl }}}}/{ch['perm']}/ex_{e['n']}/) |")
+    elif e['name'] in newex:
+        rows.append(f"| {e['name']} | [new in the 4th edition]({{{{ site.baseurl }}}}{newex[e['name']]['url']}) |")
     else:
         rows.append(f"| {e['name']} | not on this site yet |")
 open(f'{MD}/4e-names.md','w').write("""---
@@ -123,16 +148,19 @@ permalink: /4e/names/
 ---
 
 The 4th edition refers to its online exercises by names such as Exercise 6.NARY, where the number is the
-chapter. This table gives the page of each name that the book cites; the search box accepts these names too.
+chapter. This table gives the page of each name that the book cites, or that the authors' exercise files give;
+the search box accepts these names too.
 
 | Name | Exercise (3rd-edition number) |
 |------|-------------------------------|
 """+'\n'.join(rows)+'\n')
 os.makedirs(R+'/_data',exist_ok=True)
 json.dump({e['name']:{'url':f"/{[x for x in chapters if x[0]==e['c3']][0][2][e['n']-1]['perm']}/ex_{e['n']}/",'c3':e['c3'],'n':e['n']}
-           for e in names if e.get('c3')},open(R+'/_data/names4e.json','w'),indent=1,sort_keys=True)
+           for e in names if e.get('c3')}|{n:{'url':e['url'],'c4':e['c4'],'k':e['k']} for n,e in newex.items()},
+          open(R+'/_data/names4e.json','w'),indent=1,sort_keys=True)
 # canonical_id -> names, for the exercise layout
-json.dump({f"ch{e['c3']}ex{e['n']}":{'chapter':e['c4'],'title':dict((c,t) for c,t,_ in CH4).get(e['c4']),'names':e['names']} for _,_,exs in chapters for e in exs},
+json.dump({f"ch{e['c3']}ex{e['n']}":{'chapter':e['c4'],'title':dict((c,t) for c,t,_ in CH4).get(e['c4']),'names':e['names']} for _,_,exs in chapters for e in exs}
+          |{f"ch4e{e['c4']}ex{e['k']}":{'chapter':e['c4'],'title':dict((c,t) for c,t,_ in CH4)[e['c4']],'names':[e['name']],'url':e['url']} for e in newex.values()},
           open(R+'/_data/exercise4e.json','w'),indent=1)
 open(f'{MD}/4e.md','w').write('''---
 layout: page

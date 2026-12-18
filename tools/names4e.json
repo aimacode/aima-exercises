@@ -486,6 +486,30 @@
   "variant": null
  },
  {
+  "name": "21.NXOR",
+  "c3": 18,
+  "n": 24,
+  "variant": null
+ },
+ {
+  "name": "21.LNNE",
+  "c3": 18,
+  "n": 29,
+  "variant": null
+ },
+ {
+  "name": "21.TSOH",
+  "c3": 18,
+  "n": 31,
+  "variant": null
+ },
+ {
+  "name": "21.NNRE",
+  "c3": 18,
+  "n": 32,
+  "variant": null
+ },
+ {
   "name": "22.APLM",
   "c3": 21,
   "n": 7,

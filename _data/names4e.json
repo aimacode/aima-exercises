@@ -229,6 +229,71 @@
   "n": 7,
   "url": "/bayesian-learning-exercises/ex_7/"
  },
+ "21.188-BAPR": {
+  "c4": 21,
+  "k": 5,
+  "url": "/4e/21/188-BAPR/"
+ },
+ "21.188-GENA": {
+  "c4": 21,
+  "k": 8,
+  "url": "/4e/21/188-GENA/"
+ },
+ "21.188-LOFU": {
+  "c4": 21,
+  "k": 1,
+  "url": "/4e/21/188-LOFU/"
+ },
+ "21.188-MTXB": {
+  "c4": 21,
+  "k": 6,
+  "url": "/4e/21/188-MTXB/"
+ },
+ "21.188-OFUF": {
+  "c4": 21,
+  "k": 9,
+  "url": "/4e/21/188-OFUF/"
+ },
+ "21.BPRE": {
+  "c4": 21,
+  "k": 7,
+  "url": "/4e/21/BPRE/"
+ },
+ "21.LNNE": {
+  "c3": 18,
+  "n": 29,
+  "url": "/concept-learning-exercises/ex_29/"
+ },
+ "21.NNDS": {
+  "c4": 21,
+  "k": 4,
+  "url": "/4e/21/NNDS/"
+ },
+ "21.NNRE": {
+  "c3": 18,
+  "n": 32,
+  "url": "/concept-learning-exercises/ex_32/"
+ },
+ "21.NXOR": {
+  "c3": 18,
+  "n": 24,
+  "url": "/concept-learning-exercises/ex_24/"
+ },
+ "21.SMSG": {
+  "c4": 21,
+  "k": 3,
+  "url": "/4e/21/SMSG/"
+ },
+ "21.SOFG": {
+  "c4": 21,
+  "k": 2,
+  "url": "/4e/21/SOFG/"
+ },
+ "21.TSOH": {
+  "c3": 18,
+  "n": 31,
+  "url": "/concept-learning-exercises/ex_31/"
+ },
  "22.APLM": {
   "c3": 21,
   "n": 7,

@@ -2372,7 +2372,9 @@
  "ch18ex24": {
   "chapter": 21,
   "title": "Deep Learning",
-  "names": []
+  "names": [
+   "21.NXOR"
+  ]
  },
  "ch18ex25": {
   "chapter": 21,
@@ -2397,7 +2399,9 @@
  "ch18ex29": {
   "chapter": 21,
   "title": "Deep Learning",
-  "names": []
+  "names": [
+   "21.LNNE"
+  ]
  },
  "ch18ex30": {
   "chapter": 21,
@@ -2407,12 +2411,16 @@
  "ch18ex31": {
   "chapter": 21,
   "title": "Deep Learning",
-  "names": []
+  "names": [
+   "21.TSOH"
+  ]
  },
  "ch18ex32": {
   "chapter": 21,
   "title": "Deep Learning",
-  "names": []
+  "names": [
+   "21.NNRE"
+  ]
  },
  "ch18ex33": {
   "chapter": 19,
@@ -2916,5 +2924,77 @@
   "chapter": 27,
   "title": "Philosophy, Ethics, and Safety of AI",
   "names": []
+ },
+ "ch4e21ex1": {
+  "chapter": 21,
+  "title": "Deep Learning",
+  "names": [
+   "21.188-LOFU"
+  ],
+  "url": "/4e/21/188-LOFU/"
+ },
+ "ch4e21ex2": {
+  "chapter": 21,
+  "title": "Deep Learning",
+  "names": [
+   "21.SOFG"
+  ],
+  "url": "/4e/21/SOFG/"
+ },
+ "ch4e21ex3": {
+  "chapter": 21,
+  "title": "Deep Learning",
+  "names": [
+   "21.SMSG"
+  ],
+  "url": "/4e/21/SMSG/"
+ },
+ "ch4e21ex4": {
+  "chapter": 21,
+  "title": "Deep Learning",
+  "names": [
+   "21.NNDS"
+  ],
+  "url": "/4e/21/NNDS/"
+ },
+ "ch4e21ex5": {
+  "chapter": 21,
+  "title": "Deep Learning",
+  "names": [
+   "21.188-BAPR"
+  ],
+  "url": "/4e/21/188-BAPR/"
+ },
+ "ch4e21ex6": {
+  "chapter": 21,
+  "title": "Deep Learning",
+  "names": [
+   "21.188-MTXB"
+  ],
+  "url": "/4e/21/188-MTXB/"
+ },
+ "ch4e21ex7": {
+  "chapter": 21,
+  "title": "Deep Learning",
+  "names": [
+   "21.BPRE"
+  ],
+  "url": "/4e/21/BPRE/"
+ },
+ "ch4e21ex8": {
+  "chapter": 21,
+  "title": "Deep Learning",
+  "names": [
+   "21.188-GENA"
+  ],
+  "url": "/4e/21/188-GENA/"
+ },
+ "ch4e21ex9": {
+  "chapter": 21,
+  "title": "Deep Learning",
+  "names": [
+   "21.188-OFUF"
+  ],
+  "url": "/4e/21/188-OFUF/"
  }
 }

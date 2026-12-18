@@ -20,7 +20,7 @@ def labels(p):
     return [ ((re.match(r'\s*\[([^\]]*)\]',m.group(2)) or re.search(r'\\label\{([^}]*)\}',m.group(2)) or [None,None])[1]) for m in re.finditer(r'\\begin\{(i|u|)exercise\}(.*?)\\end\{\1exercise\}',t,re.S)]
 XREF={}
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','markdown'))
-for d in sorted(x for x in glob.glob('[0-9]*-*') if os.path.isdir(x)):
+for d in sorted(x for x in glob.glob('[0-9]*-*') if os.path.isdir(x) and re.match(r'\d+-',x)):
     C=int(d.split('-')[0]); idx=open(d+'/index.md').read()
     perm=re.search(r'permalink: *(/[^/]+/)',idx).group(1)
     n=len(os.listdir(d+'/exercises')); L=labels(perm.strip('/')); assert len(L)==n,(d,len(L),n)
@@ -87,7 +87,7 @@ open(cf,'w').write('---'+head+'---'+body); print('xref changed',ch)
 
 # question bank: every exercise of every chapter, in book order
 QB=['---\nlayout: questionbank\ntitle: Question Bank\npermalink: /question_bank/\nbreadcrumb: questionbank\n---\n\n{% include mathjax_support %}\n']
-for d in sorted((x for x in glob.glob('[0-9]*-*') if os.path.isdir(x)),key=lambda x:int(x.split('-')[0])):
+for d in sorted((x for x in glob.glob('[0-9]*-*') if os.path.isdir(x) and re.match(r'\d+-',x)),key=lambda x:int(x.split('-')[0])):
     C=int(d.split('-')[0]); perm=re.search(r'permalink: *(/[^/]+/)',open(d+'/index.md').read()).group(1); L=labels(perm.strip('/'))
     for k,l in enumerate(L,1):
         lab=f' ({l})' if l else ''
@@ -96,6 +96,23 @@ for d in sorted((x for x in glob.glob('[0-9]*-*') if os.path.isdir(x)),key=lambd
     <div class="card-header p-2">
         <a href='{{{{ site.baseurl }}}}{perm}ex_{k}/' class="p-2">Exercise {C}.{k}{lab}</a>
         <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch{C}ex{k}');" href="#"><i id="ch{C}ex{k}" class="fas fa-bookmark" style="color:white"></i></button>
+    </div>
+    <div class="card-body">
+        <p class="card-text">{{% include_relative {d}/exercises/ex_{k}/question.md %}}</p>
+    </div>
+</div>
+""")
+# then the exercises that only the 4th edition has (markdown/4e-<n>-<Title>)
+for d in sorted(glob.glob('4e-*-*/'),key=lambda x:int(x.split('-')[1])):
+    d=d.rstrip('/'); c=int(d.split('-')[1])
+    for k in range(1,len(os.listdir(d+'/exercises'))+1):
+        fm=open(f'{d}/exercises/ex_{k}/index.md').read().split('---\n',2)[1]
+        title=re.search(r'^title: *(.*)$',fm,re.M).group(1); url=re.search(r'^permalink: *(.*)$',fm,re.M).group(1)
+        QB.append(f"""<br>
+<div class="card">
+    <div class="card-header p-2">
+        <a href='{{{{ site.baseurl }}}}{url}' class="p-2">{title} (new in the 4th edition)</a>
+        <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch4e{c}ex{k}');" href="#"><i id="ch4e{c}ex{k}" class="fas fa-bookmark" style="color:white"></i></button>
     </div>
     <div class="card-body">
         <p class="card-text">{{% include_relative {d}/exercises/ex_{k}/question.md %}}</p>

@@ -3,7 +3,7 @@
 Exercises for the book *[Artificial Intelligence: A Modern Approach](https://aima.cs.berkeley.edu)*, online at [aimacode.github.io/aima-exercises](https://aimacode.github.io/aima-exercises/), with the answers of the community.
 
 The 4th edition has no exercises in print: it cites them by names such as Exercise 6.NARY, which the search box of the site accepts.
-The exercises are arranged by the 26 chapters of the 3rd edition, as in the LaTeX sources, and also by the 28 chapters of the 4th edition ([/4e/](https://aimacode.github.io/aima-exercises/4e/)), with the [list of the names](https://aimacode.github.io/aima-exercises/4e/names/) that the 4th edition cites.
+The exercises are arranged by the 26 chapters of the 3rd edition, as in the LaTeX sources, and also by the 28 chapters of the 4th edition, which adds the exercises of the authors that are new in it ([/4e/](https://aimacode.github.io/aima-exercises/4e/)), with the [list of the names](https://aimacode.github.io/aima-exercises/4e/names/) that the 4th edition cites.
 
 ## Installation
 
@@ -18,8 +18,9 @@ then open http://localhost:4000/aima-exercises/.
 
 ## Structure
 
-- `latex/`: the LaTeX sources of the exercises, one file per chapter of the 3rd edition, with the US and the international variants.
+- `latex/`: the LaTeX sources of the exercises, one file per chapter of the 3rd edition, with the US and the international variants, and `deep-learning-exercises.tex` for those new in the 4th edition.
 - `markdown/<n>-<chapter>/`: one chapter of the 3rd edition, with its page `index.md` and one folder `exercises/ex_<k>/` per exercise: `question.md` (the text, included as HTML), `index.md` (its page) and `answers/communityanswer.md` (the answer, when there is one).
+- `markdown/4e-<n>-<chapter>/`: the exercises new in chapter `<n>` of the 4th edition, in the same layout, named as the authors name them (Exercise 21.SOFG).
 - `markdown/4e-*.md`, `_includes/toc4e.html`, `_data/`: the pages of the 4th edition, generated.
 - `figures/`: the figures of the exercises; `crossref.json`: the numbers that the references of the exercises show (figures, sections, pages, exercises, papers).
 - `tools/`: the two scripts that regenerate the pages after an exercise is added or moved (`chapter_pages.py` first, then `fourth_edition.py`).
