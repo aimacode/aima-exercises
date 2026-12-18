@@ -1,0 +1,360 @@
+%%%% Exercises of chapter 21, Deep Learning, that are new in the 4th edition
+%%%% (the others are in concept-learning-exercises.tex, section 18.10): the
+%%%% questions of the authors' source, without the answers.
+
+\newcommand{\halfnormsq}[1]{\frac{1}{2}\left\lVert#1\right\rVert^2}
+
+%%%% 21.1: Simple Feedforward Networks (1 exercise)
+%%%% ==============================================
+
+\begin{exercise}{188-LOFU}
+
+You would like to train a neural network to classify digits. Your network takes as input an image and outputs probabilities for each of the 10 classes, 0-9. The network's prediction is the class that it assigns the highest probability to. From the following functions, select all that would be suitable loss functions to minimize using gradient descent:
+
+\begin{enumerate}[(A)]
+\item The square of the difference between the correct digit and the digit predicted by your network
+\item The probability of the correct digit under your network
+\item The negative log-probability of the correct digit under your network
+\end{enumerate}
+
+
+\end{exercise}
+% name=21.188-LOFU section=21.1
+
+%%%% 21.2: Computation Graphs for Deep Learning (5 exercises)
+%%%% ========================================================
+
+\begin{exercise}{SOFG}
+A softmax layer in a neural network takes an input vector \(\x\) and produces an output vector \(\y\), where
+\[
+   y_j = \frac{e^{x_j}}{\sum_{k\eq 1}^{\Vcount} e^{x_k}}\,.
+\]
+\begin{enumerate}
+\item Obtain the derivatives \(\partial y_j/\partial x_i\) in terms of \(x\)-values for the cases \(i\eq j\) and \(i\neq j\).
+\item Re-express the derivatives in terms of \(y\)-values.
+\item What can you say about the signs of the derivatives?
+\item Using the indicator function \(\mbf{1}(i\eq j)\), which has value 1 if \(i\eq j\) and 0 otherwise,
+combine your two expressions from part (b) into a single expression for the derivative \(\partial y_j/\partial x_i\).
+\end{enumerate}
+\end{exercise}
+% name=21.SOFG section=21.2
+
+\begin{exercise}{SMSG}
+A softmax layer in a neural network takes an input vector \(\x\) and produces an output vector \(\y\), where
+\[
+   y_j = \frac{e^{x_j}}{\sum_{k\eq 1}^{\Vcount} e^{x_k}}\,.
+\]
+Show that the sigmoid function is equivalent to a softmax with \(\Vcount\eq 2\).
+\end{exercise}
+% name=21.SMSG section=21.2
+
+\begin{exercise}{NNDS} \prgex
+This exercise asks you to implement the beginnings of a simple deep learning package.
+\begin{enumerate}
+\item Implement a data structure for general computation graphs, as described in 
+\secref{basic-networks-section}, and define the node types required to support
+feed-forward neural networks with a variety of activation functions.
+\item Write a function that computes the outputs of the computation graph
+given the inputs.
+\item Now write a function that computes the error for a labelled example.
+\item Finally, implement the local back-propagation algorithm based on
+\eqrefs{back-prop-incoming-equation}{back-prop-outgoing-equation} and use it to
+create a stochastic gradient descent learning algorithm for a set of examples.
+\end{enumerate}
+\end{exercise}
+% name=21.NNDS section=21.2
+
+\begin{figure}[tbp]
+\figboxnewstretch{0.9}{figures/relu-softmax-network.svg}
+\scaption{A neural network that combines linear, ReLu, and softmax functions.}
+\label{relu-softmax-network-figure}
+\end{figure}%
+
+\begin{exercise}{188-BAPR}
+
+%% Origin: \begin{verbatim}su19_final_mesut_Backprop_SU19\end{verbatim}
+  
+The network in \sfigref{relu-softmax-network-figure} is a neural network with inputs $x_1$ and $x_2$, and outputs $y_1$ and $y_2$. All variables are scalar values. Note that $ReLU(x) = \max(0, x)$.
+The expressions for the internal nodes in the network are as follows:
+
+$h_1 = w_{11} x_1 + w_{12} x_2$\quad\quad $h_2 = w_{21} x_1 + w_{22} x_2$\quad\quad $h_3 = w_{31} x_1 + w_{32} x_2$
+
+$r_1 = ReLU(h_1)$\quad\quad$r_2 = ReLU(h_2)$\quad\quad$r_3 = ReLU(h_3)$
+
+$s_1 = x_1 + r_1 + r_2$\quad\quad$s_2 = x_2 + r_2 + r_3$
+
+$y_1 = \frac{exp(s_1)}{exp(s_1) + exp(s_2)}$\quad\quad$y_2 = \frac{exp(s_2)}{exp(s_1) + exp(s_2)}$
+
+\begin{enumerate}
+\item  
+
+\textbf{Forward propagation}
+
+Suppose for this part only, $x_1 = 3, x_2 = 5, w_{11} = -10, w_{12} = 7, w_{21} = 2, w_{22} = 5, w_{31} = 4, w_{32} = -4$. What are the values of the internal nodes? Please simplify any fractions.
+\begin{multicols}{3}
+\begin{enumerate}
+\item $h_1$
+\columnbreak
+
+\item $s_1$
+\columnbreak
+
+\item $y_2 $
+\end{enumerate}
+\end{multicols}
+
+
+
+
+\item  \textbf{Back-propagation}
+
+Compute the following gradients analytically in terms of the variables in the network ($x_1, x_2, h_1, h_2, h_3, r_1, r_2, r_3, s_1, s_2, y_1, y_2$) or the weights $w_{11}, w_{12}, w_{21}, w_{22}, w_{31}, w_{32}$. In some cases, the gradient depends on the value of nodes which may cause some of the ReLu nodes to be active (linear region) or inactive (flat region). In such cases, list each possible expression for the derivative and the conditions under which it is valid.
+
+
+
+\begin{multicols}{3}
+\begin{enumerate}
+\item 
+$\frac{\partial h_2}{\partial x_1}$
+
+
+\item 
+$\frac{\partial h_1}{\partial w_{21}}$
+
+
+\item 
+$\frac{\partial r_3}{\partial w_{31}}$
+
+\columnbreak
+
+
+\item 
+$\frac{\partial s_1}{\partial r_1}$
+
+\item 
+$\frac{\partial s_1}{\partial x_1}$
+
+\item 
+$\frac{\partial y_2}{\partial s_2}$
+\columnbreak
+
+\item 
+$\frac{\partial y_1}{\partial x_1}$
+\end{enumerate}
+\end{multicols}
+
+\item  Briefly explain in words the role played by non-negative values in node $r_2$.
+
+\end{enumerate}
+\end{exercise}
+% name=21.188-BAPR section=21.2
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[] 
+\tikzset{vertex/.style = {shape=circle,draw,minimum size=2.0em}}
+\tikzset{edge/.style = {->,> = latex'}}
+
+\node[vertex] (f) at (2,0) {$\halfnormsq{\cdot}$};
+\coordinate[right=1cm of f] (f1);
+\draw [->] (f) to[] node[auto] {$f$} (f1);
+\node[vertex] (e) at (0,0) {$*$}
+edge [] node[above]{$\mathbf{b}$} (f);
+\node[vertex] (b) at  (-2,-0.5) {$\mathbf{x}$};
+\node[vertex] (a) at  (-2,0.5) {$\mathbf{A}$} ;
+
+\draw[edge] (a) to (e);
+\draw[edge] (b) to (e);
+\draw[edge] (e) to (f);
+\end{tikzpicture}
+\scaption{Graphical depiction of the formula $f = \frac{1}{2}\left\lVert \mathbf{A} \mathbf{x} \right\rVert ^ 2$.}
+\label{matrix-norm-backprop-figure}
+\end{figure}
+
+\begin{exercise}{188-MTXB}
+
+%% Origin: \begin{verbatim}fa17_final_MLQuestionEasier\end{verbatim}
+
+
+In this question we will perform the backward pass algorithm on the formula 
+$$f = \frac{1}{2}\left\lVert \mathbf{A} \mathbf{x} \right\rVert ^ 2\ .$$
+The formula can decomposed into a computation graph as shown in \sfigref{matrix-norm-backprop-figure}. 
+Here, $\mathbf{A} =\begin{bmatrix}A_{11} & A_{12} \\ A_{21}	& A_{22} \\ \end{bmatrix} $, $\mathbf{x} = \begin{bmatrix} x_{1}  \\ x_{2} \\ \end{bmatrix}$, $\mathbf{b} = \mathbf{A} \mathbf{x} = \begin{bmatrix} A_{11}x_1 + A_{12}x_2  \\ A_{21}x_1+A_{22}x_2 \\ \end{bmatrix} = \begin{bmatrix} b_{1} \\ b_{2} \\ \end{bmatrix}$, and $f = \halfnormsq{\mathbf{b}} = \frac{1}{2}\left(b_1^2 + b_2^2 \right)$ is a scalar.
+
+
+\begin{enumerate}
+\item  Calculate the following partial derivatives of $f$.
+
+\begin{enumerate}
+\item 
+Find $\frac{\partial f}{\partial \mathbf{b}} = \begin{bmatrix}  \frac{\partial f}{\partial b_1}\\ \frac{\partial f}{\partial b_2}\\ \end{bmatrix}$. 
+\end{enumerate}
+
+
+\item  Calculate the following partial derivatives of $b_1$.
+\begin{enumerate}
+\item  $\left( \frac{\partial b_1}{\partial A_{11}},\frac{\partial b_1}{\partial A_{12}} \right)$
+
+
+
+\item  $\left( \frac{\partial b_1}{\partial A_{21}},\frac{\partial b_1}{\partial A_{22}} \right)$
+
+
+
+\item  $\left( \frac{\partial b_1}{\partial x_{1}},\frac{\partial b_1}{\partial x_{2}} \right)$
+
+\end{enumerate}
+
+
+\item  Calculate the following partial derivatives of $f$.
+\begin{enumerate}
+\item  $\left( \frac{\partial f}{\partial A_{11}},\frac{\partial f}{\partial A_{12}} \right)$
+
+\item  $\left( \frac{\partial f}{\partial A_{21}},\frac{\partial f}{\partial A_{22}} \right)$
+
+
+\item  $\left( \frac{\partial f}{\partial x_{1}},\frac{\partial f}{\partial x_{2}} \right)$
+\end{enumerate}
+
+
+\item  Now we consider the general case where $\mathbf{A}$ is an $n \times d$ matrix, and $\mathbf{x}$ is a $d \times 1$ vector. As before, $f = \halfnormsq{\mathbf{A} \mathbf{x}}$.
+
+\begin{enumerate}
+\item  Find $\frac{\partial f}{\partial \mathbf{A}}$ in terms of $\mathbf{A}$ and $\mathbf{x}$ only.
+
+\item  Find $\frac{\partial f}{\partial \mathbf{x}}$ in terms of $\mathbf{A}$ and $\mathbf{x}$ only.
+
+\end{enumerate}
+
+
+\end{enumerate}
+\end{exercise}
+% name=21.188-MTXB section=21.2
+
+%%%% 21.4: Learning Algorithms (1 exercise)
+%%%% ======================================
+
+\begin{exercise}{BPRE}
+\secref{back-propagation-section} gives a generic formula for propagating gradients in computation graphs, embodied in
+\eqrefs{back-prop-incoming-equation}{back-prop-outgoing-equation}. Apply this process to the simple network in
+\figref{network-graph-figure} in order to rederive the gradient expressions in \eqrefs{nn-output-weight-gradient-equation}{nn-hidden-weight-gradient-equation}.
+\end{exercise}
+% name=21.BPRE section=21.4
+
+%%%% 21.5: Generalization (2 exercises)
+%%%% ==================================
+
+\begin{exercise}{188-GENA}
+
+%% Origin: \begin{verbatim}sp13_final_ml-generalization\end{verbatim}
+  
+We consider the following different classifiers for classification of samples in a 2-dimensional feature space.
+
+\begin{multicols}{2}
+  \begin{description}
+  \item[PNoBias] Linear perceptron \textit{without} a bias term (features $\begin{bmatrix} x_1 & x_2 \end{bmatrix}^\intercal$)
+  \item[PBias] Linear perceptron with a bias term (features $\begin{bmatrix} 1 & x_1 & x_2 \end{bmatrix}^\intercal$)
+  \item[PQuad] Kernel perceptron with the quadratic kernel function $K(x, z) = (1 + x \cdot z)^2$
+  \item[PCutoff] Kernel perceptron with the kernel function
+          $K(x, z) = \max\{0, 0.01 - ||x - z||_2\}$ ($||a -
+          b||_2$ is the Euclidean distance between $a$ and $b$)
+  \item[1NN] 1-nearest neighbor classifier
+  \item[3NN] 3-nearest neighbor classifier
+  \end{description}
+\end{multicols}
+
+In each of the plots below you are given points from two classes, shown as filled rectangles and open circles.
+For each plot, list all each classifier that will be
+able to perfectly classify all of the training data (or, if none, mark
+``None of these will classify the data perfectly'').
+
+Note that when computing
+the nearest neighbors for a training data point, the training data
+point will be its own nearest neighbor.
+
+\begin{multicols}{2}
+  \begin{enumerate}
+    \item 
+    \begin{minipage}{0.4\textwidth}
+    \begin{figure}[H]
+          \centering \includegraphics[scale=0.25]{figures/generalization-linear-unbiased.svg}
+        \end{figure}
+    \end{minipage}
+    \item 
+    \begin{minipage}{0.4\textwidth}
+    \begin{figure}[H]
+          \centering \includegraphics[scale=0.25]{figures/generalization-linear-biased.svg}
+        \end{figure}
+    \end{minipage}
+    \columnbreak
+    \item 
+    \begin{minipage}{0.4\textwidth}
+    \begin{figure}[H]
+          \centering \includegraphics[scale=0.25]{figures/generalization-quadratic.svg}
+        \end{figure}
+    \end{minipage}
+    \item 
+    \begin{minipage}{0.4\textwidth}
+    \begin{figure}[H]
+          \centering \includegraphics[scale=0.25]{figures/generalization-random.svg}
+        \end{figure}
+    \end{minipage}
+\end{enumerate}
+\end{multicols}
+
+
+\end{exercise}
+% name=21.188-GENA section=21.5
+
+\begin{exercise}{188-OFUF}
+
+\begin{enumerate}
+\item 
+Suppose you train a classifier and test it on a held-out validation set.
+It gets 80\% classification accuracy on the training set and 20\% classification accuracy on the validation set.
+
+\begin{enumerate}
+    \item From what problem is your model most likely suffering? Underfitting or Overfitting?
+    
+    \item To improve your classifier's performance on the validation set, should you add extra feature or remove some features? Please justify.
+    
+    \item To improve your classifier's performance on the validation set, should you collect more training data or throw out some training data? Please justify.
+    
+    
+\end{enumerate}
+
+
+
+
+\item 
+Suppose you train a classifier and test it on a held-out validation set.
+It gets 30\% classification accuracy on the training set and 30\% classification accuracy on the validation set.
+
+\begin{enumerate}
+    \item From what problem is your model most likely suffering? Underfitting or Overfitting?
+    
+    \item To improve your classifier's performance on the validation set, should you add extra feature or remove some features? Please justify.
+    
+    \item To improve your classifier's performance on the validation set, should you collect more training data or throw out some training data? Please justify.
+\end{enumerate}
+
+
+
+\item 
+Your boss provides you with an image dataset in which some of the images contain
+your company's logo, and others contain competitors' logos.  You are tasked to
+code up a classifier to distinguish your company's logos from competitors'
+logos.  You complete the assignment quickly and even send your boss your code
+for training the classifier, but your boss is furious.  Your boss says that when
+running your code with images and a random label for each of the images as
+input, the classifier achieved perfect accuracy on the training set.  And this
+happens for all of the many random labelings that were generated.
+
+Do you agree that this is a problem?
+Justify your answer.
+
+
+\end{enumerate}
+
+\end{exercise}
+% name=21.188-OFUF section=21.5

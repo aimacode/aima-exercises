@@ -1,0 +1,3 @@
+
+
+Section <a class="sectionRef" title="" href="#">back-propagation-section</a> gives a generic formula for propagating gradients in computation graphs, embodied in Equations (<a class="equationRef" title="" href="#">back-prop-incoming-equation</a>) and (<a class="equationRef" title="" href="#">back-prop-outgoing-equation</a>). Apply this process to the simple network in Figure <a class="insideBookFigRef" title="" href="#">network-graph-figure</a> in order to rederive the gradient expressions in Equations (<a class="equationRef" title="" href="#">nn-output-weight-gradient-equation</a>) and (<a class="equationRef" title="" href="#">nn-hidden-weight-gradient-equation</a>).

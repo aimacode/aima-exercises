@@ -117,7 +117,9 @@ layout: null
       {"label": "logistic-regression-section", "value": "19.6.5"},
       {"label": "statistical-learning-section", "value": "20.1"},
       {"label": "passive-rl-section", "value": "22.2"},
-      {"label": "map-coloring-section", "value": "6.1.1"}
+      {"label": "map-coloring-section", "value": "6.1.1"},
+      {"label": "basic-networks-section", "value": "21.1"},
+      {"label": "back-propagation-section", "value": "21.4.1"}
     ],
     "exerciseRef":[
       {"label": "vacuum-start-exercise", "value": "2.11", "link": "{{site.baseurl}}/agents-exercises/ex_11"},
@@ -362,7 +364,8 @@ layout: null
       {"label": "adder-figure", "value": "8.6"},
       {"label": "graph-separation-property-figure", "value": "3.6"},
       {"label": "kernel-machine-figure", "value": "19.22"},
-      {"label": "romania-distances-figure", "value": "3.1"}
+      {"label": "romania-distances-figure", "value": "3.1"},
+      {"label": "network-graph-figure", "value": "21.3"}
     ],
     "chapterRef":[
       {"label": "search-chapter", "value": "3"},
@@ -413,7 +416,11 @@ layout: null
       {"label": "candy-true-equation", "value": "20.9"},
       {"label": "candy-64-equation", "value": "20.10"},
       {"label": "4x3-linear-approx-equation", "value": "22.9"},
-      {"label": "generalized-td-equation", "value": "22.11"}
+      {"label": "generalized-td-equation", "value": "22.11"},
+      {"label": "nn-output-weight-gradient-equation", "value": "21.4"},
+      {"label": "nn-hidden-weight-gradient-equation", "value": "21.5"},
+      {"label": "back-prop-incoming-equation", "value": "21.11"},
+      {"label": "back-prop-outgoing-equation", "value": "21.12"}
     ],
     "insideExerciseFigRef":[
       {"label": "line-game4-figure", "value": "5.17 (3rd edition)", "link": "{{site.baseurl}}/game-playing-exercises/#line-game4-figure"},
