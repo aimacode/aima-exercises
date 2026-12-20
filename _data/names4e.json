@@ -1,18 +1,288 @@
 {
+ "1.AISC": {
+  "c3": 1,
+  "n": 14,
+  "url": "/intro-exercises/ex_14/"
+ },
+ "1.COGN": {
+  "c3": 1,
+  "n": 11,
+  "url": "/intro-exercises/ex_11/"
+ },
+ "1.CONT": {
+  "c3": 1,
+  "n": 19,
+  "url": "/intro-exercises/ex_19/"
+ },
+ "1.DEFA": {
+  "c3": 1,
+  "n": 1,
+  "url": "/intro-exercises/ex_1/"
+ },
+ "1.EVOR": {
+  "c3": 1,
+  "n": 13,
+  "url": "/intro-exercises/ex_13/"
+ },
+ "1.INTA": {
+  "c3": 1,
+  "n": 15,
+  "url": "/intro-exercises/ex_15/"
+ },
+ "1.INTB": {
+  "c3": 1,
+  "n": 16,
+  "url": "/intro-exercises/ex_16/"
+ },
+ "1.INTC": {
+  "c3": 1,
+  "n": 17,
+  "url": "/intro-exercises/ex_17/"
+ },
+ "1.INTR": {
+  "c3": 1,
+  "n": 8,
+  "url": "/intro-exercises/ex_8/"
+ },
+ "1.IQEV": {
+  "c3": 1,
+  "n": 6,
+  "url": "/intro-exercises/ex_6/"
+ },
+ "1.NTRC": {
+  "c3": 1,
+  "n": 5,
+  "url": "/intro-exercises/ex_5/"
+ },
+ "1.PRMO": {
+  "c3": 1,
+  "n": 12,
+  "url": "/intro-exercises/ex_12/"
+ },
+ "1.REFL": {
+  "c3": 1,
+  "n": 4,
+  "url": "/intro-exercises/ex_4/"
+ },
+ "1.SLUG": {
+  "c3": 1,
+  "n": 7,
+  "url": "/intro-exercises/ex_7/"
+ },
+ "1.SOTA": {
+  "c3": 1,
+  "n": 18,
+  "url": "/intro-exercises/ex_18/"
+ },
+ "1.SYAI": {
+  "c3": 1,
+  "n": 10,
+  "url": "/intro-exercises/ex_10/"
+ },
+ "1.TURI": {
+  "c3": 1,
+  "n": 2,
+  "url": "/intro-exercises/ex_2/"
+ },
  "10.ALTM": {
   "c3": 12,
   "n": 11,
   "url": "/kr-exercises/ex_11/"
+ },
+ "10.CDFH": {
+  "c3": 12,
+  "n": 22,
+  "url": "/kr-exercises/ex_22/"
+ },
+ "10.CSUG": {
+  "c3": 12,
+  "n": 2,
+  "url": "/kr-exercises/ex_2/"
  },
  "10.DECM": {
   "c3": 12,
   "n": 10,
   "url": "/kr-exercises/ex_10/"
  },
+ "10.DSCL": {
+  "c3": 12,
+  "n": 25,
+  "url": "/kr-exercises/ex_25/"
+ },
+ "10.EVER": {
+  "c3": 12,
+  "n": 3,
+  "url": "/kr-exercises/ex_3/"
+ },
+ "10.EVES": {
+  "c3": 12,
+  "n": 17,
+  "url": "/kr-exercises/ex_17/"
+ },
+ "10.EVEW": {
+  "c3": 12,
+  "n": 14,
+  "url": "/kr-exercises/ex_14/"
+ },
+ "10.EXRT": {
+  "c3": 12,
+  "n": 18,
+  "url": "/kr-exercises/ex_18/"
+ },
+ "10.FIXD": {
+  "c3": 12,
+  "n": 19,
+  "url": "/kr-exercises/ex_19/"
+ },
+ "10.INAL": {
+  "c3": 12,
+  "n": 15,
+  "url": "/kr-exercises/ex_15/"
+ },
+ "10.INHX": {
+  "c3": 12,
+  "n": 26,
+  "url": "/kr-exercises/ex_26/"
+ },
+ "10.LGOM": {
+  "c3": 12,
+  "n": 23,
+  "url": "/kr-exercises/ex_23/"
+ },
+ "10.NAME": {
+  "c3": 12,
+  "n": 13,
+  "url": "/kr-exercises/ex_13/"
+ },
  "10.NATS": {
   "c3": 12,
   "n": 27,
   "url": "/kr-exercises/ex_27/"
+ },
+ "10.OTTT": {
+  "c3": 12,
+  "n": 1,
+  "url": "/kr-exercises/ex_1/"
+ },
+ "10.OWNR": {
+  "c3": 12,
+  "n": 21,
+  "url": "/kr-exercises/ex_21/"
+ },
+ "10.RBGO": {
+  "c3": 12,
+  "n": 16,
+  "url": "/kr-exercises/ex_16/"
+ },
+ "10.SMKC": {
+  "c3": 12,
+  "n": 28,
+  "url": "/kr-exercises/ex_28/"
+ },
+ "10.SMKG": {
+  "c3": 12,
+  "n": 29,
+  "url": "/kr-exercises/ex_29/"
+ },
+ "10.SMKI": {
+  "c3": 12,
+  "n": 30,
+  "url": "/kr-exercises/ex_30/"
+ },
+ "10.SPMK": {
+  "c3": 12,
+  "n": 7,
+  "url": "/kr-exercises/ex_7/"
+ },
+ "10.SPML": {
+  "c3": 12,
+  "n": 8,
+  "url": "/kr-exercises/ex_8/"
+ },
+ "10.TOMS": {
+  "c3": 12,
+  "n": 12,
+  "url": "/kr-exercises/ex_12/"
+ },
+ "10.TRAD": {
+  "c3": 12,
+  "n": 20,
+  "url": "/kr-exercises/ex_20/"
+ },
+ "10.WATR": {
+  "c3": 12,
+  "n": 9,
+  "url": "/kr-exercises/ex_9/"
+ },
+ "10.WNDO": {
+  "c3": 12,
+  "n": 4,
+  "url": "/kr-exercises/ex_4/"
+ },
+ "10.WNDP": {
+  "c3": 12,
+  "n": 5,
+  "url": "/kr-exercises/ex_5/"
+ },
+ "11.ALTV": {
+  "c3": 11,
+  "n": 11,
+  "url": "/advanced-planning-exercises/ex_11/"
+ },
+ "11.ARST": {
+  "c3": 10,
+  "n": 3,
+  "url": "/planning-exercises/ex_3/"
+ },
+ "11.BIDP": {
+  "c3": 10,
+  "n": 14,
+  "url": "/planning-exercises/ex_14/"
+ },
+ "11.BLKA": {
+  "c3": 11,
+  "n": 10,
+  "url": "/advanced-planning-exercises/ex_10/"
+ },
+ "11.BSPD": {
+  "c3": 10,
+  "n": 9,
+  "url": "/planning-exercises/ex_9/"
+ },
+ "11.CPMJ": {
+  "c3": 11,
+  "n": 6,
+  "url": "/advanced-planning-exercises/ex_6/"
+ },
+ "11.DIRT": {
+  "c3": 11,
+  "n": 12,
+  "url": "/advanced-planning-exercises/ex_12/"
+ },
+ "11.DOCO": {
+  "c3": 11,
+  "n": 14,
+  "url": "/advanced-planning-exercises/ex_14/"
+ },
+ "11.FBSS": {
+  "c3": 10,
+  "n": 15,
+  "url": "/planning-exercises/ex_15/"
+ },
+ "11.FDEX": {
+  "c3": 11,
+  "n": 2,
+  "url": "/advanced-planning-exercises/ex_2/"
+ },
+ "11.FLIP": {
+  "c3": 11,
+  "n": 9,
+  "url": "/advanced-planning-exercises/ex_9/"
+ },
+ "11.FTUM": {
+  "c3": 10,
+  "n": 6,
+  "url": "/planning-exercises/ex_6/"
  },
  "11.HLAP": {
   "c3": 11,
@@ -24,10 +294,70 @@
   "n": 3,
   "url": "/advanced-planning-exercises/ex_3/"
  },
+ "11.HOLD": {
+  "c3": 11,
+  "n": 1,
+  "url": "/advanced-planning-exercises/ex_1/"
+ },
+ "11.MEDI": {
+  "c3": 11,
+  "n": 15,
+  "url": "/advanced-planning-exercises/ex_15/"
+ },
+ "11.MOBA": {
+  "c3": 10,
+  "n": 4,
+  "url": "/planning-exercises/ex_4/"
+ },
+ "11.NDTE": {
+  "c3": 11,
+  "n": 8,
+  "url": "/advanced-planning-exercises/ex_8/"
+ },
+ "11.OPTR": {
+  "c3": 11,
+  "n": 4,
+  "url": "/advanced-planning-exercises/ex_4/"
+ },
  "11.PART": {
   "c3": 3,
   "n": 6,
   "url": "/search-exercises/ex_6/"
+ },
+ "11.PLOP": {
+  "c3": 11,
+  "n": 7,
+  "url": "/advanced-planning-exercises/ex_7/"
+ },
+ "11.PSPL": {
+  "c3": 10,
+  "n": 2,
+  "url": "/planning-exercises/ex_2/"
+ },
+ "11.SATD": {
+  "c3": 10,
+  "n": 18,
+  "url": "/planning-exercises/ex_18/"
+ },
+ "11.SATX": {
+  "c3": 10,
+  "n": 16,
+  "url": "/planning-exercises/ex_16/"
+ },
+ "11.SHAK": {
+  "c3": 10,
+  "n": 5,
+  "url": "/planning-exercises/ex_5/"
+ },
+ "11.SHAM": {
+  "c3": 11,
+  "n": 13,
+  "url": "/advanced-planning-exercises/ex_13/"
+ },
+ "11.STTR": {
+  "c3": 10,
+  "n": 17,
+  "url": "/planning-exercises/ex_17/"
  },
  "11.SUSS": {
   "c3": 10,
@@ -39,30 +369,185 @@
   "n": 28,
   "url": "/probability-exercises/ex_28/"
  },
+ "12.BLRV": {
+  "c3": 13,
+  "n": 25,
+  "url": "/probability-exercises/ex_25/"
+ },
+ "12.CONB": {
+  "c3": 13,
+  "n": 20,
+  "url": "/probability-exercises/ex_20/"
+ },
  "12.EXEX": {
   "c3": 13,
   "n": 5,
   "url": "/probability-exercises/ex_5/"
+ },
+ "12.HEDP": {
+  "c3": 13,
+  "n": 17,
+  "url": "/probability-exercises/ex_17/"
  },
  "12.INDI": {
   "c3": 13,
   "n": 15,
   "url": "/probability-exercises/ex_15/"
  },
+ "12.INEX": {
+  "c3": 13,
+  "n": 6,
+  "url": "/probability-exercises/ex_6/"
+ },
+ "12.MDAB": {
+  "c3": 13,
+  "n": 16,
+  "url": "/probability-exercises/ex_16/"
+ },
+ "12.NOEM": {
+  "c3": 13,
+  "n": 23,
+  "url": "/probability-exercises/ex_23/"
+ },
+ "12.PAGB": {
+  "c3": 13,
+  "n": 1,
+  "url": "/probability-exercises/ex_1/"
+ },
+ "12.PASC": {
+  "c3": 13,
+  "n": 10,
+  "url": "/probability-exercises/ex_10/"
+ },
+ "12.PITP": {
+  "c3": 13,
+  "n": 29,
+  "url": "/probability-exercises/ex_29/"
+ },
+ "12.PITQ": {
+  "c3": 13,
+  "n": 30,
+  "url": "/probability-exercises/ex_30/"
+ },
+ "12.POKF": {
+  "c3": 13,
+  "n": 7,
+  "url": "/probability-exercises/ex_7/"
+ },
  "12.PXYZ": {
   "c3": 13,
   "n": 21,
   "url": "/probability-exercises/ex_21/"
+ },
+ "12.RATB": {
+  "c3": 13,
+  "n": 4,
+  "url": "/probability-exercises/ex_4/"
+ },
+ "12.TAXI": {
+  "c3": 13,
+  "n": 26,
+  "url": "/probability-exercises/ex_26/"
+ },
+ "12.TFPG": {
+  "c3": 13,
+  "n": 3,
+  "url": "/probability-exercises/ex_3/"
+ },
+ "12.UCON": {
+  "c3": 13,
+  "n": 24,
+  "url": "/probability-exercises/ex_24/"
+ },
+ "12.UDEN": {
+  "c3": 13,
+  "n": 8,
+  "url": "/probability-exercises/ex_8/"
+ },
+ "12.UDOC": {
+  "c3": 13,
+  "n": 18,
+  "url": "/probability-exercises/ex_18/"
+ },
+ "12.UFLP": {
+  "c3": 13,
+  "n": 22,
+  "url": "/probability-exercises/ex_22/"
+ },
+ "12.UNBD": {
+  "c3": 13,
+  "n": 27,
+  "url": "/probability-exercises/ex_27/"
+ },
+ "12.UNBM": {
+  "c3": 13,
+  "n": 13,
+  "url": "/probability-exercises/ex_13/"
+ },
+ "12.USLM": {
+  "c3": 13,
+  "n": 11,
+  "url": "/probability-exercises/ex_11/"
+ },
+ "12.WUMA": {
+  "c3": 13,
+  "n": 31,
+  "url": "/probability-exercises/ex_31/"
+ },
+ "13.ARCR": {
+  "c3": 14,
+  "n": 4,
+  "url": "/bayes-nets-exercises/ex_4/"
+ },
+ "13.BATF": {
+  "c3": 14,
+  "n": 16,
+  "url": "/bayes-nets-exercises/ex_16/"
+ },
+ "13.BNCM": {
+  "c3": 14,
+  "n": 19,
+  "url": "/bayes-nets-exercises/ex_19/"
+ },
+ "13.BURG": {
+  "c3": 14,
+  "n": 5,
+  "url": "/bayes-nets-exercises/ex_5/"
+ },
+ "13.COIN": {
+  "c3": 14,
+  "n": 1,
+  "url": "/bayes-nets-exercises/ex_1/"
  },
  "13.CPTE": {
   "c3": 14,
   "n": 3,
   "url": "/bayes-nets-exercises/ex_3/"
  },
+ "13.DCAR": {
+  "c3": 14,
+  "n": 9,
+  "url": "/bayes-nets-exercises/ex_9/"
+ },
+ "13.FLUN": {
+  "c3": 14,
+  "n": 10,
+  "url": "/bayes-nets-exercises/ex_10/"
+ },
  "13.GIBM": {
   "c3": 14,
   "n": 23,
   "url": "/bayes-nets-exercises/ex_23/"
+ },
+ "13.GIBP": {
+  "c3": 14,
+  "n": 22,
+  "url": "/bayes-nets-exercises/ex_22/"
+ },
+ "13.HAND": {
+  "c3": 14,
+  "n": 7,
+  "url": "/bayes-nets-exercises/ex_7/"
  },
  "13.LGEX": {
   "c3": 14,
@@ -74,10 +559,40 @@
   "n": 8,
   "url": "/bayes-nets-exercises/ex_8/"
  },
+ "13.MEHA": {
+  "c3": 14,
+  "n": 23,
+  "url": "/bayes-nets-exercises/ex_23/"
+ },
+ "13.NUKE": {
+  "c3": 14,
+  "n": 13,
+  "url": "/bayes-nets-exercises/ex_13/"
+ },
+ "13.PROD": {
+  "c3": 14,
+  "n": 12,
+  "url": "/bayes-nets-exercises/ex_12/"
+ },
  "13.PRSA": {
   "c3": 14,
   "n": 20,
   "url": "/bayes-nets-exercises/ex_20/"
+ },
+ "13.RAIN": {
+  "c3": 14,
+  "n": 21,
+  "url": "/bayes-nets-exercises/ex_21/"
+ },
+ "13.TELC": {
+  "c3": 14,
+  "n": 15,
+  "url": "/bayes-nets-exercises/ex_15/"
+ },
+ "13.TELE": {
+  "c3": 14,
+  "n": 14,
+  "url": "/bayes-nets-exercises/ex_14/"
  },
  "13.VEEX": {
   "c3": 14,
@@ -94,6 +609,11 @@
   "n": 1,
   "url": "/dbn-exercises/ex_1/"
  },
+ "14.BATS": {
+  "c3": 15,
+  "n": 19,
+  "url": "/dbn-exercises/ex_19/"
+ },
  "14.CONV": {
   "c3": 15,
   "n": 2,
@@ -103,6 +623,21 @@
   "c3": 15,
   "n": 20,
   "url": "/dbn-exercises/ex_20/"
+ },
+ "14.FILL": {
+  "c3": 15,
+  "n": 10,
+  "url": "/dbn-exercises/ex_10/"
+ },
+ "14.HMML": {
+  "c3": 15,
+  "n": 5,
+  "url": "/dbn-exercises/ex_5/"
+ },
+ "14.HMMR": {
+  "c3": 15,
+  "n": 7,
+  "url": "/dbn-exercises/ex_7/"
  },
  "14.ISLE": {
   "c3": 15,
@@ -119,10 +654,35 @@
   "n": 12,
   "url": "/dbn-exercises/ex_12/"
  },
- "14.LIKL": {
+ "14.ROOM": {
   "c3": 15,
-  "n": 5,
-  "url": "/dbn-exercises/ex_5/"
+  "n": 8,
+  "url": "/dbn-exercises/ex_8/"
+ },
+ "14.SLEP": {
+  "c3": 15,
+  "n": 15,
+  "url": "/dbn-exercises/ex_15/"
+ },
+ "14.SLER": {
+  "c3": 15,
+  "n": 17,
+  "url": "/dbn-exercises/ex_17/"
+ },
+ "14.SLES": {
+  "c3": 15,
+  "n": 18,
+  "url": "/dbn-exercises/ex_18/"
+ },
+ "14.VACP": {
+  "c3": 15,
+  "n": 9,
+  "url": "/dbn-exercises/ex_9/"
+ },
+ "14.VACS": {
+  "c3": 15,
+  "n": 6,
+  "url": "/dbn-exercises/ex_6/"
  },
  "14.VARI": {
   "c3": 15,
@@ -134,40 +694,275 @@
   "n": 4,
   "url": "/dbn-exercises/ex_4/"
  },
+ "15.SOCC": {
+  "c3": 14,
+  "n": 24,
+  "url": "/bayes-nets-exercises/ex_24/"
+ },
+ "16.ALLP": {
+  "c3": 16,
+  "n": 8,
+  "url": "/decision-theory-exercises/ex_8/"
+ },
+ "16.ALLQ": {
+  "c3": 16,
+  "n": 9,
+  "url": "/decision-theory-exercises/ex_9/"
+ },
+ "16.ALMG": {
+  "c3": 16,
+  "n": 1,
+  "url": "/decision-theory-exercises/ex_1/"
+ },
+ "16.APID": {
+  "c3": 16,
+  "n": 22,
+  "url": "/decision-theory-exercises/ex_22/"
+ },
+ "16.ARPS": {
+  "c3": 16,
+  "n": 19,
+  "url": "/decision-theory-exercises/ex_19/"
+ },
+ "16.ARPT": {
+  "c3": 16,
+  "n": 18,
+  "url": "/decision-theory-exercises/ex_18/"
+ },
+ "16.ASSE": {
+  "c3": 16,
+  "n": 5,
+  "url": "/decision-theory-exercises/ex_5/"
+ },
+ "16.ASSU": {
+  "c3": 16,
+  "n": 11,
+  "url": "/decision-theory-exercises/ex_11/"
+ },
+ "16.BACO": {
+  "c3": 16,
+  "n": 20,
+  "url": "/decision-theory-exercises/ex_20/"
+ },
+ "16.EXPU": {
+  "c3": 16,
+  "n": 14,
+  "url": "/decision-theory-exercises/ex_14/"
+ },
+ "16.FGAM": {
+  "c3": 16,
+  "n": 16,
+  "url": "/decision-theory-exercises/ex_16/"
+ },
+ "16.KMAX": {
+  "c3": 16,
+  "n": 13,
+  "url": "/decision-theory-exercises/ex_13/"
+ },
+ "16.LOTT": {
+  "c3": 16,
+  "n": 10,
+  "url": "/decision-theory-exercises/ex_10/"
+ },
+ "16.MICM": {
+  "c3": 16,
+  "n": 12,
+  "url": "/decision-theory-exercises/ex_12/"
+ },
  "16.NNVP": {
   "c3": 16,
   "n": 24,
   "url": "/decision-theory-exercises/ex_24/"
+ },
+ "16.PREI": {
+  "c3": 16,
+  "n": 17,
+  "url": "/decision-theory-exercises/ex_17/"
  },
  "16.STPT": {
   "c3": 16,
   "n": 4,
   "url": "/decision-theory-exercises/ex_4/"
  },
+ "16.SURC": {
+  "c3": 16,
+  "n": 6,
+  "url": "/decision-theory-exercises/ex_6/"
+ },
+ "16.TXBK": {
+  "c3": 16,
+  "n": 21,
+  "url": "/decision-theory-exercises/ex_21/"
+ },
+ "16.USED": {
+  "c3": 16,
+  "n": 2,
+  "url": "/decision-theory-exercises/ex_2/"
+ },
+ "17.FMDP": {
+  "c3": 17,
+  "n": 5,
+  "url": "/complex-decisions-exercises/ex_5/"
+ },
+ "17.MDPF": {
+  "c3": 17,
+  "n": 13,
+  "url": "/complex-decisions-exercises/ex_13/"
+ },
+ "17.MDPO": {
+  "c3": 17,
+  "n": 11,
+  "url": "/complex-decisions-exercises/ex_11/"
+ },
+ "17.MDPU": {
+  "c3": 17,
+  "n": 12,
+  "url": "/complex-decisions-exercises/ex_12/"
+ },
  "17.MDPX": {
   "c3": 17,
   "n": 1,
   "url": "/complex-decisions-exercises/ex_1/"
+ },
+ "17.MDPZ": {
+  "c3": 17,
+  "n": 9,
+  "url": "/complex-decisions-exercises/ex_9/"
+ },
+ "17.NONS": {
+  "c3": 17,
+  "n": 4,
+  "url": "/complex-decisions-exercises/ex_4/"
+ },
+ "17.PDPT": {
+  "c3": 17,
+  "n": 17,
+  "url": "/complex-decisions-exercises/ex_17/"
+ },
+ "17.POLL": {
+  "c3": 17,
+  "n": 14,
+  "url": "/complex-decisions-exercises/ex_14/"
  },
  "17.POMD": {
   "c3": 17,
   "n": 15,
   "url": "/complex-decisions-exercises/ex_15/"
  },
+ "17.REWQ": {
+  "c3": 17,
+  "n": 6,
+  "url": "/complex-decisions-exercises/ex_6/"
+ },
+ "17.SEQP": {
+  "c3": 17,
+  "n": 3,
+  "url": "/complex-decisions-exercises/ex_3/"
+ },
  "17.THRC": {
   "c3": 17,
   "n": 7,
   "url": "/complex-decisions-exercises/ex_7/"
+ },
+ "17.TMDP": {
+  "c3": 17,
+  "n": 10,
+  "url": "/complex-decisions-exercises/ex_10/"
+ },
+ "17.TPDP": {
+  "c3": 17,
+  "n": 16,
+  "url": "/complex-decisions-exercises/ex_16/"
+ },
+ "17.VICT": {
+  "c3": 17,
+  "n": 8,
+  "url": "/complex-decisions-exercises/ex_8/"
+ },
+ "18.AAUC": {
+  "c3": 17,
+  "n": 24,
+  "url": "/complex-decisions-exercises/ex_24/"
+ },
+ "18.DAUC": {
+  "c3": 17,
+  "n": 23,
+  "url": "/complex-decisions-exercises/ex_23/"
+ },
+ "18.DOMQ": {
+  "c3": 17,
+  "n": 18,
+  "url": "/complex-decisions-exercises/ex_18/"
  },
  "18.EQIB": {
   "c3": 17,
   "n": 18,
   "url": "/complex-decisions-exercises/ex_18/"
  },
+ "18.FEDG": {
+  "c3": 17,
+  "n": 22,
+  "url": "/complex-decisions-exercises/ex_22/"
+ },
+ "18.NHLT": {
+  "c3": 17,
+  "n": 25,
+  "url": "/complex-decisions-exercises/ex_25/"
+ },
+ "18.PRDG": {
+  "c3": 17,
+  "n": 21,
+  "url": "/complex-decisions-exercises/ex_21/"
+ },
+ "18.RPSG": {
+  "c3": 17,
+  "n": 19,
+  "url": "/complex-decisions-exercises/ex_19/"
+ },
+ "18.TFMG": {
+  "c3": 17,
+  "n": 20,
+  "url": "/complex-decisions-exercises/ex_20/"
+ },
+ "19.BCLA": {
+  "c3": 18,
+  "n": 14,
+  "url": "/concept-learning-exercises/ex_14/"
+ },
+ "19.CLAR": {
+  "c3": 18,
+  "n": 15,
+  "url": "/concept-learning-exercises/ex_15/"
+ },
+ "19.DECT": {
+  "c3": 18,
+  "n": 3,
+  "url": "/concept-learning-exercises/ex_3/"
+ },
+ "19.DGRA": {
+  "c3": 18,
+  "n": 10,
+  "url": "/concept-learning-exercises/ex_10/"
+ },
+ "19.DLCL": {
+  "c3": 18,
+  "n": 16,
+  "url": "/concept-learning-exercises/ex_16/"
+ },
  "19.DLEX": {
   "c3": 18,
   "n": 18,
   "url": "/concept-learning-exercises/ex_18/"
+ },
+ "19.DLPR": {
+  "c3": 18,
+  "n": 17,
+  "url": "/concept-learning-exercises/ex_17/"
+ },
+ "19.EERE": {
+  "c3": 18,
+  "n": 23,
+  "url": "/concept-learning-exercises/ex_23/"
  },
  "19.EMBE": {
   "c3": 18,
@@ -179,40 +974,190 @@
   "n": 13,
   "url": "/concept-learning-exercises/ex_13/"
  },
+ "19.KNNM": {
+  "c3": 18,
+  "n": 19,
+  "url": "/concept-learning-exercises/ex_19/"
+ },
+ "19.LEAF": {
+  "c3": 18,
+  "n": 6,
+  "url": "/concept-learning-exercises/ex_6/"
+ },
+ "19.LLAN": {
+  "c3": 18,
+  "n": 1,
+  "url": "/concept-learning-exercises/ex_1/"
+ },
+ "19.LTEN": {
+  "c3": 18,
+  "n": 2,
+  "url": "/concept-learning-exercises/ex_2/"
+ },
  "19.MISS": {
   "c3": 18,
   "n": 12,
   "url": "/concept-learning-exercises/ex_12/"
+ },
+ "19.NMST": {
+  "c3": 18,
+  "n": 9,
+  "url": "/concept-learning-exercises/ex_9/"
  },
  "19.NNGA": {
   "c3": 18,
   "n": 7,
   "url": "/concept-learning-exercises/ex_7/"
  },
+ "19.PATH": {
+  "c3": 18,
+  "n": 4,
+  "url": "/concept-learning-exercises/ex_4/"
+ },
+ "19.PMLG": {
+  "c3": 18,
+  "n": 28,
+  "url": "/concept-learning-exercises/ex_28/"
+ },
+ "19.PRUN": {
+  "c3": 18,
+  "n": 11,
+  "url": "/concept-learning-exercises/ex_11/"
+ },
  "19.SVME": {
   "c3": 18,
   "n": 21,
   "url": "/concept-learning-exercises/ex_21/"
+ },
+ "19.SVMX": {
+  "c3": 18,
+  "n": 22,
+  "url": "/concept-learning-exercises/ex_22/"
+ },
+ "19.TBIN": {
+  "c3": 18,
+  "n": 8,
+  "url": "/concept-learning-exercises/ex_8/"
+ },
+ "19.TDEC": {
+  "c3": 18,
+  "n": 5,
+  "url": "/concept-learning-exercises/ex_5/"
+ },
+ "2.AGFN": {
+  "c3": 2,
+  "n": 8,
+  "url": "/agents-exercises/ex_8/"
+ },
+ "2.AGTF": {
+  "c3": 2,
+  "n": 4,
+  "url": "/agents-exercises/ex_4/"
+ },
+ "2.DFRA": {
+  "c3": 2,
+  "n": 7,
+  "url": "/agents-exercises/ex_7/"
+ },
+ "2.EVSA": {
+  "c3": 2,
+  "n": 3,
+  "url": "/agents-exercises/ex_3/"
+ },
+ "2.FURN": {
+  "c3": 2,
+  "n": 10,
+  "url": "/agents-exercises/ex_10/"
+ },
+ "2.GBUT": {
+  "c3": 2,
+  "n": 9,
+  "url": "/agents-exercises/ex_9/"
  },
  "2.PEAS": {
   "c3": 2,
   "n": 5,
   "url": "/agents-exercises/ex_5/"
  },
+ "2.PRMT": {
+  "c3": 2,
+  "n": 1,
+  "url": "/agents-exercises/ex_1/"
+ },
+ "2.SIRA": {
+  "c3": 2,
+  "n": 12,
+  "url": "/agents-exercises/ex_12/"
+ },
+ "2.VACB": {
+  "c3": 2,
+  "n": 15,
+  "url": "/agents-exercises/ex_15/"
+ },
  "2.VACR": {
   "c3": 2,
   "n": 2,
   "url": "/agents-exercises/ex_2/"
+ },
+ "2.VACU": {
+  "c3": 2,
+  "n": 14,
+  "url": "/agents-exercises/ex_14/"
+ },
+ "2.VCES": {
+  "c3": 2,
+  "n": 11,
+  "url": "/agents-exercises/ex_11/"
+ },
+ "2.VCPE": {
+  "c3": 2,
+  "n": 13,
+  "url": "/agents-exercises/ex_13/"
  },
  "2.VFIN": {
   "c3": 2,
   "n": 16,
   "url": "/agents-exercises/ex_16/"
  },
+ "20.BAYC": {
+  "c3": 20,
+  "n": 1,
+  "url": "/bayesian-learning-exercises/ex_1/"
+ },
+ "20.BAYD": {
+  "c3": 20,
+  "n": 2,
+  "url": "/bayesian-learning-exercises/ex_2/"
+ },
+ "20.BAYE": {
+  "c3": 20,
+  "n": 3,
+  "url": "/bayesian-learning-exercises/ex_3/"
+ },
+ "20.BETI": {
+  "c3": 20,
+  "n": 8,
+  "url": "/bayesian-learning-exercises/ex_8/"
+ },
  "20.BNBX": {
   "c3": 20,
   "n": 5,
   "url": "/bayesian-learning-exercises/ex_5/"
+ },
+ "20.DRST": {
+  "c3": 20,
+  "n": 4,
+  "url": "/bayesian-learning-exercises/ex_4/"
+ },
+ "20.EMLE": {
+  "c3": 20,
+  "n": 11,
+  "url": "/bayesian-learning-exercises/ex_11/"
+ },
+ "20.LIKR": {
+  "c3": 20,
+  "n": 10,
+  "url": "/bayesian-learning-exercises/ex_10/"
  },
  "20.LINR": {
   "c3": 20,
@@ -299,40 +1244,825 @@
   "n": 7,
   "url": "/reinforcement-learning-exercises/ex_7/"
  },
+ "22.DIRU": {
+  "c3": 21,
+  "n": 4,
+  "url": "/reinforcement-learning-exercises/ex_4/"
+ },
+ "22.PASL": {
+  "c3": 21,
+  "n": 1,
+  "url": "/reinforcement-learning-exercises/ex_1/"
+ },
+ "22.PRPO": {
+  "c3": 21,
+  "n": 2,
+  "url": "/reinforcement-learning-exercises/ex_2/"
+ },
  "22.PRSW": {
   "c3": 21,
   "n": 3,
   "url": "/reinforcement-learning-exercises/ex_3/"
+ },
+ "22.RLAN": {
+  "c3": 21,
+  "n": 12,
+  "url": "/reinforcement-learning-exercises/ex_12/"
+ },
+ "22.RLEV": {
+  "c3": 21,
+  "n": 13,
+  "url": "/reinforcement-learning-exercises/ex_13/"
+ },
+ "22.RLGM": {
+  "c3": 21,
+  "n": 9,
+  "url": "/reinforcement-learning-exercises/ex_9/"
+ },
+ "22.RLGR": {
+  "c3": 21,
+  "n": 8,
+  "url": "/reinforcement-learning-exercises/ex_8/"
+ },
+ "22.TDLQ": {
+  "c3": 21,
+  "n": 5,
+  "url": "/reinforcement-learning-exercises/ex_5/"
  },
  "22.TENX": {
   "c3": 21,
   "n": 10,
   "url": "/reinforcement-learning-exercises/ex_10/"
  },
+ "22.VCRL": {
+  "c3": 21,
+  "n": 6,
+  "url": "/reinforcement-learning-exercises/ex_6/"
+ },
+ "23.ACFG": {
+  "c3": 23,
+  "n": 14,
+  "url": "/nlp-english-exercises/ex_14/"
+ },
+ "23.AUTH": {
+  "c3": 22,
+  "n": 4,
+  "url": "/nlp-communicating-exercises/ex_4/"
+ },
  "23.CNFX": {
   "c3": 23,
   "n": 10,
   "url": "/nlp-english-exercises/ex_10/"
+ },
+ "23.DCGN": {
+  "c3": 23,
+  "n": 12,
+  "url": "/nlp-english-exercises/ex_12/"
+ },
+ "23.ENGO": {
+  "c3": 23,
+  "n": 15,
+  "url": "/nlp-english-exercises/ex_15/"
+ },
+ "23.GMSL": {
+  "c3": 23,
+  "n": 6,
+  "url": "/nlp-english-exercises/ex_6/"
+ },
+ "23.HMMG": {
+  "c3": 23,
+  "n": 2,
+  "url": "/nlp-english-exercises/ex_2/"
+ },
+ "23.JAVA": {
+  "c3": 23,
+  "n": 5,
+  "url": "/nlp-english-exercises/ex_5/"
+ },
+ "23.NGRM": {
+  "c3": 22,
+  "n": 1,
+  "url": "/nlp-communicating-exercises/ex_1/"
+ },
+ "23.NPGR": {
+  "c3": 23,
+  "n": 4,
+  "url": "/nlp-english-exercises/ex_4/"
+ },
+ "23.NYTS": {
+  "c3": 23,
+  "n": 16,
+  "url": "/nlp-english-exercises/ex_16/"
+ },
+ "23.POSX": {
+  "c3": 23,
+  "n": 9,
+  "url": "/nlp-english-exercises/ex_9/"
+ },
+ "23.PSFG": {
+  "c3": 23,
+  "n": 13,
+  "url": "/nlp-english-exercises/ex_13/"
+ },
+ "23.REGX": {
+  "c3": 22,
+  "n": 9,
+  "url": "/nlp-communicating-exercises/ex_9/"
+ },
+ "23.SEEN": {
+  "c3": 22,
+  "n": 6,
+  "url": "/nlp-communicating-exercises/ex_6/"
+ },
+ "23.SEGM": {
+  "c3": 22,
+  "n": 2,
+  "url": "/nlp-communicating-exercises/ex_2/"
+ },
+ "23.SOWS": {
+  "c3": 23,
+  "n": 7,
+  "url": "/nlp-english-exercises/ex_7/"
+ },
+ "23.SPAM": {
+  "c3": 22,
+  "n": 5,
+  "url": "/nlp-communicating-exercises/ex_5/"
+ },
+ "23.TMGM": {
+  "c3": 23,
+  "n": 8,
+  "url": "/nlp-english-exercises/ex_8/"
+ },
+ "23.TOYG": {
+  "c3": 23,
+  "n": 11,
+  "url": "/nlp-english-exercises/ex_11/"
+ },
+ "23.TRAN": {
+  "c3": 23,
+  "n": 18,
+  "url": "/nlp-english-exercises/ex_18/"
+ },
+ "23.TXUN": {
+  "c3": 23,
+  "n": 1,
+  "url": "/nlp-english-exercises/ex_1/"
+ },
+ "23.TXUT": {
+  "c3": 23,
+  "n": 17,
+  "url": "/nlp-english-exercises/ex_17/"
+ },
+ "23.TXUZ": {
+  "c3": 23,
+  "n": 22,
+  "url": "/nlp-english-exercises/ex_22/"
+ },
+ "23.WBCO": {
+  "c3": 22,
+  "n": 8,
+  "url": "/nlp-communicating-exercises/ex_8/"
+ },
+ "23.WESE": {
+  "c3": 22,
+  "n": 10,
+  "url": "/nlp-communicating-exercises/ex_10/"
+ },
+ "23.ZIPF": {
+  "c3": 22,
+  "n": 3,
+  "url": "/nlp-communicating-exercises/ex_3/"
+ },
+ "25.BOTT": {
+  "c3": 24,
+  "n": 8,
+  "url": "/perception-exercises/ex_8/"
+ },
+ "25.CORR": {
+  "c3": 24,
+  "n": 3,
+  "url": "/perception-exercises/ex_3/"
+ },
+ "25.EDGE": {
+  "c3": 24,
+  "n": 4,
+  "url": "/perception-exercises/ex_4/"
+ },
+ "25.PINH": {
+  "c3": 24,
+  "n": 1,
+  "url": "/perception-exercises/ex_1/"
+ },
+ "25.SPHR": {
+  "c3": 24,
+  "n": 2,
+  "url": "/perception-exercises/ex_2/"
+ },
+ "25.STRO": {
+  "c3": 24,
+  "n": 5,
+  "url": "/perception-exercises/ex_5/"
+ },
+ "26.ABMA": {
+  "c3": 25,
+  "n": 3,
+  "url": "/robotics-exercises/ex_3/"
+ },
+ "26.ABMB": {
+  "c3": 25,
+  "n": 4,
+  "url": "/robotics-exercises/ex_4/"
+ },
+ "26.HUMR": {
+  "c3": 25,
+  "n": 12,
+  "url": "/robotics-exercises/ex_12/"
+ },
+ "26.INVK": {
+  "c3": 25,
+  "n": 6,
+  "url": "/robotics-exercises/ex_6/"
+ },
+ "26.MCLB": {
+  "c3": 25,
+  "n": 1,
+  "url": "/robotics-exercises/ex_1/"
+ },
+ "26.MCLI": {
+  "c3": 25,
+  "n": 2,
+  "url": "/robotics-exercises/ex_2/"
+ },
+ "26.MOBH": {
+  "c3": 25,
+  "n": 9,
+  "url": "/robotics-exercises/ex_9/"
+ },
+ "26.ROBE": {
+  "c3": 25,
+  "n": 10,
+  "url": "/robotics-exercises/ex_10/"
+ },
+ "26.SUBA": {
+  "c3": 25,
+  "n": 11,
+  "url": "/robotics-exercises/ex_11/"
+ },
+ "26.VORO": {
+  "c3": 25,
+  "n": 7,
+  "url": "/robotics-exercises/ex_7/"
+ },
+ "26.WSCS": {
+  "c3": 25,
+  "n": 8,
+  "url": "/robotics-exercises/ex_8/"
+ },
+ "27.CHRM": {
+  "c3": 26,
+  "n": 4,
+  "url": "/philosophy-exercises/ex_4/"
+ },
+ "27.DEFI": {
+  "c3": 26,
+  "n": 3,
+  "url": "/philosophy-exercises/ex_3/"
+ },
+ "27.DISA": {
+  "c3": 26,
+  "n": 1,
+  "url": "/philosophy-exercises/ex_1/"
+ },
+ "27.GODI": {
+  "c3": 26,
+  "n": 7,
+  "url": "/philosophy-exercises/ex_7/"
+ },
+ "27.GOOD": {
+  "c3": 26,
+  "n": 9,
+  "url": "/philosophy-exercises/ex_9/"
+ },
+ "27.IMPO": {
+  "c3": 26,
+  "n": 12,
+  "url": "/philosophy-exercises/ex_12/"
+ },
+ "27.NANO": {
+  "c3": 26,
+  "n": 11,
+  "url": "/philosophy-exercises/ex_11/"
+ },
+ "27.POPM": {
+  "c3": 26,
+  "n": 2,
+  "url": "/philosophy-exercises/ex_2/"
+ },
+ "27.SOCI": {
+  "c3": 26,
+  "n": 8,
+  "url": "/philosophy-exercises/ex_8/"
+ },
+ "27.THRT": {
+  "c3": 26,
+  "n": 10,
+  "url": "/philosophy-exercises/ex_10/"
+ },
+ "3.AABS": {
+  "c3": 3,
+  "n": 14,
+  "url": "/search-exercises/ex_14/"
+ },
+ "3.AFAL": {
+  "c3": 3,
+  "n": 29,
+  "url": "/search-exercises/ex_29/"
+ },
+ "3.BRIW": {
+  "c3": 3,
+  "n": 19,
+  "url": "/search-exercises/ex_19/"
+ },
+ "3.BULU": {
+  "c3": 3,
+  "n": 27,
+  "url": "/search-exercises/ex_27/"
+ },
+ "3.COMP": {
+  "c3": 3,
+  "n": 8,
+  "url": "/search-exercises/ex_8/"
+ },
+ "3.CONH": {
+  "c3": 3,
+  "n": 37,
+  "url": "/search-exercises/ex_37/"
+ },
+ "3.DEFS": {
+  "c3": 3,
+  "n": 12,
+  "url": "/search-exercises/ex_12/"
+ },
+ "3.EVCO": {
+  "c3": 3,
+  "n": 28,
+  "url": "/search-exercises/ex_28/"
+ },
+ "3.FINS": {
+  "c3": 3,
+  "n": 15,
+  "url": "/search-exercises/ex_15/"
+ },
+ "3.FORM": {
+  "c3": 3,
+  "n": 1,
+  "url": "/search-exercises/ex_1/"
  },
  "3.GASC": {
   "c3": 3,
   "n": 39,
   "url": "/search-exercises/ex_39/"
  },
+ "3.GRAS": {
+  "c3": 3,
+  "n": 16,
+  "url": "/search-exercises/ex_16/"
+ },
+ "3.GRRB": {
+  "c3": 3,
+  "n": 4,
+  "url": "/search-exercises/ex_4/"
+ },
+ "3.HEPA": {
+  "c3": 3,
+  "n": 31,
+  "url": "/search-exercises/ex_31/"
+ },
+ "3.HEUE": {
+  "c3": 3,
+  "n": 36,
+  "url": "/search-exercises/ex_36/"
+ },
+ "3.HEUR": {
+  "c3": 3,
+  "n": 30,
+  "url": "/search-exercises/ex_30/"
+ },
+ "3.IAFA": {
+  "c3": 3,
+  "n": 35,
+  "url": "/search-exercises/ex_35/"
+ },
+ "3.ITDW": {
+  "c3": 3,
+  "n": 22,
+  "url": "/search-exercises/ex_22/"
+ },
+ "3.ITLE": {
+  "c3": 3,
+  "n": 21,
+  "url": "/search-exercises/ex_21/"
+ },
+ "3.KNIG": {
+  "c3": 3,
+  "n": 34,
+  "url": "/search-exercises/ex_34/"
+ },
+ "3.KTWO": {
+  "c3": 3,
+  "n": 18,
+  "url": "/search-exercises/ex_18/"
+ },
+ "3.MANH": {
+  "c3": 3,
+  "n": 40,
+  "url": "/search-exercises/ex_40/"
+ },
+ "3.MICA": {
+  "c3": 3,
+  "n": 11,
+  "url": "/search-exercises/ex_11/"
+ },
  "3.MSTR": {
   "c3": 3,
   "n": 38,
   "url": "/search-exercises/ex_38/"
+ },
+ "3.NNEG": {
+  "c3": 3,
+  "n": 10,
+  "url": "/search-exercises/ex_10/"
+ },
+ "3.NQUE": {
+  "c3": 3,
+  "n": 7,
+  "url": "/search-exercises/ex_7/"
  },
  "3.PART": {
   "c3": 3,
   "n": 6,
   "url": "/search-exercises/ex_6/"
  },
+ "3.PPPO": {
+  "c3": 3,
+  "n": 9,
+  "url": "/search-exercises/ex_9/"
+ },
+ "3.PRFO": {
+  "c3": 3,
+  "n": 2,
+  "url": "/search-exercises/ex_2/"
+ },
+ "3.RBFS": {
+  "c3": 3,
+  "n": 26,
+  "url": "/search-exercises/ex_26/"
+ },
+ "3.RESE": {
+  "c3": 3,
+  "n": 20,
+  "url": "/search-exercises/ex_20/"
+ },
+ "3.RMAZ": {
+  "c3": 3,
+  "n": 3,
+  "url": "/search-exercises/ex_3/"
+ },
+ "3.ROMF": {
+  "c3": 3,
+  "n": 5,
+  "url": "/search-exercises/ex_5/"
+ },
+ "3.SESC": {
+  "c3": 3,
+  "n": 25,
+  "url": "/search-exercises/ex_25/"
+ },
+ "3.STAT": {
+  "c3": 3,
+  "n": 13,
+  "url": "/search-exercises/ex_13/"
+ },
+ "3.TFSA": {
+  "c3": 3,
+  "n": 17,
+  "url": "/search-exercises/ex_17/"
+ },
+ "3.UNGR": {
+  "c3": 3,
+  "n": 32,
+  "url": "/search-exercises/ex_32/"
+ },
+ "3.VACG": {
+  "c3": 3,
+  "n": 24,
+  "url": "/search-exercises/ex_24/"
+ },
+ "3.VEGR": {
+  "c3": 3,
+  "n": 33,
+  "url": "/search-exercises/ex_33/"
+ },
+ "3.WWWL": {
+  "c3": 3,
+  "n": 23,
+  "url": "/search-exercises/ex_23/"
+ },
+ "4.BELS": {
+  "c3": 4,
+  "n": 8,
+  "url": "/advanced-search-exercises/ex_8/"
+ },
+ "4.BRIO": {
+  "c3": 4,
+  "n": 2,
+  "url": "/advanced-search-exercises/ex_2/"
+ },
+ "4.CLRT": {
+  "c3": 4,
+  "n": 17,
+  "url": "/advanced-search-exercises/ex_17/"
+ },
+ "4.CONF": {
+  "c3": 4,
+  "n": 7,
+  "url": "/advanced-search-exercises/ex_7/"
+ },
+ "4.CONL": {
+  "c3": 4,
+  "n": 6,
+  "url": "/advanced-search-exercises/ex_6/"
+ },
+ "4.CONP": {
+  "c3": 4,
+  "n": 5,
+  "url": "/advanced-search-exercises/ex_5/"
+ },
+ "4.HILL": {
+  "c3": 4,
+  "n": 4,
+  "url": "/advanced-search-exercises/ex_4/"
+ },
+ "4.MVLS": {
+  "c3": 4,
+  "n": 9,
+  "url": "/advanced-search-exercises/ex_9/"
+ },
+ "4.NPPA": {
+  "c3": 4,
+  "n": 12,
+  "url": "/advanced-search-exercises/ex_12/"
+ },
+ "4.ODFS": {
+  "c3": 4,
+  "n": 16,
+  "url": "/advanced-search-exercises/ex_16/"
+ },
+ "4.ONOF": {
+  "c3": 4,
+  "n": 13,
+  "url": "/advanced-search-exercises/ex_13/"
+ },
+ "4.PPHC": {
+  "c3": 4,
+  "n": 15,
+  "url": "/advanced-search-exercises/ex_15/"
+ },
+ "4.SPCA": {
+  "c3": 4,
+  "n": 1,
+  "url": "/advanced-search-exercises/ex_1/"
+ },
+ "4.TSPL": {
+  "c3": 4,
+  "n": 3,
+  "url": "/advanced-search-exercises/ex_3/"
+ },
+ "4.VACL": {
+  "c3": 4,
+  "n": 10,
+  "url": "/advanced-search-exercises/ex_10/"
+ },
+ "5.ABPR": {
+  "c3": 5,
+  "n": 14,
+  "url": "/game-playing-exercises/ex_14/"
+ },
+ "5.ABPT": {
+  "c3": 5,
+  "n": 15,
+  "url": "/game-playing-exercises/ex_15/"
+ },
+ "5.CHET": {
+  "c3": 5,
+  "n": 16,
+  "url": "/game-playing-exercises/ex_16/"
+ },
+ "5.CHPI": {
+  "c3": 5,
+  "n": 25,
+  "url": "/game-playing-exercises/ex_25/"
+ },
+ "5.EMMX": {
+  "c3": 5,
+  "n": 19,
+  "url": "/game-playing-exercises/ex_19/"
+ },
+ "5.GAME": {
+  "c3": 5,
+  "n": 4,
+  "url": "/game-playing-exercises/ex_4/"
+ },
+ "5.GAML": {
+  "c3": 5,
+  "n": 20,
+  "url": "/game-playing-exercises/ex_20/"
+ },
+ "5.GGAM": {
+  "c3": 5,
+  "n": 11,
+  "url": "/game-playing-exercises/ex_11/"
+ },
+ "5.GMTR": {
+  "c3": 5,
+  "n": 8,
+  "url": "/game-playing-exercises/ex_8/"
+ },
+ "5.GTTT": {
+  "c3": 5,
+  "n": 10,
+  "url": "/game-playing-exercises/ex_10/"
+ },
+ "5.MAXT": {
+  "c3": 5,
+  "n": 22,
+  "url": "/game-playing-exercises/ex_22/"
+ },
+ "5.MCGM": {
+  "c3": 5,
+  "n": 21,
+  "url": "/game-playing-exercises/ex_21/"
+ },
+ "5.MMXO": {
+  "c3": 5,
+  "n": 7,
+  "url": "/game-playing-exercises/ex_7/"
+ },
+ "5.ORAC": {
+  "c3": 5,
+  "n": 1,
+  "url": "/game-playing-exercises/ex_1/"
+ },
+ "5.PHGM": {
+  "c3": 5,
+  "n": 6,
+  "url": "/game-playing-exercises/ex_6/"
+ },
+ "5.PRUP": {
+  "c3": 5,
+  "n": 18,
+  "url": "/game-playing-exercises/ex_18/"
+ },
+ "5.PUEV": {
+  "c3": 5,
+  "n": 3,
+  "url": "/game-playing-exercises/ex_3/"
+ },
+ "5.RTSG": {
+  "c3": 5,
+  "n": 5,
+  "url": "/game-playing-exercises/ex_5/"
+ },
+ "5.TEPZ": {
+  "c3": 5,
+  "n": 2,
+  "url": "/game-playing-exercises/ex_2/"
+ },
+ "5.TFGM": {
+  "c3": 5,
+  "n": 24,
+  "url": "/game-playing-exercises/ex_24/"
+ },
+ "5.TPNZ": {
+  "c3": 5,
+  "n": 13,
+  "url": "/game-playing-exercises/ex_13/"
+ },
+ "5.TTTG": {
+  "c3": 5,
+  "n": 9,
+  "url": "/game-playing-exercises/ex_9/"
+ },
+ "6.ACTA": {
+  "c3": 6,
+  "n": 11,
+  "url": "/csp-exercises/ex_11/"
+ },
+ "6.ACTF": {
+  "c3": 6,
+  "n": 14,
+  "url": "/csp-exercises/ex_14/"
+ },
+ "6.ACWC": {
+  "c3": 6,
+  "n": 13,
+  "url": "/csp-exercises/ex_13/"
+ },
+ "6.AUSM": {
+  "c3": 6,
+  "n": 1,
+  "url": "/csp-exercises/ex_1/"
+ },
+ "6.CRYP": {
+  "c3": 6,
+  "n": 5,
+  "url": "/csp-exercises/ex_5/"
+ },
+ "6.CSPD": {
+  "c3": 6,
+  "n": 4,
+  "url": "/csp-exercises/ex_4/"
+ },
+ "6.CSPE": {
+  "c3": 6,
+  "n": 17,
+  "url": "/csp-exercises/ex_17/"
+ },
+ "6.GCCS": {
+  "c3": 6,
+  "n": 19,
+  "url": "/csp-exercises/ex_19/"
+ },
+ "6.GRAE": {
+  "c3": 6,
+  "n": 8,
+  "url": "/csp-exercises/ex_8/"
+ },
+ "6.KKNI": {
+  "c3": 6,
+  "n": 2,
+  "url": "/csp-exercises/ex_2/"
+ },
+ "6.MAPR": {
+  "c3": 6,
+  "n": 10,
+  "url": "/csp-exercises/ex_10/"
+ },
+ "6.MCON": {
+  "c3": 6,
+  "n": 9,
+  "url": "/csp-exercises/ex_9/"
+ },
  "6.NARY": {
   "c3": 6,
   "n": 6,
   "url": "/csp-exercises/ex_6/"
+ },
+ "6.SUDK": {
+  "c3": 6,
+  "n": 16,
+  "url": "/csp-exercises/ex_16/"
+ },
+ "6.TCSP": {
+  "c3": 6,
+  "n": 15,
+  "url": "/csp-exercises/ex_15/"
+ },
+ "6.TILS": {
+  "c3": 6,
+  "n": 20,
+  "url": "/csp-exercises/ex_20/"
+ },
+ "6.XWRD": {
+  "c3": 6,
+  "n": 3,
+  "url": "/csp-exercises/ex_3/"
+ },
+ "6.ZEBR": {
+  "c3": 6,
+  "n": 7,
+  "url": "/csp-exercises/ex_7/"
+ },
+ "7.ABCD": {
+  "c3": 7,
+  "n": 9,
+  "url": "/knowledge-logic-exercises/ex_9/"
+ },
+ "7.BCON": {
+  "c3": 7,
+  "n": 10,
+  "url": "/knowledge-logic-exercises/ex_10/"
+ },
+ "7.CCLX": {
+  "c3": 7,
+  "n": 25,
+  "url": "/knowledge-logic-exercises/ex_25/"
+ },
+ "7.CLIM": {
+  "c3": 7,
+  "n": 16,
+  "url": "/knowledge-logic-exercises/ex_16/"
  },
  "7.DEDU": {
   "c3": 7,
@@ -344,10 +2074,30 @@
   "n": 16,
   "url": "/knowledge-logic-exercises/ex_16/"
  },
+ "7.DNFX": {
+  "c3": 7,
+  "n": 24,
+  "url": "/knowledge-logic-exercises/ex_24/"
+ },
  "7.DPLL": {
   "c3": 7,
   "n": 30,
   "url": "/knowledge-logic-exercises/ex_30/"
+ },
+ "7.ESAT": {
+  "c3": 7,
+  "n": 20,
+  "url": "/knowledge-logic-exercises/ex_20/"
+ },
+ "7.FCNF": {
+  "c3": 7,
+  "n": 27,
+  "url": "/knowledge-logic-exercises/ex_27/"
+ },
+ "7.FOOD": {
+  "c3": 7,
+  "n": 23,
+  "url": "/knowledge-logic-exercises/ex_23/"
  },
  "7.HYBR": {
   "c3": 7,
@@ -359,64 +2109,419 @@
   "n": 29,
   "url": "/knowledge-logic-exercises/ex_29/"
  },
+ "7.LEPW": {
+  "c3": 7,
+  "n": 14,
+  "url": "/knowledge-logic-exercises/ex_14/"
+ },
+ "7.LGEQ": {
+  "c3": 7,
+  "n": 11,
+  "url": "/knowledge-logic-exercises/ex_11/"
+ },
+ "7.MINE": {
+  "c3": 7,
+  "n": 28,
+  "url": "/knowledge-logic-exercises/ex_28/"
+ },
+ "7.OPTW": {
+  "c3": 7,
+  "n": 32,
+  "url": "/knowledge-logic-exercises/ex_32/"
+ },
+ "7.PRPC": {
+  "c3": 7,
+  "n": 22,
+  "url": "/knowledge-logic-exercises/ex_22/"
+ },
+ "7.RADI": {
+  "c3": 7,
+  "n": 17,
+  "url": "/knowledge-logic-exercises/ex_17/"
+ },
+ "7.RESO": {
+  "c3": 7,
+  "n": 15,
+  "url": "/knowledge-logic-exercises/ex_15/"
+ },
+ "7.SATC": {
+  "c3": 7,
+  "n": 18,
+  "url": "/knowledge-logic-exercises/ex_18/"
+ },
  "7.SATP": {
   "c3": 10,
   "n": 16,
   "url": "/planning-exercises/ex_16/"
+ },
+ "7.SSAL": {
+  "c3": 7,
+  "n": 31,
+  "url": "/knowledge-logic-exercises/ex_31/"
  },
  "7.SSAX": {
   "c3": 7,
   "n": 34,
   "url": "/knowledge-logic-exercises/ex_34/"
  },
+ "7.TCNF": {
+  "c3": 7,
+  "n": 21,
+  "url": "/knowledge-logic-exercises/ex_21/"
+ },
+ "7.TFMO": {
+  "c3": 7,
+  "n": 4,
+  "url": "/knowledge-logic-exercises/ex_4/"
+ },
  "7.TRUV": {
   "c3": 7,
   "n": 3,
   "url": "/knowledge-logic-exercises/ex_3/"
+ },
+ "7.TSWA": {
+  "c3": 7,
+  "n": 33,
+  "url": "/knowledge-logic-exercises/ex_33/"
+ },
+ "7.UNIC": {
+  "c3": 7,
+  "n": 2,
+  "url": "/knowledge-logic-exercises/ex_2/"
+ },
+ "7.VUNN": {
+  "c3": 7,
+  "n": 12,
+  "url": "/knowledge-logic-exercises/ex_12/"
+ },
+ "7.WUMT": {
+  "c3": 7,
+  "n": 1,
+  "url": "/knowledge-logic-exercises/ex_1/"
  },
  "8.ADDR": {
   "c3": 8,
   "n": 33,
   "url": "/fol-exercises/ex_33/"
  },
+ "8.ADJX": {
+  "c3": 8,
+  "n": 21,
+  "url": "/fol-exercises/ex_21/"
+ },
+ "8.ARTH": {
+  "c3": 8,
+  "n": 24,
+  "url": "/fol-exercises/ex_24/"
+ },
+ "8.BEAT": {
+  "c3": 8,
+  "n": 36,
+  "url": "/fol-exercises/ex_36/"
+ },
+ "8.BOSS": {
+  "c3": 8,
+  "n": 11,
+  "url": "/fol-exercises/ex_11/"
+ },
+ "8.CIRR": {
+  "c3": 8,
+  "n": 34,
+  "url": "/fol-exercises/ex_34/"
+ },
+ "8.COMM": {
+  "c3": 8,
+  "n": 18,
+  "url": "/fol-exercises/ex_18/"
+ },
+ "8.DOGS": {
+  "c3": 8,
+  "n": 12,
+  "url": "/fol-exercises/ex_12/"
+ },
  "8.EMPT": {
   "c3": 8,
   "n": 8,
   "url": "/fol-exercises/ex_8/"
+ },
+ "8.ENGG": {
+  "c3": 8,
+  "n": 29,
+  "url": "/fol-exercises/ex_29/"
+ },
+ "8.ENGL": {
+  "c3": 8,
+  "n": 27,
+  "url": "/fol-exercises/ex_27/"
+ },
+ "8.ENGT": {
+  "c3": 8,
+  "n": 28,
+  "url": "/fol-exercises/ex_28/"
+ },
+ "8.EQWA": {
+  "c3": 8,
+  "n": 25,
+  "url": "/fol-exercises/ex_25/"
+ },
+ "8.FOLV": {
+  "c3": 8,
+  "n": 30,
+  "url": "/fol-exercises/ex_30/"
  },
  "8.HILL": {
   "c3": 8,
   "n": 9,
   "url": "/fol-exercises/ex_9/"
  },
+ "8.JIMG": {
+  "c3": 8,
+  "n": 9,
+  "url": "/fol-exercises/ex_9/"
+ },
+ "8.JOAN": {
+  "c3": 8,
+  "n": 23,
+  "url": "/fol-exercises/ex_23/"
+ },
+ "8.KEYS": {
+  "c3": 8,
+  "n": 26,
+  "url": "/fol-exercises/ex_26/"
+ },
  "8.KINS": {
   "c3": 8,
   "n": 17,
   "url": "/fol-exercises/ex_17/"
+ },
+ "8.KNBT": {
+  "c3": 8,
+  "n": 2,
+  "url": "/fol-exercises/ex_2/"
+ },
+ "8.LAND": {
+  "c3": 8,
+  "n": 13,
+  "url": "/fol-exercises/ex_13/"
  },
  "8.LIST": {
   "c3": 8,
   "n": 20,
   "url": "/fol-exercises/ex_20/"
  },
+ "8.LKNB": {
+  "c3": 8,
+  "n": 1,
+  "url": "/fol-exercises/ex_1/"
+ },
+ "8.MAPC": {
+  "c3": 8,
+  "n": 10,
+  "url": "/fol-exercises/ex_10/"
+ },
  "8.MCNT": {
   "c3": 8,
   "n": 6,
   "url": "/fol-exercises/ex_6/"
+ },
+ "8.NAPD": {
+  "c3": 8,
+  "n": 32,
+  "url": "/fol-exercises/ex_32/"
+ },
+ "8.PASS": {
+  "c3": 8,
+  "n": 35,
+  "url": "/fol-exercises/ex_35/"
+ },
+ "8.PEAN": {
+  "c3": 8,
+  "n": 15,
+  "url": "/fol-exercises/ex_15/"
+ },
+ "8.SENO": {
+  "c3": 8,
+  "n": 4,
+  "url": "/fol-exercises/ex_4/"
+ },
+ "8.SENT": {
+  "c3": 8,
+  "n": 5,
+  "url": "/fol-exercises/ex_5/"
+ },
+ "8.SETM": {
+  "c3": 8,
+  "n": 19,
+  "url": "/fol-exercises/ex_19/"
+ },
+ "8.TORF": {
+  "c3": 8,
+  "n": 14,
+  "url": "/fol-exercises/ex_14/"
+ },
+ "8.VALD": {
+  "c3": 8,
+  "n": 3,
+  "url": "/fol-exercises/ex_3/"
+ },
+ "8.VALS": {
+  "c3": 8,
+  "n": 7,
+  "url": "/fol-exercises/ex_7/"
  },
  "8.WUMD": {
   "c3": 8,
   "n": 16,
   "url": "/fol-exercises/ex_16/"
  },
+ "8.WUML": {
+  "c3": 8,
+  "n": 22,
+  "url": "/fol-exercises/ex_22/"
+ },
+ "9.ALLC": {
+  "c3": 9,
+  "n": 31,
+  "url": "/logical-inference-exercises/ex_31/"
+ },
+ "9.ANCH": {
+  "c3": 9,
+  "n": 23,
+  "url": "/logical-inference-exercises/ex_23/"
+ },
+ "9.BCAR": {
+  "c3": 9,
+  "n": 11,
+  "url": "/logical-inference-exercises/ex_11/"
+ },
+ "9.BCCR": {
+  "c3": 9,
+  "n": 17,
+  "url": "/logical-inference-exercises/ex_17/"
+ },
+ "9.BRSI": {
+  "c3": 9,
+  "n": 13,
+  "url": "/logical-inference-exercises/ex_13/"
+ },
+ "9.CCSP": {
+  "c3": 9,
+  "n": 10,
+  "url": "/logical-inference-exercises/ex_10/"
+ },
+ "9.CENS": {
+  "c3": 9,
+  "n": 14,
+  "url": "/logical-inference-exercises/ex_14/"
+ },
+ "9.DFSM": {
+  "c3": 9,
+  "n": 21,
+  "url": "/logical-inference-exercises/ex_21/"
+ },
  "9.DISJ": {
   "c3": 7,
   "n": 16,
   "url": "/knowledge-logic-exercises/ex_16/"
  },
+ "9.EXIN": {
+  "c3": 9,
+  "n": 2,
+  "url": "/logical-inference-exercises/ex_2/"
+ },
+ "9.FOLH": {
+  "c3": 9,
+  "n": 7,
+  "url": "/logical-inference-exercises/ex_7/"
+ },
+ "9.HORA": {
+  "c3": 9,
+  "n": 27,
+  "url": "/logical-inference-exercises/ex_27/"
+ },
+ "9.HORB": {
+  "c3": 9,
+  "n": 16,
+  "url": "/logical-inference-exercises/ex_16/"
+ },
+ "9.HRKB": {
+  "c3": 9,
+  "n": 9,
+  "url": "/logical-inference-exercises/ex_9/"
+ },
+ "9.KBOS": {
+  "c3": 9,
+  "n": 3,
+  "url": "/logical-inference-exercises/ex_3/"
+ },
+ "9.MGUX": {
+  "c3": 9,
+  "n": 4,
+  "url": "/logical-inference-exercises/ex_4/"
+ },
+ "9.PRLC": {
+  "c3": 9,
+  "n": 18,
+  "url": "/logical-inference-exercises/ex_18/"
+ },
+ "9.PRLS": {
+  "c3": 9,
+  "n": 20,
+  "url": "/logical-inference-exercises/ex_20/"
+ },
+ "9.PRSE": {
+  "c3": 9,
+  "n": 22,
+  "url": "/logical-inference-exercises/ex_22/"
+ },
+ "9.QUOR": {
+  "c3": 9,
+  "n": 29,
+  "url": "/logical-inference-exercises/ex_29/"
+ },
+ "9.REST": {
+  "c3": 9,
+  "n": 26,
+  "url": "/logical-inference-exercises/ex_26/"
+ },
+ "9.RESV": {
+  "c3": 9,
+  "n": 25,
+  "url": "/logical-inference-exercises/ex_25/"
+ },
+ "9.RSNC": {
+  "c3": 9,
+  "n": 30,
+  "url": "/logical-inference-exercises/ex_30/"
+ },
+ "9.SHAV": {
+  "c3": 9,
+  "n": 24,
+  "url": "/logical-inference-exercises/ex_24/"
+ },
+ "9.SKOL": {
+  "c3": 9,
+  "n": 8,
+  "url": "/logical-inference-exercises/ex_8/"
+ },
  "9.STAN": {
   "c3": 9,
   "n": 15,
   "url": "/logical-inference-exercises/ex_15/"
+ },
+ "9.STDF": {
+  "c3": 9,
+  "n": 15,
+  "url": "/logical-inference-exercises/ex_15/"
+ },
+ "9.SUBL": {
+  "c3": 9,
+  "n": 6,
+  "url": "/logical-inference-exercises/ex_6/"
+ },
+ "9.UNIP": {
+  "c3": 9,
+  "n": 1,
+  "url": "/logical-inference-exercises/ex_1/"
  }
 }

@@ -2,12 +2,16 @@
  "ch1ex1": {
   "chapter": 1,
   "title": "Introduction",
-  "names": []
+  "names": [
+   "1.DEFA"
+  ]
  },
  "ch1ex2": {
   "chapter": 1,
   "title": "Introduction",
-  "names": []
+  "names": [
+   "1.TURI"
+  ]
  },
  "ch1ex3": {
   "chapter": 1,
@@ -17,27 +21,37 @@
  "ch1ex4": {
   "chapter": 1,
   "title": "Introduction",
-  "names": []
+  "names": [
+   "1.REFL"
+  ]
  },
  "ch1ex5": {
   "chapter": 1,
   "title": "Introduction",
-  "names": []
+  "names": [
+   "1.NTRC"
+  ]
  },
  "ch1ex6": {
   "chapter": 1,
   "title": "Introduction",
-  "names": []
+  "names": [
+   "1.IQEV"
+  ]
  },
  "ch1ex7": {
   "chapter": 1,
   "title": "Introduction",
-  "names": []
+  "names": [
+   "1.SLUG"
+  ]
  },
  "ch1ex8": {
   "chapter": 1,
   "title": "Introduction",
-  "names": []
+  "names": [
+   "1.INTR"
+  ]
  },
  "ch1ex9": {
   "chapter": 1,
@@ -47,57 +61,79 @@
  "ch1ex10": {
   "chapter": 1,
   "title": "Introduction",
-  "names": []
+  "names": [
+   "1.SYAI"
+  ]
  },
  "ch1ex11": {
   "chapter": 1,
   "title": "Introduction",
-  "names": []
+  "names": [
+   "1.COGN"
+  ]
  },
  "ch1ex12": {
   "chapter": 1,
   "title": "Introduction",
-  "names": []
+  "names": [
+   "1.PRMO"
+  ]
  },
  "ch1ex13": {
   "chapter": 1,
   "title": "Introduction",
-  "names": []
+  "names": [
+   "1.EVOR"
+  ]
  },
  "ch1ex14": {
   "chapter": 1,
   "title": "Introduction",
-  "names": []
+  "names": [
+   "1.AISC"
+  ]
  },
  "ch1ex15": {
   "chapter": 1,
   "title": "Introduction",
-  "names": []
+  "names": [
+   "1.INTA"
+  ]
  },
  "ch1ex16": {
   "chapter": 1,
   "title": "Introduction",
-  "names": []
+  "names": [
+   "1.INTB"
+  ]
  },
  "ch1ex17": {
   "chapter": 1,
   "title": "Introduction",
-  "names": []
+  "names": [
+   "1.INTC"
+  ]
  },
  "ch1ex18": {
   "chapter": 1,
   "title": "Introduction",
-  "names": []
+  "names": [
+   "1.SOTA"
+  ]
  },
  "ch1ex19": {
   "chapter": 1,
   "title": "Introduction",
-  "names": []
+  "names": [
+   "1.CONT"
+  ]
  },
  "ch2ex1": {
   "chapter": 2,
   "title": "Intelligent Agents",
-  "names": []
+  "names": [
+   "2.PRMT"
+  ]
  },
  "ch2ex2": {
   "chapter": 2,
@@ -109,12 +145,16 @@
  "ch2ex3": {
   "chapter": 2,
   "title": "Intelligent Agents",
-  "names": []
+  "names": [
+   "2.EVSA"
+  ]
  },
  "ch2ex4": {
   "chapter": 2,
   "title": "Intelligent Agents",
-  "names": []
+  "names": [
+   "2.AGTF"
+  ]
  },
  "ch2ex5": {
   "chapter": 2,
@@ -133,47 +173,65 @@
  "ch2ex7": {
   "chapter": 2,
   "title": "Intelligent Agents",
-  "names": []
+  "names": [
+   "2.DFRA"
+  ]
  },
  "ch2ex8": {
   "chapter": 2,
   "title": "Intelligent Agents",
-  "names": []
+  "names": [
+   "2.AGFN"
+  ]
  },
  "ch2ex9": {
   "chapter": 2,
   "title": "Intelligent Agents",
-  "names": []
+  "names": [
+   "2.GBUT"
+  ]
  },
  "ch2ex10": {
   "chapter": 2,
   "title": "Intelligent Agents",
-  "names": []
+  "names": [
+   "2.FURN"
+  ]
  },
  "ch2ex11": {
   "chapter": 2,
   "title": "Intelligent Agents",
-  "names": []
+  "names": [
+   "2.VCES"
+  ]
  },
  "ch2ex12": {
   "chapter": 2,
   "title": "Intelligent Agents",
-  "names": []
+  "names": [
+   "2.SIRA"
+  ]
  },
  "ch2ex13": {
   "chapter": 2,
   "title": "Intelligent Agents",
-  "names": []
+  "names": [
+   "2.VCPE"
+  ]
  },
  "ch2ex14": {
   "chapter": 2,
   "title": "Intelligent Agents",
-  "names": []
+  "names": [
+   "2.VACU"
+  ]
  },
  "ch2ex15": {
   "chapter": 2,
   "title": "Intelligent Agents",
-  "names": []
+  "names": [
+   "2.VACB"
+  ]
  },
  "ch2ex16": {
   "chapter": 2,
@@ -185,27 +243,37 @@
  "ch3ex1": {
   "chapter": 3,
   "title": "Solving Problems by Searching",
-  "names": []
+  "names": [
+   "3.FORM"
+  ]
  },
  "ch3ex2": {
   "chapter": 3,
   "title": "Solving Problems by Searching",
-  "names": []
+  "names": [
+   "3.PRFO"
+  ]
  },
  "ch3ex3": {
   "chapter": 3,
   "title": "Solving Problems by Searching",
-  "names": []
+  "names": [
+   "3.RMAZ"
+  ]
  },
  "ch3ex4": {
   "chapter": 3,
   "title": "Solving Problems by Searching",
-  "names": []
+  "names": [
+   "3.GRRB"
+  ]
  },
  "ch3ex5": {
   "chapter": 3,
   "title": "Solving Problems by Searching",
-  "names": []
+  "names": [
+   "3.ROMF"
+  ]
  },
  "ch3ex6": {
   "chapter": 3,
@@ -218,157 +286,219 @@
  "ch3ex7": {
   "chapter": 3,
   "title": "Solving Problems by Searching",
-  "names": []
+  "names": [
+   "3.NQUE"
+  ]
  },
  "ch3ex8": {
   "chapter": 3,
   "title": "Solving Problems by Searching",
-  "names": []
+  "names": [
+   "3.COMP"
+  ]
  },
  "ch3ex9": {
   "chapter": 3,
   "title": "Solving Problems by Searching",
-  "names": []
+  "names": [
+   "3.PPPO"
+  ]
  },
  "ch3ex10": {
   "chapter": 3,
   "title": "Solving Problems by Searching",
-  "names": []
+  "names": [
+   "3.NNEG"
+  ]
  },
  "ch3ex11": {
   "chapter": 3,
   "title": "Solving Problems by Searching",
-  "names": []
+  "names": [
+   "3.MICA"
+  ]
  },
  "ch3ex12": {
   "chapter": 3,
   "title": "Solving Problems by Searching",
-  "names": []
+  "names": [
+   "3.DEFS"
+  ]
  },
  "ch3ex13": {
   "chapter": 3,
   "title": "Solving Problems by Searching",
-  "names": []
+  "names": [
+   "3.STAT"
+  ]
  },
  "ch3ex14": {
   "chapter": 3,
   "title": "Solving Problems by Searching",
-  "names": []
+  "names": [
+   "3.AABS"
+  ]
  },
  "ch3ex15": {
   "chapter": 3,
   "title": "Solving Problems by Searching",
-  "names": []
+  "names": [
+   "3.FINS"
+  ]
  },
  "ch3ex16": {
   "chapter": 3,
   "title": "Solving Problems by Searching",
-  "names": []
+  "names": [
+   "3.GRAS"
+  ]
  },
  "ch3ex17": {
   "chapter": 3,
   "title": "Solving Problems by Searching",
-  "names": []
+  "names": [
+   "3.TFSA"
+  ]
  },
  "ch3ex18": {
   "chapter": 3,
   "title": "Solving Problems by Searching",
-  "names": []
+  "names": [
+   "3.KTWO"
+  ]
  },
  "ch3ex19": {
   "chapter": 3,
   "title": "Solving Problems by Searching",
-  "names": []
+  "names": [
+   "3.BRIW"
+  ]
  },
  "ch3ex20": {
   "chapter": 3,
   "title": "Solving Problems by Searching",
-  "names": []
+  "names": [
+   "3.RESE"
+  ]
  },
  "ch3ex21": {
   "chapter": 3,
   "title": "Solving Problems by Searching",
-  "names": []
+  "names": [
+   "3.ITLE"
+  ]
  },
  "ch3ex22": {
   "chapter": 3,
   "title": "Solving Problems by Searching",
-  "names": []
+  "names": [
+   "3.ITDW"
+  ]
  },
  "ch3ex23": {
   "chapter": 3,
   "title": "Solving Problems by Searching",
-  "names": []
+  "names": [
+   "3.WWWL"
+  ]
  },
  "ch3ex24": {
   "chapter": 3,
   "title": "Solving Problems by Searching",
-  "names": []
+  "names": [
+   "3.VACG"
+  ]
  },
  "ch3ex25": {
   "chapter": 3,
   "title": "Solving Problems by Searching",
-  "names": []
+  "names": [
+   "3.SESC"
+  ]
  },
  "ch3ex26": {
   "chapter": 3,
   "title": "Solving Problems by Searching",
-  "names": []
+  "names": [
+   "3.RBFS"
+  ]
  },
  "ch3ex27": {
   "chapter": 3,
   "title": "Solving Problems by Searching",
-  "names": []
+  "names": [
+   "3.BULU"
+  ]
  },
  "ch3ex28": {
   "chapter": 3,
   "title": "Solving Problems by Searching",
-  "names": []
+  "names": [
+   "3.EVCO"
+  ]
  },
  "ch3ex29": {
   "chapter": 3,
   "title": "Solving Problems by Searching",
-  "names": []
+  "names": [
+   "3.AFAL"
+  ]
  },
  "ch3ex30": {
   "chapter": 3,
   "title": "Solving Problems by Searching",
-  "names": []
+  "names": [
+   "3.HEUR"
+  ]
  },
  "ch3ex31": {
   "chapter": 3,
   "title": "Solving Problems by Searching",
-  "names": []
+  "names": [
+   "3.HEPA"
+  ]
  },
  "ch3ex32": {
   "chapter": 3,
   "title": "Solving Problems by Searching",
-  "names": []
+  "names": [
+   "3.UNGR"
+  ]
  },
  "ch3ex33": {
   "chapter": 3,
   "title": "Solving Problems by Searching",
-  "names": []
+  "names": [
+   "3.VEGR"
+  ]
  },
  "ch3ex34": {
   "chapter": 3,
   "title": "Solving Problems by Searching",
-  "names": []
+  "names": [
+   "3.KNIG"
+  ]
  },
  "ch3ex35": {
   "chapter": 3,
   "title": "Solving Problems by Searching",
-  "names": []
+  "names": [
+   "3.IAFA"
+  ]
  },
  "ch3ex36": {
   "chapter": 3,
   "title": "Solving Problems by Searching",
-  "names": []
+  "names": [
+   "3.HEUE"
+  ]
  },
  "ch3ex37": {
   "chapter": 3,
   "title": "Solving Problems by Searching",
-  "names": []
+  "names": [
+   "3.CONH"
+  ]
  },
  "ch3ex38": {
   "chapter": 3,
@@ -387,147 +517,205 @@
  "ch3ex40": {
   "chapter": 3,
   "title": "Solving Problems by Searching",
-  "names": []
+  "names": [
+   "3.MANH"
+  ]
  },
  "ch4ex1": {
   "chapter": 4,
   "title": "Search in Complex Environments",
-  "names": []
+  "names": [
+   "4.SPCA"
+  ]
  },
  "ch4ex2": {
   "chapter": 4,
   "title": "Search in Complex Environments",
-  "names": []
+  "names": [
+   "4.BRIO"
+  ]
  },
  "ch4ex3": {
   "chapter": 4,
   "title": "Search in Complex Environments",
-  "names": []
+  "names": [
+   "4.TSPL"
+  ]
  },
  "ch4ex4": {
   "chapter": 4,
   "title": "Search in Complex Environments",
-  "names": []
+  "names": [
+   "4.HILL"
+  ]
  },
  "ch4ex5": {
   "chapter": 4,
   "title": "Search in Complex Environments",
-  "names": []
+  "names": [
+   "4.CONP"
+  ]
  },
  "ch4ex6": {
   "chapter": 4,
   "title": "Search in Complex Environments",
-  "names": []
+  "names": [
+   "4.CONL"
+  ]
  },
  "ch4ex7": {
   "chapter": 4,
   "title": "Search in Complex Environments",
-  "names": []
+  "names": [
+   "4.CONF"
+  ]
  },
  "ch4ex8": {
   "chapter": 4,
   "title": "Search in Complex Environments",
-  "names": []
+  "names": [
+   "4.BELS"
+  ]
  },
  "ch4ex9": {
   "chapter": 4,
   "title": "Search in Complex Environments",
-  "names": []
+  "names": [
+   "4.MVLS"
+  ]
  },
  "ch4ex10": {
   "chapter": 4,
   "title": "Search in Complex Environments",
-  "names": []
+  "names": [
+   "4.VACL"
+  ]
  },
  "ch4ex11": {
   "chapter": 4,
   "title": "Search in Complex Environments",
-  "names": []
+  "names": [
+   "4.VACL"
+  ]
  },
  "ch4ex12": {
   "chapter": 4,
   "title": "Search in Complex Environments",
-  "names": []
+  "names": [
+   "4.NPPA"
+  ]
  },
  "ch4ex13": {
   "chapter": 4,
   "title": "Search in Complex Environments",
-  "names": []
+  "names": [
+   "4.ONOF"
+  ]
  },
  "ch4ex14": {
   "chapter": 4,
   "title": "Search in Complex Environments",
-  "names": []
+  "names": [
+   "4.ONOF"
+  ]
  },
  "ch4ex15": {
   "chapter": 4,
   "title": "Search in Complex Environments",
-  "names": []
+  "names": [
+   "4.PPHC"
+  ]
  },
  "ch4ex16": {
   "chapter": 4,
   "title": "Search in Complex Environments",
-  "names": []
+  "names": [
+   "4.ODFS"
+  ]
  },
  "ch4ex17": {
   "chapter": 4,
   "title": "Search in Complex Environments",
-  "names": []
+  "names": [
+   "4.CLRT"
+  ]
  },
  "ch5ex1": {
   "chapter": 5,
   "title": "Adversarial Search and Games",
-  "names": []
+  "names": [
+   "5.ORAC"
+  ]
  },
  "ch5ex2": {
   "chapter": 5,
   "title": "Adversarial Search and Games",
-  "names": []
+  "names": [
+   "5.TEPZ"
+  ]
  },
  "ch5ex3": {
   "chapter": 5,
   "title": "Adversarial Search and Games",
-  "names": []
+  "names": [
+   "5.PUEV"
+  ]
  },
  "ch5ex4": {
   "chapter": 5,
   "title": "Adversarial Search and Games",
-  "names": []
+  "names": [
+   "5.GAME"
+  ]
  },
  "ch5ex5": {
   "chapter": 5,
   "title": "Adversarial Search and Games",
-  "names": []
+  "names": [
+   "5.RTSG"
+  ]
  },
  "ch5ex6": {
   "chapter": 5,
   "title": "Adversarial Search and Games",
-  "names": []
+  "names": [
+   "5.PHGM"
+  ]
  },
  "ch5ex7": {
   "chapter": 5,
   "title": "Adversarial Search and Games",
-  "names": []
+  "names": [
+   "5.MMXO"
+  ]
  },
  "ch5ex8": {
   "chapter": 5,
   "title": "Adversarial Search and Games",
-  "names": []
+  "names": [
+   "5.GMTR"
+  ]
  },
  "ch5ex9": {
   "chapter": 5,
   "title": "Adversarial Search and Games",
-  "names": []
+  "names": [
+   "5.TTTG"
+  ]
  },
  "ch5ex10": {
   "chapter": 5,
   "title": "Adversarial Search and Games",
-  "names": []
+  "names": [
+   "5.GTTT"
+  ]
  },
  "ch5ex11": {
   "chapter": 5,
   "title": "Adversarial Search and Games",
-  "names": []
+  "names": [
+   "5.GGAM"
+  ]
  },
  "ch5ex12": {
   "chapter": 5,
@@ -537,52 +725,72 @@
  "ch5ex13": {
   "chapter": 5,
   "title": "Adversarial Search and Games",
-  "names": []
+  "names": [
+   "5.TPNZ"
+  ]
  },
  "ch5ex14": {
   "chapter": 5,
   "title": "Adversarial Search and Games",
-  "names": []
+  "names": [
+   "5.ABPR"
+  ]
  },
  "ch5ex15": {
   "chapter": 5,
   "title": "Adversarial Search and Games",
-  "names": []
+  "names": [
+   "5.ABPT"
+  ]
  },
  "ch5ex16": {
   "chapter": 5,
   "title": "Adversarial Search and Games",
-  "names": []
+  "names": [
+   "5.CHET"
+  ]
  },
  "ch5ex17": {
   "chapter": 5,
   "title": "Adversarial Search and Games",
-  "names": []
+  "names": [
+   "5.CHET"
+  ]
  },
  "ch5ex18": {
   "chapter": 5,
   "title": "Adversarial Search and Games",
-  "names": []
+  "names": [
+   "5.PRUP"
+  ]
  },
  "ch5ex19": {
   "chapter": 5,
   "title": "Adversarial Search and Games",
-  "names": []
+  "names": [
+   "5.EMMX"
+  ]
  },
  "ch5ex20": {
   "chapter": 5,
   "title": "Adversarial Search and Games",
-  "names": []
+  "names": [
+   "5.GAML"
+  ]
  },
  "ch5ex21": {
   "chapter": 5,
   "title": "Adversarial Search and Games",
-  "names": []
+  "names": [
+   "5.MCGM"
+  ]
  },
  "ch5ex22": {
   "chapter": 5,
   "title": "Adversarial Search and Games",
-  "names": []
+  "names": [
+   "5.MAXT"
+  ]
  },
  "ch5ex23": {
   "chapter": 5,
@@ -592,37 +800,51 @@
  "ch5ex24": {
   "chapter": 5,
   "title": "Adversarial Search and Games",
-  "names": []
+  "names": [
+   "5.TFGM"
+  ]
  },
  "ch5ex25": {
   "chapter": 5,
   "title": "Adversarial Search and Games",
-  "names": []
+  "names": [
+   "5.CHPI"
+  ]
  },
  "ch6ex1": {
   "chapter": 6,
   "title": "Constraint Satisfaction Problems",
-  "names": []
+  "names": [
+   "6.AUSM"
+  ]
  },
  "ch6ex2": {
   "chapter": 6,
   "title": "Constraint Satisfaction Problems",
-  "names": []
+  "names": [
+   "6.KKNI"
+  ]
  },
  "ch6ex3": {
   "chapter": 6,
   "title": "Constraint Satisfaction Problems",
-  "names": []
+  "names": [
+   "6.XWRD"
+  ]
  },
  "ch6ex4": {
   "chapter": 6,
   "title": "Constraint Satisfaction Problems",
-  "names": []
+  "names": [
+   "6.CSPD"
+  ]
  },
  "ch6ex5": {
   "chapter": 6,
   "title": "Constraint Satisfaction Problems",
-  "names": []
+  "names": [
+   "6.CRYP"
+  ]
  },
  "ch6ex6": {
   "chapter": 6,
@@ -634,27 +856,37 @@
  "ch6ex7": {
   "chapter": 6,
   "title": "Constraint Satisfaction Problems",
-  "names": []
+  "names": [
+   "6.ZEBR"
+  ]
  },
  "ch6ex8": {
   "chapter": 6,
   "title": "Constraint Satisfaction Problems",
-  "names": []
+  "names": [
+   "6.GRAE"
+  ]
  },
  "ch6ex9": {
   "chapter": 6,
   "title": "Constraint Satisfaction Problems",
-  "names": []
+  "names": [
+   "6.MCON"
+  ]
  },
  "ch6ex10": {
   "chapter": 6,
   "title": "Constraint Satisfaction Problems",
-  "names": []
+  "names": [
+   "6.MAPR"
+  ]
  },
  "ch6ex11": {
   "chapter": 6,
   "title": "Constraint Satisfaction Problems",
-  "names": []
+  "names": [
+   "6.ACTA"
+  ]
  },
  "ch6ex12": {
   "chapter": 6,
@@ -664,27 +896,37 @@
  "ch6ex13": {
   "chapter": 6,
   "title": "Constraint Satisfaction Problems",
-  "names": []
+  "names": [
+   "6.ACWC"
+  ]
  },
  "ch6ex14": {
   "chapter": 6,
   "title": "Constraint Satisfaction Problems",
-  "names": []
+  "names": [
+   "6.ACTF"
+  ]
  },
  "ch6ex15": {
   "chapter": 6,
   "title": "Constraint Satisfaction Problems",
-  "names": []
+  "names": [
+   "6.TCSP"
+  ]
  },
  "ch6ex16": {
   "chapter": 6,
   "title": "Constraint Satisfaction Problems",
-  "names": []
+  "names": [
+   "6.SUDK"
+  ]
  },
  "ch6ex17": {
   "chapter": 6,
   "title": "Constraint Satisfaction Problems",
-  "names": []
+  "names": [
+   "6.CSPE"
+  ]
  },
  "ch6ex18": {
   "chapter": 6,
@@ -694,22 +936,30 @@
  "ch6ex19": {
   "chapter": 6,
   "title": "Constraint Satisfaction Problems",
-  "names": []
+  "names": [
+   "6.GCCS"
+  ]
  },
  "ch6ex20": {
   "chapter": 6,
   "title": "Constraint Satisfaction Problems",
-  "names": []
+  "names": [
+   "6.TILS"
+  ]
  },
  "ch7ex1": {
   "chapter": 7,
   "title": "Logical Agents",
-  "names": []
+  "names": [
+   "7.WUMT"
+  ]
  },
  "ch7ex2": {
   "chapter": 7,
   "title": "Logical Agents",
-  "names": []
+  "names": [
+   "7.UNIC"
+  ]
  },
  "ch7ex3": {
   "chapter": 7,
@@ -721,12 +971,16 @@
  "ch7ex4": {
   "chapter": 7,
   "title": "Logical Agents",
-  "names": []
+  "names": [
+   "7.TFMO"
+  ]
  },
  "ch7ex5": {
   "chapter": 7,
   "title": "Logical Agents",
-  "names": []
+  "names": [
+   "7.TFMO"
+  ]
  },
  "ch7ex6": {
   "chapter": 7,
@@ -748,105 +1002,144 @@
  "ch7ex9": {
   "chapter": 7,
   "title": "Logical Agents",
-  "names": []
+  "names": [
+   "7.ABCD"
+  ]
  },
  "ch7ex10": {
   "chapter": 7,
   "title": "Logical Agents",
-  "names": []
+  "names": [
+   "7.BCON"
+  ]
  },
  "ch7ex11": {
   "chapter": 7,
   "title": "Logical Agents",
-  "names": []
+  "names": [
+   "7.LGEQ"
+  ]
  },
  "ch7ex12": {
   "chapter": 7,
   "title": "Logical Agents",
-  "names": []
+  "names": [
+   "7.VUNN"
+  ]
  },
  "ch7ex13": {
   "chapter": 7,
   "title": "Logical Agents",
-  "names": []
+  "names": [
+   "7.VUNN"
+  ]
  },
  "ch7ex14": {
   "chapter": 7,
   "title": "Logical Agents",
-  "names": []
+  "names": [
+   "7.LEPW"
+  ]
  },
  "ch7ex15": {
   "chapter": 7,
   "title": "Logical Agents",
-  "names": []
+  "names": [
+   "7.RESO"
+  ]
  },
  "ch7ex16": {
   "chapter": 7,
   "title": "Logical Agents",
   "names": [
    "7.DISJ",
+   "7.CLIM",
    "9.DISJ"
   ]
  },
  "ch7ex17": {
   "chapter": 7,
   "title": "Logical Agents",
-  "names": []
+  "names": [
+   "7.RADI"
+  ]
  },
  "ch7ex18": {
   "chapter": 7,
   "title": "Logical Agents",
-  "names": []
+  "names": [
+   "7.SATC"
+  ]
  },
  "ch7ex19": {
   "chapter": 7,
   "title": "Logical Agents",
-  "names": []
+  "names": [
+   "7.SATC"
+  ]
  },
  "ch7ex20": {
   "chapter": 7,
   "title": "Logical Agents",
-  "names": []
+  "names": [
+   "7.ESAT"
+  ]
  },
  "ch7ex21": {
   "chapter": 7,
   "title": "Logical Agents",
-  "names": []
+  "names": [
+   "7.TCNF"
+  ]
  },
  "ch7ex22": {
   "chapter": 7,
   "title": "Logical Agents",
-  "names": []
+  "names": [
+   "7.PRPC"
+  ]
  },
  "ch7ex23": {
   "chapter": 7,
   "title": "Logical Agents",
-  "names": []
+  "names": [
+   "7.FOOD"
+  ]
  },
  "ch7ex24": {
   "chapter": 7,
   "title": "Logical Agents",
-  "names": []
+  "names": [
+   "7.DNFX"
+  ]
  },
  "ch7ex25": {
   "chapter": 7,
   "title": "Logical Agents",
-  "names": []
+  "names": [
+   "7.CCLX"
+  ]
  },
  "ch7ex26": {
   "chapter": 7,
   "title": "Logical Agents",
-  "names": []
+  "names": [
+   "7.CCLX"
+  ]
  },
  "ch7ex27": {
   "chapter": 7,
   "title": "Logical Agents",
-  "names": []
+  "names": [
+   "7.FCNF"
+  ]
  },
  "ch7ex28": {
   "chapter": 7,
   "title": "Logical Agents",
-  "names": []
+  "names": [
+   "7.MINE"
+  ]
  },
  "ch7ex29": {
   "chapter": 7,
@@ -865,17 +1158,23 @@
  "ch7ex31": {
   "chapter": 7,
   "title": "Logical Agents",
-  "names": []
+  "names": [
+   "7.SSAL"
+  ]
  },
  "ch7ex32": {
   "chapter": 7,
   "title": "Logical Agents",
-  "names": []
+  "names": [
+   "7.OPTW"
+  ]
  },
  "ch7ex33": {
   "chapter": 7,
   "title": "Logical Agents",
-  "names": []
+  "names": [
+   "7.TSWA"
+  ]
  },
  "ch7ex34": {
   "chapter": 7,
@@ -894,27 +1193,37 @@
  "ch8ex1": {
   "chapter": 8,
   "title": "First-Order Logic",
-  "names": []
+  "names": [
+   "8.LKNB"
+  ]
  },
  "ch8ex2": {
   "chapter": 8,
   "title": "First-Order Logic",
-  "names": []
+  "names": [
+   "8.KNBT"
+  ]
  },
  "ch8ex3": {
   "chapter": 8,
   "title": "First-Order Logic",
-  "names": []
+  "names": [
+   "8.VALD"
+  ]
  },
  "ch8ex4": {
   "chapter": 8,
   "title": "First-Order Logic",
-  "names": []
+  "names": [
+   "8.SENO"
+  ]
  },
  "ch8ex5": {
   "chapter": 8,
   "title": "First-Order Logic",
-  "names": []
+  "names": [
+   "8.SENT"
+  ]
  },
  "ch8ex6": {
   "chapter": 8,
@@ -926,7 +1235,9 @@
  "ch8ex7": {
   "chapter": 8,
   "title": "First-Order Logic",
-  "names": []
+  "names": [
+   "8.VALS"
+  ]
  },
  "ch8ex8": {
   "chapter": 8,
@@ -939,38 +1250,51 @@
   "chapter": 8,
   "title": "First-Order Logic",
   "names": [
-   "8.HILL"
+   "8.HILL",
+   "8.JIMG"
   ]
  },
  "ch8ex10": {
   "chapter": 8,
   "title": "First-Order Logic",
-  "names": []
+  "names": [
+   "8.MAPC"
+  ]
  },
  "ch8ex11": {
   "chapter": 8,
   "title": "First-Order Logic",
-  "names": []
+  "names": [
+   "8.BOSS"
+  ]
  },
  "ch8ex12": {
   "chapter": 8,
   "title": "First-Order Logic",
-  "names": []
+  "names": [
+   "8.DOGS"
+  ]
  },
  "ch8ex13": {
   "chapter": 8,
   "title": "First-Order Logic",
-  "names": []
+  "names": [
+   "8.LAND"
+  ]
  },
  "ch8ex14": {
   "chapter": 8,
   "title": "First-Order Logic",
-  "names": []
+  "names": [
+   "8.TORF"
+  ]
  },
  "ch8ex15": {
   "chapter": 8,
   "title": "First-Order Logic",
-  "names": []
+  "names": [
+   "8.PEAN"
+  ]
  },
  "ch8ex16": {
   "chapter": 8,
@@ -990,12 +1314,16 @@
  "ch8ex18": {
   "chapter": 8,
   "title": "First-Order Logic",
-  "names": []
+  "names": [
+   "8.COMM"
+  ]
  },
  "ch8ex19": {
   "chapter": 8,
   "title": "First-Order Logic",
-  "names": []
+  "names": [
+   "8.SETM"
+  ]
  },
  "ch8ex20": {
   "chapter": 8,
@@ -1007,52 +1335,72 @@
  "ch8ex21": {
   "chapter": 8,
   "title": "First-Order Logic",
-  "names": []
+  "names": [
+   "8.ADJX"
+  ]
  },
  "ch8ex22": {
   "chapter": 8,
   "title": "First-Order Logic",
-  "names": []
+  "names": [
+   "8.WUML"
+  ]
  },
  "ch8ex23": {
   "chapter": 8,
   "title": "First-Order Logic",
-  "names": []
+  "names": [
+   "8.JOAN"
+  ]
  },
  "ch8ex24": {
   "chapter": 8,
   "title": "First-Order Logic",
-  "names": []
+  "names": [
+   "8.ARTH"
+  ]
  },
  "ch8ex25": {
   "chapter": 8,
   "title": "First-Order Logic",
-  "names": []
+  "names": [
+   "8.EQWA"
+  ]
  },
  "ch8ex26": {
   "chapter": 8,
   "title": "First-Order Logic",
-  "names": []
+  "names": [
+   "8.KEYS"
+  ]
  },
  "ch8ex27": {
   "chapter": 8,
   "title": "First-Order Logic",
-  "names": []
+  "names": [
+   "8.ENGL"
+  ]
  },
  "ch8ex28": {
   "chapter": 8,
   "title": "First-Order Logic",
-  "names": []
+  "names": [
+   "8.ENGT"
+  ]
  },
  "ch8ex29": {
   "chapter": 8,
   "title": "First-Order Logic",
-  "names": []
+  "names": [
+   "8.ENGG"
+  ]
  },
  "ch8ex30": {
   "chapter": 8,
   "title": "First-Order Logic",
-  "names": []
+  "names": [
+   "8.FOLV"
+  ]
  },
  "ch8ex31": {
   "chapter": 8,
@@ -1062,7 +1410,9 @@
  "ch8ex32": {
   "chapter": 8,
   "title": "First-Order Logic",
-  "names": []
+  "names": [
+   "8.NAPD"
+  ]
  },
  "ch8ex33": {
   "chapter": 8,
@@ -1074,37 +1424,51 @@
  "ch8ex34": {
   "chapter": 8,
   "title": "First-Order Logic",
-  "names": []
+  "names": [
+   "8.CIRR"
+  ]
  },
  "ch8ex35": {
   "chapter": 8,
   "title": "First-Order Logic",
-  "names": []
+  "names": [
+   "8.PASS"
+  ]
  },
  "ch8ex36": {
   "chapter": 8,
   "title": "First-Order Logic",
-  "names": []
+  "names": [
+   "8.BEAT"
+  ]
  },
  "ch9ex1": {
   "chapter": 9,
   "title": "Inference in First-Order Logic",
-  "names": []
+  "names": [
+   "9.UNIP"
+  ]
  },
  "ch9ex2": {
   "chapter": 9,
   "title": "Inference in First-Order Logic",
-  "names": []
+  "names": [
+   "9.EXIN"
+  ]
  },
  "ch9ex3": {
   "chapter": 9,
   "title": "Inference in First-Order Logic",
-  "names": []
+  "names": [
+   "9.KBOS"
+  ]
  },
  "ch9ex4": {
   "chapter": 9,
   "title": "Inference in First-Order Logic",
-  "names": []
+  "names": [
+   "9.MGUX"
+  ]
  },
  "ch9ex5": {
   "chapter": 9,
@@ -1114,114 +1478,157 @@
  "ch9ex6": {
   "chapter": 9,
   "title": "Inference in First-Order Logic",
-  "names": []
+  "names": [
+   "9.SUBL"
+  ]
  },
  "ch9ex7": {
   "chapter": 9,
   "title": "Inference in First-Order Logic",
-  "names": []
+  "names": [
+   "9.FOLH"
+  ]
  },
  "ch9ex8": {
   "chapter": 9,
   "title": "Inference in First-Order Logic",
-  "names": []
+  "names": [
+   "9.SKOL"
+  ]
  },
  "ch9ex9": {
   "chapter": 9,
   "title": "Inference in First-Order Logic",
-  "names": []
+  "names": [
+   "9.HRKB"
+  ]
  },
  "ch9ex10": {
   "chapter": 9,
   "title": "Inference in First-Order Logic",
-  "names": []
+  "names": [
+   "9.CCSP"
+  ]
  },
  "ch9ex11": {
   "chapter": 9,
   "title": "Inference in First-Order Logic",
-  "names": []
+  "names": [
+   "9.BCAR"
+  ]
  },
  "ch9ex12": {
   "chapter": 9,
   "title": "Inference in First-Order Logic",
-  "names": []
+  "names": [
+   "9.BCAR"
+  ]
  },
  "ch9ex13": {
   "chapter": 9,
   "title": "Inference in First-Order Logic",
-  "names": []
+  "names": [
+   "9.BRSI"
+  ]
  },
  "ch9ex14": {
   "chapter": 9,
   "title": "Inference in First-Order Logic",
-  "names": []
+  "names": [
+   "9.CENS"
+  ]
  },
  "ch9ex15": {
   "chapter": 9,
   "title": "Inference in First-Order Logic",
   "names": [
-   "9.STAN"
+   "9.STAN",
+   "9.STDF"
   ]
  },
  "ch9ex16": {
   "chapter": 9,
   "title": "Inference in First-Order Logic",
-  "names": []
+  "names": [
+   "9.HORB"
+  ]
  },
  "ch9ex17": {
   "chapter": 9,
   "title": "Inference in First-Order Logic",
-  "names": []
+  "names": [
+   "9.BCCR"
+  ]
  },
  "ch9ex18": {
   "chapter": 9,
   "title": "Inference in First-Order Logic",
-  "names": []
+  "names": [
+   "9.PRLC"
+  ]
  },
  "ch9ex19": {
   "chapter": 9,
   "title": "Inference in First-Order Logic",
-  "names": []
+  "names": [
+   "9.PRLC"
+  ]
  },
  "ch9ex20": {
   "chapter": 9,
   "title": "Inference in First-Order Logic",
-  "names": []
+  "names": [
+   "9.PRLS"
+  ]
  },
  "ch9ex21": {
   "chapter": 9,
   "title": "Inference in First-Order Logic",
-  "names": []
+  "names": [
+   "9.DFSM"
+  ]
  },
  "ch9ex22": {
   "chapter": 9,
   "title": "Inference in First-Order Logic",
-  "names": []
+  "names": [
+   "9.PRSE"
+  ]
  },
  "ch9ex23": {
   "chapter": 9,
   "title": "Inference in First-Order Logic",
-  "names": []
+  "names": [
+   "9.ANCH"
+  ]
  },
  "ch9ex24": {
   "chapter": 9,
   "title": "Inference in First-Order Logic",
-  "names": []
+  "names": [
+   "9.SHAV"
+  ]
  },
  "ch9ex25": {
   "chapter": 9,
   "title": "Inference in First-Order Logic",
-  "names": []
+  "names": [
+   "9.RESV"
+  ]
  },
  "ch9ex26": {
   "chapter": 9,
   "title": "Inference in First-Order Logic",
-  "names": []
+  "names": [
+   "9.REST"
+  ]
  },
  "ch9ex27": {
   "chapter": 9,
   "title": "Inference in First-Order Logic",
-  "names": []
+  "names": [
+   "9.HORA"
+  ]
  },
  "ch9ex28": {
   "chapter": 9,
@@ -1231,17 +1638,23 @@
  "ch9ex29": {
   "chapter": 9,
   "title": "Inference in First-Order Logic",
-  "names": []
+  "names": [
+   "9.QUOR"
+  ]
  },
  "ch9ex30": {
   "chapter": 9,
   "title": "Inference in First-Order Logic",
-  "names": []
+  "names": [
+   "9.RSNC"
+  ]
  },
  "ch9ex31": {
   "chapter": 9,
   "title": "Inference in First-Order Logic",
-  "names": []
+  "names": [
+   "9.ALLC"
+  ]
  },
  "ch10ex1": {
   "chapter": 11,
@@ -1251,27 +1664,37 @@
  "ch10ex2": {
   "chapter": 11,
   "title": "Automated Planning",
-  "names": []
+  "names": [
+   "11.PSPL"
+  ]
  },
  "ch10ex3": {
   "chapter": 11,
   "title": "Automated Planning",
-  "names": []
+  "names": [
+   "11.ARST"
+  ]
  },
  "ch10ex4": {
   "chapter": 11,
   "title": "Automated Planning",
-  "names": []
+  "names": [
+   "11.MOBA"
+  ]
  },
  "ch10ex5": {
   "chapter": 11,
   "title": "Automated Planning",
-  "names": []
+  "names": [
+   "11.SHAK"
+  ]
  },
  "ch10ex6": {
   "chapter": 11,
   "title": "Automated Planning",
-  "names": []
+  "names": [
+   "11.FTUM"
+  ]
  },
  "ch10ex7": {
   "chapter": 11,
@@ -1288,7 +1711,9 @@
  "ch10ex9": {
   "chapter": 11,
   "title": "Automated Planning",
-  "names": []
+  "names": [
+   "11.BSPD"
+  ]
  },
  "ch10ex10": {
   "chapter": 11,
@@ -1313,39 +1738,52 @@
  "ch10ex14": {
   "chapter": 11,
   "title": "Automated Planning",
-  "names": []
+  "names": [
+   "11.BIDP"
+  ]
  },
  "ch10ex15": {
   "chapter": 11,
   "title": "Automated Planning",
-  "names": []
+  "names": [
+   "11.FBSS"
+  ]
  },
  "ch10ex16": {
   "chapter": 7,
   "title": "Logical Agents",
   "names": [
-   "7.SATP"
+   "7.SATP",
+   "11.SATX"
   ]
  },
  "ch10ex17": {
   "chapter": 11,
   "title": "Automated Planning",
-  "names": []
+  "names": [
+   "11.STTR"
+  ]
  },
  "ch10ex18": {
   "chapter": 11,
   "title": "Automated Planning",
-  "names": []
+  "names": [
+   "11.SATD"
+  ]
  },
  "ch11ex1": {
   "chapter": 11,
   "title": "Automated Planning",
-  "names": []
+  "names": [
+   "11.HOLD"
+  ]
  },
  "ch11ex2": {
   "chapter": 11,
   "title": "Automated Planning",
-  "names": []
+  "names": [
+   "11.FDEX"
+  ]
  },
  "ch11ex3": {
   "chapter": 11,
@@ -1357,7 +1795,9 @@
  "ch11ex4": {
   "chapter": 11,
   "title": "Automated Planning",
-  "names": []
+  "names": [
+   "11.OPTR"
+  ]
  },
  "ch11ex5": {
   "chapter": 11,
@@ -1369,77 +1809,107 @@
  "ch11ex6": {
   "chapter": 11,
   "title": "Automated Planning",
-  "names": []
+  "names": [
+   "11.CPMJ"
+  ]
  },
  "ch11ex7": {
   "chapter": 11,
   "title": "Automated Planning",
-  "names": []
+  "names": [
+   "11.PLOP"
+  ]
  },
  "ch11ex8": {
   "chapter": 11,
   "title": "Automated Planning",
-  "names": []
+  "names": [
+   "11.NDTE"
+  ]
  },
  "ch11ex9": {
   "chapter": 11,
   "title": "Automated Planning",
-  "names": []
+  "names": [
+   "11.FLIP"
+  ]
  },
  "ch11ex10": {
   "chapter": 11,
   "title": "Automated Planning",
-  "names": []
+  "names": [
+   "11.BLKA"
+  ]
  },
  "ch11ex11": {
   "chapter": 11,
   "title": "Automated Planning",
-  "names": []
+  "names": [
+   "11.ALTV"
+  ]
  },
  "ch11ex12": {
   "chapter": 11,
   "title": "Automated Planning",
-  "names": []
+  "names": [
+   "11.DIRT"
+  ]
  },
  "ch11ex13": {
   "chapter": 11,
   "title": "Automated Planning",
-  "names": []
+  "names": [
+   "11.SHAM"
+  ]
  },
  "ch11ex14": {
   "chapter": 11,
   "title": "Automated Planning",
-  "names": []
+  "names": [
+   "11.DOCO"
+  ]
  },
  "ch11ex15": {
   "chapter": 11,
   "title": "Automated Planning",
-  "names": []
+  "names": [
+   "11.MEDI"
+  ]
  },
  "ch12ex1": {
   "chapter": 10,
   "title": "Knowledge Representation",
-  "names": []
+  "names": [
+   "10.OTTT"
+  ]
  },
  "ch12ex2": {
   "chapter": 10,
   "title": "Knowledge Representation",
-  "names": []
+  "names": [
+   "10.CSUG"
+  ]
  },
  "ch12ex3": {
   "chapter": 10,
   "title": "Knowledge Representation",
-  "names": []
+  "names": [
+   "10.EVER"
+  ]
  },
  "ch12ex4": {
   "chapter": 10,
   "title": "Knowledge Representation",
-  "names": []
+  "names": [
+   "10.WNDO"
+  ]
  },
  "ch12ex5": {
   "chapter": 10,
   "title": "Knowledge Representation",
-  "names": []
+  "names": [
+   "10.WNDP"
+  ]
  },
  "ch12ex6": {
   "chapter": 10,
@@ -1449,17 +1919,23 @@
  "ch12ex7": {
   "chapter": 10,
   "title": "Knowledge Representation",
-  "names": []
+  "names": [
+   "10.SPMK"
+  ]
  },
  "ch12ex8": {
   "chapter": 10,
   "title": "Knowledge Representation",
-  "names": []
+  "names": [
+   "10.SPML"
+  ]
  },
  "ch12ex9": {
   "chapter": 10,
   "title": "Knowledge Representation",
-  "names": []
+  "names": [
+   "10.WATR"
+  ]
  },
  "ch12ex10": {
   "chapter": 10,
@@ -1478,62 +1954,86 @@
  "ch12ex12": {
   "chapter": 10,
   "title": "Knowledge Representation",
-  "names": []
+  "names": [
+   "10.TOMS"
+  ]
  },
  "ch12ex13": {
   "chapter": 10,
   "title": "Knowledge Representation",
-  "names": []
+  "names": [
+   "10.NAME"
+  ]
  },
  "ch12ex14": {
   "chapter": 10,
   "title": "Knowledge Representation",
-  "names": []
+  "names": [
+   "10.EVEW"
+  ]
  },
  "ch12ex15": {
   "chapter": 10,
   "title": "Knowledge Representation",
-  "names": []
+  "names": [
+   "10.INAL"
+  ]
  },
  "ch12ex16": {
   "chapter": 10,
   "title": "Knowledge Representation",
-  "names": []
+  "names": [
+   "10.RBGO"
+  ]
  },
  "ch12ex17": {
   "chapter": 10,
   "title": "Knowledge Representation",
-  "names": []
+  "names": [
+   "10.EVES"
+  ]
  },
  "ch12ex18": {
   "chapter": 10,
   "title": "Knowledge Representation",
-  "names": []
+  "names": [
+   "10.EXRT"
+  ]
  },
  "ch12ex19": {
   "chapter": 10,
   "title": "Knowledge Representation",
-  "names": []
+  "names": [
+   "10.FIXD"
+  ]
  },
  "ch12ex20": {
   "chapter": 10,
   "title": "Knowledge Representation",
-  "names": []
+  "names": [
+   "10.TRAD"
+  ]
  },
  "ch12ex21": {
   "chapter": 10,
   "title": "Knowledge Representation",
-  "names": []
+  "names": [
+   "10.OWNR"
+  ]
  },
  "ch12ex22": {
   "chapter": 10,
   "title": "Knowledge Representation",
-  "names": []
+  "names": [
+   "10.CDFH"
+  ]
  },
  "ch12ex23": {
   "chapter": 10,
   "title": "Knowledge Representation",
-  "names": []
+  "names": [
+   "10.LGOM"
+  ]
  },
  "ch12ex24": {
   "chapter": 10,
@@ -1543,12 +2043,16 @@
  "ch12ex25": {
   "chapter": 10,
   "title": "Knowledge Representation",
-  "names": []
+  "names": [
+   "10.DSCL"
+  ]
  },
  "ch12ex26": {
   "chapter": 10,
   "title": "Knowledge Representation",
-  "names": []
+  "names": [
+   "10.INHX"
+  ]
  },
  "ch12ex27": {
   "chapter": 10,
@@ -1560,22 +2064,30 @@
  "ch12ex28": {
   "chapter": 10,
   "title": "Knowledge Representation",
-  "names": []
+  "names": [
+   "10.SMKC"
+  ]
  },
  "ch12ex29": {
   "chapter": 10,
   "title": "Knowledge Representation",
-  "names": []
+  "names": [
+   "10.SMKG"
+  ]
  },
  "ch12ex30": {
   "chapter": 10,
   "title": "Knowledge Representation",
-  "names": []
+  "names": [
+   "10.SMKI"
+  ]
  },
  "ch13ex1": {
   "chapter": 12,
   "title": "Quantifying Uncertainty",
-  "names": []
+  "names": [
+   "12.PAGB"
+  ]
  },
  "ch13ex2": {
   "chapter": 12,
@@ -1585,12 +2097,16 @@
  "ch13ex3": {
   "chapter": 12,
   "title": "Quantifying Uncertainty",
-  "names": []
+  "names": [
+   "12.TFPG"
+  ]
  },
  "ch13ex4": {
   "chapter": 12,
   "title": "Quantifying Uncertainty",
-  "names": []
+  "names": [
+   "12.RATB"
+  ]
  },
  "ch13ex5": {
   "chapter": 12,
@@ -1602,32 +2118,44 @@
  "ch13ex6": {
   "chapter": 12,
   "title": "Quantifying Uncertainty",
-  "names": []
+  "names": [
+   "12.INEX"
+  ]
  },
  "ch13ex7": {
   "chapter": 12,
   "title": "Quantifying Uncertainty",
-  "names": []
+  "names": [
+   "12.POKF"
+  ]
  },
  "ch13ex8": {
   "chapter": 12,
   "title": "Quantifying Uncertainty",
-  "names": []
+  "names": [
+   "12.UDEN"
+  ]
  },
  "ch13ex9": {
   "chapter": 12,
   "title": "Quantifying Uncertainty",
-  "names": []
+  "names": [
+   "12.UDEN"
+  ]
  },
  "ch13ex10": {
   "chapter": 12,
   "title": "Quantifying Uncertainty",
-  "names": []
+  "names": [
+   "12.PASC"
+  ]
  },
  "ch13ex11": {
   "chapter": 12,
   "title": "Quantifying Uncertainty",
-  "names": []
+  "names": [
+   "12.USLM"
+  ]
  },
  "ch13ex12": {
   "chapter": 12,
@@ -1637,7 +2165,9 @@
  "ch13ex13": {
   "chapter": 12,
   "title": "Quantifying Uncertainty",
-  "names": []
+  "names": [
+   "12.UNBM"
+  ]
  },
  "ch13ex14": {
   "chapter": 12,
@@ -1654,17 +2184,23 @@
  "ch13ex16": {
   "chapter": 12,
   "title": "Quantifying Uncertainty",
-  "names": []
+  "names": [
+   "12.MDAB"
+  ]
  },
  "ch13ex17": {
   "chapter": 12,
   "title": "Quantifying Uncertainty",
-  "names": []
+  "names": [
+   "12.HEDP"
+  ]
  },
  "ch13ex18": {
   "chapter": 12,
   "title": "Quantifying Uncertainty",
-  "names": []
+  "names": [
+   "12.UDOC"
+  ]
  },
  "ch13ex19": {
   "chapter": 12,
@@ -1674,7 +2210,9 @@
  "ch13ex20": {
   "chapter": 12,
   "title": "Quantifying Uncertainty",
-  "names": []
+  "names": [
+   "12.CONB"
+  ]
  },
  "ch13ex21": {
   "chapter": 12,
@@ -1686,32 +2224,44 @@
  "ch13ex22": {
   "chapter": 12,
   "title": "Quantifying Uncertainty",
-  "names": []
+  "names": [
+   "12.UFLP"
+  ]
  },
  "ch13ex23": {
   "chapter": 12,
   "title": "Quantifying Uncertainty",
-  "names": []
+  "names": [
+   "12.NOEM"
+  ]
  },
  "ch13ex24": {
   "chapter": 12,
   "title": "Quantifying Uncertainty",
-  "names": []
+  "names": [
+   "12.UCON"
+  ]
  },
  "ch13ex25": {
   "chapter": 12,
   "title": "Quantifying Uncertainty",
-  "names": []
+  "names": [
+   "12.BLRV"
+  ]
  },
  "ch13ex26": {
   "chapter": 12,
   "title": "Quantifying Uncertainty",
-  "names": []
+  "names": [
+   "12.TAXI"
+  ]
  },
  "ch13ex27": {
   "chapter": 12,
   "title": "Quantifying Uncertainty",
-  "names": []
+  "names": [
+   "12.UNBD"
+  ]
  },
  "ch13ex28": {
   "chapter": 12,
@@ -1723,27 +2273,37 @@
  "ch13ex29": {
   "chapter": 12,
   "title": "Quantifying Uncertainty",
-  "names": []
+  "names": [
+   "12.PITP"
+  ]
  },
  "ch13ex30": {
   "chapter": 12,
   "title": "Quantifying Uncertainty",
-  "names": []
+  "names": [
+   "12.PITQ"
+  ]
  },
  "ch13ex31": {
   "chapter": 12,
   "title": "Quantifying Uncertainty",
-  "names": []
+  "names": [
+   "12.WUMA"
+  ]
  },
  "ch14ex1": {
   "chapter": 13,
   "title": "Probabilistic Reasoning",
-  "names": []
+  "names": [
+   "13.COIN"
+  ]
  },
  "ch14ex2": {
   "chapter": 13,
   "title": "Probabilistic Reasoning",
-  "names": []
+  "names": [
+   "13.COIN"
+  ]
  },
  "ch14ex3": {
   "chapter": 13,
@@ -1755,12 +2315,16 @@
  "ch14ex4": {
   "chapter": 13,
   "title": "Probabilistic Reasoning",
-  "names": []
+  "names": [
+   "13.ARCR"
+  ]
  },
  "ch14ex5": {
   "chapter": 13,
   "title": "Probabilistic Reasoning",
-  "names": []
+  "names": [
+   "13.BURG"
+  ]
  },
  "ch14ex6": {
   "chapter": 13,
@@ -1770,7 +2334,9 @@
  "ch14ex7": {
   "chapter": 13,
   "title": "Probabilistic Reasoning",
-  "names": []
+  "names": [
+   "13.HAND"
+  ]
  },
  "ch14ex8": {
   "chapter": 13,
@@ -1782,12 +2348,16 @@
  "ch14ex9": {
   "chapter": 13,
   "title": "Probabilistic Reasoning",
-  "names": []
+  "names": [
+   "13.DCAR"
+  ]
  },
  "ch14ex10": {
   "chapter": 13,
   "title": "Probabilistic Reasoning",
-  "names": []
+  "names": [
+   "13.FLUN"
+  ]
  },
  "ch14ex11": {
   "chapter": 13,
@@ -1799,27 +2369,37 @@
  "ch14ex12": {
   "chapter": 13,
   "title": "Probabilistic Reasoning",
-  "names": []
+  "names": [
+   "13.PROD"
+  ]
  },
  "ch14ex13": {
   "chapter": 13,
   "title": "Probabilistic Reasoning",
-  "names": []
+  "names": [
+   "13.NUKE"
+  ]
  },
  "ch14ex14": {
   "chapter": 13,
   "title": "Probabilistic Reasoning",
-  "names": []
+  "names": [
+   "13.TELE"
+  ]
  },
  "ch14ex15": {
   "chapter": 13,
   "title": "Probabilistic Reasoning",
-  "names": []
+  "names": [
+   "13.TELC"
+  ]
  },
  "ch14ex16": {
   "chapter": 13,
   "title": "Probabilistic Reasoning",
-  "names": []
+  "names": [
+   "13.BATF"
+  ]
  },
  "ch14ex17": {
   "chapter": 13,
@@ -1836,7 +2416,9 @@
  "ch14ex19": {
   "chapter": 13,
   "title": "Probabilistic Reasoning",
-  "names": []
+  "names": [
+   "13.BNCM"
+  ]
  },
  "ch14ex20": {
   "chapter": 13,
@@ -1848,24 +2430,31 @@
  "ch14ex21": {
   "chapter": 13,
   "title": "Probabilistic Reasoning",
-  "names": []
+  "names": [
+   "13.RAIN"
+  ]
  },
  "ch14ex22": {
   "chapter": 13,
   "title": "Probabilistic Reasoning",
-  "names": []
+  "names": [
+   "13.GIBP"
+  ]
  },
  "ch14ex23": {
   "chapter": 13,
   "title": "Probabilistic Reasoning",
   "names": [
-   "13.GIBM"
+   "13.GIBM",
+   "13.MEHA"
   ]
  },
  "ch14ex24": {
-  "chapter": 13,
-  "title": "Probabilistic Reasoning",
-  "names": []
+  "chapter": 15,
+  "title": "Probabilistic Programming",
+  "names": [
+   "15.SOCC"
+  ]
  },
  "ch15ex1": {
   "chapter": 14,
@@ -1899,38 +2488,50 @@
   "chapter": 14,
   "title": "Probabilistic Reasoning over Time",
   "names": [
-   "14.LIKL"
+   "14.HMML"
   ]
  },
  "ch15ex6": {
   "chapter": 14,
   "title": "Probabilistic Reasoning over Time",
-  "names": []
+  "names": [
+   "14.VACS"
+  ]
  },
  "ch15ex7": {
   "chapter": 14,
   "title": "Probabilistic Reasoning over Time",
-  "names": []
+  "names": [
+   "14.HMMR"
+  ]
  },
  "ch15ex8": {
   "chapter": 14,
   "title": "Probabilistic Reasoning over Time",
-  "names": []
+  "names": [
+   "14.ROOM"
+  ]
  },
  "ch15ex9": {
   "chapter": 14,
   "title": "Probabilistic Reasoning over Time",
-  "names": []
+  "names": [
+   "14.VACP"
+  ]
  },
  "ch15ex10": {
   "chapter": 14,
   "title": "Probabilistic Reasoning over Time",
-  "names": []
+  "names": [
+   "14.FILL"
+  ]
  },
  "ch15ex11": {
   "chapter": 14,
   "title": "Probabilistic Reasoning over Time",
-  "names": []
+  "names": [
+   "14.FILL"
+  ]
  },
  "ch15ex12": {
   "chapter": 14,
@@ -1956,27 +2557,37 @@
  "ch15ex15": {
   "chapter": 14,
   "title": "Probabilistic Reasoning over Time",
-  "names": []
+  "names": [
+   "14.SLEP"
+  ]
  },
  "ch15ex16": {
   "chapter": 14,
   "title": "Probabilistic Reasoning over Time",
-  "names": []
+  "names": [
+   "14.SLEP"
+  ]
  },
  "ch15ex17": {
   "chapter": 14,
   "title": "Probabilistic Reasoning over Time",
-  "names": []
+  "names": [
+   "14.SLER"
+  ]
  },
  "ch15ex18": {
   "chapter": 14,
   "title": "Probabilistic Reasoning over Time",
-  "names": []
+  "names": [
+   "14.SLES"
+  ]
  },
  "ch15ex19": {
   "chapter": 14,
   "title": "Probabilistic Reasoning over Time",
-  "names": []
+  "names": [
+   "14.BATS"
+  ]
  },
  "ch15ex20": {
   "chapter": 14,
@@ -1988,12 +2599,16 @@
  "ch16ex1": {
   "chapter": 16,
   "title": "Making Simple Decisions",
-  "names": []
+  "names": [
+   "16.ALMG"
+  ]
  },
  "ch16ex2": {
   "chapter": 16,
   "title": "Making Simple Decisions",
-  "names": []
+  "names": [
+   "16.USED"
+  ]
  },
  "ch16ex3": {
   "chapter": 16,
@@ -2010,92 +2625,128 @@
  "ch16ex5": {
   "chapter": 16,
   "title": "Making Simple Decisions",
-  "names": []
+  "names": [
+   "16.ASSE"
+  ]
  },
  "ch16ex6": {
   "chapter": 16,
   "title": "Making Simple Decisions",
-  "names": []
+  "names": [
+   "16.SURC"
+  ]
  },
  "ch16ex7": {
   "chapter": 16,
   "title": "Making Simple Decisions",
-  "names": []
+  "names": [
+   "16.SURC"
+  ]
  },
  "ch16ex8": {
   "chapter": 16,
   "title": "Making Simple Decisions",
-  "names": []
+  "names": [
+   "16.ALLP"
+  ]
  },
  "ch16ex9": {
   "chapter": 16,
   "title": "Making Simple Decisions",
-  "names": []
+  "names": [
+   "16.ALLQ"
+  ]
  },
  "ch16ex10": {
   "chapter": 16,
   "title": "Making Simple Decisions",
-  "names": []
+  "names": [
+   "16.LOTT"
+  ]
  },
  "ch16ex11": {
   "chapter": 16,
   "title": "Making Simple Decisions",
-  "names": []
+  "names": [
+   "16.ASSU"
+  ]
  },
  "ch16ex12": {
   "chapter": 16,
   "title": "Making Simple Decisions",
-  "names": []
+  "names": [
+   "16.MICM"
+  ]
  },
  "ch16ex13": {
   "chapter": 16,
   "title": "Making Simple Decisions",
-  "names": []
+  "names": [
+   "16.KMAX"
+  ]
  },
  "ch16ex14": {
   "chapter": 16,
   "title": "Making Simple Decisions",
-  "names": []
+  "names": [
+   "16.EXPU"
+  ]
  },
  "ch16ex15": {
   "chapter": 16,
   "title": "Making Simple Decisions",
-  "names": []
+  "names": [
+   "16.EXPU"
+  ]
  },
  "ch16ex16": {
   "chapter": 16,
   "title": "Making Simple Decisions",
-  "names": []
+  "names": [
+   "16.FGAM"
+  ]
  },
  "ch16ex17": {
   "chapter": 16,
   "title": "Making Simple Decisions",
-  "names": []
+  "names": [
+   "16.PREI"
+  ]
  },
  "ch16ex18": {
   "chapter": 16,
   "title": "Making Simple Decisions",
-  "names": []
+  "names": [
+   "16.ARPT"
+  ]
  },
  "ch16ex19": {
   "chapter": 16,
   "title": "Making Simple Decisions",
-  "names": []
+  "names": [
+   "16.ARPS"
+  ]
  },
  "ch16ex20": {
   "chapter": 16,
   "title": "Making Simple Decisions",
-  "names": []
+  "names": [
+   "16.BACO"
+  ]
  },
  "ch16ex21": {
   "chapter": 16,
   "title": "Making Simple Decisions",
-  "names": []
+  "names": [
+   "16.TXBK"
+  ]
  },
  "ch16ex22": {
   "chapter": 16,
   "title": "Making Simple Decisions",
-  "names": []
+  "names": [
+   "16.APID"
+  ]
  },
  "ch16ex23": {
   "chapter": 16,
@@ -2126,22 +2777,30 @@
  "ch17ex3": {
   "chapter": 17,
   "title": "Making Complex Decisions",
-  "names": []
+  "names": [
+   "17.SEQP"
+  ]
  },
  "ch17ex4": {
   "chapter": 17,
   "title": "Making Complex Decisions",
-  "names": []
+  "names": [
+   "17.NONS"
+  ]
  },
  "ch17ex5": {
   "chapter": 17,
   "title": "Making Complex Decisions",
-  "names": []
+  "names": [
+   "17.FMDP"
+  ]
  },
  "ch17ex6": {
   "chapter": 17,
   "title": "Making Complex Decisions",
-  "names": []
+  "names": [
+   "17.REWQ"
+  ]
  },
  "ch17ex7": {
   "chapter": 17,
@@ -2153,37 +2812,51 @@
  "ch17ex8": {
   "chapter": 17,
   "title": "Making Complex Decisions",
-  "names": []
+  "names": [
+   "17.VICT"
+  ]
  },
  "ch17ex9": {
   "chapter": 17,
   "title": "Making Complex Decisions",
-  "names": []
+  "names": [
+   "17.MDPZ"
+  ]
  },
  "ch17ex10": {
   "chapter": 17,
   "title": "Making Complex Decisions",
-  "names": []
+  "names": [
+   "17.TMDP"
+  ]
  },
  "ch17ex11": {
   "chapter": 17,
   "title": "Making Complex Decisions",
-  "names": []
+  "names": [
+   "17.MDPO"
+  ]
  },
  "ch17ex12": {
   "chapter": 17,
   "title": "Making Complex Decisions",
-  "names": []
+  "names": [
+   "17.MDPU"
+  ]
  },
  "ch17ex13": {
   "chapter": 17,
   "title": "Making Complex Decisions",
-  "names": []
+  "names": [
+   "17.MDPF"
+  ]
  },
  "ch17ex14": {
   "chapter": 17,
   "title": "Making Complex Decisions",
-  "names": []
+  "names": [
+   "17.POLL"
+  ]
  },
  "ch17ex15": {
   "chapter": 17,
@@ -2195,84 +2868,115 @@
  "ch17ex16": {
   "chapter": 17,
   "title": "Making Complex Decisions",
-  "names": []
+  "names": [
+   "17.TPDP"
+  ]
  },
  "ch17ex17": {
   "chapter": 17,
   "title": "Making Complex Decisions",
-  "names": []
+  "names": [
+   "17.PDPT"
+  ]
  },
  "ch17ex18": {
   "chapter": 18,
   "title": "Multiagent Decision Making",
   "names": [
-   "18.EQIB"
+   "18.EQIB",
+   "18.DOMQ"
   ]
  },
  "ch17ex19": {
   "chapter": 18,
   "title": "Multiagent Decision Making",
-  "names": []
+  "names": [
+   "18.RPSG"
+  ]
  },
  "ch17ex20": {
   "chapter": 18,
   "title": "Multiagent Decision Making",
-  "names": []
+  "names": [
+   "18.TFMG"
+  ]
  },
  "ch17ex21": {
   "chapter": 18,
   "title": "Multiagent Decision Making",
-  "names": []
+  "names": [
+   "18.PRDG"
+  ]
  },
  "ch17ex22": {
   "chapter": 18,
   "title": "Multiagent Decision Making",
-  "names": []
+  "names": [
+   "18.FEDG"
+  ]
  },
  "ch17ex23": {
   "chapter": 18,
   "title": "Multiagent Decision Making",
-  "names": []
+  "names": [
+   "18.DAUC"
+  ]
  },
  "ch17ex24": {
   "chapter": 18,
   "title": "Multiagent Decision Making",
-  "names": []
+  "names": [
+   "18.AAUC"
+  ]
  },
  "ch17ex25": {
   "chapter": 18,
   "title": "Multiagent Decision Making",
-  "names": []
+  "names": [
+   "18.NHLT"
+  ]
  },
  "ch18ex1": {
   "chapter": 19,
   "title": "Learning from Examples",
-  "names": []
+  "names": [
+   "19.LLAN"
+  ]
  },
  "ch18ex2": {
   "chapter": 19,
   "title": "Learning from Examples",
-  "names": []
+  "names": [
+   "19.LTEN"
+  ]
  },
  "ch18ex3": {
   "chapter": 19,
   "title": "Learning from Examples",
-  "names": []
+  "names": [
+   "19.DECT"
+  ]
  },
  "ch18ex4": {
   "chapter": 19,
   "title": "Learning from Examples",
-  "names": []
+  "names": [
+   "19.PATH"
+  ]
  },
  "ch18ex5": {
   "chapter": 19,
   "title": "Learning from Examples",
-  "names": []
+  "names": [
+   "19.TDEC"
+  ]
  },
  "ch18ex6": {
   "chapter": 19,
   "title": "Learning from Examples",
-  "names": []
+  "names": [
+   "19.LEAF"
+  ]
  },
  "ch18ex7": {
   "chapter": 19,
@@ -2284,22 +2988,30 @@
  "ch18ex8": {
   "chapter": 19,
   "title": "Learning from Examples",
-  "names": []
+  "names": [
+   "19.TBIN"
+  ]
  },
  "ch18ex9": {
   "chapter": 19,
   "title": "Learning from Examples",
-  "names": []
+  "names": [
+   "19.NMST"
+  ]
  },
  "ch18ex10": {
   "chapter": 19,
   "title": "Learning from Examples",
-  "names": []
+  "names": [
+   "19.DGRA"
+  ]
  },
  "ch18ex11": {
   "chapter": 19,
   "title": "Learning from Examples",
-  "names": []
+  "names": [
+   "19.PRUN"
+  ]
  },
  "ch18ex12": {
   "chapter": 19,
@@ -2318,22 +3030,30 @@
  "ch18ex14": {
   "chapter": 19,
   "title": "Learning from Examples",
-  "names": []
+  "names": [
+   "19.BCLA"
+  ]
  },
  "ch18ex15": {
   "chapter": 19,
   "title": "Learning from Examples",
-  "names": []
+  "names": [
+   "19.CLAR"
+  ]
  },
  "ch18ex16": {
   "chapter": 19,
   "title": "Learning from Examples",
-  "names": []
+  "names": [
+   "19.DLCL"
+  ]
  },
  "ch18ex17": {
   "chapter": 19,
   "title": "Learning from Examples",
-  "names": []
+  "names": [
+   "19.DLPR"
+  ]
  },
  "ch18ex18": {
   "chapter": 19,
@@ -2345,12 +3065,16 @@
  "ch18ex19": {
   "chapter": 19,
   "title": "Learning from Examples",
-  "names": []
+  "names": [
+   "19.KNNM"
+  ]
  },
  "ch18ex20": {
   "chapter": 19,
   "title": "Learning from Examples",
-  "names": []
+  "names": [
+   "19.KNNM"
+  ]
  },
  "ch18ex21": {
   "chapter": 19,
@@ -2362,12 +3086,16 @@
  "ch18ex22": {
   "chapter": 19,
   "title": "Learning from Examples",
-  "names": []
+  "names": [
+   "19.SVMX"
+  ]
  },
  "ch18ex23": {
   "chapter": 19,
   "title": "Learning from Examples",
-  "names": []
+  "names": [
+   "19.EERE"
+  ]
  },
  "ch18ex24": {
   "chapter": 21,
@@ -2392,9 +3120,11 @@
   "names": []
  },
  "ch18ex28": {
-  "chapter": 21,
-  "title": "Deep Learning",
-  "names": []
+  "chapter": 19,
+  "title": "Learning from Examples",
+  "names": [
+   "19.PMLG"
+  ]
  },
  "ch18ex29": {
   "chapter": 21,
@@ -2472,22 +3202,30 @@
  "ch20ex1": {
   "chapter": 20,
   "title": "Learning Probabilistic Models",
-  "names": []
+  "names": [
+   "20.BAYC"
+  ]
  },
  "ch20ex2": {
   "chapter": 20,
   "title": "Learning Probabilistic Models",
-  "names": []
+  "names": [
+   "20.BAYD"
+  ]
  },
  "ch20ex3": {
   "chapter": 20,
   "title": "Learning Probabilistic Models",
-  "names": []
+  "names": [
+   "20.BAYE"
+  ]
  },
  "ch20ex4": {
   "chapter": 20,
   "title": "Learning Probabilistic Models",
-  "names": []
+  "names": [
+   "20.DRST"
+  ]
  },
  "ch20ex5": {
   "chapter": 20,
@@ -2513,7 +3251,9 @@
  "ch20ex8": {
   "chapter": 20,
   "title": "Learning Probabilistic Models",
-  "names": []
+  "names": [
+   "20.BETI"
+  ]
  },
  "ch20ex9": {
   "chapter": 20,
@@ -2525,22 +3265,30 @@
  "ch20ex10": {
   "chapter": 20,
   "title": "Learning Probabilistic Models",
-  "names": []
+  "names": [
+   "20.LIKR"
+  ]
  },
  "ch20ex11": {
   "chapter": 20,
   "title": "Learning Probabilistic Models",
-  "names": []
+  "names": [
+   "20.EMLE"
+  ]
  },
  "ch21ex1": {
   "chapter": 22,
   "title": "Reinforcement Learning",
-  "names": []
+  "names": [
+   "22.PASL"
+  ]
  },
  "ch21ex2": {
   "chapter": 22,
   "title": "Reinforcement Learning",
-  "names": []
+  "names": [
+   "22.PRPO"
+  ]
  },
  "ch21ex3": {
   "chapter": 22,
@@ -2552,17 +3300,23 @@
  "ch21ex4": {
   "chapter": 22,
   "title": "Reinforcement Learning",
-  "names": []
+  "names": [
+   "22.DIRU"
+  ]
  },
  "ch21ex5": {
   "chapter": 22,
   "title": "Reinforcement Learning",
-  "names": []
+  "names": [
+   "22.TDLQ"
+  ]
  },
  "ch21ex6": {
   "chapter": 22,
   "title": "Reinforcement Learning",
-  "names": []
+  "names": [
+   "22.VCRL"
+  ]
  },
  "ch21ex7": {
   "chapter": 22,
@@ -2574,12 +3328,16 @@
  "ch21ex8": {
   "chapter": 22,
   "title": "Reinforcement Learning",
-  "names": []
+  "names": [
+   "22.RLGR"
+  ]
  },
  "ch21ex9": {
   "chapter": 22,
   "title": "Reinforcement Learning",
-  "names": []
+  "names": [
+   "22.RLGM"
+  ]
  },
  "ch21ex10": {
   "chapter": 22,
@@ -2596,42 +3354,58 @@
  "ch21ex12": {
   "chapter": 22,
   "title": "Reinforcement Learning",
-  "names": []
+  "names": [
+   "22.RLAN"
+  ]
  },
  "ch21ex13": {
   "chapter": 22,
   "title": "Reinforcement Learning",
-  "names": []
+  "names": [
+   "22.RLEV"
+  ]
  },
  "ch22ex1": {
   "chapter": 23,
   "title": "Natural Language Processing",
-  "names": []
+  "names": [
+   "23.NGRM"
+  ]
  },
  "ch22ex2": {
   "chapter": 23,
   "title": "Natural Language Processing",
-  "names": []
+  "names": [
+   "23.SEGM"
+  ]
  },
  "ch22ex3": {
   "chapter": 23,
   "title": "Natural Language Processing",
-  "names": []
+  "names": [
+   "23.ZIPF"
+  ]
  },
  "ch22ex4": {
   "chapter": 23,
   "title": "Natural Language Processing",
-  "names": []
+  "names": [
+   "23.AUTH"
+  ]
  },
  "ch22ex5": {
   "chapter": 23,
   "title": "Natural Language Processing",
-  "names": []
+  "names": [
+   "23.SPAM"
+  ]
  },
  "ch22ex6": {
   "chapter": 23,
   "title": "Natural Language Processing",
-  "names": []
+  "names": [
+   "23.SEEN"
+  ]
  },
  "ch22ex7": {
   "chapter": 23,
@@ -2641,27 +3415,37 @@
  "ch22ex8": {
   "chapter": 23,
   "title": "Natural Language Processing",
-  "names": []
+  "names": [
+   "23.WBCO"
+  ]
  },
  "ch22ex9": {
   "chapter": 23,
   "title": "Natural Language Processing",
-  "names": []
+  "names": [
+   "23.REGX"
+  ]
  },
  "ch22ex10": {
   "chapter": 23,
   "title": "Natural Language Processing",
-  "names": []
+  "names": [
+   "23.WESE"
+  ]
  },
  "ch23ex1": {
   "chapter": 23,
   "title": "Natural Language Processing",
-  "names": []
+  "names": [
+   "23.TXUN"
+  ]
  },
  "ch23ex2": {
   "chapter": 23,
   "title": "Natural Language Processing",
-  "names": []
+  "names": [
+   "23.HMMG"
+  ]
  },
  "ch23ex3": {
   "chapter": 23,
@@ -2671,32 +3455,44 @@
  "ch23ex4": {
   "chapter": 23,
   "title": "Natural Language Processing",
-  "names": []
+  "names": [
+   "23.NPGR"
+  ]
  },
  "ch23ex5": {
   "chapter": 23,
   "title": "Natural Language Processing",
-  "names": []
+  "names": [
+   "23.JAVA"
+  ]
  },
  "ch23ex6": {
   "chapter": 23,
   "title": "Natural Language Processing",
-  "names": []
+  "names": [
+   "23.GMSL"
+  ]
  },
  "ch23ex7": {
   "chapter": 23,
   "title": "Natural Language Processing",
-  "names": []
+  "names": [
+   "23.SOWS"
+  ]
  },
  "ch23ex8": {
   "chapter": 23,
   "title": "Natural Language Processing",
-  "names": []
+  "names": [
+   "23.TMGM"
+  ]
  },
  "ch23ex9": {
   "chapter": 23,
   "title": "Natural Language Processing",
-  "names": []
+  "names": [
+   "23.POSX"
+  ]
  },
  "ch23ex10": {
   "chapter": 23,
@@ -2708,42 +3504,58 @@
  "ch23ex11": {
   "chapter": 23,
   "title": "Natural Language Processing",
-  "names": []
+  "names": [
+   "23.TOYG"
+  ]
  },
  "ch23ex12": {
   "chapter": 23,
   "title": "Natural Language Processing",
-  "names": []
+  "names": [
+   "23.DCGN"
+  ]
  },
  "ch23ex13": {
   "chapter": 23,
   "title": "Natural Language Processing",
-  "names": []
+  "names": [
+   "23.PSFG"
+  ]
  },
  "ch23ex14": {
   "chapter": 23,
   "title": "Natural Language Processing",
-  "names": []
+  "names": [
+   "23.ACFG"
+  ]
  },
  "ch23ex15": {
   "chapter": 23,
   "title": "Natural Language Processing",
-  "names": []
+  "names": [
+   "23.ENGO"
+  ]
  },
  "ch23ex16": {
   "chapter": 23,
   "title": "Natural Language Processing",
-  "names": []
+  "names": [
+   "23.NYTS"
+  ]
  },
  "ch23ex17": {
   "chapter": 23,
   "title": "Natural Language Processing",
-  "names": []
+  "names": [
+   "23.TXUT"
+  ]
  },
  "ch23ex18": {
-  "chapter": 24,
-  "title": "Deep Learning for Natural Language Processing",
-  "names": []
+  "chapter": 23,
+  "title": "Natural Language Processing",
+  "names": [
+   "23.TRAN"
+  ]
  },
  "ch23ex19": {
   "chapter": 24,
@@ -2761,34 +3573,46 @@
   "names": []
  },
  "ch23ex22": {
-  "chapter": 24,
-  "title": "Deep Learning for Natural Language Processing",
-  "names": []
+  "chapter": 23,
+  "title": "Natural Language Processing",
+  "names": [
+   "23.TXUZ"
+  ]
  },
  "ch24ex1": {
   "chapter": 25,
   "title": "Computer Vision",
-  "names": []
+  "names": [
+   "25.PINH"
+  ]
  },
  "ch24ex2": {
   "chapter": 25,
   "title": "Computer Vision",
-  "names": []
+  "names": [
+   "25.SPHR"
+  ]
  },
  "ch24ex3": {
   "chapter": 25,
   "title": "Computer Vision",
-  "names": []
+  "names": [
+   "25.CORR"
+  ]
  },
  "ch24ex4": {
   "chapter": 25,
   "title": "Computer Vision",
-  "names": []
+  "names": [
+   "25.EDGE"
+  ]
  },
  "ch24ex5": {
   "chapter": 25,
   "title": "Computer Vision",
-  "names": []
+  "names": [
+   "25.STRO"
+  ]
  },
  "ch24ex6": {
   "chapter": 25,
@@ -2803,27 +3627,37 @@
  "ch24ex8": {
   "chapter": 25,
   "title": "Computer Vision",
-  "names": []
+  "names": [
+   "25.BOTT"
+  ]
  },
  "ch25ex1": {
   "chapter": 26,
   "title": "Robotics",
-  "names": []
+  "names": [
+   "26.MCLB"
+  ]
  },
  "ch25ex2": {
   "chapter": 26,
   "title": "Robotics",
-  "names": []
+  "names": [
+   "26.MCLI"
+  ]
  },
  "ch25ex3": {
   "chapter": 26,
   "title": "Robotics",
-  "names": []
+  "names": [
+   "26.ABMA"
+  ]
  },
  "ch25ex4": {
   "chapter": 26,
   "title": "Robotics",
-  "names": []
+  "names": [
+   "26.ABMB"
+  ]
  },
  "ch25ex5": {
   "chapter": 26,
@@ -2833,57 +3667,79 @@
  "ch25ex6": {
   "chapter": 26,
   "title": "Robotics",
-  "names": []
+  "names": [
+   "26.INVK"
+  ]
  },
  "ch25ex7": {
   "chapter": 26,
   "title": "Robotics",
-  "names": []
+  "names": [
+   "26.VORO"
+  ]
  },
  "ch25ex8": {
   "chapter": 26,
   "title": "Robotics",
-  "names": []
+  "names": [
+   "26.WSCS"
+  ]
  },
  "ch25ex9": {
   "chapter": 26,
   "title": "Robotics",
-  "names": []
+  "names": [
+   "26.MOBH"
+  ]
  },
  "ch25ex10": {
   "chapter": 26,
   "title": "Robotics",
-  "names": []
+  "names": [
+   "26.ROBE"
+  ]
  },
  "ch25ex11": {
   "chapter": 26,
   "title": "Robotics",
-  "names": []
+  "names": [
+   "26.SUBA"
+  ]
  },
  "ch25ex12": {
   "chapter": 26,
   "title": "Robotics",
-  "names": []
+  "names": [
+   "26.HUMR"
+  ]
  },
  "ch26ex1": {
   "chapter": 27,
   "title": "Philosophy, Ethics, and Safety of AI",
-  "names": []
+  "names": [
+   "27.DISA"
+  ]
  },
  "ch26ex2": {
   "chapter": 27,
   "title": "Philosophy, Ethics, and Safety of AI",
-  "names": []
+  "names": [
+   "27.POPM"
+  ]
  },
  "ch26ex3": {
   "chapter": 27,
   "title": "Philosophy, Ethics, and Safety of AI",
-  "names": []
+  "names": [
+   "27.DEFI"
+  ]
  },
  "ch26ex4": {
   "chapter": 27,
   "title": "Philosophy, Ethics, and Safety of AI",
-  "names": []
+  "names": [
+   "27.CHRM"
+  ]
  },
  "ch26ex5": {
   "chapter": 27,
@@ -2898,32 +3754,44 @@
  "ch26ex7": {
   "chapter": 27,
   "title": "Philosophy, Ethics, and Safety of AI",
-  "names": []
+  "names": [
+   "27.GODI"
+  ]
  },
  "ch26ex8": {
   "chapter": 27,
   "title": "Philosophy, Ethics, and Safety of AI",
-  "names": []
+  "names": [
+   "27.SOCI"
+  ]
  },
  "ch26ex9": {
   "chapter": 27,
   "title": "Philosophy, Ethics, and Safety of AI",
-  "names": []
+  "names": [
+   "27.GOOD"
+  ]
  },
  "ch26ex10": {
   "chapter": 27,
   "title": "Philosophy, Ethics, and Safety of AI",
-  "names": []
+  "names": [
+   "27.THRT"
+  ]
  },
  "ch26ex11": {
   "chapter": 27,
   "title": "Philosophy, Ethics, and Safety of AI",
-  "names": []
+  "names": [
+   "27.NANO"
+  ]
  },
  "ch26ex12": {
   "chapter": 27,
   "title": "Philosophy, Ethics, and Safety of AI",
-  "names": []
+  "names": [
+   "27.IMPO"
+  ]
  },
  "ch4e21ex1": {
   "chapter": 21,

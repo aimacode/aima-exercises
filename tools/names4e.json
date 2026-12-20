@@ -1,5 +1,107 @@
 [
  {
+  "name": "1.DEFA",
+  "c3": 1,
+  "n": 1,
+  "variant": null
+ },
+ {
+  "name": "1.TURI",
+  "c3": 1,
+  "n": 2,
+  "variant": null
+ },
+ {
+  "name": "1.REFL",
+  "c3": 1,
+  "n": 4,
+  "variant": null
+ },
+ {
+  "name": "1.SYAI",
+  "c3": 1,
+  "n": 10,
+  "variant": null
+ },
+ {
+  "name": "1.COGN",
+  "c3": 1,
+  "n": 11,
+  "variant": null
+ },
+ {
+  "name": "1.EVOR",
+  "c3": 1,
+  "n": 13,
+  "variant": null
+ },
+ {
+  "name": "1.AISC",
+  "c3": 1,
+  "n": 14,
+  "variant": null
+ },
+ {
+  "name": "1.INTA",
+  "c3": 1,
+  "n": 15,
+  "variant": null
+ },
+ {
+  "name": "1.INTB",
+  "c3": 1,
+  "n": 16,
+  "variant": null
+ },
+ {
+  "name": "1.INTC",
+  "c3": 1,
+  "n": 17,
+  "variant": null
+ },
+ {
+  "name": "1.NTRC",
+  "c3": 1,
+  "n": 5,
+  "variant": null
+ },
+ {
+  "name": "1.SLUG",
+  "c3": 1,
+  "n": 7,
+  "variant": null
+ },
+ {
+  "name": "1.INTR",
+  "c3": 1,
+  "n": 8,
+  "variant": null
+ },
+ {
+  "name": "1.IQEV",
+  "c3": 1,
+  "n": 6,
+  "variant": null
+ },
+ {
+  "name": "1.PRMO",
+  "c3": 1,
+  "n": 12,
+  "variant": null
+ },
+ {
+  "name": "1.SOTA",
+  "c3": 1,
+  "n": 18,
+  "variant": null
+ },
+ {
+  "name": "1.CONT",
+  "c3": 1,
+  "n": 19,
+  "variant": null
+ },
+ {
   "name": "2.PEAS",
   "c3": 2,
   "n": 5,
@@ -15,6 +117,78 @@
   "name": "2.VFIN",
   "c3": 2,
   "n": 16,
+  "variant": null
+ },
+ {
+  "name": "2.AGFN",
+  "c3": 2,
+  "n": 8,
+  "variant": null
+ },
+ {
+  "name": "2.PRMT",
+  "c3": 2,
+  "n": 1,
+  "variant": null
+ },
+ {
+  "name": "2.EVSA",
+  "c3": 2,
+  "n": 3,
+  "variant": null
+ },
+ {
+  "name": "2.AGTF",
+  "c3": 2,
+  "n": 4,
+  "variant": null
+ },
+ {
+  "name": "2.VCES",
+  "c3": 2,
+  "n": 11,
+  "variant": null
+ },
+ {
+  "name": "2.SIRA",
+  "c3": 2,
+  "n": 12,
+  "variant": null
+ },
+ {
+  "name": "2.VCPE",
+  "c3": 2,
+  "n": 13,
+  "variant": null
+ },
+ {
+  "name": "2.VACU",
+  "c3": 2,
+  "n": 14,
+  "variant": null
+ },
+ {
+  "name": "2.VACB",
+  "c3": 2,
+  "n": 15,
+  "variant": null
+ },
+ {
+  "name": "2.DFRA",
+  "c3": 2,
+  "n": 7,
+  "variant": null
+ },
+ {
+  "name": "2.GBUT",
+  "c3": 2,
+  "n": 9,
+  "variant": null
+ },
+ {
+  "name": "2.FURN",
+  "c3": 2,
+  "n": 10,
   "variant": null
  },
  {
@@ -36,9 +210,555 @@
   "variant": null
  },
  {
+  "name": "3.FORM",
+  "c3": 3,
+  "n": 1,
+  "variant": null
+ },
+ {
+  "name": "3.NQUE",
+  "c3": 3,
+  "n": 7,
+  "variant": null
+ },
+ {
+  "name": "3.COMP",
+  "c3": 3,
+  "n": 8,
+  "variant": null
+ },
+ {
+  "name": "3.PPPO",
+  "c3": 3,
+  "n": 9,
+  "variant": null
+ },
+ {
+  "name": "3.DEFS",
+  "c3": 3,
+  "n": 12,
+  "variant": null
+ },
+ {
+  "name": "3.STAT",
+  "c3": 3,
+  "n": 13,
+  "variant": null
+ },
+ {
+  "name": "3.PRFO",
+  "c3": 3,
+  "n": 2,
+  "variant": null
+ },
+ {
+  "name": "3.RMAZ",
+  "c3": 3,
+  "n": 3,
+  "variant": null
+ },
+ {
+  "name": "3.GRRB",
+  "c3": 3,
+  "n": 4,
+  "variant": null
+ },
+ {
+  "name": "3.MICA",
+  "c3": 3,
+  "n": 11,
+  "variant": null
+ },
+ {
+  "name": "3.BRIW",
+  "c3": 3,
+  "n": 19,
+  "variant": null
+ },
+ {
+  "name": "3.NNEG",
+  "c3": 3,
+  "n": 10,
+  "variant": null
+ },
+ {
+  "name": "3.AABS",
+  "c3": 3,
+  "n": 14,
+  "variant": null
+ },
+ {
+  "name": "3.FINS",
+  "c3": 3,
+  "n": 15,
+  "variant": null
+ },
+ {
+  "name": "3.GRAS",
+  "c3": 3,
+  "n": 16,
+  "variant": null
+ },
+ {
+  "name": "3.TFSA",
+  "c3": 3,
+  "n": 17,
+  "variant": null
+ },
+ {
+  "name": "3.VACG",
+  "c3": 3,
+  "n": 24,
+  "variant": null
+ },
+ {
+  "name": "3.ITDW",
+  "c3": 3,
+  "n": 22,
+  "variant": null
+ },
+ {
+  "name": "3.RESE",
+  "c3": 3,
+  "n": 20,
+  "variant": null
+ },
+ {
+  "name": "3.ITLE",
+  "c3": 3,
+  "n": 21,
+  "variant": null
+ },
+ {
+  "name": "3.KTWO",
+  "c3": 3,
+  "n": 18,
+  "variant": null
+ },
+ {
+  "name": "3.WWWL",
+  "c3": 3,
+  "n": 23,
+  "variant": null
+ },
+ {
+  "name": "3.SESC",
+  "c3": 3,
+  "n": 25,
+  "variant": null
+ },
+ {
+  "name": "3.RBFS",
+  "c3": 3,
+  "n": 26,
+  "variant": null
+ },
+ {
+  "name": "3.BULU",
+  "c3": 3,
+  "n": 27,
+  "variant": null
+ },
+ {
+  "name": "3.EVCO",
+  "c3": 3,
+  "n": 28,
+  "variant": null
+ },
+ {
+  "name": "3.AFAL",
+  "c3": 3,
+  "n": 29,
+  "variant": null
+ },
+ {
+  "name": "3.ROMF",
+  "c3": 3,
+  "n": 5,
+  "variant": null
+ },
+ {
+  "name": "3.HEUR",
+  "c3": 3,
+  "n": 30,
+  "variant": null
+ },
+ {
+  "name": "3.HEPA",
+  "c3": 3,
+  "n": 31,
+  "variant": null
+ },
+ {
+  "name": "3.UNGR",
+  "c3": 3,
+  "n": 32,
+  "variant": null
+ },
+ {
+  "name": "3.VEGR",
+  "c3": 3,
+  "n": 33,
+  "variant": null
+ },
+ {
+  "name": "3.KNIG",
+  "c3": 3,
+  "n": 34,
+  "variant": null
+ },
+ {
+  "name": "3.IAFA",
+  "c3": 3,
+  "n": 35,
+  "variant": null
+ },
+ {
+  "name": "3.HEUE",
+  "c3": 3,
+  "n": 36,
+  "variant": null
+ },
+ {
+  "name": "3.CONH",
+  "c3": 3,
+  "n": 37,
+  "variant": null
+ },
+ {
+  "name": "3.MANH",
+  "c3": 3,
+  "n": 40,
+  "variant": null
+ },
+ {
+  "name": "4.SPCA",
+  "c3": 4,
+  "n": 1,
+  "variant": null
+ },
+ {
+  "name": "4.BRIO",
+  "c3": 4,
+  "n": 2,
+  "variant": null
+ },
+ {
+  "name": "4.TSPL",
+  "c3": 4,
+  "n": 3,
+  "variant": null
+ },
+ {
+  "name": "4.HILL",
+  "c3": 4,
+  "n": 4,
+  "variant": null
+ },
+ {
+  "name": "4.CONP",
+  "c3": 4,
+  "n": 5,
+  "variant": null
+ },
+ {
+  "name": "4.CONL",
+  "c3": 4,
+  "n": 6,
+  "variant": null
+ },
+ {
+  "name": "4.NPPA",
+  "c3": 4,
+  "n": 12,
+  "variant": null
+ },
+ {
+  "name": "4.CONF",
+  "c3": 4,
+  "n": 7,
+  "variant": null
+ },
+ {
+  "name": "4.BELS",
+  "c3": 4,
+  "n": 8,
+  "variant": null
+ },
+ {
+  "name": "4.MVLS",
+  "c3": 4,
+  "n": 9,
+  "variant": null
+ },
+ {
+  "name": "4.VACL",
+  "c3": 4,
+  "n": 10,
+  "variant": 11
+ },
+ {
+  "name": "4.ONOF",
+  "c3": 4,
+  "n": 13,
+  "variant": 14
+ },
+ {
+  "name": "4.PPHC",
+  "c3": 4,
+  "n": 15,
+  "variant": null
+ },
+ {
+  "name": "4.ODFS",
+  "c3": 4,
+  "n": 16,
+  "variant": null
+ },
+ {
+  "name": "4.CLRT",
+  "c3": 4,
+  "n": 17,
+  "variant": null
+ },
+ {
+  "name": "5.ORAC",
+  "c3": 5,
+  "n": 1,
+  "variant": null
+ },
+ {
+  "name": "5.TEPZ",
+  "c3": 5,
+  "n": 2,
+  "variant": null
+ },
+ {
+  "name": "5.PUEV",
+  "c3": 5,
+  "n": 3,
+  "variant": null
+ },
+ {
+  "name": "5.GAME",
+  "c3": 5,
+  "n": 4,
+  "variant": null
+ },
+ {
+  "name": "5.RTSG",
+  "c3": 5,
+  "n": 5,
+  "variant": null
+ },
+ {
+  "name": "5.PHGM",
+  "c3": 5,
+  "n": 6,
+  "variant": null
+ },
+ {
+  "name": "5.MMXO",
+  "c3": 5,
+  "n": 7,
+  "variant": null
+ },
+ {
+  "name": "5.GMTR",
+  "c3": 5,
+  "n": 8,
+  "variant": null
+ },
+ {
+  "name": "5.TTTG",
+  "c3": 5,
+  "n": 9,
+  "variant": null
+ },
+ {
+  "name": "5.GTTT",
+  "c3": 5,
+  "n": 10,
+  "variant": null
+ },
+ {
+  "name": "5.GGAM",
+  "c3": 5,
+  "n": 11,
+  "variant": null
+ },
+ {
+  "name": "5.TPNZ",
+  "c3": 5,
+  "n": 13,
+  "variant": null
+ },
+ {
+  "name": "5.ABPR",
+  "c3": 5,
+  "n": 14,
+  "variant": null
+ },
+ {
+  "name": "5.ABPT",
+  "c3": 5,
+  "n": 15,
+  "variant": null
+ },
+ {
+  "name": "5.CHET",
+  "c3": 5,
+  "n": 16,
+  "variant": 17
+ },
+ {
+  "name": "5.PRUP",
+  "c3": 5,
+  "n": 18,
+  "variant": null
+ },
+ {
+  "name": "5.EMMX",
+  "c3": 5,
+  "n": 19,
+  "variant": null
+ },
+ {
+  "name": "5.GAML",
+  "c3": 5,
+  "n": 20,
+  "variant": null
+ },
+ {
+  "name": "5.MCGM",
+  "c3": 5,
+  "n": 21,
+  "variant": null
+ },
+ {
+  "name": "5.MAXT",
+  "c3": 5,
+  "n": 22,
+  "variant": null
+ },
+ {
+  "name": "5.TFGM",
+  "c3": 5,
+  "n": 24,
+  "variant": null
+ },
+ {
+  "name": "5.CHPI",
+  "c3": 5,
+  "n": 25,
+  "variant": null
+ },
+ {
   "name": "6.NARY",
   "c3": 6,
   "n": 6,
+  "variant": null
+ },
+ {
+  "name": "6.AUSM",
+  "c3": 6,
+  "n": 1,
+  "variant": null
+ },
+ {
+  "name": "6.KKNI",
+  "c3": 6,
+  "n": 2,
+  "variant": null
+ },
+ {
+  "name": "6.XWRD",
+  "c3": 6,
+  "n": 3,
+  "variant": null
+ },
+ {
+  "name": "6.CSPD",
+  "c3": 6,
+  "n": 4,
+  "variant": null
+ },
+ {
+  "name": "6.CRYP",
+  "c3": 6,
+  "n": 5,
+  "variant": null
+ },
+ {
+  "name": "6.ZEBR",
+  "c3": 6,
+  "n": 7,
+  "variant": null
+ },
+ {
+  "name": "6.GRAE",
+  "c3": 6,
+  "n": 8,
+  "variant": null
+ },
+ {
+  "name": "6.MCON",
+  "c3": 6,
+  "n": 9,
+  "variant": null
+ },
+ {
+  "name": "6.MAPR",
+  "c3": 6,
+  "n": 10,
+  "variant": null
+ },
+ {
+  "name": "6.ACTA",
+  "c3": 6,
+  "n": 11,
+  "variant": null
+ },
+ {
+  "name": "6.ACWC",
+  "c3": 6,
+  "n": 13,
+  "variant": null
+ },
+ {
+  "name": "6.ACTF",
+  "c3": 6,
+  "n": 14,
+  "variant": null
+ },
+ {
+  "name": "6.SUDK",
+  "c3": 6,
+  "n": 16,
+  "variant": null
+ },
+ {
+  "name": "6.TCSP",
+  "c3": 6,
+  "n": 15,
+  "variant": null
+ },
+ {
+  "name": "6.CSPE",
+  "c3": 6,
+  "n": 17,
+  "variant": null
+ },
+ {
+  "name": "6.GCCS",
+  "c3": 6,
+  "n": 19,
+  "variant": null
+ },
+ {
+  "name": "6.TILS",
+  "c3": 6,
+  "n": 20,
   "variant": null
  },
  {
@@ -90,6 +810,144 @@
   "variant": null
  },
  {
+  "name": "7.MINE",
+  "c3": 7,
+  "n": 28,
+  "variant": null
+ },
+ {
+  "name": "7.WUMT",
+  "c3": 7,
+  "n": 1,
+  "variant": null
+ },
+ {
+  "name": "7.UNIC",
+  "c3": 7,
+  "n": 2,
+  "variant": null
+ },
+ {
+  "name": "7.ABCD",
+  "c3": 7,
+  "n": 9,
+  "variant": null
+ },
+ {
+  "name": "7.BCON",
+  "c3": 7,
+  "n": 10,
+  "variant": null
+ },
+ {
+  "name": "7.LGEQ",
+  "c3": 7,
+  "n": 11,
+  "variant": null
+ },
+ {
+  "name": "7.VUNN",
+  "c3": 7,
+  "n": 12,
+  "variant": 13
+ },
+ {
+  "name": "7.TFMO",
+  "c3": 7,
+  "n": 4,
+  "variant": 5
+ },
+ {
+  "name": "7.LEPW",
+  "c3": 7,
+  "n": 14,
+  "variant": null
+ },
+ {
+  "name": "7.RADI",
+  "c3": 7,
+  "n": 17,
+  "variant": null
+ },
+ {
+  "name": "7.TCNF",
+  "c3": 7,
+  "n": 21,
+  "variant": null
+ },
+ {
+  "name": "7.PRPC",
+  "c3": 7,
+  "n": 22,
+  "variant": null
+ },
+ {
+  "name": "7.FOOD",
+  "c3": 7,
+  "n": 23,
+  "variant": null
+ },
+ {
+  "name": "7.DNFX",
+  "c3": 7,
+  "n": 24,
+  "variant": null
+ },
+ {
+  "name": "7.SATC",
+  "c3": 7,
+  "n": 18,
+  "variant": 19
+ },
+ {
+  "name": "7.ESAT",
+  "c3": 7,
+  "n": 20,
+  "variant": null
+ },
+ {
+  "name": "7.CCLX",
+  "c3": 7,
+  "n": 25,
+  "variant": 26
+ },
+ {
+  "name": "7.RESO",
+  "c3": 7,
+  "n": 15,
+  "variant": null
+ },
+ {
+  "name": "7.FCNF",
+  "c3": 7,
+  "n": 27,
+  "variant": null
+ },
+ {
+  "name": "7.SSAL",
+  "c3": 7,
+  "n": 31,
+  "variant": null
+ },
+ {
+  "name": "7.OPTW",
+  "c3": 7,
+  "n": 32,
+  "variant": null
+ },
+ {
+  "name": "7.TSWA",
+  "c3": 7,
+  "n": 33,
+  "variant": null
+ },
+ {
+  "name": "7.CLIM",
+  "c3": 7,
+  "n": 16,
+  "variant": null
+ },
+ {
   "name": "8.ADDR",
   "c3": 8,
   "n": 33,
@@ -132,6 +990,180 @@
   "variant": null
  },
  {
+  "name": "8.LKNB",
+  "c3": 8,
+  "n": 1,
+  "variant": null
+ },
+ {
+  "name": "8.KNBT",
+  "c3": 8,
+  "n": 2,
+  "variant": null
+ },
+ {
+  "name": "8.VALD",
+  "c3": 8,
+  "n": 3,
+  "variant": null
+ },
+ {
+  "name": "8.SENO",
+  "c3": 8,
+  "n": 4,
+  "variant": null
+ },
+ {
+  "name": "8.SENT",
+  "c3": 8,
+  "n": 5,
+  "variant": null
+ },
+ {
+  "name": "8.VALS",
+  "c3": 8,
+  "n": 7,
+  "variant": null
+ },
+ {
+  "name": "8.TORF",
+  "c3": 8,
+  "n": 14,
+  "variant": null
+ },
+ {
+  "name": "8.MAPC",
+  "c3": 8,
+  "n": 10,
+  "variant": null
+ },
+ {
+  "name": "8.BOSS",
+  "c3": 8,
+  "n": 11,
+  "variant": null
+ },
+ {
+  "name": "8.DOGS",
+  "c3": 8,
+  "n": 12,
+  "variant": null
+ },
+ {
+  "name": "8.LAND",
+  "c3": 8,
+  "n": 13,
+  "variant": null
+ },
+ {
+  "name": "8.PEAN",
+  "c3": 8,
+  "n": 15,
+  "variant": null
+ },
+ {
+  "name": "8.COMM",
+  "c3": 8,
+  "n": 18,
+  "variant": null
+ },
+ {
+  "name": "8.SETM",
+  "c3": 8,
+  "n": 19,
+  "variant": null
+ },
+ {
+  "name": "8.ADJX",
+  "c3": 8,
+  "n": 21,
+  "variant": null
+ },
+ {
+  "name": "8.WUML",
+  "c3": 8,
+  "n": 22,
+  "variant": null
+ },
+ {
+  "name": "8.JOAN",
+  "c3": 8,
+  "n": 23,
+  "variant": null
+ },
+ {
+  "name": "8.ARTH",
+  "c3": 8,
+  "n": 24,
+  "variant": null
+ },
+ {
+  "name": "8.EQWA",
+  "c3": 8,
+  "n": 25,
+  "variant": null
+ },
+ {
+  "name": "8.KEYS",
+  "c3": 8,
+  "n": 26,
+  "variant": null
+ },
+ {
+  "name": "8.ENGL",
+  "c3": 8,
+  "n": 27,
+  "variant": null
+ },
+ {
+  "name": "8.ENGT",
+  "c3": 8,
+  "n": 28,
+  "variant": null
+ },
+ {
+  "name": "8.ENGG",
+  "c3": 8,
+  "n": 29,
+  "variant": null
+ },
+ {
+  "name": "8.FOLV",
+  "c3": 8,
+  "n": 30,
+  "variant": null
+ },
+ {
+  "name": "8.NAPD",
+  "c3": 8,
+  "n": 32,
+  "variant": null
+ },
+ {
+  "name": "8.BEAT",
+  "c3": 8,
+  "n": 36,
+  "variant": null
+ },
+ {
+  "name": "8.CIRR",
+  "c3": 8,
+  "n": 34,
+  "variant": null
+ },
+ {
+  "name": "8.PASS",
+  "c3": 8,
+  "n": 35,
+  "variant": null
+ },
+ {
+  "name": "8.JIMG",
+  "c3": 8,
+  "n": 9,
+  "variant": null
+ },
+ {
   "name": "9.DISJ",
   "c3": 7,
   "n": 16,
@@ -139,6 +1171,168 @@
  },
  {
   "name": "9.STAN",
+  "c3": 9,
+  "n": 15,
+  "variant": null
+ },
+ {
+  "name": "9.UNIP",
+  "c3": 9,
+  "n": 1,
+  "variant": null
+ },
+ {
+  "name": "9.EXIN",
+  "c3": 9,
+  "n": 2,
+  "variant": null
+ },
+ {
+  "name": "9.KBOS",
+  "c3": 9,
+  "n": 3,
+  "variant": null
+ },
+ {
+  "name": "9.MGUX",
+  "c3": 9,
+  "n": 4,
+  "variant": null
+ },
+ {
+  "name": "9.SUBL",
+  "c3": 9,
+  "n": 6,
+  "variant": null
+ },
+ {
+  "name": "9.FOLH",
+  "c3": 9,
+  "n": 7,
+  "variant": null
+ },
+ {
+  "name": "9.CENS",
+  "c3": 9,
+  "n": 14,
+  "variant": null
+ },
+ {
+  "name": "9.CCSP",
+  "c3": 9,
+  "n": 10,
+  "variant": null
+ },
+ {
+  "name": "9.HRKB",
+  "c3": 9,
+  "n": 9,
+  "variant": null
+ },
+ {
+  "name": "9.BCAR",
+  "c3": 9,
+  "n": 11,
+  "variant": 12
+ },
+ {
+  "name": "9.HORB",
+  "c3": 9,
+  "n": 16,
+  "variant": null
+ },
+ {
+  "name": "9.BCCR",
+  "c3": 9,
+  "n": 17,
+  "variant": null
+ },
+ {
+  "name": "9.PRLC",
+  "c3": 9,
+  "n": 18,
+  "variant": 19
+ },
+ {
+  "name": "9.PRLS",
+  "c3": 9,
+  "n": 20,
+  "variant": null
+ },
+ {
+  "name": "9.DFSM",
+  "c3": 9,
+  "n": 21,
+  "variant": null
+ },
+ {
+  "name": "9.PRSE",
+  "c3": 9,
+  "n": 22,
+  "variant": null
+ },
+ {
+  "name": "9.SKOL",
+  "c3": 9,
+  "n": 8,
+  "variant": null
+ },
+ {
+  "name": "9.BRSI",
+  "c3": 9,
+  "n": 13,
+  "variant": null
+ },
+ {
+  "name": "9.ANCH",
+  "c3": 9,
+  "n": 23,
+  "variant": null
+ },
+ {
+  "name": "9.SHAV",
+  "c3": 9,
+  "n": 24,
+  "variant": null
+ },
+ {
+  "name": "9.RESV",
+  "c3": 9,
+  "n": 25,
+  "variant": null
+ },
+ {
+  "name": "9.REST",
+  "c3": 9,
+  "n": 26,
+  "variant": null
+ },
+ {
+  "name": "9.HORA",
+  "c3": 9,
+  "n": 27,
+  "variant": null
+ },
+ {
+  "name": "9.QUOR",
+  "c3": 9,
+  "n": 29,
+  "variant": null
+ },
+ {
+  "name": "9.RSNC",
+  "c3": 9,
+  "n": 30,
+  "variant": null
+ },
+ {
+  "name": "9.ALLC",
+  "c3": 9,
+  "n": 31,
+  "variant": null
+ },
+ {
+  "name": "9.STDF",
   "c3": 9,
   "n": 15,
   "variant": null
@@ -159,6 +1353,156 @@
   "name": "10.NATS",
   "c3": 12,
   "n": 27,
+  "variant": null
+ },
+ {
+  "name": "10.EVER",
+  "c3": 12,
+  "n": 3,
+  "variant": null
+ },
+ {
+  "name": "10.OTTT",
+  "c3": 12,
+  "n": 1,
+  "variant": null
+ },
+ {
+  "name": "10.CSUG",
+  "c3": 12,
+  "n": 2,
+  "variant": null
+ },
+ {
+  "name": "10.WATR",
+  "c3": 12,
+  "n": 9,
+  "variant": null
+ },
+ {
+  "name": "10.TOMS",
+  "c3": 12,
+  "n": 12,
+  "variant": null
+ },
+ {
+  "name": "10.NAME",
+  "c3": 12,
+  "n": 13,
+  "variant": null
+ },
+ {
+  "name": "10.SMKC",
+  "c3": 12,
+  "n": 28,
+  "variant": null
+ },
+ {
+  "name": "10.SMKG",
+  "c3": 12,
+  "n": 29,
+  "variant": null
+ },
+ {
+  "name": "10.WNDO",
+  "c3": 12,
+  "n": 4,
+  "variant": null
+ },
+ {
+  "name": "10.WNDP",
+  "c3": 12,
+  "n": 5,
+  "variant": null
+ },
+ {
+  "name": "10.SPMK",
+  "c3": 12,
+  "n": 7,
+  "variant": null
+ },
+ {
+  "name": "10.SPML",
+  "c3": 12,
+  "n": 8,
+  "variant": null
+ },
+ {
+  "name": "10.EVEW",
+  "c3": 12,
+  "n": 14,
+  "variant": null
+ },
+ {
+  "name": "10.INAL",
+  "c3": 12,
+  "n": 15,
+  "variant": null
+ },
+ {
+  "name": "10.RBGO",
+  "c3": 12,
+  "n": 16,
+  "variant": null
+ },
+ {
+  "name": "10.EVES",
+  "c3": 12,
+  "n": 17,
+  "variant": null
+ },
+ {
+  "name": "10.EXRT",
+  "c3": 12,
+  "n": 18,
+  "variant": null
+ },
+ {
+  "name": "10.FIXD",
+  "c3": 12,
+  "n": 19,
+  "variant": null
+ },
+ {
+  "name": "10.TRAD",
+  "c3": 12,
+  "n": 20,
+  "variant": null
+ },
+ {
+  "name": "10.OWNR",
+  "c3": 12,
+  "n": 21,
+  "variant": null
+ },
+ {
+  "name": "10.SMKI",
+  "c3": 12,
+  "n": 30,
+  "variant": null
+ },
+ {
+  "name": "10.CDFH",
+  "c3": 12,
+  "n": 22,
+  "variant": null
+ },
+ {
+  "name": "10.LGOM",
+  "c3": 12,
+  "n": 23,
+  "variant": null
+ },
+ {
+  "name": "10.DSCL",
+  "c3": 12,
+  "n": 25,
+  "variant": null
+ },
+ {
+  "name": "10.INHX",
+  "c3": 12,
+  "n": 26,
   "variant": null
  },
  {
@@ -186,6 +1530,150 @@
   "variant": null
  },
  {
+  "name": "11.PSPL",
+  "c3": 10,
+  "n": 2,
+  "variant": null
+ },
+ {
+  "name": "11.ARST",
+  "c3": 10,
+  "n": 3,
+  "variant": null
+ },
+ {
+  "name": "11.MOBA",
+  "c3": 10,
+  "n": 4,
+  "variant": null
+ },
+ {
+  "name": "11.SHAK",
+  "c3": 10,
+  "n": 5,
+  "variant": null
+ },
+ {
+  "name": "11.FTUM",
+  "c3": 10,
+  "n": 6,
+  "variant": null
+ },
+ {
+  "name": "11.HOLD",
+  "c3": 11,
+  "n": 1,
+  "variant": null
+ },
+ {
+  "name": "11.PLOP",
+  "c3": 11,
+  "n": 7,
+  "variant": null
+ },
+ {
+  "name": "11.BSPD",
+  "c3": 10,
+  "n": 9,
+  "variant": null
+ },
+ {
+  "name": "11.BIDP",
+  "c3": 10,
+  "n": 14,
+  "variant": null
+ },
+ {
+  "name": "11.FBSS",
+  "c3": 10,
+  "n": 15,
+  "variant": null
+ },
+ {
+  "name": "11.STTR",
+  "c3": 10,
+  "n": 17,
+  "variant": null
+ },
+ {
+  "name": "11.SATD",
+  "c3": 10,
+  "n": 18,
+  "variant": null
+ },
+ {
+  "name": "11.FDEX",
+  "c3": 11,
+  "n": 2,
+  "variant": null
+ },
+ {
+  "name": "11.OPTR",
+  "c3": 11,
+  "n": 4,
+  "variant": null
+ },
+ {
+  "name": "11.NDTE",
+  "c3": 11,
+  "n": 8,
+  "variant": null
+ },
+ {
+  "name": "11.FLIP",
+  "c3": 11,
+  "n": 9,
+  "variant": null
+ },
+ {
+  "name": "11.BLKA",
+  "c3": 11,
+  "n": 10,
+  "variant": null
+ },
+ {
+  "name": "11.ALTV",
+  "c3": 11,
+  "n": 11,
+  "variant": null
+ },
+ {
+  "name": "11.DIRT",
+  "c3": 11,
+  "n": 12,
+  "variant": null
+ },
+ {
+  "name": "11.SHAM",
+  "c3": 11,
+  "n": 13,
+  "variant": null
+ },
+ {
+  "name": "11.DOCO",
+  "c3": 11,
+  "n": 14,
+  "variant": null
+ },
+ {
+  "name": "11.MEDI",
+  "c3": 11,
+  "n": 15,
+  "variant": null
+ },
+ {
+  "name": "11.CPMJ",
+  "c3": 11,
+  "n": 6,
+  "variant": null
+ },
+ {
+  "name": "11.SATX",
+  "c3": 10,
+  "n": 16,
+  "variant": null
+ },
+ {
   "name": "12.BAYS",
   "c3": 13,
   "n": 28,
@@ -207,6 +1695,138 @@
   "name": "12.PXYZ",
   "c3": 13,
   "n": 21,
+  "variant": null
+ },
+ {
+  "name": "12.PAGB",
+  "c3": 13,
+  "n": 1,
+  "variant": null
+ },
+ {
+  "name": "12.INEX",
+  "c3": 13,
+  "n": 6,
+  "variant": null
+ },
+ {
+  "name": "12.TFPG",
+  "c3": 13,
+  "n": 3,
+  "variant": null
+ },
+ {
+  "name": "12.RATB",
+  "c3": 13,
+  "n": 4,
+  "variant": null
+ },
+ {
+  "name": "12.POKF",
+  "c3": 13,
+  "n": 7,
+  "variant": null
+ },
+ {
+  "name": "12.PASC",
+  "c3": 13,
+  "n": 10,
+  "variant": null
+ },
+ {
+  "name": "12.UDEN",
+  "c3": 13,
+  "n": 8,
+  "variant": 9
+ },
+ {
+  "name": "12.USLM",
+  "c3": 13,
+  "n": 11,
+  "variant": null
+ },
+ {
+  "name": "12.UNBM",
+  "c3": 13,
+  "n": 13,
+  "variant": null
+ },
+ {
+  "name": "12.MDAB",
+  "c3": 13,
+  "n": 16,
+  "variant": null
+ },
+ {
+  "name": "12.HEDP",
+  "c3": 13,
+  "n": 17,
+  "variant": null
+ },
+ {
+  "name": "12.UDOC",
+  "c3": 13,
+  "n": 18,
+  "variant": null
+ },
+ {
+  "name": "12.CONB",
+  "c3": 13,
+  "n": 20,
+  "variant": null
+ },
+ {
+  "name": "12.UFLP",
+  "c3": 13,
+  "n": 22,
+  "variant": null
+ },
+ {
+  "name": "12.NOEM",
+  "c3": 13,
+  "n": 23,
+  "variant": null
+ },
+ {
+  "name": "12.UCON",
+  "c3": 13,
+  "n": 24,
+  "variant": null
+ },
+ {
+  "name": "12.BLRV",
+  "c3": 13,
+  "n": 25,
+  "variant": null
+ },
+ {
+  "name": "12.TAXI",
+  "c3": 13,
+  "n": 26,
+  "variant": null
+ },
+ {
+  "name": "12.UNBD",
+  "c3": 13,
+  "n": 27,
+  "variant": null
+ },
+ {
+  "name": "12.PITP",
+  "c3": 13,
+  "n": 29,
+  "variant": null
+ },
+ {
+  "name": "12.PITQ",
+  "c3": 13,
+  "n": 30,
+  "variant": null
+ },
+ {
+  "name": "12.WUMA",
+  "c3": 13,
+  "n": 31,
   "variant": null
  },
  {
@@ -258,6 +1878,96 @@
   "variant": null
  },
  {
+  "name": "13.ARCR",
+  "c3": 14,
+  "n": 4,
+  "variant": null
+ },
+ {
+  "name": "13.COIN",
+  "c3": 14,
+  "n": 1,
+  "variant": 2
+ },
+ {
+  "name": "13.BURG",
+  "c3": 14,
+  "n": 5,
+  "variant": null
+ },
+ {
+  "name": "13.HAND",
+  "c3": 14,
+  "n": 7,
+  "variant": null
+ },
+ {
+  "name": "13.DCAR",
+  "c3": 14,
+  "n": 9,
+  "variant": null
+ },
+ {
+  "name": "13.FLUN",
+  "c3": 14,
+  "n": 10,
+  "variant": null
+ },
+ {
+  "name": "13.PROD",
+  "c3": 14,
+  "n": 12,
+  "variant": null
+ },
+ {
+  "name": "13.TELE",
+  "c3": 14,
+  "n": 14,
+  "variant": null
+ },
+ {
+  "name": "13.BATF",
+  "c3": 14,
+  "n": 16,
+  "variant": null
+ },
+ {
+  "name": "13.NUKE",
+  "c3": 14,
+  "n": 13,
+  "variant": null
+ },
+ {
+  "name": "13.TELC",
+  "c3": 14,
+  "n": 15,
+  "variant": null
+ },
+ {
+  "name": "13.BNCM",
+  "c3": 14,
+  "n": 19,
+  "variant": null
+ },
+ {
+  "name": "13.RAIN",
+  "c3": 14,
+  "n": 21,
+  "variant": null
+ },
+ {
+  "name": "13.GIBP",
+  "c3": 14,
+  "n": 22,
+  "variant": null
+ },
+ {
+  "name": "13.MEHA",
+  "c3": 14,
+  "n": 23,
+  "variant": null
+ },
+ {
   "name": "14.AUGM",
   "c3": 15,
   "n": 1,
@@ -301,8 +2011,8 @@
  },
  {
   "name": "14.LIKL",
-  "c3": 15,
-  "n": 5,
+  "c3": null,
+  "n": null,
   "variant": null
  },
  {
@@ -330,9 +2040,75 @@
   "variant": null
  },
  {
+  "name": "14.VACS",
+  "c3": 15,
+  "n": 6,
+  "variant": null
+ },
+ {
+  "name": "14.HMMR",
+  "c3": 15,
+  "n": 7,
+  "variant": null
+ },
+ {
+  "name": "14.ROOM",
+  "c3": 15,
+  "n": 8,
+  "variant": null
+ },
+ {
+  "name": "14.FILL",
+  "c3": 15,
+  "n": 10,
+  "variant": 11
+ },
+ {
+  "name": "14.VACP",
+  "c3": 15,
+  "n": 9,
+  "variant": null
+ },
+ {
+  "name": "14.SLEP",
+  "c3": 15,
+  "n": 15,
+  "variant": 16
+ },
+ {
+  "name": "14.SLER",
+  "c3": 15,
+  "n": 17,
+  "variant": null
+ },
+ {
+  "name": "14.SLES",
+  "c3": 15,
+  "n": 18,
+  "variant": null
+ },
+ {
+  "name": "14.BATS",
+  "c3": 15,
+  "n": 19,
+  "variant": null
+ },
+ {
+  "name": "14.HMML",
+  "c3": 15,
+  "n": 5,
+  "variant": null
+ },
+ {
   "name": "15.HAMD",
   "c3": null,
   "n": null,
+  "variant": null
+ },
+ {
+  "name": "15.SOCC",
+  "c3": 14,
+  "n": 24,
   "variant": null
  },
  {
@@ -357,6 +2133,114 @@
   "name": "16.VPIX",
   "c3": null,
   "n": null,
+  "variant": null
+ },
+ {
+  "name": "16.ALMG",
+  "c3": 16,
+  "n": 1,
+  "variant": null
+ },
+ {
+  "name": "16.USED",
+  "c3": 16,
+  "n": 2,
+  "variant": null
+ },
+ {
+  "name": "16.ASSU",
+  "c3": 16,
+  "n": 11,
+  "variant": null
+ },
+ {
+  "name": "16.ASSE",
+  "c3": 16,
+  "n": 5,
+  "variant": null
+ },
+ {
+  "name": "16.SURC",
+  "c3": 16,
+  "n": 6,
+  "variant": 7
+ },
+ {
+  "name": "16.ALLP",
+  "c3": 16,
+  "n": 8,
+  "variant": null
+ },
+ {
+  "name": "16.ALLQ",
+  "c3": 16,
+  "n": 9,
+  "variant": null
+ },
+ {
+  "name": "16.LOTT",
+  "c3": 16,
+  "n": 10,
+  "variant": null
+ },
+ {
+  "name": "16.MICM",
+  "c3": 16,
+  "n": 12,
+  "variant": null
+ },
+ {
+  "name": "16.KMAX",
+  "c3": 16,
+  "n": 13,
+  "variant": null
+ },
+ {
+  "name": "16.EXPU",
+  "c3": 16,
+  "n": 14,
+  "variant": 15
+ },
+ {
+  "name": "16.FGAM",
+  "c3": 16,
+  "n": 16,
+  "variant": null
+ },
+ {
+  "name": "16.PREI",
+  "c3": 16,
+  "n": 17,
+  "variant": null
+ },
+ {
+  "name": "16.APID",
+  "c3": 16,
+  "n": 22,
+  "variant": null
+ },
+ {
+  "name": "16.ARPT",
+  "c3": 16,
+  "n": 18,
+  "variant": null
+ },
+ {
+  "name": "16.ARPS",
+  "c3": 16,
+  "n": 19,
+  "variant": null
+ },
+ {
+  "name": "16.BACO",
+  "c3": 16,
+  "n": 20,
+  "variant": null
+ },
+ {
+  "name": "16.TXBK",
+  "c3": 16,
+  "n": 21,
   "variant": null
  },
  {
@@ -402,7 +2286,133 @@
   "variant": null
  },
  {
+  "name": "17.SEQP",
+  "c3": 17,
+  "n": 3,
+  "variant": null
+ },
+ {
+  "name": "17.NONS",
+  "c3": 17,
+  "n": 4,
+  "variant": null
+ },
+ {
+  "name": "17.FMDP",
+  "c3": 17,
+  "n": 5,
+  "variant": null
+ },
+ {
+  "name": "17.REWQ",
+  "c3": 17,
+  "n": 6,
+  "variant": null
+ },
+ {
+  "name": "17.VICT",
+  "c3": 17,
+  "n": 8,
+  "variant": null
+ },
+ {
+  "name": "17.MDPZ",
+  "c3": 17,
+  "n": 9,
+  "variant": null
+ },
+ {
+  "name": "17.TMDP",
+  "c3": 17,
+  "n": 10,
+  "variant": null
+ },
+ {
+  "name": "17.MDPO",
+  "c3": 17,
+  "n": 11,
+  "variant": null
+ },
+ {
+  "name": "17.MDPU",
+  "c3": 17,
+  "n": 12,
+  "variant": null
+ },
+ {
+  "name": "17.MDPF",
+  "c3": 17,
+  "n": 13,
+  "variant": null
+ },
+ {
+  "name": "17.POLL",
+  "c3": 17,
+  "n": 14,
+  "variant": null
+ },
+ {
+  "name": "17.PDPT",
+  "c3": 17,
+  "n": 17,
+  "variant": null
+ },
+ {
+  "name": "17.TPDP",
+  "c3": 17,
+  "n": 16,
+  "variant": null
+ },
+ {
   "name": "18.EQIB",
+  "c3": 17,
+  "n": 18,
+  "variant": null
+ },
+ {
+  "name": "18.RPSG",
+  "c3": 17,
+  "n": 19,
+  "variant": null
+ },
+ {
+  "name": "18.TFMG",
+  "c3": 17,
+  "n": 20,
+  "variant": null
+ },
+ {
+  "name": "18.PRDG",
+  "c3": 17,
+  "n": 21,
+  "variant": null
+ },
+ {
+  "name": "18.FEDG",
+  "c3": 17,
+  "n": 22,
+  "variant": null
+ },
+ {
+  "name": "18.DAUC",
+  "c3": 17,
+  "n": 23,
+  "variant": null
+ },
+ {
+  "name": "18.AAUC",
+  "c3": 17,
+  "n": 24,
+  "variant": null
+ },
+ {
+  "name": "18.NHLT",
+  "c3": 17,
+  "n": 25,
+  "variant": null
+ },
+ {
+  "name": "18.DOMQ",
   "c3": 17,
   "n": 18,
   "variant": null
@@ -444,6 +2454,114 @@
   "variant": null
  },
  {
+  "name": "19.LLAN",
+  "c3": 18,
+  "n": 1,
+  "variant": null
+ },
+ {
+  "name": "19.LTEN",
+  "c3": 18,
+  "n": 2,
+  "variant": null
+ },
+ {
+  "name": "19.DECT",
+  "c3": 18,
+  "n": 3,
+  "variant": null
+ },
+ {
+  "name": "19.PATH",
+  "c3": 18,
+  "n": 4,
+  "variant": null
+ },
+ {
+  "name": "19.TDEC",
+  "c3": 18,
+  "n": 5,
+  "variant": null
+ },
+ {
+  "name": "19.LEAF",
+  "c3": 18,
+  "n": 6,
+  "variant": null
+ },
+ {
+  "name": "19.TBIN",
+  "c3": 18,
+  "n": 8,
+  "variant": null
+ },
+ {
+  "name": "19.NMST",
+  "c3": 18,
+  "n": 9,
+  "variant": null
+ },
+ {
+  "name": "19.DGRA",
+  "c3": 18,
+  "n": 10,
+  "variant": null
+ },
+ {
+  "name": "19.PRUN",
+  "c3": 18,
+  "n": 11,
+  "variant": null
+ },
+ {
+  "name": "19.DLCL",
+  "c3": 18,
+  "n": 16,
+  "variant": null
+ },
+ {
+  "name": "19.BCLA",
+  "c3": 18,
+  "n": 14,
+  "variant": null
+ },
+ {
+  "name": "19.CLAR",
+  "c3": 18,
+  "n": 15,
+  "variant": null
+ },
+ {
+  "name": "19.DLPR",
+  "c3": 18,
+  "n": 17,
+  "variant": null
+ },
+ {
+  "name": "19.PMLG",
+  "c3": 18,
+  "n": 28,
+  "variant": null
+ },
+ {
+  "name": "19.KNNM",
+  "c3": 18,
+  "n": 19,
+  "variant": 20
+ },
+ {
+  "name": "19.SVMX",
+  "c3": 18,
+  "n": 22,
+  "variant": null
+ },
+ {
+  "name": "19.EERE",
+  "c3": 18,
+  "n": 23,
+  "variant": null
+ },
+ {
   "name": "20.BNBX",
   "c3": 20,
   "n": 5,
@@ -465,6 +2583,48 @@
   "name": "20.NORX",
   "c3": 20,
   "n": 7,
+  "variant": null
+ },
+ {
+  "name": "20.BAYC",
+  "c3": 20,
+  "n": 1,
+  "variant": null
+ },
+ {
+  "name": "20.BAYD",
+  "c3": 20,
+  "n": 2,
+  "variant": null
+ },
+ {
+  "name": "20.BAYE",
+  "c3": 20,
+  "n": 3,
+  "variant": null
+ },
+ {
+  "name": "20.DRST",
+  "c3": 20,
+  "n": 4,
+  "variant": null
+ },
+ {
+  "name": "20.BETI",
+  "c3": 20,
+  "n": 8,
+  "variant": null
+ },
+ {
+  "name": "20.LIKR",
+  "c3": 20,
+  "n": 10,
+  "variant": null
+ },
+ {
+  "name": "20.EMLE",
+  "c3": 20,
+  "n": 11,
   "variant": null
  },
  {
@@ -534,9 +2694,381 @@
   "variant": null
  },
  {
+  "name": "22.RLAN",
+  "c3": 21,
+  "n": 12,
+  "variant": null
+ },
+ {
+  "name": "22.RLEV",
+  "c3": 21,
+  "n": 13,
+  "variant": null
+ },
+ {
+  "name": "22.PASL",
+  "c3": 21,
+  "n": 1,
+  "variant": null
+ },
+ {
+  "name": "22.PRPO",
+  "c3": 21,
+  "n": 2,
+  "variant": null
+ },
+ {
+  "name": "22.DIRU",
+  "c3": 21,
+  "n": 4,
+  "variant": null
+ },
+ {
+  "name": "22.TDLQ",
+  "c3": 21,
+  "n": 5,
+  "variant": null
+ },
+ {
+  "name": "22.VCRL",
+  "c3": 21,
+  "n": 6,
+  "variant": null
+ },
+ {
+  "name": "22.RLGR",
+  "c3": 21,
+  "n": 8,
+  "variant": null
+ },
+ {
+  "name": "22.RLGM",
+  "c3": 21,
+  "n": 9,
+  "variant": null
+ },
+ {
   "name": "23.CNFX",
   "c3": 23,
   "n": 10,
+  "variant": null
+ },
+ {
+  "name": "23.TXUN",
+  "c3": 23,
+  "n": 1,
+  "variant": null
+ },
+ {
+  "name": "23.NGRM",
+  "c3": 22,
+  "n": 1,
+  "variant": null
+ },
+ {
+  "name": "23.SEGM",
+  "c3": 22,
+  "n": 2,
+  "variant": null
+ },
+ {
+  "name": "23.ZIPF",
+  "c3": 22,
+  "n": 3,
+  "variant": null
+ },
+ {
+  "name": "23.AUTH",
+  "c3": 22,
+  "n": 4,
+  "variant": null
+ },
+ {
+  "name": "23.SPAM",
+  "c3": 22,
+  "n": 5,
+  "variant": null
+ },
+ {
+  "name": "23.POSX",
+  "c3": 23,
+  "n": 9,
+  "variant": null
+ },
+ {
+  "name": "23.GMSL",
+  "c3": 23,
+  "n": 6,
+  "variant": null
+ },
+ {
+  "name": "23.HMMG",
+  "c3": 23,
+  "n": 2,
+  "variant": null
+ },
+ {
+  "name": "23.NPGR",
+  "c3": 23,
+  "n": 4,
+  "variant": null
+ },
+ {
+  "name": "23.SOWS",
+  "c3": 23,
+  "n": 7,
+  "variant": null
+ },
+ {
+  "name": "23.TOYG",
+  "c3": 23,
+  "n": 11,
+  "variant": null
+ },
+ {
+  "name": "23.ACFG",
+  "c3": 23,
+  "n": 14,
+  "variant": null
+ },
+ {
+  "name": "23.ENGO",
+  "c3": 23,
+  "n": 15,
+  "variant": null
+ },
+ {
+  "name": "23.DCGN",
+  "c3": 23,
+  "n": 12,
+  "variant": null
+ },
+ {
+  "name": "23.PSFG",
+  "c3": 23,
+  "n": 13,
+  "variant": null
+ },
+ {
+  "name": "23.TMGM",
+  "c3": 23,
+  "n": 8,
+  "variant": null
+ },
+ {
+  "name": "23.JAVA",
+  "c3": 23,
+  "n": 5,
+  "variant": null
+ },
+ {
+  "name": "23.NYTS",
+  "c3": 23,
+  "n": 16,
+  "variant": null
+ },
+ {
+  "name": "23.SEEN",
+  "c3": 22,
+  "n": 6,
+  "variant": null
+ },
+ {
+  "name": "23.WBCO",
+  "c3": 22,
+  "n": 8,
+  "variant": null
+ },
+ {
+  "name": "23.REGX",
+  "c3": 22,
+  "n": 9,
+  "variant": null
+ },
+ {
+  "name": "23.WESE",
+  "c3": 22,
+  "n": 10,
+  "variant": null
+ },
+ {
+  "name": "23.TRAN",
+  "c3": 23,
+  "n": 18,
+  "variant": null
+ },
+ {
+  "name": "23.TXUT",
+  "c3": 23,
+  "n": 17,
+  "variant": null
+ },
+ {
+  "name": "23.TXUZ",
+  "c3": 23,
+  "n": 22,
+  "variant": null
+ },
+ {
+  "name": "25.PINH",
+  "c3": 24,
+  "n": 1,
+  "variant": null
+ },
+ {
+  "name": "25.SPHR",
+  "c3": 24,
+  "n": 2,
+  "variant": null
+ },
+ {
+  "name": "25.CORR",
+  "c3": 24,
+  "n": 3,
+  "variant": null
+ },
+ {
+  "name": "25.EDGE",
+  "c3": 24,
+  "n": 4,
+  "variant": null
+ },
+ {
+  "name": "25.STRO",
+  "c3": 24,
+  "n": 5,
+  "variant": null
+ },
+ {
+  "name": "25.BOTT",
+  "c3": 24,
+  "n": 8,
+  "variant": null
+ },
+ {
+  "name": "26.MCLB",
+  "c3": 25,
+  "n": 1,
+  "variant": null
+ },
+ {
+  "name": "26.MCLI",
+  "c3": 25,
+  "n": 2,
+  "variant": null
+ },
+ {
+  "name": "26.ABMA",
+  "c3": 25,
+  "n": 3,
+  "variant": null
+ },
+ {
+  "name": "26.ABMB",
+  "c3": 25,
+  "n": 4,
+  "variant": null
+ },
+ {
+  "name": "26.WSCS",
+  "c3": 25,
+  "n": 8,
+  "variant": null
+ },
+ {
+  "name": "26.INVK",
+  "c3": 25,
+  "n": 6,
+  "variant": null
+ },
+ {
+  "name": "26.VORO",
+  "c3": 25,
+  "n": 7,
+  "variant": null
+ },
+ {
+  "name": "26.MOBH",
+  "c3": 25,
+  "n": 9,
+  "variant": null
+ },
+ {
+  "name": "26.ROBE",
+  "c3": 25,
+  "n": 10,
+  "variant": null
+ },
+ {
+  "name": "26.SUBA",
+  "c3": 25,
+  "n": 11,
+  "variant": null
+ },
+ {
+  "name": "26.HUMR",
+  "c3": 25,
+  "n": 12,
+  "variant": null
+ },
+ {
+  "name": "27.DISA",
+  "c3": 26,
+  "n": 1,
+  "variant": null
+ },
+ {
+  "name": "27.POPM",
+  "c3": 26,
+  "n": 2,
+  "variant": null
+ },
+ {
+  "name": "27.DEFI",
+  "c3": 26,
+  "n": 3,
+  "variant": null
+ },
+ {
+  "name": "27.CHRM",
+  "c3": 26,
+  "n": 4,
+  "variant": null
+ },
+ {
+  "name": "27.GODI",
+  "c3": 26,
+  "n": 7,
+  "variant": null
+ },
+ {
+  "name": "27.GOOD",
+  "c3": 26,
+  "n": 9,
+  "variant": null
+ },
+ {
+  "name": "27.IMPO",
+  "c3": 26,
+  "n": 12,
+  "variant": null
+ },
+ {
+  "name": "27.NANO",
+  "c3": 26,
+  "n": 11,
+  "variant": null
+ },
+ {
+  "name": "27.THRT",
+  "c3": 26,
+  "n": 10,
+  "variant": null
+ },
+ {
+  "name": "27.SOCI",
+  "c3": 26,
+  "n": 8,
   "variant": null
  }
 ]

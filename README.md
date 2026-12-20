@@ -3,7 +3,7 @@
 Exercises for the book *[Artificial Intelligence: A Modern Approach](https://aima.cs.berkeley.edu)*, online at [aimacode.github.io/aima-exercises](https://aimacode.github.io/aima-exercises/), with the answers of the community.
 
 The 4th edition has no exercises in print: it cites them by names such as Exercise 6.NARY, which the search box of the site accepts.
-The exercises are arranged by the 26 chapters of the 3rd edition, as in the LaTeX sources, and also by the 28 chapters of the 4th edition, which adds the exercises of the authors that are new in it ([/4e/](https://aimacode.github.io/aima-exercises/4e/)), with the [list of the names](https://aimacode.github.io/aima-exercises/4e/names/) that the 4th edition cites.
+The exercises are arranged by the 26 chapters of the 3rd edition, as in the LaTeX sources, and also by the 28 chapters of the 4th edition, which adds the exercises of the authors that are new in it ([/4e/](https://aimacode.github.io/aima-exercises/4e/)), with the [list of the names](https://aimacode.github.io/aima-exercises/4e/names/) that the 4th edition and the authors give them.
 
 ## Installation
 
