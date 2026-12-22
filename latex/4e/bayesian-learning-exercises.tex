@@ -82,7 +82,7 @@ Using the maximum likelihood parameters, find the predicted class of a new datap
 
 \item
 You observe that you tend to receive spam emails in batches.  In particular, if you receive one spam message, the next
-message is more likely to be a spam message as well.  Explain a new graphical model which most naturally captures this phenomena.
+message is more likely to be a spam message as well.  Describe a new graphical model that most naturally captures this phenomenon.
 
 \begin{enumerate}
     \item Graph structure.
@@ -150,11 +150,9 @@ $7$ & $r$ & $r$ & $b$ \\
 
     \end{tikzpicture}
 \end{center}
-\setcounter{enumii}{3}
-
 \begin{enumerate}
-    \item  What's the posterior probability $P(W=b | S_1=r, S_2=r)$? (Hint: you should not have to do a lot of work.) \\
-    \item  What is it about the problem that makes the second graphical model more suitable than the first? \\ \\
+    \item  What's the posterior probability $P(W=b | S_1=r, S_2=r)$? (Hint: you should not have to do a lot of work.)
+    \item  What is it about the problem that makes the second graphical model more suitable than the first?
 \end{enumerate}
 
 \end{enumerate}
@@ -495,7 +493,7 @@ considering.  Each variable can take on the values \{0, 1\}.
 
 %Origin: \begin{verbatim}sp16_final_naive_bayes\end{verbatim}
 
-You are given a model with two distinct label variables $Y_1, Y_2$, and there is a super label $Z$ which conditions all of these labels, thus giving us this hierarchical na\"{\i}ve Bayes model. The conditional probabilities for the model are parametrized by $p_1$, $p_2$, $q_0$, $q_1$ and $r$. \textbf{Note that some of the parameters are shared as in the previous part}.
+You are given a model with two distinct label variables $Y_1, Y_2$, and there is a super label $Z$ which conditions all of these labels, thus giving us this hierarchical na\"{\i}ve Bayes model. The conditional probabilities for the model are parametrized by $p_1$, $p_2$, $q_0$, $q_1$ and $r$.
 
 \begin{minipage}[t]{.3\linewidth}
     \mbox{}\\[-\baselineskip]
@@ -568,7 +566,7 @@ The data for training the model is the following.
         \hline
         $X_1^2$ & 0 & 0 & 0 & 1 & 1 & 1 & 0 & 1 & 0 & 0 \\
         \hline
-        $X_2^2$ & 0 & 0 & 0 & 0 & 0 & 0 & 1 & 0 & 0 & 0 \\
+        $X_2^1$ & 0 & 0 & 0 & 0 & 0 & 0 & 1 & 0 & 0 & 0 \\
         \hline
         $X_2^2$ & 0 & 0 & 0 & 0 & 0 & 1 & 0 & 0 & 0 & 0 \\
         \hline

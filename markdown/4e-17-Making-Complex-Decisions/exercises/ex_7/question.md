@@ -16,7 +16,7 @@ Consider the following deterministic MDP with 1-dimensional continuous states an
 
 Hence, we would like to maximize a quadratic reward function that rewards small actions and staying close to the origin. In this problem, we will design an optimal agent $\pi_t^*$ and also solve for the optimal agent's value function $V_t^*$ for all timesteps.<br>
 
-By induction, we will show that $V_t^*$ is quadratic. Observe that the base case $t=0$ trivially holds because $V_0^*(s) = 0$ For all parts below, assume that $V_t^*(s) = -p_t s^2$ (Inductive Hypothesis).<br>
+By induction, we will show that $V_t^*$ is quadratic. Observe that the base case $t=0$ trivially holds because $V_0^*(s) = 0$. For all parts below, assume that $V_t^*(s) = -p_t s^2$ (Inductive Hypothesis).<br>
 
 1.  1.  Write the equation for $V_{t+1}^*(s)$ as a function of $s$, $q$, $r$, $a$, $c$, $d$, and $p_{t}$. If your expression contains $max$, you do not need to simplify the $max$.<br>
 

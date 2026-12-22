@@ -8,7 +8,7 @@
 
 4.  Assuming that $A$ is independent of $B$ given $C$, what is the most factored representation of $\mathbf{P}(A \,|\, B, C)$?<br>
 
-5.  Assuming that $A$ is absolutely independent of $B$, what is the most factor representation of $\mathbf{P}(A \,|\, B, C)$?<br>
+5.  Assuming that $A$ is absolutely independent of $B$, what is the most factored representation of $\mathbf{P}(A \,|\, B, C)$?<br>
 
 6.  Assuming that $A$ is independent of $B$ given $C$, write an expression equivalent to $\mathbf{P}(A \,|\, B)$ using $A$, $B$, and $C$.<br>
 

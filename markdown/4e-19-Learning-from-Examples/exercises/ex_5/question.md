@@ -1,6 +1,6 @@
 
 
-Indicate which of answer(s) in parentheses are correct for each question:<br>
+For each question, indicate which of the answers in parentheses are correct.<br>
 
 1.  For binary class classification, does logistic regression always produce a linear decision boundary? (Yes; No)<br>
 
@@ -10,4 +10,4 @@ Indicate which of answer(s) in parentheses are correct for each question:<br>
 
 4.  Does there exist data that is separable with a linear kernel but not with a quadratic kernel? (Yes; No)<br>
 
-5.  You are training a logistic regression model and you find that your training loss is near 0 but test loss is very high. Which of the following is expected to help to reduce test loss? (Increase the training data size; Decrease the training data size; Increase model complexity; Decrease model complexity; Train on a combination of your training data and your test data but test only on your test data; Conclude that Machine Learning does not work)
+5.  You are training a logistic regression model and you find that your training loss is near 0 but test loss is very high. Which of the following is expected to help to reduce test loss? (Increase the training data size; Decrease the training data size; Increase model complexity; Decrease model complexity; Train on a combination of your training data and your test data but test only on your test data)

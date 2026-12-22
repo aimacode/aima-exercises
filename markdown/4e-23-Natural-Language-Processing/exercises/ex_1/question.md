@@ -10,6 +10,6 @@ for some constant $\alpha$ (Laplace recommended $\alpha = 1$, but other values a
 
 2.  Do the same for a word that does not appear at all.<br>
 
-3.  You are running a Naive Bayes text classifier with Laplace Smoothing, and you suspect that you are overfitting the data. How would you increase or decrease the parameter $\alpha$?<br>
+3.  You are running a Naive Bayes text classifier with Laplace Smoothing, and you suspect that you are overfitting the data. Would you increase or decrease the parameter $\alpha$?<br>
 
 4.  Could increasing $\alpha$ increase or decrease training set error? Increase or decrease validation set error?

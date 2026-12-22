@@ -35,7 +35,7 @@ A non-angler, curious to know what counts as a good day of fishing ($F$) at the 
 
     3.  $P(F= \mathit{true} \,|\, R = \mathit{true}, C= \mathit{some}, W= \mathit{false})$.<br>
 
-2.  Derive symbolic expressions for the following probabilities in terms of $\mathbf{P}(R\,|\, C)$, $\mathbf{P}(C\,|\, F)$, $\mathbf{P}(W\,|\, F)$, and $\mathbf{P}(F)$:<br>
+2.  Derive symbolic expressions for the following probabilities in terms of $\mathbf{P}(R\,|\, F)$, $\mathbf{P}(C\,|\, F)$, $\mathbf{P}(W\,|\, F)$, and $\mathbf{P}(F)$:<br>
 
     1.  $\mathbf{P}(R)$.<br>
 

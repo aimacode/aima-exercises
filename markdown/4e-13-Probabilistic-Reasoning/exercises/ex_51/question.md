@@ -1,3 +1,3 @@
 
 
-Prove that if there is no direct path between two variables, $X$ and $Y$ in a causal network, that there is no causal effect between them.
+Prove that if there is no directed path from $X$ to $Y$ in a causal network, then $X$ has no causal effect on $Y$.

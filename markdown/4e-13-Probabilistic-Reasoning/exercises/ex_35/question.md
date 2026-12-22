@@ -12,7 +12,7 @@ Cheating dealers have become a serious problem at the mini-Blackjack tables. A m
 
 4.  What is the probability that a dealer is honest given that he deals a 10 to a player holding 11 and is observed doing something suspicious?<br>
 
-    You can either arrest dealers or let them continue working. If you arrest a dealer and he turns out to be cheating, you will earn a \$4 bonus. However, if you arrest the dealer and he turns out to be innocent, he will sue you for -\$10. Allowing the cheater to continue working will cost you -\$2, while allowing an honest dealer to continue working will get you \$1. Assume a linear utility function $U(x)=x$.<br>
+    You can either arrest dealers or let them continue working. If you arrest a dealer and he turns out to be cheating, you will earn a \$4 bonus. However, if you arrest the dealer and he turns out to be innocent, he will sue you for \$10 (a payoff of $-10$). Allowing the cheater to continue working will cost you \$2 (a payoff of $-2$), while allowing an honest dealer to continue working will get you \$1. Assume a linear utility function $U(x)=x$.<br>
 
 5.  You observe a dealer doing something suspicious ($C$) and also observe that he deals a 10 to a player holding 11. Should you arrest the dealer?<br>
 

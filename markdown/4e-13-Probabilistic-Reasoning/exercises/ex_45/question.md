@@ -23,7 +23,7 @@ Alice, Bob, Carol, and Dave are being given some money, but they have to share i
 
 3.  Show that $P(A= a\,|\, B= b)$ is proportional to $1/a$.<br>
 
-4.  Suppose Dave receives \$5 from Carol. You would like to estimate the probability $P(A\gt 50 \,|\, D= 5)$. Your first attempt uses rejection prior sampling, generating the following samples from the prior:<br>
+4.  Suppose Dave receives \$5 from Carol. You would like to estimate the probability $P(A\gt 50 \,|\, D= 5)$. Your first attempt uses rejection sampling, generating the following samples from the prior:<br>
 
     <div style="text-align:center">
     $(A = 52, B = 21, C = 10, D = 5)$<br>
@@ -44,15 +44,15 @@ Alice, Bob, Carol, and Dave are being given some money, but they have to share i
 5.  Your next attempt uses likelihood weighting, generating the following samples:<br>
 
     <div style="text-align:center">
-    $(S = 52, J = 21, B = 10, X = 5)$<br>
+    $(A = 52, B = 21, C = 10, D = 5)$<br>
 
-    $(S = 34, J = 21, B = 4, X = 5)$<br>
+    $(A = 34, B = 21, C = 4, D = 5)$<br>
 
-    $(S = 87, J = 12, B = 10, X = 5)$<br>
+    $(A = 87, B = 12, C = 10, D = 5)$<br>
 
-    $(S = 41, J = 12, B = 5, X = 5)$<br>
+    $(A = 41, B = 12, C = 5, D = 5)$<br>
 
-    $(S = 91, J = 32, B = 4, X = 5)$<br>
+    $(A = 91, B = 32, C = 4, D = 5)$
     </div>
 
     Calculate the weights for each sample and find the estimated value for the query.

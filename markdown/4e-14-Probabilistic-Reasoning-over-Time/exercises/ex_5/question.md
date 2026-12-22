@@ -1,6 +1,6 @@
 
 
-Recall that for a standard HMM the Elapse Time update and the Observation update are of the respective forms:<br>
+Recall that for a standard HMM the prediction step and the update step of filtering are of the respective forms:<br>
 
 <ul>
   <li>
@@ -18,4 +18,4 @@ We now consider the following two HMM-like models:<br>
   <tr><td style="padding:2px 8px; text-align:center">(i)</td><td style="padding:2px 8px; text-align:center"></td><td style="padding:2px 8px; text-align:center">(ii)</td><td style="padding:2px 8px; text-align:center"></td></tr>
 </table>
 
-Derive the modified Elapse Time update and the modified Observation update that correctly compute the beliefs from the quantities that are available in the Bayes' Net.
+For each of the two models, derive the modified prediction step and the modified update step that correctly compute the beliefs from the quantities that are available in the Bayes' Net.

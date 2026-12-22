@@ -8,7 +8,7 @@
 
 3.  $P(A= \mathit{true},B= \mathit{true})$.<br>
 
-4.  $(A= \mathit{true},B= \mathit{true} \,|\, C= \mathit{true})$.<br>
+4.  $P(A= \mathit{true},B= \mathit{true} \,|\, C= \mathit{true})$.<br>
 
 <figure id="bjnt-figure">
   <img src="https://aimacode.github.io/aima-exercises/figures/sp11_midterm_bayes-net.svg" alt="sp11_midterm_bayes-net" style="width:80%">

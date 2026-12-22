@@ -1,6 +1,6 @@
 
 
-Which of the following are true or false. Briefly justify your answer.<br>
+Which of the following statements are true and which are false? Briefly justify your answers.<br>
 
 1.  In the case of a binary class and all binary features, Naive Bayes is a linear classifier.<br>
 

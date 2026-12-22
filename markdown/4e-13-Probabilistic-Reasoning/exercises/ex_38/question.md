@@ -1,6 +1,6 @@
 
 
-Consider doing inference in an $m$ x $n$ lattice Bayes net, as shown in Figure 1. The network consists of $mn$ binary variables $V_{i,j}$, and you have observed that $V_{m,n} = +v_{m,n}$.<br>
+Consider doing inference in an $m \times n$ lattice Bayes net, as shown in Figure 1. The network consists of $mn$ binary variables $V_{i,j}$, and you have observed that $V_{m,n} = +v_{m,n}$.<br>
 
 You wish to calculate $P(V_{1,1}\,|\, +v_{m,n})$ using variable elimination. To maximize computational efficiency, you wish to use a variable elimination ordering for which the size of the largest generated factor is as small as possible.<br>
 

@@ -8,7 +8,7 @@ Compute the values of the following quantities:<br>
 
 2.  $P(A = \mathit{true}, B= \mathit{false} , C= \mathit{false} , D= \mathit{true} )$.<br>
 
-3.  $P(A = \mathit{true}, B= \mathit{false} , C= \mathit{false} , D= \mathit{true} )$.<br>
+3.  $P(A = \mathit{true} \,|\, B= \mathit{false}, C= \mathit{false}, D= \mathit{true})$.<br>
 
 <figure id="bjtw-figure">
   <img src="https://aimacode.github.io/aima-exercises/figures/sp12_final_bayes-net-representation.svg" alt="sp12_final_bayes-net-representation" style="width:80%">

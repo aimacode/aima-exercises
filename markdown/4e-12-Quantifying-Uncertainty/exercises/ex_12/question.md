@@ -1,6 +1,6 @@
 
 
-Simplify each of the following expressions down a single probability term, without making any independence assumptions:<br>
+Simplify each of the following expressions down to a single probability term, without making any independence assumptions:<br>
 
 1.  $\sum_{a'} \mathbf{P}(a' \,|\, D)\mathbf{P}(b \,|\, a', D)$.<br>
 

@@ -4,6 +4,6 @@ In this problem, we will play economist. Consider four variables, price $(P)$, d
 
 1.  Using your background knowledge of which variables influence each other when changed, express this problem as a causal network. Include terms for unmodeled variables.<br>
 
-2.  Express this problem a system of structural equations.<br>
+2.  Express this problem as a system of structural equations.<br>
 
 3.  Suppose we now change the price of the item, we $do(p = x)$. What is the new joint distribution, $P(I, Q, W \,|\, do(p = x))$?

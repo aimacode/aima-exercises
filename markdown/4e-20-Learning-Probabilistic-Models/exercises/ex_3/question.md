@@ -25,7 +25,7 @@ Your friend claims that he can write an effective Naive Bayes spam detector with
 
 3.  Using the maximum likelihood parameters, find the predicted class of a new datapoint with $H = 3$, $W = \mathrm{no}$, $E = U$.<br>
 
-4.  You observe that you tend to receive spam emails in batches. In particular, if you receive one spam message, the next message is more likely to be a spam message as well. Explain a new graphical model which most naturally captures this phenomena.<br>
+4.  You observe that you tend to receive spam emails in batches. In particular, if you receive one spam message, the next message is more likely to be a spam message as well. Describe a new graphical model that most naturally captures this phenomenon.<br>
 
     1.  Graph structure.<br>
 

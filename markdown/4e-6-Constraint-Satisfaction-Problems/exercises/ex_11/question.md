@@ -1,6 +1,6 @@
 
 
-Suppose you have a state-space search problem defined by the usual stuff:<br>
+Suppose you have a state-space search problem defined by the usual components:<br>
 
 <ul>
   <li>

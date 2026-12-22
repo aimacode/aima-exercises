@@ -1,6 +1,6 @@
 
 
-Figure ?? shows a myopic <b>function</b> <span style="font-variant:small-caps">Information-Gathering-Agent</span>(t) <b>returns</b> hat chooses the next evidence variable to observe according to the ratio $\mathit{VPI}(E_j) / \mathit{C}(E_j)$, where $\mathit{C}(E_j)$ is the cost of observing $E_j$. The optimal algorithm for the treasure-hunt problem ranks the prospects according to $P(E_j) / \mathit{C}(E_j)$, where $P(E_j)$ is the probability that the treasure is in location $j$.<br>
+Figure <a class="insideBookFigRef" title="" href="#">information-gathering-algorithm</a> shows a myopic <span style="font-variant:small-caps">Information-Gathering-Agent</span> that chooses the next evidence variable to observe according to the ratio $\mathit{VPI}(E_j) / \mathit{C}(E_j)$, where $\mathit{C}(E_j)$ is the cost of observing $E_j$. The optimal algorithm for the treasure-hunt problem ranks the prospects according to $P(E_j) / \mathit{C}(E_j)$, where $P(E_j)$ is the probability that the treasure is in location $j$.<br>
 
 1.  Calculate $\mathit{VPI}(E_j)$, assuming the treasure is valued at $v$.<br>
 

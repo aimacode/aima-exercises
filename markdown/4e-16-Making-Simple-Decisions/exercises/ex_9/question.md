@@ -8,7 +8,7 @@ You begin by choosing a door uniformly at random.<br>
 
 1.  What is your expected utility?<br>
 
-2.  After you choose a door but before you open it, Monty offers to open $k$ other doors, each of which are guaranteed to have a goat behind it.<br>
+2.  After you choose a door but before you open it, Monty offers to open $k$ other doors, each of which is guaranteed to have a goat behind it.<br>
 
     If you accept this offer, should you keep your original choice of a door, or switch to a new door?<br>
 

@@ -4,7 +4,7 @@ Assume the elevator of the Disney Tower of Terror $E$ follows a Markovian proces
 
 You want to know the most probable sequence of (hidden) states $X_{1:T}$ given your observations $y_{1:T}$ from the sensor, so you turn to the Viterbi algorithm, which performs the following update at each step:<br>
 
-$$\begin{aligned} m_t[x_t] &= P(y_t | x_t) \max_{x_{t-1}} \left[ P(x_t | x_{t-1}) m_{t-1}[x_{t-1}]\right] \\ a_t[x_t] &= \arg \max_{x_{t-1}} m_{t-1}[x_{t-1}] \end{aligned}$$
+$$\begin{aligned} \mathbf{m}_t[x_t] &= P(y_t \,|\, x_t) \max_{x_{t-1}} \left[ P(x_t \,|\, x_{t-1})\, \mathbf{m}_{t-1}[x_{t-1}]\right] \\ a_t[x_t] &= \arg\max_{x_{t-1}} P(x_t \,|\, x_{t-1})\, \mathbf{m}_{t-1}[x_{t-1}] \end{aligned}$$
 
 1.  What is the runtime and space complexity of the Viterbi algorithm to determine all previous states for this scenario?<br>
 
@@ -12,7 +12,7 @@ $$\begin{aligned} m_t[x_t] &= P(y_t | x_t) \max_{x_{t-1}} \left[ P(x_t | x_{t-1}
 
 3.  Suppose you instead only wish to determine the current distribution (at time $T$) for the elevator, given your $T$ observations, so you use the forward algorithm, with update step shown here:<br>
 
-    $$\begin{aligned} P(X_t | y_t) &\propto P(y_t | x_t) \sum_{x_{t-1}} P(X_t | x_{t-1}) P(x_{t-1}, y_{0:t-1}) \end{aligned}$$
+    $$\begin{aligned} P(X_t \,|\, y_{1:t}) &\propto P(y_t \,|\, X_t) \sum_{x_{t-1}} P(X_t \,|\, x_{t-1})\, P(x_{t-1} \,|\, y_{1:t-1}) \end{aligned}$$
 
     Additionally, from your previous analysis, you note that there are some states which are unreachable from others (e.g., the elevator cannot travel from the top floor to the bottom in a single timestep). Specifically, from each state, there are between $G/2$ and $G$ states which can be reached in the next timestep, where $G \lt m$. What is the runtime and space complexity for the forward algorithm to estimate the current state at time $T$, assuming we ignore states that cannot be reached in each update?<br>
 

@@ -1,6 +1,6 @@
 
 
-1.  Please indicate if the following statements are true or false.<br>
+1.  Indicate whether the following statements are true or false.<br>
 
     1.  Let $A$ be the set of all actions and $S$ the set of states for some MDP. Assuming that $|A| \ll |S|$, one iteration of value iteration is generally faster than one iteration of policy iteration that solves a linear system during policy evaluation.<br>
 
@@ -12,7 +12,7 @@
 
 2.  Suppose that we are performing value iteration on the grid world MDP in Figure 1.<br>
 
-    1.  What's the optimal values for A and B?<br>
+    1.  What are the optimal values of A and B?<br>
 
     2.  After how many iterations $k$ will we have $V_k(s) = V^*(s)$ for all states $s$? If it never occurs, write "never".<br>
 
@@ -34,7 +34,7 @@
 
     2.  For what values of $x$ does value iteration take the <b>minimum</b> number of iterations $k$ to converge to $V^*$ for all states? Write $\infty$ and $-\infty$ if there is no upper or lower bound, respectively.<br>
 
-    3.  Fill the box with value $k$, the <b>minimum</b> number of iterations until $V_k$ has converged to $V^*$ for all states.<br>
+    3.  What is the <b>minimum</b> number of iterations $k$ until $V_k$ has converged to $V^*$ for all states?<br>
 
 <figure id="gmdp-figure">
   <img src="https://aimacode.github.io/aima-exercises/figures/sp19_midterm_wilson_mt_fig1.png" alt="sp19_midterm_wilson_mt_fig1" style="width:288px">

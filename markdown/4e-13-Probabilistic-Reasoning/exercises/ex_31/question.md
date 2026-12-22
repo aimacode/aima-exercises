@@ -14,23 +14,7 @@
 
     $$P(V), P(X\,|\, V), P(T\,|\, V), P(+y \,|\, W,X), P(Z\,|\, T), f_1(V, W)\ .$$
 
-    Now complete the remaining steps:<br>
-
-    1.  When eliminating $V$ we generate a new factor $f_2$ as follows:<br>
-
-    2.  This leaves us with the factors:<br>
-
-    3.  When eliminating $W$ we generate a new factor $f_3$ as follows:<br>
-
-    4.  This leaves us with the factors:<br>
-
-    5.  When eliminating $T$ we generate a new factor $f_4$ as follows:<br>
-
-    6.  This leaves us with the factor:<br>
-
-    7.  When eliminating $X$ we generate a new factor $f_5$ as follows:<br>
-
-    8.  This leaves us with the factor:<br>
+    Now complete the remaining steps: for each of $V$, $W$, $T$, and $X$, in this order, give the new factor ($f_2$, $f_3$, $f_4$, and $f_5$) generated when it is eliminated, with the expression that defines it, and the factors that remain afterwards.<br>
 
 2.  Briefly explain how $P(Z \,|\, +y)$ can be computed from $f_5$.<br>
 

@@ -411,7 +411,8 @@ layout: null
       {"label": "gittins-figure", "value": "17.13"},
       {"label": "off-switch-figure", "value": "16.11"},
       {"label": "tetris-figure", "value": "17.5"},
-      {"label": "vacuum-dbn-figure", "value": "14.20"}
+      {"label": "vacuum-dbn-figure", "value": "14.20"},
+      {"label": "information-gathering-algorithm", "value": "16.9"}
     ],
     "chapterRef":[
       {"label": "search-chapter", "value": "3"},

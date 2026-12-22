@@ -6,7 +6,7 @@ Examine how well word embedding models can answer analogy questions of the form 
 
 2.  In handling Country:Capital analogies, is there a problem with ambiguous country names, like "Turkey"?<br>
 
-3.  Do analogies start to fail for rarer words? For example, "one is to 1 as two is to [what]?" will reliably retrieve "2," but how well that hold for "ninety" or "thousand"?<br>
+3.  Do analogies start to fail for rarer words? For example, "one is to 1 as two is to [what]?" will reliably retrieve "2," but how well does that hold for "ninety" or "thousand"?<br>
 
 4.  What research papers can help you understand word embedding analogies?<br>
 

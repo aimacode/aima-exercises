@@ -8,7 +8,7 @@ Either prove or disprove each of the following statements in the context of $2 \
 
 3.  Every Nash equilibrium of a game is a dominant strategy equilibrium.<br>
 
-4.  If a game outcome maximises utilitarian social welfare, then is Pareto efficient.<br>
+4.  If a game outcome maximises utilitarian social welfare, then it is Pareto efficient.<br>
 
 5.  If a game outcome is Pareto efficient, then it maximises utilitarian social welfare.<br>
 

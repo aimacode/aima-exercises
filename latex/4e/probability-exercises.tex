@@ -50,7 +50,7 @@ is the sum of the values in each table?
 \end{enumerate}
 
 \item Consider the conditional distribution
-  \(\pv(X_1,\ldots X_\ell \given Y_1,\ldots,Y_m,Z_1=\z_1,\ldots Z_n\eq z_n\),
+  \(\pv(X_1,\ldots,X_\ell \given Y_1,\ldots,Y_m,Z_1\eq z_1,\ldots,Z_n\eq z_n)\),
   represented as a
   complete table. Assuming that all variables are binary, derive
   expressions for the {\em number} of the probabilities in the table
@@ -90,8 +90,7 @@ $f$ & $f$ & $b$ \\
 
 Suppose $X$ and $Y$ are {\em independent} random variables over the
 domain $\{1,2,3\}$ with $P(X\eq 3)=1/6$. Given the following partially
-specified joint distribution, what are the remaining values? Write
-your answers as simplified fractions in the blanks.
+specified joint distribution, what are the remaining values?
 
 \begin{center}
 \begin{tabular}{|c||c|c|c|}
@@ -114,11 +113,6 @@ $X\setminus Y$ & 1   & 2    & 3 \\
 \begin{exercise}{UAIB}
 
 %Origin: \begin{verbatim}sp14_final_bayesnets\end{verbatim}
-
-\tikzstyle{invis} = [minimum size=1.3cm]
-\tikzstyle{hid} = [circle, draw, minimum size=1.3cm]
-\tikzstyle{obs} = [circle, draw, fill=lightgray, minimum size=1.3cm]
-\tikzstyle{plate} = [rectangle,inner sep=0.2cm, rounded corners=5mm, draw]
 
 \begin{enumerate}
 \item
@@ -233,7 +227,7 @@ Given no independence assumptions, what is the most factored representation of $
 Assuming that \(A\) is independent of \(B\) given \(C\), what is the most factored representation of $\pv(A \given B, C)$?
 
 \item
-Assuming that \(A\) is absolutely independent of \(B\), what is the most factor representation of $\pv(A \given B, C)$?
+Assuming that \(A\) is absolutely independent of \(B\), what is the most factored representation of $\pv(A \given B, C)$?
 
 \item
 Assuming that \(A\) is independent of \(B\) given \(C\), write an expression equivalent to $\pv(A \given B)$ using \(A\), \(B\), and \(C\).
@@ -317,7 +311,7 @@ $\pv(A \given B,C), \pv(B), \pv(B \given A, C), \pv(C \given B, A)$ given that \
 
 %%% Origin: \begin{verbatim}fa15_final_probability\end{verbatim}
 
-Simplify each of the following expressions down a single probability term, without making any independence assumptions:
+Simplify each of the following expressions down to a single probability term, without making any independence assumptions:
 \begin{enumerate}
 \item $\sum_{a'} \pv(a' \given D)\pv(b \given a', D)$.
 \item $\sum_{b',c',d'} \pv(A)\pv(b' \given A)\pv(c' \given A, b')\pv(d' \given A, b', c')$.
@@ -343,7 +337,7 @@ questions.
   friendly?
 
 \item  Half of all monsters live in attics, while the rest live in basements. While 80\% of all monsters are fuzzy,
-  {\em all} attic-living monsters are fuzzy.  What is the probability that a basement-living monsters is fuzzy?
+  {\em all} attic-living monsters are fuzzy.  What is the probability that a basement-living monster is fuzzy?
 \end{enumerate}
 
 \end{exercise}
@@ -358,8 +352,8 @@ questions.
 
   \begin{center}
     \begin{tabular}{rcl}
-      $P(A \eq J{true})$                          &=& $\frac{1}{2}$\\
-      $P(B \eq \J{true} \given A = \mathrm{true})$   &=& 1\\
+      $P(A \eq \J{true})$                          &=& $\frac{1}{2}$\\
+      $P(B \eq \J{true} \given A \eq \J{true})$   &=& 1\\
       $P(B \eq \J{true})$                          &=& $\frac{3}{4}$\\
     \end{tabular}
   \end{center}
@@ -474,7 +468,7 @@ whether it was windy (\(W\)). A naive Bayes net is shown in \sfigref{fish-figure
 \end{enumerate}
 
 \item Derive symbolic expressions for the following probabilities in
-terms of $\pv(R\given C)$, $\pv(C\given F)$, $\pv(W\given F)$, and $\pv(F)$:
+terms of $\pv(R\given F)$, $\pv(C\given F)$, $\pv(W\given F)$, and $\pv(F)$:
 \begin{enumerate}
 \item $\pv(R)$.
 \item $\pv(R\given C,W)$.

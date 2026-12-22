@@ -1,6 +1,6 @@
 
 
-Please indicate whether the following statements are true of false<br>
+Indicate whether the following statements are true or false.<br>
 
 1.  If the only difference between two MDPs is the value of the discount factor then they must have the same optimal policy.<br>
 

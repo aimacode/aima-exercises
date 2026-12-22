@@ -18,8 +18,10 @@ Consider two particle filtering implementations:<br>
 
 3. Resample according to weights<br>
 
-[<i>true</i> or <i>false</i>] Implementation 2 will typically provide a better approximation of the estimated distribution than implementation 1.<br>
+Say whether each of the following statements is true or false.<br>
 
-[<i>true</i> or <i>false</i>] If the transition model is deterministic then both implementations provide equally good estimates of the distribution.<br>
+1.  Implementation 2 will typically provide a better approximation of the estimated distribution than implementation 1.<br>
 
-[<i>true</i> or <i>false</i>] If the observation model is deterministic then both implementations provide equally good estimates of the distribution.
+2.  If the transition model is deterministic then both implementations provide equally good estimates of the distribution.<br>
+
+3.  If the observation model is deterministic then both implementations provide equally good estimates of the distribution.

@@ -51,7 +51,6 @@ PacLad and PacLass are arguing about the value of eating certain numbers of pell
 \begin{enumerate}
 \item
 Are the following statements guaranteed to be true?
-\renewcommand{\truefalsepoints}{1}
  \begin{enumerate}[(i)]
 \item Under PacLad's preferences, for any $n, k$, $L_{n \pm k} \sim E_n$.
 \item Under PacLad's preferences, for any $k$, if $m \ge n$, then $L_{m \pm k} \succeq L_{n \pm k}$
@@ -113,32 +112,7 @@ PacBaby just found a \$100 bill---it is the only thing she owns.  Ghosts are nic
 Valerie has just found a cookie on the ground. She is concerned that the cookie contains raisins, which she really dislikes but she still wants to eat the cookie. If she eats the cookie and it contains raisins she will receive a utility of $-100$ and if the cookie doesn't contain raisins she will receive a utility of 10. If she doesn't eat the cookie she will get 0 utility. The cookie contains raisins with probability 0.1.
 \begin{enumerate}
 \item
-We want to represent this decision network as an expectimax game tree. Fill in the nodes of the tree below, with the top node representing her maximizing choice.
-\begin{center}
-	\begin{tikzpicture}[
-		max/.style={regular polygon,regular polygon sides=3, draw, minimum height = 20mm, text = red},
-		emax/.style={regular polygon,regular polygon sides=5, draw, minimum height = 20mm, text = red},
-		min/.style={regular polygon,regular polygon sides=3, draw, shape border rotate = 180, minimum height = 20mm, text = red},
-		leaf/.style={regular polygon,regular polygon sides=4, draw, minimum height = 20mm},
-		level 1/.style={sibling distance=80mm, level distance = 20mm},
-		level 2/.style={sibling distance=30mm, level distance = 20mm},
-		level 3/.style={sibling distance=10mm, level distance = 20mm},
-		emph/.style={edge from parent/.style={green,very thick,draw}},
-		empty/.style={edge from parent/.style={}},
-		]
-
-		\node[max] {}
-		[child anchor=north]
-		child {node[emax] {}
-			child[sibling distance = 25mm] {node[leaf] {}}
-			child[sibling distance = 25mm] {node[leaf] {}}
-		}
-		child {node[emax] {}
-			child[sibling distance = 25mm] {node[leaf] {}}
-			child[sibling distance = 25mm] {node[leaf] {}}
-		};
-	\end{tikzpicture}
-\end{center}
+We want to represent this decision network as an expectimax game tree. Draw this decision problem as an expectimax game tree, with the root node representing her maximizing choice, and give the value of every node.
 
 \item
 Should Valerie eat the cookie?
@@ -164,13 +138,13 @@ diamondnode/.style={diamond, draw=black!60, fill=white!5, very thick, minimum si
 \end{tikzpicture}
 \end{center}
 \vspace{0.5em}
-Valerie has just smelled the cookie and she thinks it doesn't have raisins. Write the probability, X, that the cookie has raisins given that she smelled no raisins as a simplest form fraction or decimal.
+Valerie has just smelled the cookie and she thinks it doesn't have raisins. What is the probability $X$ that the cookie has raisins given that she smelled no raisins?
 
 \item
-What is her maximum expected utility, $Y$ given that she smelled no raisins? You can answer in terms of X or as a simplest form fraction or decimal.
+What is her maximum expected utility $Y$ given that she smelled no raisins? You can answer in terms of $X$.
 
 \item
-What is the Value of Perfect Information (VPI) of smelling the cookie? You can answer in terms of X and Y or as a simplest form fraction or decimal.
+What is the Value of Perfect Information (VPI) of smelling the cookie? You can answer in terms of $X$ and $Y$.
 
 \end{enumerate}
 \end{exercise}
@@ -180,7 +154,7 @@ What is the Value of Perfect Information (VPI) of smelling the cookie? You can a
 %%%% ============================================
 
 \begin{exercise}{HUNT}%
-\figref{} shows a myopic \nofunc{Information-Gathering-Agent} that chooses the next evidence variable
+\figref{information-gathering-algorithm} shows a myopic \noprog{Information-Gathering-Agent} that chooses the next evidence variable
 to observe according to the ratio \(\J{VPI}(E_j) / \J{C}(E_j)\), where \(\J{C}(E_j)\) is the cost of observing
 \(E_j\). The optimal algorithm for the treasure-hunt problem ranks the prospects according to \(P(E_j) / \J{C}(E_j)\),
 where \(P(E_j)\) is the probability that the treasure is in location \(j\).
@@ -228,13 +202,13 @@ Consider a decision network with the following structure, where node $U$ is the 
 A vehicle is trying to identify the situation of the world around it using a set of sensors located around the vehicle. Each sensor reading is based off of an object's location (LOC) and an object's movement (MOVE). The sensor reading will then produce various values for its predicted location, predicted movement, and image rendered, which is then sent back to the user. The vehicle takes an action, and we assign some utility to the action based on the object's location and movement. Possible actions are MOVE TOWARDS, MOVE AWAY, and STOP.
 
 \begin{enumerate}
-\item For part (a) only, suppose the decision network faced by the vehicle is the following.
+\item For this part only, suppose the decision network faced by the vehicle is the following.
 
 \includegraphics[width=5in]{figures/fa19_final_VPI1.png}
 
 \begin{enumerate}
     \item
-        Based on the diagram above, is it \textbf{possiblely} true that $VPI (SMove, SRead) >VPI (SRead) $ ?
+        Based on the diagram above, is it \textbf{possibly} true that $VPI (SMove, SRead) >VPI (SRead) $ ?
     \item
         Based on the diagram above, is it \textbf{necessarily} true that $VPI(SRead) = 0$?
 \end{enumerate}
@@ -245,7 +219,7 @@ A vehicle is trying to identify the situation of the world around it using a set
     \includegraphics[width=4in]{figures/fa19_final_VPI2.png}
 
     You have distributions of $P(LOC)$, $P(MOVE)$, $P(SRead| LOC, MOVE)$, $P(SLoc | SRead)$ and utility values $U(ACTION, LOC, MOVE)$.
-     What is equation for determining the expected utility for some ACTION $a$?
+     What is the equation for determining the expected utility for some ACTION $a$?
 
 \item
     Your colleague Bob invented a new sensor to observe values of $SLoc$.
@@ -255,7 +229,7 @@ A vehicle is trying to identify the situation of the world around it using a set
          Suppose that your company had no sensors till this point. What is $VPI (SLoc)$ in terms of the given distributions?
 
     \item
-         Gaagle, an established company, wants to sell your startup a device that gives you $SRead$. Given that you already have Bob's device (that gives you $SLoc$), what is the maximum amount of money you should pay for Gaagle's device? Suppose you value \$1 at 1 utility. Please simplify your answer as much as possible.
+         Gaagle, an established company, wants to sell your startup a device that gives you $SRead$. Given that you already have Bob's device (that gives you $SLoc$), what is the maximum amount of money you should pay for Gaagle's device? Suppose you value \$1 at 1 utility.
 
 \end{enumerate}
 
@@ -276,7 +250,7 @@ A vehicle is trying to identify the situation of the world around it using a set
 		What is your expected utility?
 
     \item
-		After you choose a door but before you open it, Monty offers to open $k$ other doors, each of which are guaranteed to have a goat behind it. \\
+		After you choose a door but before you open it, Monty offers to open $k$ other doors, each of which is guaranteed to have a goat behind it. \\
 		If you accept this offer, should you keep your original choice of a door, or switch to a new door?
 
     \item
@@ -301,7 +275,7 @@ A vehicle is trying to identify the situation of the world around it using a set
 In the off-switch problem (\secref{off-switch-section}), we have assumed that Harriet acts rationally.
 Suppose instead that she is \term{Boltzmann-rational}, i.e., she follows a randomized policy that chooses action \(x\) with a softmax probability:
 \[
-  \pi(x) = \frac{e^{\beta U_x)}}{\sum_{y} e^{\beta U_y)}}\,.
+  \pi(x) = \frac{e^{\beta U_x}}{\sum_{y} e^{\beta U_y}}\,.
 \]
 \begin{enumerate}
 \item Derive the general condition for Robbie to defer to Harriet, assuming that Robbie's prior for Harriet's utility

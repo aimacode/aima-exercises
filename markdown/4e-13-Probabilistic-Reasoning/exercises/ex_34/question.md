@@ -6,7 +6,7 @@ A tree-augmented Naive Bayes model (<span style="font-variant:small-caps">Tanb</
 
 2.  Assume we observe all the variables $X_1 = x_1, X_2 = x_2, \ldots, X_6 = x_6$ in the <span style="font-variant:small-caps">Tanb</span> above. Write the classification rule for the <span style="font-variant:small-caps">Tanb</span> in terms of the conditional distributions.<br>
 
-3.  Specify an elimination order that is efficient for variable elimination applied to the query $\mathbf{P}(Y \mid X_5 = x_5)$ in the <span style="font-variant:small-caps">Tanb</span> above (the query variable $Y$ should not be included your ordering). How many variables are in the biggest factor (there may be more than one; if so, list only one of the largest) induced by variable elimination with your ordering? Which variables are they?<br>
+3.  Specify an elimination order that is efficient for variable elimination applied to the query $\mathbf{P}(Y \mid X_5 = x_5)$ in the <span style="font-variant:small-caps">Tanb</span> above (the query variable $Y$ should not be included in your ordering). How many variables are in the biggest factor (there may be more than one; if so, list only one of the largest) induced by variable elimination with your ordering? Which variables are they?<br>
 
 4.  Specify an elimination order that is efficient for the query $P(X_3 \mid X_5 = x_5)$ in the <span style="font-variant:small-caps">Tanb</span> above (including $X_3$ in your ordering). How many variables are in the biggest factor (there may be more than one; if so, list only one of the largest) induced by variable elimination with your ordering? Which variables are they?<br>
 

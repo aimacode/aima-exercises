@@ -40,7 +40,7 @@ Examine how well word embedding models can answer analogy questions of the form 
 \begin{enumerate}
 \item What analogies work well, and what ones fail?
 \item In handling Country:Capital analogies, is there a problem with ambiguous country names, like ``Turkey''?
-\item Do analogies start to fail for rarer words? For example, ``one is to 1 as two is to [what]?'' will reliably retrieve ``2,'' but how well that hold for ``ninety'' or ``thousand''?
+\item Do analogies start to fail for rarer words? For example, ``one is to 1 as two is to [what]?'' will reliably retrieve ``2,'' but how well does that hold for ``ninety'' or ``thousand''?
 \item What research papers can help you understand word embedding analogies?
 \item What else can you explore?
 \end{enumerate}
@@ -54,7 +54,7 @@ Examine how well word embedding models can answer analogy questions of the form 
 	So far we've concentrated on word embeddings to represent the fundamental units of text. But
 	it is also possible to have a {\bf character-level model}. Read Andrej Karpathy's 2015
 	article {\em The Unreasonable Effectiveness of Recurrent Neural Networks} and download his {\tt char-rnn} code
-	(the PyTorch version at \url{github.com/jcjohnson/torch-rnn} is easier to use than the original
+	(the Torch version at \url{github.com/jcjohnson/torch-rnn} is easier to use than the original
 	version at  \url{github.com/karpathy/char-rnn}). Train the model on text of your choice.
 \begin{enumerate}
 \item Show how the randomly generated text improves with more iterations of training.
@@ -72,8 +72,8 @@ learn to count nesting level of parentheses.
 \begin{exercise}{RNTF}
 	Which of the following are true or false?
 \begin{enumerate}
-\item A RNN is designed specifically for processing word sequences.
-\item A RNN is designed to process any time-series data.
+\item An RNN is designed specifically for processing word sequences.
+\item An RNN is designed to process any time-series data.
 \item An RNN has a limit on how far into the past it can remember.
 \item An $n$-gram model has a limit on how far into the past it can remember.
 \item An RNN can look into the future.
@@ -127,7 +127,7 @@ learn to count nesting level of parentheses.
 
 \begin{exercise}{SSMT}
 	Experiment with online sequence-to-sequence neural machine translation model, such as \url{translate.google.com/} or \url{www.bing.com/translator} or \url{www.deepl.com/translator}.
-	If you know two languages well, look at translations between them. If you don't translate into a language and then back to the language you do know.
+	If you know two languages well, look at translations between them. If you don't, translate into a language and then back to the language you do know.
 \begin{enumerate}
 \item How well does the system handle very rare words?
 \item Does the system properly rearrange the order of words when necessary?
@@ -204,7 +204,7 @@ word embeddings from a corpus using the skip-gram approach. Train the model on a
 Choose a dataset from \url{paperswithcode.com/task/question-answering} and report on
 the NLP Question-Answering model that performs best on that dataset.
 It will be easier if you choose a dataset for which
-both a paper and code are available. What made the highest-scoring model succesful and how does it compare to competing models?
+both a paper and code are available. What made the highest-scoring model successful and how does it compare to competing models?
 \end{exercise}
 % name=24.SOQA section=24.6
 

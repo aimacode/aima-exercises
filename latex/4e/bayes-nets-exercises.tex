@@ -22,7 +22,7 @@ suitable than the other?
 \begin{center}
 \includegraphics[height=3in]{figures/fa12_midterm2_bayes_nets.pdf}
 \end{center}
-\scaption{Six directed acyclic graphics.}
+\scaption{Six directed acyclic graphs.}
 \label{dags-figure}
 \end{figure}
 
@@ -30,7 +30,7 @@ suitable than the other?
 %Origin: \begin{verbatim}fa12_midterm2_d_separation\end{verbatim}
 Recall that any directed acyclic graph $G$ has an associated family of probability
 distributions, which consists of all probability distributions that
-can be represented by a Bayes net with structure $G$. Consider the the six directed
+can be represented by a Bayes net with structure $G$. Consider the six directed
 acyclic graphs in \sfigref{dags-figure}.
 
 \begin{enumerate}
@@ -75,7 +75,7 @@ Draw the minimal Bayes net that is guaranteed to be able to represent the distri
 
 \begin{figure}[ht]
 \twofigboxnewstretch{.4}{figures/su15_final_independence2.pdf}{.4}{figures/su15_final_independence1.pdf}
-\scaption{Figure for \exref{13.RMVE}.}
+\scaption{Two Bayes nets, each with the independence relations that must hold once some of its edges are removed.}
 \label{rmve-figure}
 \end{figure}
 
@@ -90,14 +90,14 @@ For the graphs in \sfigref{rmve-figure}, what is the minimal set of edges that m
 
 \begin{figure}[ht]
 \onebythreefigboxnewstretch{.7}{figures/fa12_final_bayes_nets_single}{figures/fa12_final_bayes_nets_common_effect}{figures/fa12_final_bayes_nets_complex}
-\scaption{Figure for \exref{13.REVB}.}
+\scaption{Pairs of Bayes nets: the original network on the left, and on the right the reversed network, with every arrow reversed.}
 \label{revb-figure}
 \end{figure}
 
 \begin{exercise}{REVB}
 %Origin: \begin{verbatim}fa12_final_bayes_nets\end{verbatim}
 
-\sfigref{rmve-figure} shows pairs of Bayes nets.
+\sfigref{revb-figure} shows pairs of Bayes nets.
 In each, the \textbf{original} network is shown on the left.
 The \textbf{reversed} network, shown on the right, has all the arrows reversed.
 Therefore, the reversed network may not be able to represent all of the distributions that the original network is able to represent.
@@ -108,7 +108,7 @@ For each pair, add the \emph{minimal} number of arrows to the \textbf{reversed} 
 
 \begin{figure}[ht]
 \twofigboxnew{figures/fa12_final_bayes_nets_empty_3}{figures/fa12_final_bayes_nets_empty}
-\scaption{Figure for \exref{13.MINB}.}
+\scaption{The nodes of two Bayes nets, (a) and (b), before any arrow is added.}
 \label{minb-figure}
 \end{figure}
 
@@ -217,9 +217,8 @@ If no such Bayes net is possible, write ``not possible.''
 
 %%% Origin: \begin{verbatim}sp19_final_nb_katie\end{verbatim}
 
-Exercise \exref{12.FISH} introduced the naive Bayes model in \sfigref{bfsh-figure}.
-
-\noindent (\(F\)) is true iff today was a good day of fishing.
+\exref{12.FISH} introduced the naive Bayes model in \sfigref{bfsh-figure},
+where \(F\) is true iff today was a good day of fishing.
 There are three features: whether it rained (\(R\)), how many fish were
 caught (\(C\)) with values \(\{\J{none},\J{some},\J{lots}\}\), and
 whether it was windy (\(W\)).
@@ -332,7 +331,7 @@ In the Bayes net in \sfigref{bnnt-figure}, which of the following are {\em neces
   Let $P$ be a probability distribution over random variables $A$, $B$, $C$.
   Let $Q$ be another probability distribution over the same variables, defined by a Bayes net in which
   $B$ and $C$ are conditionally independent given $A$. We are given that $Q(A) = P(A)$, $Q(B|A) = P(B|A)$, and
-  $Q(C|A) = P(C|A)$.  Which if the following can be deduced? Explain.
+  $Q(C|A) = P(C|A)$.  Which of the following can be deduced? Explain.
   \begin{enumerate}
     \item $Q(B)=P(B)$.
     \item $Q(C)=P(C)$.
@@ -454,7 +453,7 @@ Of those, which are minimal, in the sense that no edge can be removed while reta
 \end{figure}
 
 \begin{exercise}{ABCE}
-Label the blank nodes in the Bayes net below with the variables $\{A, B, C, E\}$ such that the following independence assertions are true:
+Label the blank nodes in the Bayes net of \sfigref{abce-figure} with the variables $\{A, B, C, E\}$ such that the following independence assertions are true:
 	\begin{itemize}
 		\item $A$ is conditionally independent of $B$ given $D$, $E$;
 		\item $E$ is conditionally independent of $D$ given $B$;
@@ -466,15 +465,15 @@ Label the blank nodes in the Bayes net below with the variables $\{A, B, C, E\}$
 
 \begin{figure}[ht]
 \figboxnewstretch{.45}{figures/fa10_final_dsep.png}
-\scaption{Figure for \exref{13.DESP}.}
-\label{desp-figure}
+\scaption{A Bayes net over the variables $A$ to $G$.}
+\label{dsep-figure}
 \end{figure}
 
 \begin{exercise}{DSEP}
 %Origin: \begin{verbatim}fa10_final_dsep\end{verbatim}
 
 \begin{enumerate}
-\item  Consider the Bayes net in \sfigref{desp-figure}.
+\item  Consider the Bayes net in \sfigref{dsep-figure}.
 
 \begin{enumerate}
 \item Given B, what variable(s) is E guaranteed to be independent of?
@@ -487,7 +486,7 @@ variables E. You're also given $E^+$, which is the set of variables that are the
 parents or ancestors of evidence variables. Given this information, define a
 search problem that finds Y if X and Y are not d-separated, and does
 not find a goal otherwise. You may find the notation $W \to U \in G$ meaning ``an
-arc from $W$ to $U$ is in the Bayes net'' helpful. A full credit solution will
+arc from $W$ to $U$ is in the Bayes net'' helpful. Your formulation should
 have a minimal state space.
 
 \item  Give a non-trivial consistent heuristic for this problem.
@@ -497,13 +496,13 @@ have a minimal state space.
 
 \begin{figure}[ht]
 \figboxnewstretch{.7}{figures/fa11_midterm_basic_net-crop.pdf}
-\scaption{Figure for \exref{13.MUMP}.}
+\scaption{A Bayes net for the mumps, with the variables $I$ (immunity), $R$ (roommate has the mumps), and $M$ (you have the mumps), and its conditional probability tables.}
 \label{mump-figure}
 \end{figure}
 
 \begin{figure}[ht]
 \figboxnewstretch{.4}{figures/fa11_midterm_big_net-crop.pdf}
-\scaption{Figure for \exref{13.MUMP}.}
+\scaption{The Bayes net of \sfigref{mump-figure} extended with the variables $V$ (right vaccine) and $F$ (someone at the party had the mumps).}
 \label{mump-figure-2}
 \end{figure}
 
@@ -524,30 +523,7 @@ You first think about the following two factors:
 Denote these random variables by $I$ and $R$. Let the random variable $M$ take the value $+m$ if you have the mumps, and $-m$ if you do not. You write down the Bayes net in \sfigref{mump-figure} to describe your chances of being sick:
 \begin{enumerate}
 
-\item  Fill in the following table with the joint distribution over $I$, $M$, and $R$, $P(I,M,R)$.
-\vspace{7mm}
-
-	\begin{tabular}{|c|c|c|c|}
-		\hline
-		\bf{$I$} & \bf{$R$} & \bf{$M$} & \bf{$\qquad P(I,R,M) \qquad$} \\
-		\hline
-		$+i$ & $+r$ & $+m$ & 0\\
-		\hline
-		$+i$ & $+r$ & $-m$ & \\
-		\hline
-		$+i$ & $-r$ & $+m$ & 0\\
-		\hline
-		$+i$ & $-r$ & $-m$ & \\
-		\hline
-		$-i$ & $+r$ & $+m$ & 0.056\\
-		\hline
-		$-i$ & $+r$ & $-m$ & 0.024\\
-		\hline
-		$-i$ & $-r$ & $+m$ & 0.024\\
-		\hline
-		$-i$ & $-r$ & $-m$ & 0.096\\
-		\hline
-	\end{tabular}
+\item  Compute the joint distribution $P(I,R,M)$ over $I$, $R$, and $M$, giving all eight of its entries.
 
 \item  What is the marginal probability $P(+m)$ that you have the mumps?
 
@@ -557,9 +533,7 @@ Denote these random variables by $I$ and $R$. Let the random variable $M$ take t
   have the mumps? Note that you still don't know whether or not you
   have immunity.
 
-\suspend{enumerate}
-
-You're still not sure if you have enough information about your
+\item You're still not sure if you have enough information about your
 chances of having the mumps, so you decide to include two new
 variables in the Bayes net. Your roommate went to a party over
 the weekend, and there's some chance another person at the party had
@@ -568,11 +542,8 @@ vaccinated at a clinic that reported a vaccine mix-up.  Whether or not
 you got the right vaccine ($+v$ or $-v$) has ramifications for both
 your immunity ($I$) and the probability that your roommate has since
 contracted the disease ($R$). Accounting for these, you draw the
-modified Bayes net shown in \sfigref{mump-figure-2}:
-
-\resume{enumerate}
-
-\item  Which of the following statements are \emph{guaranteed} to be true for this Bayes net?
+modified Bayes net shown in \sfigref{mump-figure-2}.
+Which of the following statements are \emph{guaranteed} to be true for this Bayes net?
   \begin{enumerate}
   \item $V \indep M\given I,\ R$
   \item $V \indep M\given R$
@@ -628,7 +599,7 @@ modified Bayes net shown in \sfigref{mump-figure-2}:
 \draw [->] (X23) -- (X33);
 
 \end{tikzpicture}
-\scaption{Caption}
+\scaption{A Bayes net with nine variables arranged in a $3\times 3$ grid.}
 \label{nine-figure}
 \end{figure}
 
@@ -636,7 +607,7 @@ modified Bayes net shown in \sfigref{mump-figure-2}:
 
 %Origin: \begin{verbatim}sp14_final_bayesnets\end{verbatim}
 
-Consider the Bayes net below in \sfigref{nine-figure} with $9$ variables:
+Consider the Bayes net with $9$ variables in \sfigref{nine-figure}.
 
 \begin{enumerate}
 \item Which random variables are independent of $X_{3,1}$?
@@ -1315,7 +1286,7 @@ Compute the values of the following probabilities:
 
 \item $P(A\eq \J{true},B\eq \J{true})$.
 
-\item $(A\eq \J{true},B\eq \J{true} \given C\eq \J{true})$.
+\item $P(A\eq \J{true},B\eq \J{true} \given C\eq \J{true})$.
 
 \end{enumerate}
 \end{exercise}
@@ -1335,7 +1306,7 @@ net in \sfigref{bjtw-figure}.
  \begin{enumerate}
    \item $P(A \eq \J{true})$.
    \item $P(A \eq \J{true}, B\eq \J{false} , C\eq \J{false} , D\eq \J{true} ) $.
-   \item $P(A \eq \J{true}, B\eq \J{false} , C\eq \J{false} , D\eq \J{true} ) $.
+   \item $P(A \eq \J{true} \given B\eq \J{false}, C\eq \J{false}, D\eq \J{true})$.
  \end{enumerate}
 \end{exercise}
 % name=13.BJTW section=13.3
@@ -1352,7 +1323,7 @@ net in \sfigref{bjtw-figure}.
 \hline
 \multicolumn{5}{|c|}{\bf{$\qquad P(M,P,W,B) \qquad$}} \\
 \hline
-$+m$ & $+p$ & $+w$ & $+b$ & 0.0800 \\
+$+m$ & $+p$ & $+w$ & $+b$ & 0.0600 \\
 \hline
 $+m$ & $+p$ & $+w$ & $-b$ & 0.0150 \\
 \hline
@@ -1386,7 +1357,7 @@ $+m$ & $-p$ & $-w$ & $-b$ & 0.2025 \\
 
 \item  What is $P(+w)$, the marginal probability that Pacman will win?
 
-\item  Pacman won!  Hooray!  What is the conditional probability $P($+$p~ \given $ +$w)$ that the food he ate was a mini-pellet, given that he won?
+\item  Pacman won!  Hooray!  What is the conditional probability $P(+p \given +w)$ that the food he ate was a mini-pellet, given that he won?
 
 \noindent Pacman can make better probability estimates if he takes more information into account.  First, Pacman's breath, $B$, can be bad ($+b$) or fresh ($-b$).  Second, there are two types of ghost ($M$): mean ($+m$) and nice ($-m$).  Pacman has encoded his knowledge about the situation in the Bayes net in \sfigref{pacl-figure}.
 
@@ -1409,7 +1380,7 @@ $+m$ & $-p$ & $-w$ & $-b$ & 0.2025 \\
 
 \item  What is the marginal probability, $P(+m, +b)$ that Pacman encounters a mean ghost and has bad breath?
 
-\item  Pacman observes that he has bad breath and that the ghost he's facing is mean.  What is the conditional probability, $P(+w~\given $ +$m, +b)$, that he will win the fight, given his observations?
+\item  Pacman observes that he has bad breath and that the ghost he's facing is mean.  What is the conditional probability, $P(+w \given +m, +b)$, that he will win the fight, given his observations?
 
 \item  Pacman's utility is +10 for winning a fight, -5 for losing a fight, and -1 for running away from a fight.  Pacman wants to maximize his expected utility.  Given that he has bad breath and is facing a mean ghost, should he stay and fight, or run away?  Justify your answer numerically!
 
@@ -1483,17 +1454,7 @@ This leaves us with the factors:
 \[
    P(V), P(X\given V), P(T\given V), P(+y \given  W,X), P(Z\given T), f_1(V, W)\ .
 \]
-Now complete the remaining steps:
-\begin{enumerate}
-  \item When eliminating $V$ we generate a new factor $f_2$ as follows:
-  \item This leaves us with the factors:
-  \item When eliminating $W$ we generate a new factor $f_3$ as follows:
-  \item This leaves us with the factors:
-  \item When eliminating $T$ we generate a new factor $f_4$ as follows:
-  \item This leaves us with the factor:
-  \item When eliminating $X$ we generate a new factor $f_5$ as follows:
-  \item This leaves us with the factor:
-\end{enumerate}
+Now complete the remaining steps: for each of $V$, $W$, $T$, and $X$, in this order, give the new factor ($f_2$, $f_3$, $f_4$, and $f_5$) generated when it is eliminated, with the expression that defines it, and the factors that remain afterwards.
 
 \item Briefly explain how $P(Z \given +y)$ can be computed from $f_5$.
 
@@ -1521,7 +1482,7 @@ $2^2=4$ entries.
 %Origin: \begin{verbatim}sp12_final_search-ve\end{verbatim}
 
 Consider the sequence of graphs in \sfigref{seqe-figure} and the application of variable elimination to each in order to compute $\pv(X)$. For each, regardless of the elimination
-ordering, the largest factor produced in finding will have a
+ordering, the largest factor produced in computing $\pv(X)$ will have a
 table with $2^2$ entries, assuming that all variables are Boolean.
 
 Now draw a sequence of graphs such that, if you used the best elimination
@@ -1626,12 +1587,12 @@ A tree-augmented Naive Bayes model (\tanb) is
 \item
   Assume we observe all the variables $X_1 = x_1, X_2 = x_2, \ldots, X_6 =
   x_6$ in the \tanb\ above. Write the classification rule for the
-  \tanb in
+  \tanb\ in
   terms of the conditional distributions.
 
 \item
   Specify an elimination order that is efficient for variable elimination applied to the query $\P(Y \mid X_5
-  = x_5)$ in the \tanb\ above (the query variable $Y$ should not be included your ordering).  How many
+  = x_5)$ in the \tanb\ above (the query variable $Y$ should not be included in your ordering).  How many
   variables are in the biggest factor (there may be more than one; if so, list
   only one of the largest) induced by variable elimination with your ordering?
   Which variables are they?
@@ -1692,8 +1653,8 @@ suspicious things $\frac{1}{4}$ of the time.
 You can either arrest dealers or let them continue working. If you
 arrest a dealer and he turns out to be cheating, you will earn a \$4
 bonus. However, if you arrest the dealer and he turns out to be
-innocent, he will sue you for -\$10. Allowing the cheater to continue
-working will cost you -\$2, while allowing an honest dealer to
+innocent, he will sue you for \$10 (a payoff of $-10$). Allowing the cheater to continue
+working will cost you \$2 (a payoff of $-2$), while allowing an honest dealer to
 continue working will get you \$1. Assume a linear utility function
 $U(x)=x$.
 
@@ -1779,29 +1740,9 @@ For the Bayes net shown in \sfigref{bpah-figure}, consider the query $P(A | h)$,
 and the variable elimination ordering $B, E, C, F, D$.
 
 \begin{enumerate}
-\item   In the table below fill in the factor generated at each step---we did the first
-row for you.
-
-\begin{tabular}{|c|c|c|}
-\hline
-Variable &  Factor  & Current\\
-Eliminated & Generated & Factors \\
-\hline
-(none) & (none) & $ P(A), P(B),
-P(C), P(D|A), P(E|B), P(F|C),$ \\
-& & $P(h | D, E, F) $\\
-\hline
-$B$ & $f_1(E)$ & $P(A), P(C), P(D|A), P(F|C), P(h | D, E, F), f_1(E)$\\
-\hline
-$E$ &  & \\
-\hline
-$C$ &  & \\
-\hline
-$F$ &  & \\
-\hline
-$D$ &  & \\
-\hline
-\end{tabular}
+\item   Before any variable is eliminated, the factors are $P(A)$, $P(B)$, $P(C)$, $P(D|A)$, $P(E|B)$, $P(F|C)$, and $P(h | D, E, F)$.
+Eliminating $B$ generates the factor $f_1(E)$ and leaves the factors $P(A)$, $P(C)$, $P(D|A)$, $P(F|C)$, $P(h | D, E, F)$, and $f_1(E)$.
+For each of the following steps ($E$, $C$, $F$, $D$), give the factor generated and the factors that remain.
 
 \item
 Which is the largest factor generated?   Assuming all variables are
@@ -1821,7 +1762,7 @@ binary, how many entries does the corresponding table have?
 
 %Origin: \begin{verbatim}fa17_midterm2_bayes_elim\end{verbatim}
 
-Consider doing inference in an $m$ x $n$ lattice Bayes net, as shown in \sfigref{latt-figure}. The network consists of $mn$ binary variables $V_{i,j}$, and you have observed that $V_{m,n} = +v_{m,n}$.
+Consider doing inference in an $m \times n$ lattice Bayes net, as shown in \sfigref{latt-figure}. The network consists of $mn$ binary variables $V_{i,j}$, and you have observed that $V_{m,n} = +v_{m,n}$.
 
 You wish to calculate $P(V_{1,1}\given +v_{m,n})$ using variable elimination. To maximize computational efficiency, you wish to use a variable elimination ordering for which the size of the largest generated factor is as small as possible.
 
@@ -2219,22 +2160,22 @@ for each of $A$, $F$, and $K$ in terms of   conditional probabilities available 
 \end{minipage}
 \begin{minipage}{0.3\linewidth}
 \begin{center}
-	\begin{tabular}[t]{|c|c|c|c|c|c|}
+	\begin{tabular}[t]{|c|c|c|c|c|}
 		\hline
-		S & C & M & N & D & weight\\
+		S & C & M & N & D \\
 		\hline
-		$-s$ & $+c$ & $+m$ & $+n$ & $-d$ & \qquad \\
+		$-s$ & $+c$ & $+m$ & $+n$ & $-d$ \\
 		\hline
-		$-s$ & $+c$ & $-m$ & $-n$ & $-d$ & \qquad \\
+		$-s$ & $+c$ & $-m$ & $-n$ & $-d$ \\
 		\hline
-		$-s$ & $-c$ & $-m$ & $+n$ & $-d$ & \qquad \\
+		$-s$ & $-c$ & $-m$ & $+n$ & $-d$ \\
 		\hline
-		$-s$ & $+c$ & $+m$ & $+n$ & $-d$ & \qquad \\
+		$-s$ & $+c$ & $+m$ & $+n$ & $-d$ \\
 		\hline
 	\end{tabular}
 \end{center}
 \end{minipage}
-\scaption{A Bayes net, CPT, and samples for \exref{13.DANC}.}
+\scaption{The Bayes net for dancing aliens, ten samples drawn by prior sampling (middle), and four samples drawn by likelihood weighting (right).}
 \label{danc-figure-1}
 \end{figure}
 
@@ -2331,29 +2272,20 @@ Non-verbal communication (N): Whether or not the species has any form of
 You model the relationships between these variables and \textbf{dancing (D)}
 using the Bayes net specified in \sfigref{danc-figure-1}.
 
-\vspace{5mm}
 You want to know how likely it is for a dancing, sound-sensing species to invent music, according to this Bayes net.  You decide to do inference via sampling.
-You use prior sampling to draw the samples in \sfigref{danc-figure-1}.
+You use prior sampling to draw the ten samples in the middle of \sfigref{danc-figure-1}.
 
 \begin{enumerate}
 
-\item  Based on rejection sampling using the samples above, what is the answer to your query $P(-m \mid +d, +s)$?
+\item  Based on rejection sampling using these samples, what is the answer to your query $P(-m \mid +d, +s)$?
 
-\suspend{enumerate}
-
-While your sampling method has worked fairly well in many cases, for
+\item While your sampling method has worked fairly well in many cases, for
 rare cases (like species that can't sense sound) your results are less
 accurate as rejection sampling rejects almost all of the data.  You
 decide to use likelihood weighting instead.  The conditional
 probabilities of the Bayes net are listed in \sfigref{danc-figure}.
-
-\vspace{5mm}
-
 You now wish to compute the probability that a species that has no sound-sensing ($-s$) or dancing ($-d$) nonetheless has music ($+m$), using likelihood weighting.  I.e., you want $P(+m \mid -s,-d)$.
-
-\resume{enumerate}
-
-\item  You draw the samples in \sfigref{danc-figure-1}, using likelihood weighting.  For each of these samples, indicate its weight.
+You draw the four samples on the right of \sfigref{danc-figure-1}, using likelihood weighting.  For each of these samples, indicate its weight.
 
 \item  Compute the answer to your query, $P(+m \mid -s,-d)$, using likelihood weighting with these samples.
 
@@ -2379,7 +2311,7 @@ Alice, Bob, Carol, and Dave are being given some money, but they have to share i
   \item Write down an exact formula for $P(B\eq b)$, the probability that Bob receives $b$ dollars. (Your answer may contain a summation.)
     \item Show that $P(A\eq a\given B\eq b)$ is proportional to $1/a$.
     \item Suppose Dave receives \$5 from Carol. You would like to estimate the probability $P(A>50 \given D\eq 5)$.
-      Your first attempt uses rejection prior sampling, generating the following samples from the prior:
+      Your first attempt uses rejection sampling, generating the following samples from the prior:
 \begin{center}
 $(A \eq  52, B \eq  21, C \eq  10, D \eq  5)$\\
 $(A \eq  34, B \eq  21, C \eq  6, D \eq  3)$\\
@@ -2393,11 +2325,11 @@ What is the estimated probability for the query based on these samples?
 \item
 Your next attempt uses likelihood weighting, generating the following samples:
 \begin{center}
-  $(S = 52, J = 21, B = 10, X = 5)$  \\
-  $(S = 34, J = 21, B = 4, X = 5)$  \\
-  $(S = 87, J = 12, B = 10, X = 5)$  \\
-  $(S = 41, J = 12, B = 5, X = 5)$  \\
-  $(S = 91, J = 32, B = 4, X = 5)$  \\
+  $(A \eq  52, B \eq  21, C \eq  10, D \eq  5)$\\
+  $(A \eq  34, B \eq  21, C \eq  4, D \eq  5)$\\
+  $(A \eq  87, B \eq  12, C \eq  10, D \eq  5)$\\
+  $(A \eq  41, B \eq  12, C \eq  5, D \eq  5)$\\
+  $(A \eq  91, B \eq  32, C \eq  4, D \eq  5)$
 \end{center}
 
 Calculate the weights for each sample and find the estimated value for the query.
@@ -2415,27 +2347,15 @@ Calculate the weights for each sample and find the estimated value for the query
 \begin{exercise}{SMPL}
 Consider the Bayes net and corresponding probability tables shown in \sfigref{smpl-figure}.
 
-Fill in the following table with the probabilities of drawing each respective sample given that we are using each of the following sampling techniques. For rejection sampling, we say that a sample has been drawn only if it is not rejected. You may leave your answer in the form of an expression such as $.8 \cdot .4$ without multiplying it out. (Hint: $P(f,m) = .181$)
-\begin{center}
-\begin{tabular}{c | c | c}
-    $P(sample|method)$ & $ (+r, +e, - w, +m, +f)$ &  $ (+r, - e, +w, - m, +f) $ \\
-    \hline
-    prior sampling & & \\
-    \hline
-    rejection sampling & & \\
-    \hline
-    likelihood weighting & & \\
-    \hline
-\end{tabular}
-\end{center}
+For each of the two samples $(+r, +e, -w, +m, +f)$ and $(+r, -e, +w, -m, +f)$, give the probability of drawing it with each of the following sampling techniques: prior sampling, rejection sampling, and likelihood weighting. For rejection sampling, we say that a sample has been drawn only if it is not rejected. You may leave your answer in the form of an expression such as $.8 \cdot .4$ without multiplying it out. (Hint: $P(f,m) = .181$)
 \end{exercise}
 % name=13.SMPL section=13.4
 
 \begin{exercise}{RMVY}
-  \exreff{mrbl}{mrbl-exercise} askes you to prove that removing an
-  observed variable $Y$ from a Bayes net has no effect on the
-  posterior disribution of any variable $X$ that is outside $Y$'s
-  Markov blanket, provided that every variable in $Y$'s markov blanket
+  \exref{13.MRBL} asks you to prove that removing an
+  unobserved variable $Y$ from a Bayes net has no effect on the
+  posterior distribution of any variable $X$ that is outside $Y$'s
+  Markov blanket, provided that every variable in $Y$'s Markov blanket
   is observed. In this question, we consider the effect of removing $Y$ on
   inference algorithms that estimate the posterior for $X$ from samples.
 What is the effect of removing \(Y\) on (i) rejection
@@ -2572,7 +2492,7 @@ and each $S_j$ is a Boolean symptom variable.
 
 \item  Using only conditional probabilities from the model, express the probability of having symptom $S_1$ but not symptom $S_2$, given disease $D_1$.
 
-\item  Can exact inference in a $k$-zigzag net can be done in time $O(k)$? Explain.
+\item  Can exact inference in a $k$-zigzag net be done in time $O(k)$? Explain.
 
 \item  Suppose the values of all the symptom variables have been observed, and you would like to do Gibbs sampling on the disease variables (i.e., sample each variable given its Markov blanket).
 What is the largest number of non-evidence variables that have to be considered when sampling any particular disease variable? Explain your answer.
@@ -2589,8 +2509,8 @@ distributions? Explain.
 \item  Returning to the $k$-zigzag network, let us assume that in every case the values of all symptom and disease variables are observed. This means that we can consider training a neural net to predict diseases from symptoms
   directly (rather than using a Bayes net and probabilistic inference), where the symptoms are inputs to the neural net and the diseases are the outputs. The issue is the internal connectivity of the neural net:
   to which diseases should the symptoms be connected? A neural-net expert opines that we can simply reverse the arrows in the figure, so that
-  $D_1$ is predicted only as a function $f_1(S_1,S_2)$ and so on (The functions $f_i$ will be learned from data, but the representation of $f_i$ and the learning algorithm is not relevant here.)
-  The reasoning is that  argues that because $D_1$ doesn't affect $S_3$ and $S_4$, they are not needed for predicting $D_1$. Is the expert right? Explain.
+  $D_1$ is predicted only as a function $f_1(S_1,S_2)$ and so on. (The functions $f_i$ will be learned from data, but their representation and the learning algorithm are not relevant here.)
+  The expert argues that because $D_1$ doesn't affect $S_3$ and $S_4$, they are not needed for predicting $D_1$. Is the expert right? Explain.
 
 \end{enumerate}
 
@@ -2605,7 +2525,7 @@ In this problem, we will play economist. Consider four variables, price $(P)$, d
 and wages $(W)$. More specifically, where $Q$ is the quantity of household demand for a product $A$, $P$ is the unit price of product $A$, $I$ is household income, $W$ is the wage rate for producing product $A$. Assume that income and wages are modeled separately (are independent). This example comes from \citex{Pearl (2000)}{Pearl:2000}.
 \begin{enumerate}
 \item Using your background knowledge of which variables influence each other when changed, express this problem as a causal network. Include terms for unmodeled variables.
-\item Express this problem a system of structural equations.
+\item Express this problem as a system of structural equations.
 
 \item Suppose we now change the price of the item, we $do(p = x)$. What is the new joint distribution, $P(I, Q, W \given do(p = x))$?
 \end{enumerate}
@@ -2614,7 +2534,7 @@ and wages $(W)$. More specifically, where $Q$ is the quantity of household deman
 % name=13.DMND section=13.5
 
 \begin{exercise}{EFCT}
-Prove that if there is no direct path between two variables, $X$ and $Y$ in a causal network, that  there is no causal effect between them.
+Prove that if there is no directed path from $X$ to $Y$ in a causal network, then $X$ has no causal effect on $Y$.
 \end{exercise}
 % name=13.EFCT section=13.5
 
@@ -2922,7 +2842,7 @@ Prove that if there is no direct path between two variables, $X$ and $Y$ in a ca
 
 \begin{exercise}{DOOR}
 
-Scientific inquiry investigates the causal relation of variables; scientists study the effects of interventions. Causal networks provide a framework for such analysis by exactly specifying variables' putative relations. These networks, drawing on the work of \citex{Cinelli et. al (2021)}{Cinelli+al:2021}, can show us which treatments (the variable, $X$) we can expect to measure the effect of (on the variable, $Y$) when controlling for others. In particular, we're interested in whether a variable (here, $Z$) would serve as a good, bad, or neutral control over the influence of $X$ on $Y$ in a observational setting (we have not intervened, as in a randomized control trial, to $do(X)$); whether its inclusion in a regression analysis, for example, would reduce bias (close a confounding path; a good control), increase bias (open a confounding path; a bad control), or keep bias the same (neither open nor close a path; a neutral control).
+Scientific inquiry investigates the causal relation of variables; scientists study the effects of interventions. Causal networks provide a framework for such analysis by exactly specifying variables' putative relations. These networks, drawing on the work of \citex{Cinelli et al.\ (2021)}{Cinelli+al:2021}, can show us which treatments (the variable, $X$) we can expect to measure the effect of (on the variable, $Y$) when controlling for others. In particular, we're interested in whether a variable (here, $Z$) would serve as a good, bad, or neutral control over the influence of $X$ on $Y$ in an observational setting (we have not intervened, as in a randomized control trial, to $do(X)$); whether its inclusion in a regression analysis, for example, would reduce bias (close a confounding path; a good control), increase bias (open a confounding path; a bad control), or keep bias the same (neither open nor close a path; a neutral control).
 
 That is, we want to measure the effect of $X$ on $Y$. Thus, in which cases ($\mathbf{D_1}$ through $\mathbf{D_{18}}$) would keeping track of $Z$ as well tell us more (good), less (bad), or nothing (neutral) about their relation? One way to measure this is the back-door criterion: does $Z$ d-separate $X$ from $Y$? (\citex{Pearl (2000)}{Pearl:2000} goes more in depth on the specifics of the back-door criterion.)
 

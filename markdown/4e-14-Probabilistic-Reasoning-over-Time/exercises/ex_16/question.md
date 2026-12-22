@@ -4,9 +4,9 @@ In California, whether it rains or not from each day to the next forms a Markov 
 
 1.  Draw a dynamic Bayes net which encodes this behavior. Use variables $D_{t-1}$, $D_t$, $D_{t+1}$, $R_{t-1}$, $R_t$, and $R_{t+1}$. Assume that on a given day, it is determined whether or not there is a drought before it is determined whether or not it rains that day.<br>
 
-2.  Draw the CPT for $D_t$ in the above DBN. Fill in the actual numerical probabilities.<br>
+2.  Give the CPT for $D_t$ in the above DBN, with its numerical probabilities.<br>
 
-3.  Draw the CPT for $R_t$ in the above DBN. Fill in the actual numerical probabilities.<br>
+3.  Give the CPT for $R_t$ in the above DBN, with its numerical probabilities.<br>
 
     Suppose we are observing the weather on a day-to-day basis, but we cannot directly observe whether California is in a drought or not. We want to predict whether or not it will rain on day $t+1$ given observations of whether or not it rained on days 1 through $t$.<br>
 

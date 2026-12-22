@@ -1,6 +1,6 @@
 
 
-Label the blank nodes in the Bayes net below with the variables $\{A, B, C, E\}$ such that the following independence assertions are true:<br>
+Label the blank nodes in the Bayes net of Figure 1 with the variables $\{A, B, C, E\}$ such that the following independence assertions are true:<br>
 
 <ul>
   <li>

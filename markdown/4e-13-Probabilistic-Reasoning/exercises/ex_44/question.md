@@ -12,25 +12,17 @@ Non-verbal communication (N): Whether or not the species has any form of non-ver
 
 You model the relationships between these variables and <b>dancing (D)</b> using the Bayes net specified in Figure 1.<br>
 
-You want to know how likely it is for a dancing, sound-sensing species to invent music, according to this Bayes net. You decide to do inference via sampling. You use prior sampling to draw the samples in Figure 1.<br>
+You want to know how likely it is for a dancing, sound-sensing species to invent music, according to this Bayes net. You decide to do inference via sampling. You use prior sampling to draw the ten samples in the middle of Figure 1.<br>
 
-1.  Based on rejection sampling using the samples above, what is the answer to your query $P(-m \mid +d, +s)$?<br>
+1.  Based on rejection sampling using these samples, what is the answer to your query $P(-m \mid +d, +s)$?<br>
 
-    enumerate<br>
-
-    While your sampling method has worked fairly well in many cases, for rare cases (like species that can't sense sound) your results are less accurate as rejection sampling rejects almost all of the data. You decide to use likelihood weighting instead. The conditional probabilities of the Bayes net are listed in Figure 2.<br>
-
-    You now wish to compute the probability that a species that has no sound-sensing ($-s$) or dancing ($-d$) nonetheless has music ($+m$), using likelihood weighting. I.e., you want $P(+m \mid -s,-d)$.<br>
-
-    enumerate<br>
-
-2.  You draw the samples in Figure 1, using likelihood weighting. For each of these samples, indicate its weight.<br>
+2.  While your sampling method has worked fairly well in many cases, for rare cases (like species that can't sense sound) your results are less accurate as rejection sampling rejects almost all of the data. You decide to use likelihood weighting instead. The conditional probabilities of the Bayes net are listed in Figure 2. You now wish to compute the probability that a species that has no sound-sensing ($-s$) or dancing ($-d$) nonetheless has music ($+m$), using likelihood weighting. I.e., you want $P(+m \mid -s,-d)$. You draw the four samples on the right of Figure 1, using likelihood weighting. For each of these samples, indicate its weight.<br>
 
 3.  Compute the answer to your query, $P(+m \mid -s,-d)$, using likelihood weighting with these samples.<br>
 
 <figure id="danc-figure-1">
   <img src="https://aimacode.github.io/aima-exercises/figures/danc-figure-1.svg" alt="danc-figure-1" style="max-width:100%">
-  <figcaption><center><b>Figure 1: A Bayes net, CPT, and samples for Exercise <a class="exerciseRef" title="" href="#">13.DANC</a>.</b></center></figcaption>
+  <figcaption><center><b>Figure 1: The Bayes net for dancing aliens, ten samples drawn by prior sampling (middle), and four samples drawn by likelihood weighting (right).</b></center></figcaption>
 </figure>
 
 <figure id="danc-figure">

@@ -91,15 +91,12 @@ the same recursive relationship as the filtering message; that is,
 
 \begin{exercise}{HMME}
 Consider an HMM with state variables $\{X_i\} $ and emission variables $\{Y_i\}$.
-\begin{truefalse}
-    $X_i$ is always conditionally independent of $Y_{i+1}$ given $X_{i+1}$.
-\end{truefalse}
-\begin{truefalse}
-    There exists an HMM where $X_i$ is conditionally independent of $Y_i$ given $X_{i+1}$.
-\end{truefalse}
-\begin{truefalse}
-    If $Y_i  = X_i$ with probability $1$, and the state space is of size $k$, then the most efficient algorithm for computing $p(X_t | y_1 \cdots, y_t)$ takes $O(k)$ or less time.
-\end{truefalse}
+Say whether each of the following statements is true or false.
+\begin{enumerate}
+  \item $X_i$ is always conditionally independent of $Y_{i+1}$ given $X_{i+1}$.
+  \item There exists an HMM where $X_i$ is conditionally independent of $Y_i$ given $X_{i+1}$.
+  \item If $Y_i = X_i$ with probability $1$, and the state space is of size $k$, then the most efficient algorithm for computing $P(X_t \given y_1, \ldots, y_t)$ takes $O(k)$ or less time.
+\end{enumerate}
 \end{exercise}
 % name=14.HMME section=14.3
 
@@ -107,8 +104,8 @@ Consider an HMM with state variables $\{X_i\} $ and emission variables $\{Y_i\}$
 
 %Origin: \begin{verbatim}sp14_final_hmm\end{verbatim}
 
-Recall that for a standard HMM the Elapse Time update and the
-Observation update are of the respective forms:
+Recall that for a standard HMM the prediction step and the
+update step of filtering are of the respective forms:
 \begin{itemize}
 \item[] $P(X_t \mid e_{1:t-1}) = \sum_{x_{t-1}} P(X_t \mid x_{t-1})
   P(x_{t-1} \mid e_{1:t-1})$
@@ -180,7 +177,7 @@ $\cdots$
 (i) & & (ii) &
 \end{tabular}
 
-Derive the modified Elapse Time update and the modified Observation update that
+For each of the two models, derive the modified prediction step and the modified update step that
 correctly compute the beliefs from the quantities that are available
 in the Bayes' Net.
 
@@ -238,17 +235,11 @@ Transportation researchers are trying to improve traffic in the city but, in ord
 We define the variables as follows: $X$, the location of the car; $S$, the noisy location of the car from the signal strength at a nearby cell phone tower; and $G$, the noisy location of the car from GPS. In our HMM model \sfigref{trfc-figure}, the signal-dependent location $S_t$ not only depends on the current state $X_t$ but also depends on the previous state $X_{t-1}$.
 
 We want to compute the belief $P(x_t|s_{1:t}, g_{1:t})$. In
-this part we consider an update that combines the dynamics and observation update in a \textit{single} update. Complete the \textbf{forward update} expression by filling in the expression of the form:
-\begin{equation*}
-    P(x_t|s_{1:t}, g_{1:t}) = \underline{\makebox[18ex][c]{}}  \quad P(x_{t-1}|s_{1:t-1}, g_{1:t-1}).
-\end{equation*}
+this part we consider an update that combines the dynamics and observation update in a \textit{single} update. Derive the \textbf{forward update}, which expresses $P(x_t|s_{1:t}, g_{1:t})$ in terms of $P(x_{t-1}|s_{1:t-1}, g_{1:t-1})$.
 
 \item
 We consider extending the Viterbi algorithm for the HMM from the previous part.
-We want to find the most likely sequence of states $X_{1:T}$ given the sequence of observations $s_{1:T}$ and $g_{1:T}$. Find the dynamic programming update for $t>1$ for the modified HMM of the following form:
-\begin{equation*}
-    m_t[x_t] = \underline{\makebox[16ex][c]{}} \quad m_{t-1}[x_{t-1}].
-\end{equation*}
+We want to find the most likely sequence of states $X_{1:T}$ given the sequence of observations $s_{1:T}$ and $g_{1:T}$. Find the dynamic programming update for $t>1$ for the modified HMM, which expresses $m_t[x_t]$ in terms of $m_{t-1}[x_{t-1}]$.
 
 \end{enumerate}
 \end{exercise}
@@ -285,8 +276,8 @@ Assume the elevator of the Disney Tower of Terror $E$ follows a Markovian proces
 You want to know the most probable sequence of (hidden) states $X_{1:T}$ given your observations $y_{1:T}$ from the sensor, so you turn to the Viterbi algorithm, which performs the following update at each step:
 
 \begin{align*}
-    m_t[x_t] &= P(y_t | x_t) \max_{x_{t-1}} \left[ P(x_t | x_{t-1}) m_{t-1}[x_{t-1}]\right] \\
-    a_t[x_t] &= \arg \max_{x_{t-1}} m_{t-1}[x_{t-1}]
+    \mathbf{m}_t[x_t] &= P(y_t \given x_t) \max_{x_{t-1}} \left[ P(x_t \given x_{t-1})\, \mathbf{m}_{t-1}[x_{t-1}]\right] \\
+    a_t[x_t] &= \arg\max_{x_{t-1}} P(x_t \given x_{t-1})\, \mathbf{m}_{t-1}[x_{t-1}]
 \end{align*}
 
 \begin{enumerate}
@@ -298,7 +289,7 @@ If we only want to determine the previous $K$ states, what is the runtime and sp
 
 \item Suppose you instead only wish to determine the current distribution (at time $T$) for the elevator, given your $T$ observations, so you use the forward algorithm, with update step shown here:
 \begin{align*}
-    P(X_t | y_t) &\propto P(y_t | x_t) \sum_{x_{t-1}} P(X_t | x_{t-1}) P(x_{t-1}, y_{0:t-1})
+    P(X_t \given y_{1:t}) &\propto P(y_t \given X_t) \sum_{x_{t-1}} P(X_t \given x_{t-1})\, P(x_{t-1} \given y_{1:t-1})
 \end{align*}
 Additionally, from your previous analysis, you note that there are some states which are unreachable from others (e.g., the elevator cannot travel from the top floor to the bottom in a single timestep). Specifically, from each state, there are between $G/2$ and $G$ states which can be reached in the next timestep, where $G < m$. What is the runtime and space complexity for the forward algorithm to estimate the current state at time $T$, assuming we ignore states that cannot be reached in each update?
 
@@ -327,42 +318,25 @@ Suppose you decide to use a particle filter instead of the forward algorithm. Wh
             \item Resample according to weights
         \end{enumerate}
 
-  \begin{truefalse}
-    Implementation 2 will typically provide a better approximation of the estimated distribution than implementation 1.
-  \end{truefalse}
-  \begin{truefalse}
-    If the transition model is deterministic then both implementations provide equally good estimates of the distribution.
-  \end{truefalse}
-  \begin{truefalse}
-    If the observation model is deterministic then both implementations provide equally good estimates of the distribution.
-  \end{truefalse}
+  Say whether each of the following statements is true or false.
+  \begin{enumerate}
+    \item Implementation 2 will typically provide a better approximation of the estimated distribution than implementation 1.
+    \item If the transition model is deterministic then both implementations provide equally good estimates of the distribution.
+    \item If the observation model is deterministic then both implementations provide equally good estimates of the distribution.
+  \end{enumerate}
 \end{exercise}
 % name=14.PFTW section=14.4
 
 \begin{exercise}{PFCD}
-  \begin{truefalse}
-    With a deterministic transition model and a stochastic observation model, as time goes to infinity, when running a
-    particle filter we will end up with all identical particles.
-  \end{truefalse}
-  \begin{truefalse}
-    With a deterministic observation model, all particles might end up having zero weight.
-  \end{truefalse}
-  \begin{truefalse}
-    It is possible to use particle filtering when the
-  state space is continuous.
-  \end{truefalse}
-  \begin{truefalse}
-    It is possible to use particle filtering when the
-  state space is discrete.
-  \end{truefalse}
-  \begin{truefalse}
-    As the number of particles goes to infinity,
-  particle filtering will represent the same probability distribution that
-  you'd get by using exact inference.
-  \end{truefalse}
-  \begin{truefalse}
-    Particle filtering can represent a flat distribution (i.e.\ uniform) with fewer particles than it would need for a more concentrated distribution (i.e.\ Gaussian).
-  \end{truefalse}
+  Say whether each of the following statements about particle filtering is true or false.
+  \begin{enumerate}
+    \item With a deterministic transition model and a stochastic observation model, as time goes to infinity, when running a particle filter we will end up with all identical particles.
+    \item With a deterministic observation model, all particles might end up having zero weight.
+    \item It is possible to use particle filtering when the state space is continuous.
+    \item It is possible to use particle filtering when the state space is discrete.
+    \item As the number of particles goes to infinity, particle filtering will represent the same probability distribution that you'd get by using exact inference.
+    \item Particle filtering can represent a flat distribution (i.e.\ uniform) with fewer particles than it would need for a more concentrated distribution (i.e.\ Gaussian).
+  \end{enumerate}
 \end{exercise}
 % name=14.PFCD section=14.4
 
@@ -449,8 +423,7 @@ We want to compute (with the forward algorithm) or estimate (with particle filte
 
 %Origin: \begin{verbatim}su16_final_particlefiltering\end{verbatim}
 
-Consider a modified version of the apprenticeship problem. We are observing an agent's actions in an MDP and are trying to determine which out of a set $\{ \pi_1, \ldots, \pi_n \}$ the agent is following. Let the random variable $\Pi$ take values in that set and represent the policy that the agent is acting under. We consider only \emph{stochastic} policies, so that $A_t$ is a random variable with a distribution conditioned on $S_t$ and $\Pi$. As in a typical MDP, $S_t$ is a random variable with a distribution conditioned on $S_{t-1}$ and $A_{t-1}$. The full Bayes net is shown below.
-
+Consider the problem of inferring which policy an observed agent is following, as in apprenticeship learning. We are observing an agent's actions in an MDP and are trying to determine which out of a set $\{ \pi_1, \ldots, \pi_n \}$ the agent is following. Let the random variable $\Pi$ take values in that set and represent the policy that the agent is acting under. We consider only \emph{stochastic} policies, so that $A_t$ is a random variable with a distribution conditioned on $S_t$ and $\Pi$. As in a typical MDP, $S_t$ is a random variable with a distribution conditioned on $S_{t-1}$ and $A_{t-1}$.
 The agent acting in the environment knows what state it is currently in (as is typical in the MDP setting). Unfortunately, however, we, the observer, cannot see the states $S_t$. Thus we are forced to use an adapted particle filtering algorithm to solve this problem. Concretely, we will develop an efficient algorithm to estimate $P(\Pi \mid a_{1:t})$.
 
 The Bayes net for this problem is in \sfigref{pfdp-figure}.
@@ -460,10 +433,10 @@ The Bayes net for this problem is in \sfigref{pfdp-figure}.
 For $t > 10$, what sets of variables need to be given for $S_t \indep S_{t-2}$?
 
 \item
-We will compute our estimate for $P(\Pi \mid a_{1:t})$ by coming up with a recursive algorithm for computing \\$P(\Pi, S_t \mid a_{1:t})$. (We can then sum out $S_t$ to get the desired distribution; in this problem we ignore that step.) Write a recursive expression for $P(\Pi, S_t \mid a_{1:t})$ in terms of the CPTs in the Bayes net above. Hint: Think about the forward algorithm.
+We will compute our estimate for $P(\Pi \mid a_{1:t})$ by coming up with a recursive algorithm for computing \\$P(\Pi, S_t \mid a_{1:t})$. (We can then sum out $S_t$ to get the desired distribution; in this problem we ignore that step.) Write a recursive expression for $P(\Pi, S_t \mid a_{1:t})$ in terms of the CPTs of the Bayes net. Hint: Think about the forward algorithm.
 
 \item
-We now try to adapt particle filtering to approximate this value. Each particle will contain a single state $s_t$ and a potential policy $\pi_i$. Write pseudocode for the body of the loop in our adapted particle filtering algorithm. Specifically, write the Elapse Time and Incorporate evidence steps. Remember, we want to approximate $P(\Pi, S_t \mid a_{1:t})$.
+We now try to adapt particle filtering to approximate this value. Each particle will contain a single state $s_t$ and a potential policy $\pi_i$. Write pseudocode for the body of the loop in our adapted particle filtering algorithm. Specifically, write the prediction step, which samples the next state of each particle, and the step that weights the particles by the evidence. Remember, we want to approximate $P(\Pi, S_t \mid a_{1:t})$.
 
 \end{enumerate}
 
@@ -575,7 +548,6 @@ variance of the estimate is no larger than that from the original non-Rao-Blackw
 \quad
 \-\hspace{0.4in}
 \begin{minipage}{3in}
-(c)
 \begin{center}
 \underline{$-d$}
 \-\vspace{10pt}
@@ -617,12 +589,11 @@ In California, whether it rains or not from each day to the next forms a Markov 
 Draw a dynamic Bayes net which encodes this behavior. Use variables $D_{t-1}$, $D_t$, $D_{t+1}$, $R_{t-1}$, $R_t$, and $R_{t+1}$. Assume that on a given day, it is determined whether or not there is a drought before it is determined whether or not it rains that day.
 
 \item
-Draw the CPT for $D_t$ in the above DBN. Fill in the actual numerical probabilities.
+Give the CPT for $D_t$ in the above DBN, with its numerical probabilities.
 
 \item
-Draw the CPT for $R_t$ in the above DBN. Fill in the actual numerical probabilities.
+Give the CPT for $R_t$ in the above DBN, with its numerical probabilities.
 
-\newpage
 Suppose we are observing the weather on a day-to-day basis, but we cannot directly observe whether California is in a drought or not. We want to predict whether or not it will rain on day $t+1$ given observations of whether or not it rained on days 1 through $t$.
 
 \item

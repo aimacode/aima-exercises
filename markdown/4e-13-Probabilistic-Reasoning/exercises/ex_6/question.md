@@ -50,5 +50,5 @@ For the following Bayes nets, add the <i>minimal</i> number of arrows such that 
 <figure id="minb-figure">
   <img src="https://aimacode.github.io/aima-exercises/figures/fa12_final_bayes_nets_empty_3.svg" alt="fa12_final_bayes_nets_empty_3" style="width:45%">
   <img src="https://aimacode.github.io/aima-exercises/figures/fa12_final_bayes_nets_empty.svg" alt="fa12_final_bayes_nets_empty" style="width:45%">
-  <figcaption><center><b>Figure 1: Figure for Exercise <a class="exerciseRef" title="" href="#">13.MINB</a>.</b></center></figcaption>
+  <figcaption><center><b>Figure 1: The nodes of two Bayes nets, (a) and (b), before any arrow is added.</b></center></figcaption>
 </figure>

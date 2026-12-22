@@ -1,6 +1,6 @@
 
 
-Suppose $X$ and $Y$ are <i>independent</i> random variables over the domain $\{1,2,3\}$ with $P(X= 3)=1/6$. Given the following partially specified joint distribution, what are the remaining values? Write your answers as simplified fractions in the blanks.<br>
+Suppose $X$ and $Y$ are <i>independent</i> random variables over the domain $\{1,2,3\}$ with $P(X= 3)=1/6$. Given the following partially specified joint distribution, what are the remaining values?<br>
 
 <div style="text-align:center">
 <table style="border-collapse:collapse; margin:0.5em auto">

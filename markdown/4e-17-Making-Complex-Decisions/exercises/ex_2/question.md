@@ -1,6 +1,6 @@
 
 
-Value iteration:<br>
+Which of the following statements about value iteration are true? Value iteration:<br>
 
 (i) Is a model-free method for finding optimal policies.<br>
 

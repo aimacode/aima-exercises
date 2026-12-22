@@ -7,12 +7,12 @@
 \begin{exercise}{UCTT}%
 In this exercise we explore the application of UCT to Tetris.
 \begin{enumerate}
-\item Create an implementation the Tetris MDP as described in \figref{tetris-figure}.
+\item Create an implementation of the Tetris MDP as described in \figref{tetris-figure}.
 Each action simply places the current piece in any reachable location and orientation.
 \item Estimate the reward for a purely random policy by running rollouts.
 \item Implement a version of UCT (\secref{mcts-section}) suitable for MDPs.
 \item Apply your algorithm to Tetris and measure its performance as a function of the number of rollouts per move,
-assuming a purely random policy for rollouts and a value \(C\eq \sqrt{2}\) for the paramater that controls the exploration/exploitation tradeoff.
+assuming a purely random policy for rollouts and a value \(C\eq \sqrt{2}\) for the parameter that controls the exploration/exploitation tradeoff.
 \item Come up with a better rollout policy and measure its performance as a function of the number of rollouts and CPU time.
 \end{enumerate}
 \end{exercise}
@@ -20,7 +20,7 @@ assuming a purely random policy for rollouts and a value \(C\eq \sqrt{2}\) for t
 
 \begin{exercise}{VAIT}
 
-Value iteration:
+Which of the following statements about value iteration are true? Value iteration:
 \begin{enumerate}[(i)]
 \item Is a model-free method for finding optimal policies.
 \item Is sensitive to local optima.
@@ -32,7 +32,7 @@ Value iteration:
 % name=17.VAIT section=17.2
 
 \begin{exercise}{MDPT}
-Please indicate whether the following statements are true of false
+Indicate whether the following statements are true or false.
 \begin{enumerate}
     \item If the only difference between two MDPs is the value of the discount factor then they must have the same optimal policy.
 
@@ -110,7 +110,7 @@ Mark \emph{all} of the options that are \emph{guaranteed} to be true.
 
 \begin{enumerate}
 \item
-Please indicate if the following statements are true or false.
+Indicate whether the following statements are true or false.
 \begin{enumerate}
 \item
 Let $A$ be the set of all actions and $S$ the set of states for some MDP. Assuming that $|A| \ll |S|$, one iteration of value iteration is generally faster than one iteration of policy iteration that solves a linear system during policy evaluation.
@@ -128,7 +128,7 @@ Suppose that we are performing value iteration on the grid world MDP in \sfigref
 
 \begin{enumerate}
 \item
-What's the optimal values for A and B?
+What are the optimal values of A and B?
 
 \item
 After how many iterations $k$ will we have $V_k(s) = V^*(s)$ for all states $s$? If it never occurs, write ``never".
@@ -156,7 +156,7 @@ For what values of $x$ is it \textit{guaranteed} that our optimal policy $\pi^*$
 For what values of $x$ does value iteration take the \textbf{minimum} number of iterations $k$ to converge to $V^*$ for all states? Write $\infty$ and $-\infty$ if there is no upper or lower bound, respectively.
 
 \item
-Fill the box with value $k$, the \textbf{minimum} number of iterations until $V_k$ has converged to $V^*$ for all states.
+What is the \textbf{minimum} number of iterations $k$ until $V_k$ has converged to $V^*$ for all states?
 
 \end{enumerate}
 
@@ -179,7 +179,7 @@ Consider the following deterministic MDP with 1-dimensional continuous states an
 
 Hence, we would like to maximize a quadratic reward function that rewards small actions and staying close to the origin. In this problem, we will design an optimal agent $\pi_t^*$ and also solve for the optimal agent's value function $V_t^*$ for all timesteps.
 
-By induction, we will show that $V_t^*$ is quadratic. Observe that the base case $t=0$ trivially holds because $V_0^*(s) = 0$ For all parts below, assume that $V_t^*(s) = -p_t s^2$ (Inductive Hypothesis).
+By induction, we will show that $V_t^*$ is quadratic. Observe that the base case $t=0$ trivially holds because $V_0^*(s) = 0$. For all parts below, assume that $V_t^*(s) = -p_t s^2$ (Inductive Hypothesis).
 
 \begin{enumerate}
 \item
@@ -331,7 +331,7 @@ Another way that Ghost can mess with Pacman is by choosing parameters such that 
 continue with the first arm or to switch permanently to a second arm with fixed reward \(\lambda\);
 the other, a \term{restart MDP} \(M^s\), gives one a choice to continue with the first arm or restart the sequence.
 The figure illustrates the construction of \(M^s\) for the case where \(M\) has a deterministic reward sequence
-and just two arms (including the \(\lambda\)-arm). Explain how to construct \(M_s\) when \(M\) has \(k+1\) arms (including the \(\lambda\)-arm)
+and just two arms (including the \(\lambda\)-arm). Explain how to construct \(M^s\) when \(M\) has \(k+1\) arms (including the \(\lambda\)-arm)
 and each arm is a general MRP. Show that the value of \(M^s\) equals the minimum value of \(\lambda\) such that one
 would be indifferent in \(M\) between pulling the best arm and switching to the \(\lambda\)-arm forever.
 \end{exercise}
@@ -344,7 +344,7 @@ and (2) at some point the agent must stop sampling and commit to one of the arms
 and let \(e_1,\ldots,e_N\) be the evidence obtained in the first \(N\) samples, after which the agent stops and commits. Then the
 agent's overall expected utility, assuming it commits to what appears to be the best arm, is given by
 \[
-   E[-cN + max_i E[\mu_i\given e_1,\ldots,e_N]]\ .
+   E[-cN + \max_i E[\mu_i\given e_1,\ldots,e_N]]\ .
 \]
 For parts (a--d) we will assume that the arms are Bernoulli arms, i.e., each sample returns 0 or 1
 and the true utility \(\mu_i\) is the probability that the arm returns a 1 on any given sample.
@@ -382,7 +382,7 @@ It is essentially a combination of the UCT algorithm and a particle filter to re
 about how the POMDP model is implemented; that is, view it as an abstract data type.
 \item For this part, use simple, atomic representations for states and percepts,
 with matrices for transition and sensor models. (See, for example, \secref{hmm-section}.)
-Create a model for the 4x3 POMDP and apply the algorithm to solve it. Measure the POMCP agent's performance as
+Create a model for the \(4\times 3\) POMDP and apply the algorithm to solve it. Measure the POMCP agent's performance as
 a function of the number of particles and the number of rollouts.
 \item Now consider models represented as dynamic decision networks. Apply POMCP to solve
 vacuum worlds with stochastic dirt (see, for example, \figref{vacuum-dbn-figure}),
