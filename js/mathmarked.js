@@ -1,6 +1,7 @@
-// Renders markdown with TeX math: the math is taken out before marked (which
-// would eat its backslashes and underscores), put back after, and typeset by
-// MathJax, since the answers are loaded after the page.
+// Renders markdown with TeX math: the math, and every \$ (a dollar sign), is
+// taken out before marked (which would eat their backslashes and underscores),
+// put back after, and typeset by MathJax, since the answers are loaded after
+// the page.
 // Anyone can submit an answer, and marked keeps raw HTML and javascript:
 // links, so the HTML goes through DOMPurify; without it the answer shows as
 // plain text.
@@ -20,7 +21,9 @@ function renderMarkdownMath(text, node) {
   text = text.replace(/\$\$[\s\S]+?\$\$/g, stash)
              .replace(/(^|[^\\$])(\$(?:\\.|[^$\\\n])+?\$)/g, function (all, pre, m) {
                return pre + stash(m);
-             });
+             })
+             // a \$ left (a dollar sign, not math) keeps its backslash for MathJax
+             .replace(/\\\$/g, stash);
   var md = typeof marked === "function" ? marked : marked.parse;
   var html = md(text).replace(/@@MATH(\d+)@@/g, function (all, i) {
     return escapeHtml(math[Number(i)]);
