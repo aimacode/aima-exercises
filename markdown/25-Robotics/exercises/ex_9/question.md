@@ -8,10 +8,10 @@ robot can execute two kinds of motions:<br>
 -   Rotating in place through a specified angle.<br>
 
 The state of such a robot can be characterized in terms of three
-parameters ${\langle}x,y,\phi$, the x-coordinate and y-coordinate of the
+parameters ${\langle}x,y,\phi {\rangle}$, the x-coordinate and y-coordinate of the
 robot (more precisely, of its center of rotation) and the robot’s
 orientation expressed as the angle from the positive x direction. The
-action “$Roll(D)$” has the effect of changing state ${\langle}x,y,\phi$
+action “$Roll(D)$” has the effect of changing state ${\langle}x,y,\phi {\rangle}$
 to ${\langle}x+D \cos(\phi), y+D \sin(\phi), \phi {\rangle}$, and the
 action $Rotate(\theta)$ has the effect of changing state<br>
 ${\langle}x,y,\phi {\rangle}$ to
