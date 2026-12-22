@@ -3,10 +3,10 @@
 Recall that for a standard HMM the prediction step and the update step of filtering are of the respective forms:<br>
 
 <ul>
-  <li>
+  <li style="list-style:none">
     $P(X_t \mid e_{1:t-1}) = \sum_{x_{t-1}} P(X_t \mid x_{t-1}) P(x_{t-1} \mid e_{1:t-1})$
   </li>
-  <li>
+  <li style="list-style:none">
     $P(X_t \mid e_{1:t}) \propto P(X_t \mid e_{1:t-1}) P(e_t \mid x_t)$
   </li>
 </ul>

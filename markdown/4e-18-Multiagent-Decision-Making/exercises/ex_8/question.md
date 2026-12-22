@@ -12,10 +12,10 @@ $$\begin{array}{l} a \succ_1 b \succ_1 c \\ c \succ_2 b \succ_2 a \end{array}$$
 </blockquote>
 
 <ul>
-  <li>
+  <li style="list-style:none">
     i) Express this scenario as an extensive form game.
   </li>
-  <li>
+  <li style="list-style:none">
     ii) Identify any Subgame Perfect Nash Equilibria.
   </li>
 </ul>

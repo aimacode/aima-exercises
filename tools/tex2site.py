@@ -547,10 +547,11 @@ class Conv:
                 inner=render(ch,1)
                 head=(s.inline(lab)+' ') if lab else ''
                 if inner: inner[0]='    '+head+inner[0].lstrip()
-                lines+=['  <li>']+inner+['  </li>']
+                # an item with its own label, even an empty one, has no bullet
+                lines+=['  <li style="list-style:none">' if lab is not None else '  <li>']+inner+['  </li>']
                 continue
             if name=='description':
-                label=s.inline(lab or '')+': '
+                label=s.inline(lab or '').rstrip(':')+': '
             elif lab is not None: label=s.inline(lab)+' '
             elif o is not None: label=enumlabel(o,num)+' '
             else: label=f'{num}.'.ljust(4)
