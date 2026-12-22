@@ -1,0 +1,10 @@
+---
+layout: exercise
+title: Exercise 13.RMVY
+permalink: /4e/13/RMVY/
+breadcrumb: 4e-13-Probabilistic-Reasoning
+canonical_id: ch4e13ex47
+---
+
+{% include mathjax_support %}
+<div id="hiddden">{% include_relative question.md %}</div>

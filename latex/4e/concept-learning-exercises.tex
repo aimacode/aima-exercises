@@ -1,0 +1,88 @@
+%%%% Exercises of chapter 19, Learning from Examples, that are new in the 4th edition:
+%%%% the questions of the authors' source, without the answers.
+
+%%%% 19.2: Supervised Learning (2 exercises)
+%%%% =======================================
+
+\begin{exercise}{SLDF}
+	Define the following machine-learning terms in your own words
+\begin{enumerate}
+\item Training set
+\item Hypothesis
+\item Bias
+\item Variance
+\end{enumerate}
+\end{exercise}
+% name=19.SLDF section=19.2
+
+\begin{exercise}{SURL}
+	Describe the differences between supervised, unsupervised, and reinforcement learning.
+\end{exercise}
+% name=19.SURL section=19.2
+
+%%%% 19.6: Linear Regression and Classification (1 exercise)
+%%%% =======================================================
+
+\begin{exercise}{NBLC}
+Which of the following are true or false. Briefly justify your answer.
+\begin{enumerate}
+\item In the case of a binary class and all binary features, Naive Bayes is a linear classifier.
+\item Naive Bayes trained using maximum-likelihood parameter estimation is guaranteed not to perform worse if more features are added.
+\item Naive Bayes trained using maximum-likelihood parameter estimation generally performs better on the training set if add-$k$ smoothing is used.
+\end{enumerate}
+\end{exercise}
+% name=19.NBLC section=19.6
+
+%%%% 19.8: Ensemble Learning (1 exercise)
+%%%% ====================================
+
+\begin{exercise}{BBSG}
+	Define the following terms in your own words.
+\begin{enumerate}
+\item Bagging
+\item Boosting
+\item Stacking
+\item Random forest
+\end{enumerate}
+\end{exercise}
+% name=19.BBSG section=19.8
+
+%%%% 19.9: Developing Machine Learning Systems (3 exercises)
+%%%% =======================================================
+
+\begin{exercise}{LRTF}
+	Indicate which of answer(s) in parentheses are correct for each question:
+\begin{enumerate}
+\item For binary class classification, does logistic regression always produce a linear decision boundary? (Yes; No)
+\item You train a linear classifier on 1,000 training points and discover that the training accuracy is only 50\%. Which of the following, if done in isolation, has a good chance of improving your training accuracy? (Add new features; Train on more data; Train on less data)
+\item Does there exist data that is separable with a Gaussian RBF kernel but not with a quadratic kernel? (Yes; No)
+\item Does there exist data that is separable with a linear kernel but not with a quadratic kernel? (Yes; No)
+\item You are training a logistic regression model and you find that your training loss is near 0 but test loss is very high. Which of the following is expected to help to reduce test loss?
+(Increase the training data size;
+Decrease the training data size;
+Increase model complexity;
+Decrease model complexity;
+Train on a combination of your training data and your test data but test only on your test data;
+Conclude that Machine Learning does not work)
+\end{enumerate}
+\end{exercise}
+% name=19.LRTF section=19.9
+
+\begin{exercise}{MLHF}
+	Consider the problem of detecting human faces in images of larger scenes that may contain one or more faces, or no
+	  faces at all.  The specific goal is to identify the \emph{location and size} of each face in an image, rather than merely
+	  determining \emph{whether} a face is present in the image.  Suppose you are given as training data a set of images in which
+	  all of the faces have been labeled (specified as a list of pixel positions for each face).  Describe one approach to
+	  solving this problem using \emph{binary classification} machine learning.  Specify what will serve as training
+	  examples for the binary classification algorithm, and how the binary classifier can be used to detect faces in new
+	  images.  You don't need to specify the specific features or classification algorithm to use.
+\end{exercise}
+% name=19.MLHF section=19.9
+
+\begin{exercise}{ROCV}
+Use a machine learning package to solve a problem of your choosing using data of your choosing.
+Plot a t-SNE map or other visualization of your data, and a ROC curve of your results.
+Experiment with other data exploration tools. What tools were most helpful? What did you learn about the data
+and the results?
+\end{exercise}
+% name=19.ROCV section=19.9

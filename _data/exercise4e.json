@@ -992,7 +992,9 @@
  "ch7ex7": {
   "chapter": 7,
   "title": "Logical Agents",
-  "names": []
+  "names": [
+   "7.PRVM"
+  ]
  },
  "ch7ex8": {
   "chapter": 7,
@@ -1659,7 +1661,9 @@
  "ch10ex1": {
   "chapter": 11,
   "title": "Automated Planning",
-  "names": []
+  "names": [
+   "11.PDDR"
+  ]
  },
  "ch10ex2": {
   "chapter": 11,
@@ -1699,7 +1703,9 @@
  "ch10ex7": {
   "chapter": 11,
   "title": "Automated Planning",
-  "names": []
+  "names": [
+   "11.NEGE"
+  ]
  },
  "ch10ex8": {
   "chapter": 11,
@@ -2751,7 +2757,9 @@
  "ch16ex23": {
   "chapter": 16,
   "title": "Making Simple Decisions",
-  "names": []
+  "names": [
+   "16.VPIX"
+  ]
  },
  "ch16ex24": {
   "chapter": 16,
@@ -3450,7 +3458,9 @@
  "ch23ex3": {
   "chapter": 23,
   "title": "Natural Language Processing",
-  "names": []
+  "names": [
+   "23.VPGR"
+  ]
  },
  "ch23ex4": {
   "chapter": 23,
@@ -3617,7 +3627,9 @@
  "ch24ex6": {
   "chapter": 25,
   "title": "Computer Vision",
-  "names": []
+  "names": [
+   "25.TFCV"
+  ]
  },
  "ch24ex7": {
   "chapter": 25,
@@ -3793,6 +3805,1510 @@
    "27.IMPO"
   ]
  },
+ "ch4e1ex1": {
+  "chapter": 1,
+  "title": "Introduction",
+  "names": [
+   "1.WINT"
+  ],
+  "url": "/4e/1/WINT/"
+ },
+ "ch4e1ex2": {
+  "chapter": 1,
+  "title": "Introduction",
+  "names": [
+   "1.DLAI"
+  ],
+  "url": "/4e/1/DLAI/"
+ },
+ "ch4e1ex3": {
+  "chapter": 1,
+  "title": "Introduction",
+  "names": [
+   "1.DROB"
+  ],
+  "url": "/4e/1/DROB/"
+ },
+ "ch4e1ex4": {
+  "chapter": 1,
+  "title": "Introduction",
+  "names": [
+   "1.JRNL"
+  ],
+  "url": "/4e/1/JRNL/"
+ },
+ "ch4e1ex5": {
+  "chapter": 1,
+  "title": "Introduction",
+  "names": [
+   "1.PRIN"
+  ],
+  "url": "/4e/1/PRIN/"
+ },
+ "ch4e1ex6": {
+  "chapter": 1,
+  "title": "Introduction",
+  "names": [
+   "1.EURG"
+  ],
+  "url": "/4e/1/EURG/"
+ },
+ "ch4e1ex7": {
+  "chapter": 1,
+  "title": "Introduction",
+  "names": [
+   "1.LATM"
+  ],
+  "url": "/4e/1/LATM/"
+ },
+ "ch4e1ex8": {
+  "chapter": 1,
+  "title": "Introduction",
+  "names": [
+   "1.BIAS"
+  ],
+  "url": "/4e/1/BIAS/"
+ },
+ "ch4e1ex9": {
+  "chapter": 1,
+  "title": "Introduction",
+  "names": [
+   "1.SIFI"
+  ],
+  "url": "/4e/1/SIFI/"
+ },
+ "ch4e2ex1": {
+  "chapter": 2,
+  "title": "Intelligent Agents",
+  "names": [
+   "2.DFAG"
+  ],
+  "url": "/4e/2/DFAG/"
+ },
+ "ch4e2ex2": {
+  "chapter": 2,
+  "title": "Intelligent Agents",
+  "names": [
+   "2.AGEX"
+  ],
+  "url": "/4e/2/AGEX/"
+ },
+ "ch4e2ex3": {
+  "chapter": 2,
+  "title": "Intelligent Agents",
+  "names": [
+   "2.KPER"
+  ],
+  "url": "/4e/2/KPER/"
+ },
+ "ch4e2ex4": {
+  "chapter": 2,
+  "title": "Intelligent Agents",
+  "names": [
+   "2.ENVP"
+  ],
+  "url": "/4e/2/ENVP/"
+ },
+ "ch4e2ex5": {
+  "chapter": 2,
+  "title": "Intelligent Agents",
+  "names": [
+   "2.AGPR"
+  ],
+  "url": "/4e/2/AGPR/"
+ },
+ "ch4e4ex1": {
+  "chapter": 4,
+  "title": "Search in Complex Environments",
+  "names": [
+   "4.ASTF"
+  ],
+  "url": "/4e/4/ASTF/"
+ },
+ "ch4e4ex2": {
+  "chapter": 4,
+  "title": "Search in Complex Environments",
+  "names": [
+   "4.SADD"
+  ],
+  "url": "/4e/4/SADD/"
+ },
+ "ch4e5ex1": {
+  "chapter": 5,
+  "title": "Adversarial Search and Games",
+  "names": [
+   "5.AKQP"
+  ],
+  "url": "/4e/5/AKQP/"
+ },
+ "ch4e5ex2": {
+  "chapter": 5,
+  "title": "Adversarial Search and Games",
+  "names": [
+   "5.MMBD"
+  ],
+  "url": "/4e/5/MMBD/"
+ },
+ "ch4e5ex3": {
+  "chapter": 5,
+  "title": "Adversarial Search and Games",
+  "names": [
+   "5.MMTD"
+  ],
+  "url": "/4e/5/MMTD/"
+ },
+ "ch4e5ex4": {
+  "chapter": 5,
+  "title": "Adversarial Search and Games",
+  "names": [
+   "5.ABTF"
+  ],
+  "url": "/4e/5/ABTF/"
+ },
+ "ch4e5ex5": {
+  "chapter": 5,
+  "title": "Adversarial Search and Games",
+  "names": [
+   "5.SUNF"
+  ],
+  "url": "/4e/5/SUNF/"
+ },
+ "ch4e5ex6": {
+  "chapter": 5,
+  "title": "Adversarial Search and Games",
+  "names": [
+   "5.MCTG"
+  ],
+  "url": "/4e/5/MCTG/"
+ },
+ "ch4e5ex7": {
+  "chapter": 5,
+  "title": "Adversarial Search and Games",
+  "names": [
+   "5.KRIG"
+  ],
+  "url": "/4e/5/KRIG/"
+ },
+ "ch4e5ex8": {
+  "chapter": 5,
+  "title": "Adversarial Search and Games",
+  "names": [
+   "5.SGSM"
+  ],
+  "url": "/4e/5/SGSM/"
+ },
+ "ch4e5ex9": {
+  "chapter": 5,
+  "title": "Adversarial Search and Games",
+  "names": [
+   "5.EMXC"
+  ],
+  "url": "/4e/5/EMXC/"
+ },
+ "ch4e5ex10": {
+  "chapter": 5,
+  "title": "Adversarial Search and Games",
+  "names": [
+   "5.EMXP"
+  ],
+  "url": "/4e/5/EMXP/"
+ },
+ "ch4e5ex11": {
+  "chapter": 5,
+  "title": "Adversarial Search and Games",
+  "names": [
+   "5.SGEP"
+  ],
+  "url": "/4e/5/SGEP/"
+ },
+ "ch4e5ex12": {
+  "chapter": 5,
+  "title": "Adversarial Search and Games",
+  "names": [
+   "5.MMXF"
+  ],
+  "url": "/4e/5/MMXF/"
+ },
+ "ch4e5ex13": {
+  "chapter": 5,
+  "title": "Adversarial Search and Games",
+  "names": [
+   "5.LIMG"
+  ],
+  "url": "/4e/5/LIMG/"
+ },
+ "ch4e5ex14": {
+  "chapter": 5,
+  "title": "Adversarial Search and Games",
+  "names": [
+   "5.MENA"
+  ],
+  "url": "/4e/5/MENA/"
+ },
+ "ch4e6ex1": {
+  "chapter": 6,
+  "title": "Constraint Satisfaction Problems",
+  "names": [
+   "6.MDBS"
+  ],
+  "url": "/4e/6/MDBS/"
+ },
+ "ch4e6ex2": {
+  "chapter": 6,
+  "title": "Constraint Satisfaction Problems",
+  "names": [
+   "6.XYAC"
+  ],
+  "url": "/4e/6/XYAC/"
+ },
+ "ch4e6ex3": {
+  "chapter": 6,
+  "title": "Constraint Satisfaction Problems",
+  "names": [
+   "6.CPTF"
+  ],
+  "url": "/4e/6/CPTF/"
+ },
+ "ch4e6ex4": {
+  "chapter": 6,
+  "title": "Constraint Satisfaction Problems",
+  "names": [
+   "6.FUTO"
+  ],
+  "url": "/4e/6/FUTO/"
+ },
+ "ch4e6ex5": {
+  "chapter": 6,
+  "title": "Constraint Satisfaction Problems",
+  "names": [
+   "6.ABCT"
+  ],
+  "url": "/4e/6/ABCT/"
+ },
+ "ch4e6ex6": {
+  "chapter": 6,
+  "title": "Constraint Satisfaction Problems",
+  "names": [
+   "6.CSLS"
+  ],
+  "url": "/4e/6/CSLS/"
+ },
+ "ch4e6ex7": {
+  "chapter": 6,
+  "title": "Constraint Satisfaction Problems",
+  "names": [
+   "6.RCSP"
+  ],
+  "url": "/4e/6/RCSP/"
+ },
+ "ch4e6ex8": {
+  "chapter": 6,
+  "title": "Constraint Satisfaction Problems",
+  "names": [
+   "6.BCTA"
+  ],
+  "url": "/4e/6/BCTA/"
+ },
+ "ch4e6ex9": {
+  "chapter": 6,
+  "title": "Constraint Satisfaction Problems",
+  "names": [
+   "6.CGCS"
+  ],
+  "url": "/4e/6/CGCS/"
+ },
+ "ch4e6ex10": {
+  "chapter": 6,
+  "title": "Constraint Satisfaction Problems",
+  "names": [
+   "6.BCSP"
+  ],
+  "url": "/4e/6/BCSP/"
+ },
+ "ch4e6ex11": {
+  "chapter": 6,
+  "title": "Constraint Satisfaction Problems",
+  "names": [
+   "6.SPCS"
+  ],
+  "url": "/4e/6/SPCS/"
+ },
+ "ch4e7ex1": {
+  "chapter": 7,
+  "title": "Logical Agents",
+  "names": [
+   "7.SQLK"
+  ],
+  "url": "/4e/7/SQLK/"
+ },
+ "ch4e7ex2": {
+  "chapter": 7,
+  "title": "Logical Agents",
+  "names": [
+   "7.PENG"
+  ],
+  "url": "/4e/7/PENG/"
+ },
+ "ch4e7ex3": {
+  "chapter": 7,
+  "title": "Logical Agents",
+  "names": [
+   "7.CNFZ"
+  ],
+  "url": "/4e/7/CNFZ/"
+ },
+ "ch4e7ex4": {
+  "chapter": 7,
+  "title": "Logical Agents",
+  "names": [
+   "7.UNCL"
+  ],
+  "url": "/4e/7/UNCL/"
+ },
+ "ch4e7ex5": {
+  "chapter": 7,
+  "title": "Logical Agents",
+  "names": [
+   "7.DCSP"
+  ],
+  "url": "/4e/7/DCSP/"
+ },
+ "ch4e7ex6": {
+  "chapter": 7,
+  "title": "Logical Agents",
+  "names": [
+   "7.LOGS"
+  ],
+  "url": "/4e/7/LOGS/"
+ },
+ "ch4e7ex7": {
+  "chapter": 7,
+  "title": "Logical Agents",
+  "names": [
+   "7.KBPO"
+  ],
+  "url": "/4e/7/KBPO/"
+ },
+ "ch4e11ex1": {
+  "chapter": 11,
+  "title": "Automated Planning",
+  "names": [
+   "11.APLA"
+  ],
+  "url": "/4e/11/APLA/"
+ },
+ "ch4e12ex1": {
+  "chapter": 12,
+  "title": "Quantifying Uncertainty",
+  "names": [
+   "12.UHIS"
+  ],
+  "url": "/4e/12/UHIS/"
+ },
+ "ch4e12ex2": {
+  "chapter": 12,
+  "title": "Quantifying Uncertainty",
+  "names": [
+   "12.SUMO"
+  ],
+  "url": "/4e/12/SUMO/"
+ },
+ "ch4e12ex3": {
+  "chapter": 12,
+  "title": "Quantifying Uncertainty",
+  "names": [
+   "12.UBRV"
+  ],
+  "url": "/4e/12/UBRV/"
+ },
+ "ch4e12ex4": {
+  "chapter": 12,
+  "title": "Quantifying Uncertainty",
+  "names": [
+   "12.UXYI"
+  ],
+  "url": "/4e/12/UXYI/"
+ },
+ "ch4e12ex5": {
+  "chapter": 12,
+  "title": "Quantifying Uncertainty",
+  "names": [
+   "12.UXYS"
+  ],
+  "url": "/4e/12/UXYS/"
+ },
+ "ch4e12ex6": {
+  "chapter": 12,
+  "title": "Quantifying Uncertainty",
+  "names": [
+   "12.UAIB"
+  ],
+  "url": "/4e/12/UAIB/"
+ },
+ "ch4e12ex7": {
+  "chapter": 12,
+  "title": "Quantifying Uncertainty",
+  "names": [
+   "12.UTAB"
+  ],
+  "url": "/4e/12/UTAB/"
+ },
+ "ch4e12ex8": {
+  "chapter": 12,
+  "title": "Quantifying Uncertainty",
+  "names": [
+   "12.UTFA"
+  ],
+  "url": "/4e/12/UTFA/"
+ },
+ "ch4e12ex9": {
+  "chapter": 12,
+  "title": "Quantifying Uncertainty",
+  "names": [
+   "12.UABC"
+  ],
+  "url": "/4e/12/UABC/"
+ },
+ "ch4e12ex10": {
+  "chapter": 12,
+  "title": "Quantifying Uncertainty",
+  "names": [
+   "12.UEQV"
+  ],
+  "url": "/4e/12/UEQV/"
+ },
+ "ch4e12ex11": {
+  "chapter": 12,
+  "title": "Quantifying Uncertainty",
+  "names": [
+   "12.USRV"
+  ],
+  "url": "/4e/12/USRV/"
+ },
+ "ch4e12ex12": {
+  "chapter": 12,
+  "title": "Quantifying Uncertainty",
+  "names": [
+   "12.USPT"
+  ],
+  "url": "/4e/12/USPT/"
+ },
+ "ch4e12ex13": {
+  "chapter": 12,
+  "title": "Quantifying Uncertainty",
+  "names": [
+   "12.UFPM"
+  ],
+  "url": "/4e/12/UFPM/"
+ },
+ "ch4e12ex14": {
+  "chapter": 12,
+  "title": "Quantifying Uncertainty",
+  "names": [
+   "12.UBRV2"
+  ],
+  "url": "/4e/12/UBRV2/"
+ },
+ "ch4e12ex15": {
+  "chapter": 12,
+  "title": "Quantifying Uncertainty",
+  "names": [
+   "12.UHHT"
+  ],
+  "url": "/4e/12/UHHT/"
+ },
+ "ch4e12ex16": {
+  "chapter": 12,
+  "title": "Quantifying Uncertainty",
+  "names": [
+   "12.NBPC"
+  ],
+  "url": "/4e/12/NBPC/"
+ },
+ "ch4e12ex17": {
+  "chapter": 12,
+  "title": "Quantifying Uncertainty",
+  "names": [
+   "12.FISH"
+  ],
+  "url": "/4e/12/FISH/"
+ },
+ "ch4e12ex18": {
+  "chapter": 12,
+  "title": "Quantifying Uncertainty",
+  "names": [
+   "12.UREC"
+  ],
+  "url": "/4e/12/UREC/"
+ },
+ "ch4e13ex1": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.MRFS"
+  ],
+  "url": "/4e/13/MRFS/"
+ },
+ "ch4e13ex2": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.DAGS"
+  ],
+  "url": "/4e/13/DAGS/"
+ },
+ "ch4e13ex3": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.ABDE"
+  ],
+  "url": "/4e/13/ABDE/"
+ },
+ "ch4e13ex4": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.RMVE"
+  ],
+  "url": "/4e/13/RMVE/"
+ },
+ "ch4e13ex5": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.REVB"
+  ],
+  "url": "/4e/13/REVB/"
+ },
+ "ch4e13ex6": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.MINB"
+  ],
+  "url": "/4e/13/MINB/"
+ },
+ "ch4e13ex7": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.BFSH"
+  ],
+  "url": "/4e/13/BFSH/"
+ },
+ "ch4e13ex8": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.MRBL"
+  ],
+  "url": "/4e/13/MRBL/"
+ },
+ "ch4e13ex9": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.BNTF"
+  ],
+  "url": "/4e/13/BNTF/"
+ },
+ "ch4e13ex10": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.BNCI"
+  ],
+  "url": "/4e/13/BNCI/"
+ },
+ "ch4e13ex11": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.CIBN"
+  ],
+  "url": "/4e/13/CIBN/"
+ },
+ "ch4e13ex12": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.TFBN"
+  ],
+  "url": "/4e/13/TFBN/"
+ },
+ "ch4e13ex13": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.BNNT"
+  ],
+  "url": "/4e/13/BNNT/"
+ },
+ "ch4e13ex14": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.PRRV"
+  ],
+  "url": "/4e/13/PRRV/"
+ },
+ "ch4e13ex15": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.CDBV"
+  ],
+  "url": "/4e/13/CDBV/"
+ },
+ "ch4e13ex16": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.ABCE"
+  ],
+  "url": "/4e/13/ABCE/"
+ },
+ "ch4e13ex17": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.DSEP"
+  ],
+  "url": "/4e/13/DSEP/"
+ },
+ "ch4e13ex18": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.MUMP"
+  ],
+  "url": "/4e/13/MUMP/"
+ },
+ "ch4e13ex19": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.NINE"
+  ],
+  "url": "/4e/13/NINE/"
+ },
+ "ch4e13ex20": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.EDGD"
+  ],
+  "url": "/4e/13/EDGD/"
+ },
+ "ch4e13ex21": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.PABC"
+  ],
+  "url": "/4e/13/PABC/"
+ },
+ "ch4e13ex22": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.GTEN"
+  ],
+  "url": "/4e/13/GTEN/"
+ },
+ "ch4e13ex23": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.DOOM"
+  ],
+  "url": "/4e/13/DOOM/"
+ },
+ "ch4e13ex24": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.BGEN"
+  ],
+  "url": "/4e/13/BGEN/"
+ },
+ "ch4e13ex25": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.BTST"
+  ],
+  "url": "/4e/13/BTST/"
+ },
+ "ch4e13ex26": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.BJNT"
+  ],
+  "url": "/4e/13/BJNT/"
+ },
+ "ch4e13ex27": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.BJTW"
+  ],
+  "url": "/4e/13/BJTW/"
+ },
+ "ch4e13ex28": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.PACL"
+  ],
+  "url": "/4e/13/PACL/"
+ },
+ "ch4e13ex29": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.VETF"
+  ],
+  "url": "/4e/13/VETF/"
+ },
+ "ch4e13ex30": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.ELIM"
+  ],
+  "url": "/4e/13/ELIM/"
+ },
+ "ch4e13ex31": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.ELMU"
+  ],
+  "url": "/4e/13/ELMU/"
+ },
+ "ch4e13ex32": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.SEQE"
+  ],
+  "url": "/4e/13/SEQE/"
+ },
+ "ch4e13ex33": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.ELMO"
+  ],
+  "url": "/4e/13/ELMO/"
+ },
+ "ch4e13ex34": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.TANB"
+  ],
+  "url": "/4e/13/TANB/"
+ },
+ "ch4e13ex35": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.CHEA"
+  ],
+  "url": "/4e/13/CHEA/"
+ },
+ "ch4e13ex36": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.VELT"
+  ],
+  "url": "/4e/13/VELT/"
+ },
+ "ch4e13ex37": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.BPAH"
+  ],
+  "url": "/4e/13/BPAH/"
+ },
+ "ch4e13ex38": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.LATT"
+  ],
+  "url": "/4e/13/LATT/"
+ },
+ "ch4e13ex39": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.CUTS"
+  ],
+  "url": "/4e/13/CUTS/"
+ },
+ "ch4e13ex40": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.WMCX"
+  ],
+  "url": "/4e/13/WMCX/"
+ },
+ "ch4e13ex41": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.BLNK"
+  ],
+  "url": "/4e/13/BLNK/"
+ },
+ "ch4e13ex42": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.XYZS"
+  ],
+  "url": "/4e/13/XYZS/"
+ },
+ "ch4e13ex43": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.HIJK"
+  ],
+  "url": "/4e/13/HIJK/"
+ },
+ "ch4e13ex44": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.DANC"
+  ],
+  "url": "/4e/13/DANC/"
+ },
+ "ch4e13ex45": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.MONY"
+  ],
+  "url": "/4e/13/MONY/"
+ },
+ "ch4e13ex46": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.SMPL"
+  ],
+  "url": "/4e/13/SMPL/"
+ },
+ "ch4e13ex47": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.RMVY"
+  ],
+  "url": "/4e/13/RMVY/"
+ },
+ "ch4e13ex48": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.SMP2"
+  ],
+  "url": "/4e/13/SMP2/"
+ },
+ "ch4e13ex49": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.ZGZG"
+  ],
+  "url": "/4e/13/ZGZG/"
+ },
+ "ch4e13ex50": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.DMND"
+  ],
+  "url": "/4e/13/DMND/"
+ },
+ "ch4e13ex51": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.EFCT"
+  ],
+  "url": "/4e/13/EFCT/"
+ },
+ "ch4e13ex52": {
+  "chapter": 13,
+  "title": "Probabilistic Reasoning",
+  "names": [
+   "13.DOOR"
+  ],
+  "url": "/4e/13/DOOR/"
+ },
+ "ch4e14ex1": {
+  "chapter": 14,
+  "title": "Probabilistic Reasoning over Time",
+  "names": [
+   "14.OBJT"
+  ],
+  "url": "/4e/14/OBJT/"
+ },
+ "ch4e14ex2": {
+  "chapter": 14,
+  "title": "Probabilistic Reasoning over Time",
+  "names": [
+   "14.STAD"
+  ],
+  "url": "/4e/14/STAD/"
+ },
+ "ch4e14ex3": {
+  "chapter": 14,
+  "title": "Probabilistic Reasoning over Time",
+  "names": [
+   "14.LIKL"
+  ],
+  "url": "/4e/14/LIKL/"
+ },
+ "ch4e14ex4": {
+  "chapter": 14,
+  "title": "Probabilistic Reasoning over Time",
+  "names": [
+   "14.HMME"
+  ],
+  "url": "/4e/14/HMME/"
+ },
+ "ch4e14ex5": {
+  "chapter": 14,
+  "title": "Probabilistic Reasoning over Time",
+  "names": [
+   "14.ELPS"
+  ],
+  "url": "/4e/14/ELPS/"
+ },
+ "ch4e14ex6": {
+  "chapter": 14,
+  "title": "Probabilistic Reasoning over Time",
+  "names": [
+   "14.TRFC"
+  ],
+  "url": "/4e/14/TRFC/"
+ },
+ "ch4e14ex7": {
+  "chapter": 14,
+  "title": "Probabilistic Reasoning over Time",
+  "names": [
+   "14.ELEV"
+  ],
+  "url": "/4e/14/ELEV/"
+ },
+ "ch4e14ex8": {
+  "chapter": 14,
+  "title": "Probabilistic Reasoning over Time",
+  "names": [
+   "14.PFTW"
+  ],
+  "url": "/4e/14/PFTW/"
+ },
+ "ch4e14ex9": {
+  "chapter": 14,
+  "title": "Probabilistic Reasoning over Time",
+  "names": [
+   "14.PFCD"
+  ],
+  "url": "/4e/14/PFCD/"
+ },
+ "ch4e14ex10": {
+  "chapter": 14,
+  "title": "Probabilistic Reasoning over Time",
+  "names": [
+   "14.PFHM"
+  ],
+  "url": "/4e/14/PFHM/"
+ },
+ "ch4e14ex11": {
+  "chapter": 14,
+  "title": "Probabilistic Reasoning over Time",
+  "names": [
+   "14.PFNM"
+  ],
+  "url": "/4e/14/PFNM/"
+ },
+ "ch4e14ex12": {
+  "chapter": 14,
+  "title": "Probabilistic Reasoning over Time",
+  "names": [
+   "14.PFDP"
+  ],
+  "url": "/4e/14/PFDP/"
+ },
+ "ch4e14ex13": {
+  "chapter": 14,
+  "title": "Probabilistic Reasoning over Time",
+  "names": [
+   "14.BATT"
+  ],
+  "url": "/4e/14/BATT/"
+ },
+ "ch4e14ex14": {
+  "chapter": 14,
+  "title": "Probabilistic Reasoning over Time",
+  "names": [
+   "14.RBPF"
+  ],
+  "url": "/4e/14/RBPF/"
+ },
+ "ch4e14ex15": {
+  "chapter": 14,
+  "title": "Probabilistic Reasoning over Time",
+  "names": [
+   "14.RAOB"
+  ],
+  "url": "/4e/14/RAOB/"
+ },
+ "ch4e14ex16": {
+  "chapter": 14,
+  "title": "Probabilistic Reasoning over Time",
+  "names": [
+   "14.DRGT"
+  ],
+  "url": "/4e/14/DRGT/"
+ },
+ "ch4e16ex1": {
+  "chapter": 16,
+  "title": "Making Simple Decisions",
+  "names": [
+   "16.188-UTIL"
+  ],
+  "url": "/4e/16/188-UTIL/"
+ },
+ "ch4e16ex2": {
+  "chapter": 16,
+  "title": "Making Simple Decisions",
+  "names": [
+   "16.188-UTPR"
+  ],
+  "url": "/4e/16/188-UTPR/"
+ },
+ "ch4e16ex3": {
+  "chapter": 16,
+  "title": "Making Simple Decisions",
+  "names": [
+   "16.188-PELL"
+  ],
+  "url": "/4e/16/188-PELL/"
+ },
+ "ch4e16ex4": {
+  "chapter": 16,
+  "title": "Making Simple Decisions",
+  "names": [
+   "16.188-INSU"
+  ],
+  "url": "/4e/16/188-INSU/"
+ },
+ "ch4e16ex5": {
+  "chapter": 16,
+  "title": "Making Simple Decisions",
+  "names": [
+   "16.188-VALE"
+  ],
+  "url": "/4e/16/188-VALE/"
+ },
+ "ch4e16ex6": {
+  "chapter": 16,
+  "title": "Making Simple Decisions",
+  "names": [
+   "16.HUNT"
+  ],
+  "url": "/4e/16/HUNT/"
+ },
+ "ch4e16ex7": {
+  "chapter": 16,
+  "title": "Making Simple Decisions",
+  "names": [
+   "16.188-DSEP"
+  ],
+  "url": "/4e/16/188-DSEP/"
+ },
+ "ch4e16ex8": {
+  "chapter": 16,
+  "title": "Making Simple Decisions",
+  "names": [
+   "16.188-VEHI"
+  ],
+  "url": "/4e/16/188-VEHI/"
+ },
+ "ch4e16ex9": {
+  "chapter": 16,
+  "title": "Making Simple Decisions",
+  "names": [
+   "16.188-MONT"
+  ],
+  "url": "/4e/16/188-MONT/"
+ },
+ "ch4e16ex10": {
+  "chapter": 16,
+  "title": "Making Simple Decisions",
+  "names": [
+   "16.OFFS"
+  ],
+  "url": "/4e/16/OFFS/"
+ },
+ "ch4e17ex1": {
+  "chapter": 17,
+  "title": "Making Complex Decisions",
+  "names": [
+   "17.UCTT"
+  ],
+  "url": "/4e/17/UCTT/"
+ },
+ "ch4e17ex2": {
+  "chapter": 17,
+  "title": "Making Complex Decisions",
+  "names": [
+   "17.VAIT"
+  ],
+  "url": "/4e/17/VAIT/"
+ },
+ "ch4e17ex3": {
+  "chapter": 17,
+  "title": "Making Complex Decisions",
+  "names": [
+   "17.MDPT"
+  ],
+  "url": "/4e/17/MDPT/"
+ },
+ "ch4e17ex4": {
+  "chapter": 17,
+  "title": "Making Complex Decisions",
+  "names": [
+   "17.CUGD"
+  ],
+  "url": "/4e/17/CUGD/"
+ },
+ "ch4e17ex5": {
+  "chapter": 17,
+  "title": "Making Complex Decisions",
+  "names": [
+   "17.VALG"
+  ],
+  "url": "/4e/17/VALG/"
+ },
+ "ch4e17ex6": {
+  "chapter": 17,
+  "title": "Making Complex Decisions",
+  "names": [
+   "17.GMDP"
+  ],
+  "url": "/4e/17/GMDP/"
+ },
+ "ch4e17ex7": {
+  "chapter": 17,
+  "title": "Making Complex Decisions",
+  "names": [
+   "17.LQRX"
+  ],
+  "url": "/4e/17/LQRX/"
+ },
+ "ch4e17ex8": {
+  "chapter": 17,
+  "title": "Making Complex Decisions",
+  "names": [
+   "17.DLR"
+  ],
+  "url": "/4e/17/DLR/"
+ },
+ "ch4e17ex9": {
+  "chapter": 17,
+  "title": "Making Complex Decisions",
+  "names": [
+   "17.KATV"
+  ],
+  "url": "/4e/17/KATV/"
+ },
+ "ch4e17ex10": {
+  "chapter": 17,
+  "title": "Making Complex Decisions",
+  "names": [
+   "17.SELC"
+  ],
+  "url": "/4e/17/SELC/"
+ },
+ "ch4e17ex11": {
+  "chapter": 17,
+  "title": "Making Complex Decisions",
+  "names": [
+   "17.POMC"
+  ],
+  "url": "/4e/17/POMC/"
+ },
+ "ch4e18ex1": {
+  "chapter": 18,
+  "title": "Multiagent Decision Making",
+  "names": [
+   "18.GTDF"
+  ],
+  "url": "/4e/18/GTDF/"
+ },
+ "ch4e18ex2": {
+  "chapter": 18,
+  "title": "Multiagent Decision Making",
+  "names": [
+   "18.CCGT"
+  ],
+  "url": "/4e/18/CCGT/"
+ },
+ "ch4e18ex3": {
+  "chapter": 18,
+  "title": "Multiagent Decision Making",
+  "names": [
+   "18.GLDB"
+  ],
+  "url": "/4e/18/GLDB/"
+ },
+ "ch4e18ex4": {
+  "chapter": 18,
+  "title": "Multiagent Decision Making",
+  "names": [
+   "18.SWGT"
+  ],
+  "url": "/4e/18/SWGT/"
+ },
+ "ch4e18ex5": {
+  "chapter": 18,
+  "title": "Multiagent Decision Making",
+  "names": [
+   "18.PIRT"
+  ],
+  "url": "/4e/18/PIRT/"
+ },
+ "ch4e18ex6": {
+  "chapter": 18,
+  "title": "Multiagent Decision Making",
+  "names": [
+   "18.FBPK"
+  ],
+  "url": "/4e/18/FBPK/"
+ },
+ "ch4e18ex7": {
+  "chapter": 18,
+  "title": "Multiagent Decision Making",
+  "names": [
+   "18.XFPS"
+  ],
+  "url": "/4e/18/XFPS/"
+ },
+ "ch4e18ex8": {
+  "chapter": 18,
+  "title": "Multiagent Decision Making",
+  "names": [
+   "18.XFTP"
+  ],
+  "url": "/4e/18/XFTP/"
+ },
+ "ch4e18ex9": {
+  "chapter": 18,
+  "title": "Multiagent Decision Making",
+  "names": [
+   "18.PIRI"
+  ],
+  "url": "/4e/18/PIRI/"
+ },
+ "ch4e18ex10": {
+  "chapter": 18,
+  "title": "Multiagent Decision Making",
+  "names": [
+   "18.TURO"
+  ],
+  "url": "/4e/18/TURO/"
+ },
+ "ch4e18ex11": {
+  "chapter": 18,
+  "title": "Multiagent Decision Making",
+  "names": [
+   "18.CGNE"
+  ],
+  "url": "/4e/18/CGNE/"
+ },
+ "ch4e18ex12": {
+  "chapter": 18,
+  "title": "Multiagent Decision Making",
+  "names": [
+   "18.WVCG"
+  ],
+  "url": "/4e/18/WVCG/"
+ },
+ "ch4e18ex13": {
+  "chapter": 18,
+  "title": "Multiagent Decision Making",
+  "names": [
+   "18.CGOT"
+  ],
+  "url": "/4e/18/CGOT/"
+ },
+ "ch4e18ex14": {
+  "chapter": 18,
+  "title": "Multiagent Decision Making",
+  "names": [
+   "18.LOWG"
+  ],
+  "url": "/4e/18/LOWG/"
+ },
+ "ch4e19ex1": {
+  "chapter": 19,
+  "title": "Learning from Examples",
+  "names": [
+   "19.SLDF"
+  ],
+  "url": "/4e/19/SLDF/"
+ },
+ "ch4e19ex2": {
+  "chapter": 19,
+  "title": "Learning from Examples",
+  "names": [
+   "19.SURL"
+  ],
+  "url": "/4e/19/SURL/"
+ },
+ "ch4e19ex3": {
+  "chapter": 19,
+  "title": "Learning from Examples",
+  "names": [
+   "19.NBLC"
+  ],
+  "url": "/4e/19/NBLC/"
+ },
+ "ch4e19ex4": {
+  "chapter": 19,
+  "title": "Learning from Examples",
+  "names": [
+   "19.BBSG"
+  ],
+  "url": "/4e/19/BBSG/"
+ },
+ "ch4e19ex5": {
+  "chapter": 19,
+  "title": "Learning from Examples",
+  "names": [
+   "19.LRTF"
+  ],
+  "url": "/4e/19/LRTF/"
+ },
+ "ch4e19ex6": {
+  "chapter": 19,
+  "title": "Learning from Examples",
+  "names": [
+   "19.MLHF"
+  ],
+  "url": "/4e/19/MLHF/"
+ },
+ "ch4e19ex7": {
+  "chapter": 19,
+  "title": "Learning from Examples",
+  "names": [
+   "19.ROCV"
+  ],
+  "url": "/4e/19/ROCV/"
+ },
+ "ch4e20ex1": {
+  "chapter": 20,
+  "title": "Learning Probabilistic Models",
+  "names": [
+   "20.MISC.A"
+  ],
+  "url": "/4e/20/MISC.A/"
+ },
+ "ch4e20ex2": {
+  "chapter": 20,
+  "title": "Learning Probabilistic Models",
+  "names": [
+   "20.MISC.F"
+  ],
+  "url": "/4e/20/MISC.F/"
+ },
+ "ch4e20ex3": {
+  "chapter": 20,
+  "title": "Learning Probabilistic Models",
+  "names": [
+   "20.NBSP"
+  ],
+  "url": "/4e/20/NBSP/"
+ },
+ "ch4e20ex4": {
+  "chapter": 20,
+  "title": "Learning Probabilistic Models",
+  "names": [
+   "20.STOP"
+  ],
+  "url": "/4e/20/STOP/"
+ },
+ "ch4e20ex5": {
+  "chapter": 20,
+  "title": "Learning Probabilistic Models",
+  "names": [
+   "20.BNSL"
+  ],
+  "url": "/4e/20/BNSL/"
+ },
+ "ch4e20ex6": {
+  "chapter": 20,
+  "title": "Learning Probabilistic Models",
+  "names": [
+   "20.BOWS"
+  ],
+  "url": "/4e/20/BOWS/"
+ },
+ "ch4e20ex7": {
+  "chapter": 20,
+  "title": "Learning Probabilistic Models",
+  "names": [
+   "20.SPBN"
+  ],
+  "url": "/4e/20/SPBN/"
+ },
+ "ch4e20ex8": {
+  "chapter": 20,
+  "title": "Learning Probabilistic Models",
+  "names": [
+   "20.HNBM"
+  ],
+  "url": "/4e/20/HNBM/"
+ },
+ "ch4e20ex9": {
+  "chapter": 20,
+  "title": "Learning Probabilistic Models",
+  "names": [
+   "20.MISC.B"
+  ],
+  "url": "/4e/20/MISC.B/"
+ },
+ "ch4e20ex10": {
+  "chapter": 20,
+  "title": "Learning Probabilistic Models",
+  "names": [
+   "20.TWIN"
+  ],
+  "url": "/4e/20/TWIN/"
+ },
+ "ch4e20ex11": {
+  "chapter": 20,
+  "title": "Learning Probabilistic Models",
+  "names": [
+   "20.NBLP"
+  ],
+  "url": "/4e/20/NBLP/"
+ },
  "ch4e21ex1": {
   "chapter": 21,
   "title": "Deep Learning",
@@ -3864,5 +5380,317 @@
    "21.188-OFUF"
   ],
   "url": "/4e/21/188-OFUF/"
+ },
+ "ch4e23ex1": {
+  "chapter": 23,
+  "title": "Natural Language Processing",
+  "names": [
+   "23.LPCS"
+  ],
+  "url": "/4e/23/LPCS/"
+ },
+ "ch4e24ex1": {
+  "chapter": 24,
+  "title": "Deep Learning for Natural Language Processing",
+  "names": [
+   "24.WEVZ"
+  ],
+  "url": "/4e/24/WEVZ/"
+ },
+ "ch4e24ex2": {
+  "chapter": 24,
+  "title": "Deep Learning for Natural Language Processing",
+  "names": [
+   "24.WEMD"
+  ],
+  "url": "/4e/24/WEMD/"
+ },
+ "ch4e24ex3": {
+  "chapter": 24,
+  "title": "Deep Learning for Natural Language Processing",
+  "names": [
+   "24.WEAB"
+  ],
+  "url": "/4e/24/WEAB/"
+ },
+ "ch4e24ex4": {
+  "chapter": 24,
+  "title": "Deep Learning for Natural Language Processing",
+  "names": [
+   "24.RNCH"
+  ],
+  "url": "/4e/24/RNCH/"
+ },
+ "ch4e24ex5": {
+  "chapter": 24,
+  "title": "Deep Learning for Natural Language Processing",
+  "names": [
+   "24.RNTF"
+  ],
+  "url": "/4e/24/RNTF/"
+ },
+ "ch4e24ex6": {
+  "chapter": 24,
+  "title": "Deep Learning for Natural Language Processing",
+  "names": [
+   "24.RNPS"
+  ],
+  "url": "/4e/24/RNPS/"
+ },
+ "ch4e24ex7": {
+  "chapter": 24,
+  "title": "Deep Learning for Natural Language Processing",
+  "names": [
+   "24.RNTC"
+  ],
+  "url": "/4e/24/RNTC/"
+ },
+ "ch4e24ex8": {
+  "chapter": 24,
+  "title": "Deep Learning for Natural Language Processing",
+  "names": [
+   "24.YAMS"
+  ],
+  "url": "/4e/24/YAMS/"
+ },
+ "ch4e24ex9": {
+  "chapter": 24,
+  "title": "Deep Learning for Natural Language Processing",
+  "names": [
+   "24.SSMT"
+  ],
+  "url": "/4e/24/SSMT/"
+ },
+ "ch4e24ex10": {
+  "chapter": 24,
+  "title": "Deep Learning for Natural Language Processing",
+  "names": [
+   "24.SSOP"
+  ],
+  "url": "/4e/24/SSOP/"
+ },
+ "ch4e24ex11": {
+  "chapter": 24,
+  "title": "Deep Learning for Natural Language Processing",
+  "names": [
+   "24.PRCV"
+  ],
+  "url": "/4e/24/PRCV/"
+ },
+ "ch4e24ex12": {
+  "chapter": 24,
+  "title": "Deep Learning for Natural Language Processing",
+  "names": [
+   "24.TRMT"
+  ],
+  "url": "/4e/24/TRMT/"
+ },
+ "ch4e24ex13": {
+  "chapter": 24,
+  "title": "Deep Learning for Natural Language Processing",
+  "names": [
+   "24.TRSW"
+  ],
+  "url": "/4e/24/TRSW/"
+ },
+ "ch4e24ex14": {
+  "chapter": 24,
+  "title": "Deep Learning for Natural Language Processing",
+  "names": [
+   "24.TFTR"
+  ],
+  "url": "/4e/24/TFTR/"
+ },
+ "ch4e24ex15": {
+  "chapter": 24,
+  "title": "Deep Learning for Natural Language Processing",
+  "names": [
+   "24.TFWV"
+  ],
+  "url": "/4e/24/TFWV/"
+ },
+ "ch4e24ex16": {
+  "chapter": 24,
+  "title": "Deep Learning for Natural Language Processing",
+  "names": [
+   "24.SOQA"
+  ],
+  "url": "/4e/24/SOQA/"
+ },
+ "ch4e24ex17": {
+  "chapter": 24,
+  "title": "Deep Learning for Natural Language Processing",
+  "names": [
+   "24.SOGP"
+  ],
+  "url": "/4e/24/SOGP/"
+ },
+ "ch4e24ex18": {
+  "chapter": 24,
+  "title": "Deep Learning for Natural Language Processing",
+  "names": [
+   "24.GPMM"
+  ],
+  "url": "/4e/24/GPMM/"
+ },
+ "ch4e25ex1": {
+  "chapter": 25,
+  "title": "Computer Vision",
+  "names": [
+   "25.CVDT"
+  ],
+  "url": "/4e/25/CVDT/"
+ },
+ "ch4e25ex2": {
+  "chapter": 25,
+  "title": "Computer Vision",
+  "names": [
+   "25.OTCV"
+  ],
+  "url": "/4e/25/OTCV/"
+ },
+ "ch4e25ex3": {
+  "chapter": 25,
+  "title": "Computer Vision",
+  "names": [
+   "25.DOFC"
+  ],
+  "url": "/4e/25/DOFC/"
+ },
+ "ch4e25ex4": {
+  "chapter": 25,
+  "title": "Computer Vision",
+  "names": [
+   "25.FTCL"
+  ],
+  "url": "/4e/25/FTCL/"
+ },
+ "ch4e25ex5": {
+  "chapter": 25,
+  "title": "Computer Vision",
+  "names": [
+   "25.WALZ"
+  ],
+  "url": "/4e/25/WALZ/"
+ },
+ "ch4e25ex6": {
+  "chapter": 25,
+  "title": "Computer Vision",
+  "names": [
+   "25.CLIM"
+  ],
+  "url": "/4e/25/CLIM/"
+ },
+ "ch4e25ex7": {
+  "chapter": 25,
+  "title": "Computer Vision",
+  "names": [
+   "25.CVML"
+  ],
+  "url": "/4e/25/CVML/"
+ },
+ "ch4e25ex8": {
+  "chapter": 25,
+  "title": "Computer Vision",
+  "names": [
+   "25.YOLO"
+  ],
+  "url": "/4e/25/YOLO/"
+ },
+ "ch4e25ex9": {
+  "chapter": 25,
+  "title": "Computer Vision",
+  "names": [
+   "25.MAPV"
+  ],
+  "url": "/4e/25/MAPV/"
+ },
+ "ch4e25ex10": {
+  "chapter": 25,
+  "title": "Computer Vision",
+  "names": [
+   "25.CNTN"
+  ],
+  "url": "/4e/25/CNTN/"
+ },
+ "ch4e25ex11": {
+  "chapter": 25,
+  "title": "Computer Vision",
+  "names": [
+   "25.IMLB"
+  ],
+  "url": "/4e/25/IMLB/"
+ },
+ "ch4e25ex12": {
+  "chapter": 25,
+  "title": "Computer Vision",
+  "names": [
+   "25.ODED"
+  ],
+  "url": "/4e/25/ODED/"
+ },
+ "ch4e25ex13": {
+  "chapter": 25,
+  "title": "Computer Vision",
+  "names": [
+   "25.STYT"
+  ],
+  "url": "/4e/25/STYT/"
+ },
+ "ch4e25ex14": {
+  "chapter": 25,
+  "title": "Computer Vision",
+  "names": [
+   "25.CRWD"
+  ],
+  "url": "/4e/25/CRWD/"
+ },
+ "ch4e27ex1": {
+  "chapter": 27,
+  "title": "Philosophy, Ethics, and Safety of AI",
+  "names": [
+   "27.WEAP"
+  ],
+  "url": "/4e/27/WEAP/"
+ },
+ "ch4e27ex2": {
+  "chapter": 27,
+  "title": "Philosophy, Ethics, and Safety of AI",
+  "names": [
+   "27.FAIR"
+  ],
+  "url": "/4e/27/FAIR/"
+ },
+ "ch4e27ex3": {
+  "chapter": 27,
+  "title": "Philosophy, Ethics, and Safety of AI",
+  "names": [
+   "27.3REV"
+  ],
+  "url": "/4e/27/3REV/"
+ },
+ "ch4e27ex4": {
+  "chapter": 27,
+  "title": "Philosophy, Ethics, and Safety of AI",
+  "names": [
+   "27.NRGY"
+  ],
+  "url": "/4e/27/NRGY/"
+ },
+ "ch4e27ex5": {
+  "chapter": 27,
+  "title": "Philosophy, Ethics, and Safety of AI",
+  "names": [
+   "27.CYBG"
+  ],
+  "url": "/4e/27/CYBG/"
+ },
+ "ch4e28ex1": {
+  "chapter": 28,
+  "title": "The Future of AI",
+  "names": [
+   "28.FUTP"
+  ],
+  "url": "/4e/28/FUTP/"
  }
 }

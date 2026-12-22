@@ -1,0 +1,636 @@
+%%%% Exercises of chapter 14, Probabilistic Reasoning over Time, that are new in the 4th edition:
+%%%% the questions of the authors' source, without the answers.
+
+%%%% 14.2: Inference in Temporal Models (3 exercises)
+%%%% ================================================
+
+\begin{exercise}{OBJT}
+
+%%% Origin: \begin{verbatim}fa17_midterm2_probability\end{verbatim}
+
+Suppose that an object is moving according to the following transition model:
+
+\begin{center}
+\begin{tikzpicture}[xscale=3]
+\tikzset{every path/.style={->,>=triangle 45}};
+\node[draw,circle] (A) at (0,0) {$A$};
+\node[draw,circle] (B) at (1,0) {$B$};
+\node[draw,circle] (C) at (2,0) {$C$};
+\path[->]
+  (A) edge[loop above,looseness=30] node {$p$} (A)
+  (B) edge[loop above,looseness=30] node {$q$} (B)
+  (C) edge[loop above,looseness=30] node {$1$} (C)
+  (A) edge node[midway,above] {$1-p$} (B)
+  (B) edge node[midway,above] {$1-q$} (C)
+;
+\end{tikzpicture}
+\end{center}
+
+Here, $0 < p < 1$ and $0 < q < 1$ are arbitrary probabilities. At time 0, the object is known to be in state $A$.
+
+\begin{enumerate}
+\item  What is the probability that the object is in $A$ at time $n\geq 0$?
+\item  What is the probability that the object first reaches $B$ at time $n\geq 1$?
+\item  What is the probability that the object is in $B$ at time $n\geq 1$?
+\item  What is the probability that the object first reaches $C$ at time $n\geq 2$?
+\item  What is the probability that the object is in $C$ at time $n\geq 2$?
+\end{enumerate}
+\end{exercise}
+% name=14.OBJT section=14.2
+
+\begin{exercise}{STAD}
+Consider a Markov chain with 3 states and transition probabilities as shown below:
+
+\begin{center}
+\begin{tikzpicture}[scale=0.2]
+\tikzstyle{every node}+=[inner sep=0pt]
+\draw [black] (15.8,-30) circle (3);
+\draw (15.8,-30) node {$A$};
+\draw [black] (31.5,-29.8) circle (3);
+\draw (31.5,-29.8) node {$B$};
+\draw [black] (45.8,-29.7) circle (3);
+\draw (45.8,-29.7) node {$C$};
+\draw [black] (18.583,-28.888) arc (107.00729:74.4524:18.031);
+\fill [black] (28.69,-28.76) -- (28.05,-28.06) -- (27.79,-29.03);
+\draw (23.62,-27.57) node [above] {$0.75$};
+\draw [black] (34.189,-28.484) arc (109.70483:71.09649:13.468);
+\fill [black] (43.09,-28.42) -- (42.5,-27.69) -- (42.17,-28.64);
+\draw (38.63,-27.18) node [above] {$0.25$};
+\draw [black] (28.9,-31.284) arc (-66.60853:-111.93178:13.579);
+\fill [black] (18.44,-31.42) -- (18.99,-32.18) -- (19.37,-31.25);
+\draw (23.69,-32.93) node [below] {$0.75$};
+\draw [black] (43.056,-30.899) arc (-72.23038:-106.96829:14.731);
+\fill [black] (34.26,-30.96) -- (34.88,-31.67) -- (35.17,-30.72);
+\draw (38.66,-32.11) node [below] {$0.5$};
+\draw [black] (13.12,-31.323) arc (-36:-324:2.25);
+\draw (8.55,-30) node [left] {$0.25$};
+\fill [black] (13.12,-28.68) -- (12.77,-27.8) -- (12.18,-28.61);
+\draw [black] (48.48,-28.377) arc (144:-144:2.25);
+\draw (53.05,-29.7) node [right] {$0.5$};
+\fill [black] (48.48,-31.02) -- (48.83,-31.9) -- (49.42,-31.09);
+\end{tikzpicture}
+\end{center}
+
+Compute the stationary distribution. That is, compute $P_\infty(A), P_\infty(B), P_\infty(C)$.
+\end{exercise}
+% name=14.STAD section=14.2
+
+\begin{exercise}{LIKL}%
+Computing the evidence likelihood \(L_{1:t} \eq P(\e_{1:t})\) in a temporal sequence can be done
+using a recursive computation similar to the filtering algorithm. Show that the
+\term{likelihood message} \(\bell_{1:t}(\X_t)\eq \pv(\X_t,\e_{1:t})\) satisfies
+the same recursive relationship as the filtering message; that is,
+\[
+  \bell_{1:t+1} = \noprog{Forward}(\bell_{1:t},\e_{t+1})\,.
+\]
+\end{exercise}
+% name=14.LIKL section=14.2
+
+%%%% 14.3: Hidden Markov Models (4 exercises)
+%%%% ========================================
+
+\begin{exercise}{HMME}
+Consider an HMM with state variables $\{X_i\} $ and emission variables $\{Y_i\}$.
+\begin{truefalse}
+    $X_i$ is always conditionally independent of $Y_{i+1}$ given $X_{i+1}$.
+\end{truefalse}
+\begin{truefalse}
+    There exists an HMM where $X_i$ is conditionally independent of $Y_i$ given $X_{i+1}$.
+\end{truefalse}
+\begin{truefalse}
+    If $Y_i  = X_i$ with probability $1$, and the state space is of size $k$, then the most efficient algorithm for computing $p(X_t | y_1 \cdots, y_t)$ takes $O(k)$ or less time.
+\end{truefalse}
+\end{exercise}
+% name=14.HMME section=14.3
+
+\begin{exercise}{ELPS}
+
+%Origin: \begin{verbatim}sp14_final_hmm\end{verbatim}
+
+Recall that for a standard HMM the Elapse Time update and the
+Observation update are of the respective forms:
+\begin{itemize}
+\item[] $P(X_t \mid e_{1:t-1}) = \sum_{x_{t-1}} P(X_t \mid x_{t-1})
+  P(x_{t-1} \mid e_{1:t-1})$
+\item[] $P(X_t \mid e_{1:t}) \propto P(X_t \mid e_{1:t-1}) P(e_t \mid x_t)$
+\end{itemize}
+
+We now consider the following two HMM-like models:
+
+\begin{tabular}{cccc}
+\begin{minipage}[]{0.4\textwidth}
+\begin{center}
+\tikz{
+\node[latent] (X1) {$X_1$};
+\node[latent,xshift=2cm] (X2) {$X_2$};
+\node[latent,xshift=4cm] (X3) {$X_3$};
+\node[latent, xshift=-1cm, yshift=-1cm] (Z1) {$Z_1$};
+\node[latent,xshift=1cm, yshift=-1cm] (Z2) {$Z_2$};
+\node[latent,xshift=3cm,, yshift=-1cm] (Z3) {$Z_3$};
+\node[obs, yshift=-2cm] (E1) {$E_1$};
+\node[obs, yshift=-2cm, xshift=2cm] (E2) {$E_2$};
+\node[obs, yshift=-2cm, xshift=4cm] (E3) {$E_3$};
+\edge{X1}{E1}
+\edge{X2}{E2}
+\edge{X3}{E3}
+\edge{X1}{X2}
+\edge{X2}{X3}
+\edge{Z1}{E1}
+\edge{Z1}{X2}
+\edge{Z2}{E2}
+\edge{Z2}{X3}
+\edge{Z3}{E3}
+}
+\end{center}
+\end{minipage}
+ & $\cdots$ \hspace{.2in} &
+
+\begin{minipage}[]{0.4\textwidth}
+\begin{center}
+\tikz{
+\node[latent] (X1) {$X_1$};
+\node[latent,xshift=2cm] (X2) {$X_2$};
+\node[latent,xshift=4cm] (X3) {$X_3$};
+\node[latent, xshift=-1cm, yshift=-1cm] (Z1) {$Z_1$};
+\node[latent,xshift=1cm, yshift=-1cm] (Z2) {$Z_2$};
+\node[latent,xshift=3cm,, yshift=-1cm] (Z3) {$Z_3$};
+\node[obs, yshift=-2cm] (E1) {$E_1$};
+\node[obs, yshift=-2cm, xshift=2cm] (E2) {$E_2$};
+\node[obs, yshift=-2cm, xshift=4cm] (E3) {$E_3$};
+\edge{Z1}{X1}
+\edge{X1}{E1}
+\edge{X2}{E2}
+\edge{X3}{E3}
+\edge{X1}{X2}
+\edge{X2}{X3}
+\edge{E1}{Z2}
+\edge{E2}{Z3}
+\edge{Z2}{X2}
+\edge{Z3}{X3}
+\edge{Z1}{E1}
+\edge{Z2}{E2}
+\edge{Z3}{E3}
+}
+\end{center}
+\end{minipage}
+
+&
+$\cdots$
+\\
+(i) & & (ii) &
+\end{tabular}
+
+Derive the modified Elapse Time update and the modified Observation update that
+correctly compute the beliefs from the quantities that are available
+in the Bayes' Net.
+
+\end{exercise}
+% name=14.ELPS section=14.3
+
+\begin{figure}
+    \centering
+
+\begin{tikzpicture}[x = 10ex, y= 9ex,
+        every node/.style={circle,draw, minimum size = 7ex },
+        every path/.style={->, thick}
+]
+    \node[draw=none] (nx1) at (0,0) {\ldots};
+    \node (nx2) at (1.5,0) {$X_{t-1}$};
+    \node (nx3) at (3.5,0) {$X_t$};
+    \node (nx4) at (5.5,0) {$X_{t+1}$};
+    \node[draw=none] (nx5) at (7,0) {\ldots};
+    \node[draw=none] (ns1) at (0,-1) {\ldots};
+    \node[fill=lightgray] (ns2) at (1,-1) {$S_{t-1}$};
+    \node[fill=lightgray] (ng2) at (2,-1) {$G_{t-1}$};
+    \node[fill=lightgray] (ns3) at (3,-1) {$S_{t}$};
+    \node[fill=lightgray] (ng3) at (4,-1) {$G_{t}$};
+    \node[fill=lightgray] (ns4) at (5,-1) {$S_{t+1}$};
+    \node[fill=lightgray] (ng4) at (6,-1) {$G_{t+1}$};
+    \node[draw=none] (ns5) at (7,-1) {\ldots};
+
+    \draw (nx1) -- (nx2);
+    \draw (nx2) -- (nx3);
+    \draw (nx3) -- (nx4);
+    \draw (nx4) -- (nx5);
+    \draw (nx2) -- (ns2);
+    \draw (nx2) -- (ng2);
+    \draw (nx3) -- (ns3);
+    \draw (nx3) -- (ng3);
+    \draw (nx4) -- (ns4);
+    \draw (nx4) -- (ng4);
+    \draw (nx1) -- (ns2);
+    \draw (nx2) -- (ns3);
+    \draw (nx3) -- (ns4);
+    \draw (nx4) -- (ns5);
+\end{tikzpicture}
+    \scaption{HMM for \exref{14.TRFC}.}
+    \label{trfc-figure}
+\end{figure}
+
+\begin{exercise}{TRFC}
+
+%Origin: \begin{verbatim}sp15_midterm2_hmm\end{verbatim}
+
+Transportation researchers are trying to improve traffic in the city but, in order to do that, they first need to estimate the location of each of the cars in the city. They need our help to model this problem as an inference problem of an HMM. For this question, assume that only \textit{one} car is being modeled.
+
+\begin{enumerate}
+\item
+We define the variables as follows: $X$, the location of the car; $S$, the noisy location of the car from the signal strength at a nearby cell phone tower; and $G$, the noisy location of the car from GPS. In our HMM model \sfigref{trfc-figure}, the signal-dependent location $S_t$ not only depends on the current state $X_t$ but also depends on the previous state $X_{t-1}$.
+
+We want to compute the belief $P(x_t|s_{1:t}, g_{1:t})$. In
+this part we consider an update that combines the dynamics and observation update in a \textit{single} update. Complete the \textbf{forward update} expression by filling in the expression of the form:
+\begin{equation*}
+    P(x_t|s_{1:t}, g_{1:t}) = \underline{\makebox[18ex][c]{}}  \quad P(x_{t-1}|s_{1:t-1}, g_{1:t-1}).
+\end{equation*}
+
+\item
+We consider extending the Viterbi algorithm for the HMM from the previous part.
+We want to find the most likely sequence of states $X_{1:T}$ given the sequence of observations $s_{1:T}$ and $g_{1:T}$. Find the dynamic programming update for $t>1$ for the modified HMM of the following form:
+\begin{equation*}
+    m_t[x_t] = \underline{\makebox[16ex][c]{}} \quad m_{t-1}[x_{t-1}].
+\end{equation*}
+
+\end{enumerate}
+\end{exercise}
+% name=14.TRFC section=14.3
+
+\begin{figure}
+    \centering
+	\begin{tikzpicture}[
+	    floor/.style={shape=rectangle, draw, node distance=-1pt, minimum width = 10em, minimum height = 1.5 em, line width=1pt},
+	    elev/.style={shape=rectangle, draw, node distance=-1pt, minimum height = 1.5em, minimum width = 1.5em, line width=1pt, color=gray},
+        shaft/.style={shape=rectangle, draw, node distance=-1pt, minimum height = 9em, minimum width = 2em, line width=1pt},
+        sensor/.style={shape=rectangle, draw, node distance=-1pt, minimum width = 2em, line width=1pt, color = gray}
+		]
+
+		\node[floor, label = Floors] (1) {m-1};
+		\node[floor, below=of 1] (2) {m-2};
+		\node[floor, below=3em of 2] (3) {1};
+		\node[floor, below=of 3] (0) {0};
+		\node[elev, left=0.2em of 3] (e) {E};
+		\node at ($(2)!.5!(3)$) (dots) {\vdots};
+		\node[shaft, left=4.5em of dots] (sh) {};
+		\node[sensor, above=of sh] (se) {S};
+		\draw [dashed, color = gray] (se) -- (e);
+	\end{tikzpicture}
+    \scaption{Disney Tower for \exref{14.ELEV}.}
+    \label{elev-figure}
+\end{figure}
+
+\begin{exercise}{ELEV}
+
+%Origin: \begin{verbatim}su19_final_mike_hmm_elevator\end{verbatim}
+Assume the elevator of the Disney Tower of Terror $E$ follows a Markovian process and has $m$ floors at which it can stop. In the dead of night, you install a sensor $S$ at the top of the shaft that gives approximate distance measurements, quantized into $n$ different distance bins. Assume that the elevator stops at $T$ floors as part of the ride and the initial distribution of the elevator is uniform over the $m$ floors as shown in \sfigref{elev-figure}.
+
+You want to know the most probable sequence of (hidden) states $X_{1:T}$ given your observations $y_{1:T}$ from the sensor, so you turn to the Viterbi algorithm, which performs the following update at each step:
+
+\begin{align*}
+    m_t[x_t] &= P(y_t | x_t) \max_{x_{t-1}} \left[ P(x_t | x_{t-1}) m_{t-1}[x_{t-1}]\right] \\
+    a_t[x_t] &= \arg \max_{x_{t-1}} m_{t-1}[x_{t-1}]
+\end{align*}
+
+\begin{enumerate}
+\item
+What is the runtime and space complexity of the Viterbi algorithm to determine all previous states for this scenario?
+
+\item
+If we only want to determine the previous $K$ states, what is the runtime and space complexity of the Viterbi algorithm to determine the previous $K$ states?
+
+\item Suppose you instead only wish to determine the current distribution (at time $T$) for the elevator, given your $T$ observations, so you use the forward algorithm, with update step shown here:
+\begin{align*}
+    P(X_t | y_t) &\propto P(y_t | x_t) \sum_{x_{t-1}} P(X_t | x_{t-1}) P(x_{t-1}, y_{0:t-1})
+\end{align*}
+Additionally, from your previous analysis, you note that there are some states which are unreachable from others (e.g., the elevator cannot travel from the top floor to the bottom in a single timestep). Specifically, from each state, there are between $G/2$ and $G$ states which can be reached in the next timestep, where $G < m$. What is the runtime and space complexity for the forward algorithm to estimate the current state at time $T$, assuming we ignore states that cannot be reached in each update?
+
+\item
+Suppose you decide to use a particle filter instead of the forward algorithm. What is the runtime of a particle filter with $P$ particles?
+
+\end{enumerate}
+\end{exercise}
+% name=14.ELEV section=14.3
+
+%%%% 14.4: Particle Filtering (5 exercises)
+%%%% ======================================
+
+\begin{exercise}{PFTW}
+  Consider two particle filtering implementations:\\
+    \textbf{Implementation 1:} Initialize particles by sampling from initial state distribution and assigning uniform weights.
+        \begin{enumerate}[1.]
+            \item Propagate particles, retaining weights
+            \item Resample according to weights
+            \item Weight according to observations
+        \end{enumerate}
+    \textbf{Implementation 2:} Initialize particles by sampling from initial state distribution.
+        \begin{enumerate}[1.]
+            \item Propagate unweighted particles
+            \item Weight according to observations
+            \item Resample according to weights
+        \end{enumerate}
+
+  \begin{truefalse}
+    Implementation 2 will typically provide a better approximation of the estimated distribution than implementation 1.
+  \end{truefalse}
+  \begin{truefalse}
+    If the transition model is deterministic then both implementations provide equally good estimates of the distribution.
+  \end{truefalse}
+  \begin{truefalse}
+    If the observation model is deterministic then both implementations provide equally good estimates of the distribution.
+  \end{truefalse}
+\end{exercise}
+% name=14.PFTW section=14.4
+
+\begin{exercise}{PFCD}
+  \begin{truefalse}
+    With a deterministic transition model and a stochastic observation model, as time goes to infinity, when running a
+    particle filter we will end up with all identical particles.
+  \end{truefalse}
+  \begin{truefalse}
+    With a deterministic observation model, all particles might end up having zero weight.
+  \end{truefalse}
+  \begin{truefalse}
+    It is possible to use particle filtering when the
+  state space is continuous.
+  \end{truefalse}
+  \begin{truefalse}
+    It is possible to use particle filtering when the
+  state space is discrete.
+  \end{truefalse}
+  \begin{truefalse}
+    As the number of particles goes to infinity,
+  particle filtering will represent the same probability distribution that
+  you'd get by using exact inference.
+  \end{truefalse}
+  \begin{truefalse}
+    Particle filtering can represent a flat distribution (i.e.\ uniform) with fewer particles than it would need for a more concentrated distribution (i.e.\ Gaussian).
+  \end{truefalse}
+\end{exercise}
+% name=14.PFCD section=14.4
+
+\begin{exercise}{PFHM}
+In which settings is particle filtering better than exact HMM inference?
+\begin{itemize}
+    \item Large vs. Small state spaces.
+    \item Prioritizing runtime vs. accuracy.
+\end{itemize}
+\end{exercise}
+% name=14.PFHM section=14.4
+
+\begin{exercise}{PFNM}
+Consider an HMM with $T$ timesteps, hidden state variables $X_1, \ldots X_T$, and observed variables $E_1, \ldots E_T$. Let $S$ be the number of possible states for each hidden state variable $X$.
+We want to compute (with the forward algorithm) or estimate (with particle filtering) $P(X_T \mid E_1=e_1, \ldots E_T=e_T)$. How many particles, in terms of $S$ and $T$, would it take for particle filtering to have the same time complexity as the forward algorithm? You can assume that, in particle filtering, each sampling step can be done in constant time for a single particle (though this is not necessarily the case in reality).
+\end{exercise}
+% name=14.PFNM section=14.4
+
+\tikzstyle{every node}+=[inner sep=0pt]
+
+\begin{figure}
+    \centering
+
+\begin{center}
+\begin{tikzpicture}[scale=0.2]
+\tikzstyle{every node}+=[inner sep=0pt]
+\draw [black] (26.5,-12) circle (3);
+\draw (26.5,-12) node {$\Pi$};
+\draw [black] (19.1,-23.9) circle (3);
+\draw (19.1,-23.9) node {$s_{t-1}$};
+\draw [black] (31.6,-23.9) circle (3);
+\draw (31.6,-23.9) node {$s_t$};
+\draw [black] (43.7,-23.9) circle (3);
+\draw (43.7,-23.9) node {$s_{t+1}$};
+\draw [black,fill=gray!30] (19.1,-36) circle (3);
+\draw (19.1,-36) node {$a_{t-1}$};
+\draw [black,fill=gray!30] (31.6,-36) circle (3);
+\draw (31.6,-36) node {$a_t$};
+\draw [black,fill=gray!30] (43.7,-36) circle (3);
+\draw (43.7,-36) node {$a_{t+1}$};
+\draw [white] (55.6,-23.9) circle (3);
+\draw (55.6,-23.9) node {$\cdots$};
+\draw [white] (6.6,-23.9) circle (3);
+\draw (6.6,-23.9) node {$\cdots$};
+\draw [white] (6.6,-36) circle (3);
+\draw (6.6,-36) node {$\cdots$};
+\draw [white] (55.6,-36) circle (3);
+\draw (55.6,-36) node {$\cdots$};
+\draw [black] (26.062,-14.968) arc (-9.5715:-24.70105:72.866);
+\fill [black] (20.41,-33.3) -- (21.2,-32.78) -- (20.29,-32.37);
+\draw [black] (30.264,-33.315) arc (-155.53088:-180.47532:43.356);
+\fill [black] (30.26,-33.31) -- (30.39,-32.38) -- (29.48,-32.79);
+\draw [black] (28.895,-13.806) arc (51.05213:20.20369:44.745);
+\fill [black] (42.76,-33.15) -- (42.95,-32.23) -- (42.01,-32.57);
+\draw [black] (34.6,-23.9) -- (40.7,-23.9);
+\fill [black] (40.7,-23.9) -- (39.9,-23.4) -- (39.9,-24.4);
+\draw [black] (33.72,-33.88) -- (41.58,-26.02);
+\fill [black] (41.58,-26.02) -- (40.66,-26.23) -- (41.37,-26.94);
+\draw [black] (31.6,-26.9) -- (31.6,-33);
+\fill [black] (31.6,-33) -- (32.1,-32.2) -- (31.1,-32.2);
+\draw [black] (43.7,-26.9) -- (43.7,-33);
+\fill [black] (43.7,-33) -- (44.2,-32.2) -- (43.2,-32.2);
+\draw [black] (19.1,-26.9) -- (19.1,-33);
+\fill [black] (19.1,-33) -- (19.6,-32.2) -- (18.6,-32.2);
+\draw [black] (21.26,-33.91) -- (29.44,-25.99);
+\fill [black] (29.44,-25.99) -- (28.52,-26.18) -- (29.22,-26.9);
+\draw [black] (22.1,-23.9) -- (28.6,-23.9);
+\fill [black] (28.6,-23.9) -- (27.8,-23.4) -- (27.8,-24.4);
+\draw [black] (46.7,-23.9) -- (52.6,-23.9);
+\fill [black] (52.6,-23.9) -- (51.8,-23.4) -- (51.8,-24.4);
+\draw [black] (8.76,-33.91) -- (16.94,-25.99);
+\fill [black] (16.94,-25.99) -- (16.02,-26.18) -- (16.72,-26.9);
+\draw [black] (9.6,-23.9) -- (16.1,-23.9);
+\fill [black] (16.1,-23.9) -- (15.3,-23.4) -- (15.3,-24.4);
+\draw [black] (45.8,-33.86) -- (53.5,-26.04);
+\fill [black] (53.5,-26.04) -- (52.58,-26.26) -- (53.29,-26.96);
+\end{tikzpicture}
+\end{center}
+    \scaption{Bayes net for \exref{14.PFDP}.}
+    \label{pfdp-figure}
+\end{figure}
+
+\begin{exercise}{PFDP}
+
+%Origin: \begin{verbatim}su16_final_particlefiltering\end{verbatim}
+
+Consider a modified version of the apprenticeship problem. We are observing an agent's actions in an MDP and are trying to determine which out of a set $\{ \pi_1, \ldots, \pi_n \}$ the agent is following. Let the random variable $\Pi$ take values in that set and represent the policy that the agent is acting under. We consider only \emph{stochastic} policies, so that $A_t$ is a random variable with a distribution conditioned on $S_t$ and $\Pi$. As in a typical MDP, $S_t$ is a random variable with a distribution conditioned on $S_{t-1}$ and $A_{t-1}$. The full Bayes net is shown below.
+
+The agent acting in the environment knows what state it is currently in (as is typical in the MDP setting). Unfortunately, however, we, the observer, cannot see the states $S_t$. Thus we are forced to use an adapted particle filtering algorithm to solve this problem. Concretely, we will develop an efficient algorithm to estimate $P(\Pi \mid a_{1:t})$.
+
+The Bayes net for this problem is in \sfigref{pfdp-figure}.
+
+\begin{enumerate}
+\item
+For $t > 10$, what sets of variables need to be given for $S_t \indep S_{t-2}$?
+
+\item
+We will compute our estimate for $P(\Pi \mid a_{1:t})$ by coming up with a recursive algorithm for computing \\$P(\Pi, S_t \mid a_{1:t})$. (We can then sum out $S_t$ to get the desired distribution; in this problem we ignore that step.) Write a recursive expression for $P(\Pi, S_t \mid a_{1:t})$ in terms of the CPTs in the Bayes net above. Hint: Think about the forward algorithm.
+
+\item
+We now try to adapt particle filtering to approximate this value. Each particle will contain a single state $s_t$ and a potential policy $\pi_i$. Write pseudocode for the body of the loop in our adapted particle filtering algorithm. Specifically, write the Elapse Time and Incorporate evidence steps. Remember, we want to approximate $P(\Pi, S_t \mid a_{1:t})$.
+
+\end{enumerate}
+
+\end{exercise}
+% name=14.PFDP section=14.4
+
+%%%% 14.6: Dynamic Bayesian Networks (4 exercises)
+%%%% =============================================
+
+\begin{exercise}{BATT}%
+Consider the DBN in \figref{dbn-examples-figure}(b). In the chapter, the battery level \(\J{Battery}_t\)
+and the battery meter reading \(\J{BMeter}_t\) are assumed to be integer-valued with a range of 0 to 5.
+In this exercise, we will look at a more realistic model where they are continuous variables; for simplicity we will assume a range \([0,1]\).
+\begin{enumerate}
+\item Give exact expressions for the sensor model \(P(\J{BMeter}_t \given \J{Battery}_t)\), for both beta distributions and truncated normal distributions,
+where the mode is at the true value and the standard deviation is 0.1. (Details of these distributions are available in many online sources.)
+Plot the conditional distributions for \(\J{Battery}_t\eq 0.0,\ 0.2,\ 0.4,\ 0.6,\ 0.8,\ 1.0\).
+\item Describe in detail a suitable distribution for the transition model \(P(\J{Battery}_{t+1} \given \J{Battery}_t, {\dot{\X}}_t)\),
+where \({\dot{\X}}_t\) is a two-dimensional velocity vector. You may assume that the battery drains at a small constant rate \(r\) plus an amount proportional to the
+absolute velocity of the robot, with a standard deviation that is also proportional to the absolute velocity. Remember that the battery charge cannot go below zero
+and cannot increase.
+\item Explain how to integrate a \(\J{Charging}_t\) variable into the DBN, which is true just when the robot is plugged into the charging station.
+\item What might a reasonable prior \(P(\J{Battery}_0)\) look like?
+\end{enumerate}
+\end{exercise}
+% name=14.BATT section=14.6
+
+\begin{exercise}{RBPF}%
+Consider the Bayes net obtained by unrolling the DBN in \figref{vacuum-dbn-figure} to time step \(t\).
+Use the conditional independence properties of this network to show that
+\begin{eqnarray*}
+\lefteqn{\pv(\J{Dirt}_{1,0:t},\ldots,\J{Dirt}_{42,0:t}\given
+\J{DirtSensor}_{1:t},\J{WallSensor}_{1:t},\J{Location}_{1:t})} \\
+& = & \prod_i \pv(\J{Dirt}_{i,0:t} \given \J{DirtSensor}_{1:t},\J{Location}_{1:t})\,.
+\end{eqnarray*}
+\end{exercise}
+% name=14.RBPF section=14.6
+
+\begin{exercise}{RAOB}%
+Consider a probability model \(\pv(\X,\Y,Z,\E)\),
+where \(Z\) is a single query variable and evidence \(\E\eq \e\) is given.
+A basic Monte Carlo algorithm generates \(N\) samples (ideally) from \(\pv(\X,\Y,Z \given \E\eq \e)\)
+and estimates the query probability \(P(Z\eq z\given \E\eq \e)\) from those samples.
+This gives an unbiased estimate but the variance may be quite large.
+The basic idea of \term{Rao-Blackwellization} in this context is to generate \(N\) samples
+of, say, (\(\X, Z\)) and, for each sample \(\x_j, z_j\), to perform exact inference for \(\pv(\Y\given \x_j, z_j,\e)\).
+Explain how this yields an estimate for the query \(P(Z\eq z\given \E\eq \e)\) and show that the
+variance of the estimate is no larger than that from the original non-Rao-Blackwellized procedure.
+\end{exercise}
+% name=14.RAOB section=14.6
+
+\tikzstyle{every node}+=[inner sep=0pt]
+\tikzstyle{every node}+=[inner sep=0pt]
+\tikzstyle{every node}+=[inner sep=0pt]
+
+\begin{figure}
+
+\begin{center}
+\begin{minipage}{3in}
+\begin{center}
+\begin{tikzpicture}[scale=0.2]
+\tikzstyle{every node}+=[inner sep=0pt]
+\draw [black] (27.4,-25.6) circle (3);
+\draw (27.4,-25.6) node {$+d$};
+\draw [black] (46.9,-25.6) circle (3);
+\draw (46.9,-25.6) node {$-d$};
+\draw [black] (29.873,-23.91) arc (118.68275:61.31725:15.162);
+\fill [black] (44.43,-23.91) -- (43.97,-23.09) -- (43.49,-23.96);
+\draw (37.15,-21.55) node [above] {$0.1$};
+\draw [black] (44.197,-26.894) arc (-68.8282:-111.1718:19.511);
+\fill [black] (30.1,-26.89) -- (30.67,-27.65) -- (31.03,-26.72);
+\draw (37.15,-28.71) node [below] {$0.1$};
+\draw [black] (49.58,-24.277) arc (144:-144:2.25);
+\draw (54.15,-25.6) node [right] {$0.9$};
+\fill [black] (49.58,-26.92) -- (49.93,-27.8) -- (50.52,-26.99);
+\draw [black] (24.72,-26.923) arc (324:36:2.25);
+\draw (20.15,-25.6) node [left] {$0.9$};
+\fill [black] (24.72,-24.28) -- (24.37,-23.4) -- (23.78,-24.21);
+\end{tikzpicture}
+\end{center}
+\end{minipage}
+\quad
+\-\hspace{0.4in}
+\begin{minipage}{3in}
+\begin{center}
+\underline{$+d$}
+\-\vspace{10pt}
+\begin{tikzpicture}[scale=0.2]
+\tikzstyle{every node}+=[inner sep=0pt]
+\draw [black] (27.4,-25.6) circle (3);
+\draw (27.4,-25.6) node {$+r$};
+\draw [black] (46.9,-25.6) circle (3);
+\draw (46.9,-25.6) node {$-r$};
+\draw [black] (29.873,-23.91) arc (118.68275:61.31725:15.162);
+\fill [black] (44.43,-23.91) -- (43.97,-23.09) -- (43.49,-23.96);
+\draw (37.15,-21.55) node [above] {$0.8$};
+\draw [black] (44.197,-26.894) arc (-68.8282:-111.1718:19.511);
+\fill [black] (30.1,-26.89) -- (30.67,-27.65) -- (31.03,-26.72);
+\draw (37.15,-28.71) node [below] {$0.1$};
+\draw [black] (49.58,-24.277) arc (144:-144:2.25);
+\draw (54.15,-25.6) node [right] {$0.9$};
+\fill [black] (49.58,-26.92) -- (49.93,-27.8) -- (50.52,-26.99);
+\draw [black] (24.72,-26.923) arc (324:36:2.25);
+\draw (20.15,-25.6) node [left] {$0.2$};
+\fill [black] (24.72,-24.28) -- (24.37,-23.4) -- (23.78,-24.21);
+\end{tikzpicture}
+\end{center}
+\end{minipage}
+\quad
+\-\hspace{0.4in}
+\begin{minipage}{3in}
+(c)
+\begin{center}
+\underline{$-d$}
+\-\vspace{10pt}
+\begin{tikzpicture}[scale=0.2]
+\tikzstyle{every node}+=[inner sep=0pt]
+\draw [black] (27.4,-25.6) circle (3);
+\draw (27.4,-25.6) node {$+r$};
+\draw [black] (46.9,-25.6) circle (3);
+\draw (46.9,-25.6) node {$-r$};
+\draw [black] (29.873,-23.91) arc (118.68275:61.31725:15.162);
+\fill [black] (44.43,-23.91) -- (43.97,-23.09) -- (43.49,-23.96);
+\draw (37.15,-21.55) node [above] {$0.6$};
+\draw [black] (44.197,-26.894) arc (-68.8282:-111.1718:19.511);
+\fill [black] (30.1,-26.89) -- (30.67,-27.65) -- (31.03,-26.72);
+\draw (37.15,-28.71) node [below] {$0.2$};
+\draw [black] (49.58,-24.277) arc (144:-144:2.25);
+\draw (54.15,-25.6) node [right] {$0.8$};
+\fill [black] (49.58,-26.92) -- (49.93,-27.8) -- (50.52,-26.99);
+\draw [black] (24.72,-26.923) arc (324:36:2.25);
+\draw (20.15,-25.6) node [left] {$0.4$};
+\fill [black] (24.72,-24.28) -- (24.37,-23.4) -- (23.78,-24.21);
+\end{tikzpicture}
+\end{center}
+\end{minipage}
+\end{center}
+
+    \scaption{State diagrams for drought, (+d) rain given drought, and (-d) rain given no drought.}
+    \label{drgt-figure}
+\end{figure}
+
+\begin{exercise}{DRGT}
+
+%Origin: \begin{verbatim}su15_midterm2_DBNs\end{verbatim}
+
+In California, whether it rains or not from each day to the next forms a Markov chain (note: this is a terrible model for real weather). However, sometimes California is in a drought and sometimes it is not. Whether California is in a drought from each day to the next itself forms a Markov chain, and the state of this Markov chain affects the transition probabilities in the rain-or-shine Markov chain. The state diagram for droughts, rain given drought, and rain given no drought appear in \sfigref{drgt-figure}.
+
+\begin{enumerate}
+\item
+Draw a dynamic Bayes net which encodes this behavior. Use variables $D_{t-1}$, $D_t$, $D_{t+1}$, $R_{t-1}$, $R_t$, and $R_{t+1}$. Assume that on a given day, it is determined whether or not there is a drought before it is determined whether or not it rains that day.
+
+\item
+Draw the CPT for $D_t$ in the above DBN. Fill in the actual numerical probabilities.
+
+\item
+Draw the CPT for $R_t$ in the above DBN. Fill in the actual numerical probabilities.
+
+\newpage
+Suppose we are observing the weather on a day-to-day basis, but we cannot directly observe whether California is in a drought or not. We want to predict whether or not it will rain on day $t+1$ given observations of whether or not it rained on days 1 through $t$.
+
+\item
+First, we need to determine whether California will be in a drought on day $t+1$. Derive a formula for $P(D_{t+1}|r_{1:t})$ in terms of the given probabilities (the transition probabilities on the above state diagrams) and $P(D_t|r_{1:t})$ (that is, you can assume we've already computed the probability there is a drought today given the weather over time).
+
+\item
+Now derive a formula for $P(R_{t+1}|r_{1:t})$ in terms of $P(D_{t+1}|r_{1:t})$ and the given probabilities.
+
+\end{enumerate}
+\end{exercise}
+% name=14.DRGT section=14.6

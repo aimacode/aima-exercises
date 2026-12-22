@@ -18,12 +18,12 @@ then open http://localhost:4000/aima-exercises/.
 
 ## Structure
 
-- `latex/`: the LaTeX sources of the exercises, one file per chapter of the 3rd edition, with the US and the international variants, and `deep-learning-exercises.tex` for those new in the 4th edition.
+- `latex/`: the LaTeX sources of the exercises, one file per chapter of the 3rd edition, with the US and the international variants; `latex/4e/` has the questions new in the 4th edition, one file per chapter named as the authors' source (`bayes-nets-exercises.tex` for chapter 13), and `latex/figures/` the figures of both.
 - `markdown/<n>-<chapter>/`: one chapter of the 3rd edition, with its page `index.md` and one folder `exercises/ex_<k>/` per exercise: `question.md` (the text, included as HTML), `index.md` (its page) and `answers/communityanswer.md` (the answer, when there is one).
 - `markdown/4e-<n>-<chapter>/`: the exercises new in chapter `<n>` of the 4th edition, in the same layout, named as the authors name them (Exercise 21.SOFG).
 - `markdown/4e-*.md`, `_includes/toc4e.html`, `_data/`: the pages of the 4th edition, generated.
 - `figures/`: the figures of the exercises; `crossref.json`: the numbers that the references of the exercises show (figures, sections, pages, exercises, papers).
-- `tools/`: the two scripts that regenerate the pages after an exercise is added or moved (`chapter_pages.py` first, then `fourth_edition.py`).
+- `tools/`: the scripts that regenerate the pages after an exercise is added or moved: `tex2site.py` turns `latex/4e/` into the pages and figures of the new exercises, then `chapter_pages.py` and `fourth_edition.py` update the chapter pages.
 
 ## Contributing
 

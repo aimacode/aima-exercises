@@ -1,0 +1,392 @@
+%%%% Exercises of chapter 17, Making Complex Decisions, that are new in the 4th edition:
+%%%% the questions of the authors' source, without the answers.
+
+%%%% 17.2: Algorithms for MDPs (8 exercises)
+%%%% =======================================
+
+\begin{exercise}{UCTT}%
+In this exercise we explore the application of UCT to Tetris.
+\begin{enumerate}
+\item Create an implementation the Tetris MDP as described in \figref{tetris-figure}.
+Each action simply places the current piece in any reachable location and orientation.
+\item Estimate the reward for a purely random policy by running rollouts.
+\item Implement a version of UCT (\secref{mcts-section}) suitable for MDPs.
+\item Apply your algorithm to Tetris and measure its performance as a function of the number of rollouts per move,
+assuming a purely random policy for rollouts and a value \(C\eq \sqrt{2}\) for the paramater that controls the exploration/exploitation tradeoff.
+\item Come up with a better rollout policy and measure its performance as a function of the number of rollouts and CPU time.
+\end{enumerate}
+\end{exercise}
+% name=17.UCTT section=17.2
+
+\begin{exercise}{VAIT}
+
+Value iteration:
+\begin{enumerate}[(i)]
+\item Is a model-free method for finding optimal policies.
+\item Is sensitive to local optima.
+\item Is tedious to do by hand.
+\item Is guaranteed to converge when the discount factor satisfies $0 < \gamma < 1$.
+\end{enumerate}
+
+\end{exercise}
+% name=17.VAIT section=17.2
+
+\begin{exercise}{MDPT}
+Please indicate whether the following statements are true of false
+\begin{enumerate}
+    \item If the only difference between two MDPs is the value of the discount factor then they must have the same optimal policy.
+
+    \item
+    When using features to represent the Q-function (rather than having a tabular representation) it is possible that Q-learning does not find the optimal Q-function $Q^*$.
+
+    \item For an infinite horizon MDP with a finite number of states and actions and with a discount factor $\gamma$, with $0 < \gamma < 1$, value iteration is guaranteed to converge.
+
+    \item
+    When getting to act only for a finite number of steps in an MDP, the optimal policy is stationary.  (A stationary policy is a policy that takes the same action in a given state, independent of at what time the agent is in that state.)
+\end{enumerate}
+
+\end{exercise}
+% name=17.MDPT section=17.2
+
+\begin{exercise}{CUGD}
+Consider an $(N+1) \times (N+1) \times (N+1)$ cubic gridworld. Luckily, all the cells are empty -- there are no walls within the cube.  For each cell, there is an action for each adjacent facing open cell (no corner movement), as well as an action \emph{stay}.  The actions all move into the corresponding cell with probability $p$ but stay with probability $1-p$. \emph{Stay} always stays.  The reward is always zero except when you enter the goal cell at $(N, N, N)$, in which case it is 1 and the game then ends.  The discount is $0 < \gamma < 1$.
+\begin{enumerate}
+\item  How many iterations $k$ of value iteration will there be before $V_k(0,0,0)$ becomes non-zero?  If this will never happen, write \emph{never}.
+
+\item  If and when $V_k(0,0,0)$ first becomes non-zero, what will it become?  If this will never happen, write \emph{never}.
+
+\item  What is $V^*(0,0,0)$?  If it is undefined, write \emph{undefined}.
+\end{enumerate}
+\end{exercise}
+% name=17.CUGD section=17.2
+
+\begin{exercise}{VALG}
+Suppose we run value iteration in an MDP with only non-negative
+rewards (that is, $R(s, a, s') \geq 0$ for any $(s, a, s')$).  Let the
+values on the $k$th iteration be $V_k(s)$ and the optimal values be
+$V^*(s)$.  Initially, the values are $0$ (that is, $V_0(s) = 0$ for
+any $s$).
+
+\begin{enumerate}
+\item
+Mark \emph{all} of the options that are \emph{guaranteed} to be true.
+\begin{enumerate}[(i)]
+\item\ For any $s, a, s'$, $V_1(s) = R(s, a, s')$
+\item\ For any $s, a, s'$, $V_1(s) \leq R(s, a, s')$
+\item\ For any $s, a, s'$, $V_1(s) \geq R(s, a, s')$
+\item\ None of the above are guaranteed to be true.
+\end{enumerate}
+
+\item
+Mark \emph{all} of the options that are \emph{guaranteed} to be true.
+\begin{enumerate}[(i)]
+\item\ For any $k, s$, $V_k(s) = V^*(s)$
+\item\ For any $k, s$, $V_k(s) \leq V^*(s)$
+\item\ For any $k, s$, $V_k(s) \geq V^*(s)$
+\item\ None of the above are guaranteed to be true.
+\end{enumerate}
+
+\end{enumerate}
+\end{exercise}
+% name=17.VALG section=17.2
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=3in]{figures/sp19_midterm_wilson_mt_fig1.png}
+\scaption{MDP for \exref{17.GMDP}.}
+\label{gmdp-figure}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=3in]{figures/sp19_midterm_wilson_mt_fig2.png}
+\scaption{MDP for \exref{17.GMDP}.}
+\label{gmdp-figure-2}
+\end{figure}
+
+\begin{exercise}{GMDP}
+
+%Origin: \begin{verbatim}sp19_midterm_mdp_wilson\end{verbatim}
+
+\begin{enumerate}
+\item
+Please indicate if the following statements are true or false.
+\begin{enumerate}
+\item
+Let $A$ be the set of all actions and $S$ the set of states for some MDP. Assuming that $|A| \ll |S|$, one iteration of value iteration is generally faster than one iteration of policy iteration that solves a linear system during policy evaluation.
+
+\item
+For any MDP, changing the discount factor does not affect the optimal policy for the MDP.
+
+\end{enumerate}
+
+The following problem will take place in various instances of a grid world MDP. Shaded cells represent walls. In all states, the agent has available actions $\uparrow$, $\downarrow$, $\leftarrow$, $\rightarrow$. Performing an action that would transition to an invalid state (outside the grid or into a wall) results in the agent remaining in its original state. In states with an arrow coming out, the agent has an \textit{additional} action $EXIT$. In the event that the $EXIT$ action is taken, the agent receives the labeled reward and ends the game in the terminal state $T$. Unless otherwise stated, all other transitions receive no reward, and all transitions are deterministic.\\\\
+For all parts of the problem, assume that value iteration begins with all states initialized to zero, i.e., $V_0(s) = 0\enskip\forall s$. \textbf{Let the discount factor be $\gamma = \frac{1}{2}$ for all following parts}.
+
+\item
+Suppose that we are performing value iteration on the grid world MDP in \sfigref{gmdp-figure}.
+
+\begin{enumerate}
+\item
+What's the optimal values for A and B?
+
+\item
+After how many iterations $k$ will we have $V_k(s) = V^*(s)$ for all states $s$? If it never occurs, write ``never".
+
+\item
+Suppose that we wanted to re-design the reward function. For which of the following new reward functions would the optimal policy \textbf{remain unchanged}? Let $R(s,a,s')$ be the original reward function.\\
+\begin{enumerate}[(I)]
+    \item $R_1(s,a,s') = 10R(s,a,s')$
+    \item $R_2(s,a,s') = 1 + R(s,a,s')$
+    \item $R_3(s,a,s') = R(s,a,s')^2$
+    \item $R_4(s,a,s') = -1$
+    \item None
+\end{enumerate}
+
+\end{enumerate}
+
+\item
+For the problem in \sfigref{gmdp-figure-2}, we add a new state in which we can take the $EXIT$ action with a reward of $+x$.\\
+
+\begin{enumerate}
+\item
+For what values of $x$ is it \textit{guaranteed} that our optimal policy $\pi^*$ has $\pi^*(C) = \,\,\leftarrow$?
+
+\item
+For what values of $x$ does value iteration take the \textbf{minimum} number of iterations $k$ to converge to $V^*$ for all states? Write $\infty$ and $-\infty$ if there is no upper or lower bound, respectively.
+
+\item
+Fill the box with value $k$, the \textbf{minimum} number of iterations until $V_k$ has converged to $V^*$ for all states.
+
+\end{enumerate}
+
+\end{enumerate}
+\end{exercise}
+% name=17.GMDP section=17.2
+
+\begin{exercise}{LQRX}
+
+%Origin: \begin{verbatim}su19_final_brijen_mdp_lqr\end{verbatim}
+
+Consider the following deterministic MDP with 1-dimensional continuous states and actions and a finite task horizon:
+
+\textbf{State Space} $\mathcal{S}$: $\mathbb{R}$\\
+\textbf{Action Space} $\mathcal{A}$: $\mathbb{R}$\\
+\textbf{Reward Function}: $R(s, a, s') = -qs^2 - ra^2$ where $r > 0$ and $q \geq 0$\\
+\textbf{Deterministic Dynamics/Transition Function:} $s' = cs + da$ (i.e., the next state $s'$ is a deterministic function of the action $a$ and current state $s$)\\
+\textbf{Task Horizon:} $T \in \mathbb{N}$\\
+\textbf{Discount Factor:} $\gamma = 1$ (no discount factor)
+
+Hence, we would like to maximize a quadratic reward function that rewards small actions and staying close to the origin. In this problem, we will design an optimal agent $\pi_t^*$ and also solve for the optimal agent's value function $V_t^*$ for all timesteps.
+
+By induction, we will show that $V_t^*$ is quadratic. Observe that the base case $t=0$ trivially holds because $V_0^*(s) = 0$ For all parts below, assume that $V_t^*(s) = -p_t s^2$ (Inductive Hypothesis).
+
+\begin{enumerate}
+\item
+\begin{enumerate}
+\item
+Write the equation for $V_{t+1}^*(s)$ as a function of $s$, $q$, $r$, $a$, $c$, $d$, and $p_{t}$. If your expression contains $max$, you do not need to simplify the $max$.
+
+\item
+    Now, solve for $\pi_{t+1}^*(s)$. Recall that you can find local maxima of functions by computing the first derivative and setting it to 0.
+
+\end{enumerate}
+
+\item Assume $\pi_{t+1}^* = k_{t+1}s$ for some $k_{t+1}\in\mathbb{R}$. Solve for $p_{t+1}$ in $V_{t+1}^*(s) = -p_{t+1}s^2$.
+\end{enumerate}
+\end{exercise}
+% name=17.LQRX section=17.2
+
+\begin{figure}[H]
+\begin{minipage}{\textwidth}
+  \centering
+\begin{tikzpicture}
+
+\foreach \startx/\starty/\endx/\endy in {0/3/6/3,0/3/0/0,0/0/4/0,0/1/4/1,0/2/6/2,6/2/6/3,2/0/2/3,4/0/4/1,4/2/4/3}
+{
+\draw[thick] (\startx,\starty) -- (\endx,\endy);
+}
+
+\draw[thick] (8,2) rectangle (10,1);
+
+\node at (1,1.5) {$S$};
+\node at (5,2.5) {$A$};
+
+\node at (3,.5) {$B$};
+
+\node at (9,1.5) {$E$};
+
+\draw[thick,->]  (4.1,.5) -- node[below] {$R = 16$} (7.8,1.5);
+
+\draw[thick] (6.1,2.5)  edge[bend left,-latex] node[above] {$R = 64$} (9,2.2);
+
+\end{tikzpicture}
+
+\end{minipage}
+\scaption{MDP for \exref{17.DLR}.}
+\label{dlr-figure}
+
+\end{figure}
+
+\begin{figure}[H]
+\begin{minipage}{\textwidth}
+  \centering
+\begin{tikzpicture}
+
+\foreach \startx/\starty/\endx/\endy in {0/3/4/3,0/3/0/0,0/0/4/0,0/1/4/1,0/2/4/2,4/2/4/3,2/0/2/3,4/0/4/1}
+{
+\draw[thick] (\startx,\starty) -- (\endx,\endy);
+}
+
+\draw[thick] (10,2) rectangle (12,1);
+
+\node at (1,1.5) {$S$};
+\node at (8,2.5) {$A$};
+\node at (3,2.5) {$C$};
+
+\node (x) at (5.5, 2.5) {$\cdots \cdots \cdots \cdots$};
+
+\node at (5.5,3) {$x$};
+
+\node at (3,.5) {$B$};
+
+\draw[thick] (7,3) rectangle (9,2);
+
+\node at (11,1.5) {$E$};
+
+\draw[thick,->]  (4.1,.5) -- node[below] {$R = 16$} (9.8,1.5);
+
+\draw[thick] (9.1,2.5)  edge[bend left,-latex] node[above] {$R = 64$} (11,2.2);
+
+\end{tikzpicture}
+\scaption{Second MDP for \exref{17.DLR}.}
+\label{dlr-figure-2}
+
+\end{minipage}
+\end{figure}
+
+\begin{exercise}{DLR}
+
+%Origin: \begin{verbatim}sp20_midterm_ArinMDP\end{verbatim}
+
+Pacman finds himself inside the grid world MDP depicted in \sfigref{dlr-figure}. Each rectangle represents a possible state. At each state, Pacman can take actions up, down, left or right. If an action moves him into a wall, he will stay in the same state. At states A and B, Pacman can take the exit action to receive the indicated reward and enter the terminal state, E. Note $R(s,a,s') = 0 $ otherwise. Once in the terminal state the game is over and no actions can be taken. Let the discount factor $\gamma = \frac{1}{2}$ for this problem, unless otherwise specified.
+
+\begin{enumerate}
+\item
+\begin{enumerate}
+\item
+What is the optimal action at state S?
+
+\item
+How many iterations $k$ will it take before $V_k(S) = V^*(S)$?
+
+\item
+What are all the values that $V_k(S)$ will take on during the entire process of value iteration.
+\end{enumerate}
+
+\item
+Now Ghost wants to mess with Pacman. She wants to change some of the rules of this grid world so that Pacman does not exit from state A. \textbf{All subquestions are independent} of each other so consider each change on its own.
+\begin{enumerate}
+\item
+First, Ghost wants to change the discount factor. Write a bound on the discount factor that guarantees Pacman exits from B instead of A. Any valid value of $\gamma\in (0,1]$ that satisfies your inequality should cause Pacman to exit from B instead of A.
+
+\item
+Next, Ghost thinks she can change the reward function to accomplish this. Write a bound on the reward from A, $R(A,exit,E)$, that guarantees Pacman exits from B instead of A? Any value of $R(A,exit,E)$ that satisfies your inequality should cause Pacman to exit from B instead of A.
+
+\item
+Ghost came up with a bunch of reward functions, $R'(s,a,s')$. Select the new reward functions that cause Pacman not to exit from state A. Note $R(s,a,s')$ is the original reward function from the problem description so the reward from every state is going to be affected.
+
+\begin{enumerate}[(A)]
+    \item $R'(s,a,s') = 1 + R(s,a,s')$
+    \item $R'(s,a,s') = 100 + R(s,a,s')$
+    \item $R'(s,a,s') = -1 + R(s,a,s')$
+    \item $R'(s,a,s') = -100 + R(s,a,s')$
+    \item $R'(s,a,s') = -R(s,a,s')$
+    \item $R'(s,a,s') = 2R(s,a,s')$
+\end{enumerate}
+
+\item
+Ghost realizes she can stop Pacman from exiting from A by adding a certain amount of grids, $x$, in between C and A as depicted in \sfigref{dlr-figure-2}. Give a lower bound for $x$ that \textbf{guarantees} Pacman does not exit from A.
+
+\end{enumerate}
+
+\item
+Another way that Ghost can mess with Pacman is by choosing parameters such that Pacman's value iteration never converges. Select which reward function and discount factor pairs cause value iteration to never converge.\\
+\begin{enumerate}[(A)]
+    \item $R'(s,a,s') = 100 + R(s,a,s')$ , $\gamma = 0.9$
+    \item $R'(s,a,s') = -100 + R(s,a,s')$ , $\gamma = 0.9$
+    \item $R'(s,a,s') = -1 + R(s,a,s')$ , $\gamma = 1.0$
+    \item $R'(s,a,s') = 1 + R(s,a,s')$ , $\gamma = 1.0$
+\end{enumerate}
+
+\end{enumerate}
+\end{exercise}
+% name=17.DLR section=17.2
+
+%%%% 17.3: Bandit Problems (2 exercises)
+%%%% ===================================
+
+\begin{exercise}{KATV}%
+\figref{gittins-figure} shows two MDPs: one, \(M\), represents a two-armed bandit where one has the choice to
+continue with the first arm or to switch permanently to a second arm with fixed reward \(\lambda\);
+the other, a \term{restart MDP} \(M^s\), gives one a choice to continue with the first arm or restart the sequence.
+The figure illustrates the construction of \(M^s\) for the case where \(M\) has a deterministic reward sequence
+and just two arms (including the \(\lambda\)-arm). Explain how to construct \(M_s\) when \(M\) has \(k+1\) arms (including the \(\lambda\)-arm)
+and each arm is a general MRP. Show that the value of \(M^s\) equals the minimum value of \(\lambda\) such that one
+would be indifferent in \(M\) between pulling the best arm and switching to the \(\lambda\)-arm forever.
+\end{exercise}
+% name=17.KATV section=17.3
+
+\begin{exercise}{SELC}%
+At each step in a \term{selection problem} (Section 17.3.4), an agent samples from one of \(k\) arms
+and obtains some information about the true utility of that arm. Selection problems differ from bandit problems in two ways: (1) the cost \(c\) of each sample is fixed, independent of the value of the arm,
+and (2) at some point the agent must stop sampling and commit to one of the arms. Let \(\mu_i\) be the true utility of arm \(i\)
+and let \(e_1,\ldots,e_N\) be the evidence obtained in the first \(N\) samples, after which the agent stops and commits. Then the
+agent's overall expected utility, assuming it commits to what appears to be the best arm, is given by
+\[
+   E[-cN + max_i E[\mu_i\given e_1,\ldots,e_N]]\ .
+\]
+For parts (a--d) we will assume that the arms are Bernoulli arms, i.e., each sample returns 0 or 1
+and the true utility \(\mu_i\) is the probability that the arm returns a 1 on any given sample.
+The agent is assumed to have a prior probability \(P_i(\mu_i)\) for each arm.
+\begin{enumerate}
+\item Give a precise formulation of the Bernoulli selection problem as an undiscounted MDP \(M\)
+with countably many states.
+\item Because the state space of \(M\) is unbounded, some policies can keep sampling forever.
+A policy \(\pi\) that samples forever with finite probability (bounded away from zero) incurs infinite expected cost \(cN\).
+Explain why an optimal policy for \(M\) stops with probability 1.
+\item Give an explicit upper bound on the expected number of samples taken by an optimal policy.
+\item Consider the two-armed selection problem where the agent knows that \(\mu_1\eq 1/2\) and that \(\mu_2\eq 1/3\) or \(2/3\) with equal probability.
+Give a qualitative description of the optimal policy for this problem and show that it is {\em possible} for the optimal policy to keep sampling forever
+without ever committing to one arm or the other. Explain how this result is consistent with your answers in (b) and (c).
+\item Now consider a selection problem with three {\em deterministic} arms that always return a fixed amount.
+(Such arms need be sampled at most once!) The agent knows that  \(\mu_1\eq -1.5\) or \(+1.5\) with equal probability,
+\(\mu_2\eq 0.25\) or \(+1.75\) with equal probability, and \(\mu_3\eq \lambda\). There are three possible actions:
+sample arm 1, sample arm 2, and stop.
+Formulate and solve the corresponding MDP
+and plot the \(Q\)-value of each action as a function of \(\lambda\) for \(\lambda\in[-2,+2]\). Show that the
+optimal choice between arms 1 and 2 can change depending on the value of \(\lambda\), and hence that
+there is no index function for this problem.
+\end{enumerate}
+\end{exercise}
+% name=17.SELC section=17.3
+
+%%%% 17.5: Algorithms for Solving POMDPs (1 exercise)
+%%%% ================================================
+
+\begin{exercise}{POMC}%
+\citex{Silver and Veness (2011)}{Silver+Veness:2011} describe the POMCP algorithm for approximate online decision-making in POMDPs.
+It is essentially a combination of the UCT algorithm and a particle filter to represent and update belief states.
+\begin{enumerate}
+\item Implement the POMCP algorithm as described. The algorithm itself should make no assumptions
+about how the POMDP model is implemented; that is, view it as an abstract data type.
+\item For this part, use simple, atomic representations for states and percepts,
+with matrices for transition and sensor models. (See, for example, \secref{hmm-section}.)
+Create a model for the 4x3 POMDP and apply the algorithm to solve it. Measure the POMCP agent's performance as
+a function of the number of particles and the number of rollouts.
+\item Now consider models represented as dynamic decision networks. Apply POMCP to solve
+vacuum worlds with stochastic dirt (see, for example, \figref{vacuum-dbn-figure}),
+with a reward function based on the number of clean squares at the current step.
+\end{enumerate}
+\end{exercise}
+% name=17.POMC section=17.5

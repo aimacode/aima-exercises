@@ -1,0 +1,231 @@
+%%%% Exercises of chapter 24, Deep Learning for Natural Language Processing, that are new in the 4th edition:
+%%%% the questions of the authors' source, without the answers.
+
+%%%% 24.1: Word Embeddings (3 exercises)
+%%%% ===================================
+
+\begin{exercise}{WEVZ}
+Run a word embedding visualization tool such as \url{projector.tensorflow.org/}
+and try to get a feel for how the embeddings work: what words are near each other?
+Are there surprises for unrelated words that are near or related words that are far apart?
+Report on your findings. Consider:
+\begin{enumerate}
+\item Common concrete nouns like ``people'' or ``year'' or ``dog.''
+\item The most common words, which carry little meaning: ``the,'' ``be,'' ``of,'' ``to,'' etc.
+\item Abstract concepts like ``configuration''  or ``topological.''
+\item Words that are part of sequential series such as numbers, months, presidents, days of the week
+(is ``Monday'' closer to ``Sunday'' or ``Tuesday'' or ``Friday''?).
+\item Words that are part of unordered groups such as ``France'' or ``Maine'' or ``lion.''
+\item Ambiguous words (is ``Turkey'' grouped with countries or birds?).
+\item UMAP versus T-SNE versus PCA visualizations.
+\item What words are at the periphery of the embedding? Near the center? Is that significant?
+Try changing the principal components that are mapped to each of the XYZ axes in PCA and see
+what difference that makes.
+\item What else can you explore?
+\end{enumerate}
+\end{exercise}
+% name=24.WEVZ section=24.1
+
+\begin{exercise}{WEMD}
+Run a notebook to generate a word embedding model such as \url{www.tensorflow.org/text/guide/word_embeddings},
+which trains an embedding model based on a corpus of IMDB movie reviews. Create the embedding model
+and visualize the embeddings. Then create another model based on a different text corpus and compare. What similarities and differences do you notice?
+
+If you are not able to run a notebook, you can compare five different pre-built word embeddings at \url{vectors.nlpl.eu/explore/embeddings/en/associates/}.
+\end{exercise}
+% name=24.WEMD section=24.1
+
+\begin{exercise}{WEAB}
+Examine how well word embedding models can answer analogy questions of the form ``{\bf A} is to {\bf B} as {\bf C} is to [what]?'' (e.g. ``Athens is to Greece as Oslo is to Norway'') using vector arithmetic. Create your own embeddings or use an online site such as \url{lamyiowce.github.io/word2viz/} or \url{bionlp-www.utu.fi/wv_demo/}.
+\begin{enumerate}
+\item What analogies work well, and what ones fail?
+\item In handling Country:Capital analogies, is there a problem with ambiguous country names, like ``Turkey''?
+\item Do analogies start to fail for rarer words? For example, ``one is to 1 as two is to [what]?'' will reliably retrieve ``2,'' but how well that hold for ``ninety'' or ``thousand''?
+\item What research papers can help you understand word embedding analogies?
+\item What else can you explore?
+\end{enumerate}
+\end{exercise}
+% name=24.WEAB section=24.1
+
+%%%% 24.2: Recurrent Neural Networks for NLP (4 exercises)
+%%%% =====================================================
+
+\begin{exercise}{RNCH}
+	So far we've concentrated on word embeddings to represent the fundamental units of text. But
+	it is also possible to have a {\bf character-level model}. Read Andrej Karpathy's 2015
+	article {\em The Unreasonable Effectiveness of Recurrent Neural Networks} and download his {\tt char-rnn} code
+	(the PyTorch version at \url{github.com/jcjohnson/torch-rnn} is easier to use than the original
+	version at  \url{github.com/karpathy/char-rnn}). Train the model on text of your choice.
+\begin{enumerate}
+\item Show how the randomly generated text improves with more iterations of training.
+\item Find any other interesting properties of the model on your text.
+\item Replicate some of Karpathy's findings, such as the fact that some cells
+learn to count nesting level of parentheses.
+\item Compare the character-level RNN model to a character-level $n$-gram model as described in Yoav Goldberg's
+{\it The unreasonable effectiveness of Character-level Language Models
+(and why RNNs are still cool)} at \url{nbviewer.jupyter.org/gist/yoavg/d76121dfde2618422139}.
+\item What do you see as the differences between RNN and $n$-gram models?
+\end{enumerate}
+\end{exercise}
+% name=24.RNCH section=24.2
+
+\begin{exercise}{RNTF}
+	Which of the following are true or false?
+\begin{enumerate}
+\item A RNN is designed specifically for processing word sequences.
+\item A RNN is designed to process any time-series data.
+\item An RNN has a limit on how far into the past it can remember.
+\item An $n$-gram model has a limit on how far into the past it can remember.
+\item An RNN can look into the future.
+\item An RNN must use LSTM units in order to copy information from one time step to the next.
+\end{enumerate}
+\end{exercise}
+% name=24.RNTF section=24.2
+
+\begin{exercise}{RNPS}
+	Apply an RNN to the task of {\bf part of speech tagging}. Run a notebook (such as \url{www.kaggle.com/tanyadayanand/pos-tagging-using-rnn} or \url{github.com/roemmele/keras-rnn-notebooks/tree/master/pos_tagging}), train the model on some tagged sentences,
+	and evaluate it on some test data. Compare the results to a non-recurrent POS tagger, such as \url{librarycarpentry.org/lc-tdm/13-part-of-speech-tagging-text/index.html}.)
+\end{exercise}
+% name=24.RNPS section=24.2
+
+\begin{exercise}{RNTC}
+	Apply an RNN to the task of {\bf text classification}, in particular {\bf binary sentiment analysis}:
+	classifying movie reviews on IMDB as either positive or negative. Run a notebook such as \url{www.tensorflow.org/text/tutorials/text_classification_rnn} and report on your results.
+\begin{enumerate}
+\item What level of accuracy can you achieve?
+\item Gather some reviews from another site, not IMDB, and see if the trained model performs as well on them.
+\item How does accuracy vary with the length of the review?
+\item Which words are most associated with a positive review? A negative review?
+\end{enumerate}
+\end{exercise}
+% name=24.RNTC section=24.2
+
+%%%% 24.3: Sequence-to-Sequence Models (3 exercises)
+%%%% ===============================================
+
+\begin{exercise}{YAMS}
+	This exercise is about the difficulty of translation, but does not use a large corpus,
+	nor any complex algorithms--just your own ingenuity. A rare language spoken by only
+	about a hundred people has an unusal number system that is not base ten.
+	Below are the translations of the first ten cube numbers ($1^3$ to $10^3$)
+	in this language, in some random order.
+	Can you identify which phrase is which number, and how the number system works?
+\begin{enumerate}
+\item eser tarumpao yuow ptae eser traowo eser
+\item eser traowo yuow
+\item naempr
+\item naempr ptae eser traowo eser
+\item naempr tarumpao yuow ptae yuow traowo naempr
+\item naempr traowo yempoka
+\item tarumpao
+\item yempoka tarumpao yempoka ptae naempr traowo yempoka
+\item yuow ptae yempoka traowo tampui
+\item yuow tarumpao yempoka ptae naempr traowo yuow
+\end{enumerate}
+\end{exercise}
+% name=24.YAMS section=24.3
+
+\begin{exercise}{SSMT}
+	Experiment with online sequence-to-sequence neural machine translation model, such as \url{translate.google.com/} or \url{www.bing.com/translator} or \url{www.deepl.com/translator}.
+	If you know two languages well, look at translations between them. If you don't translate into a language and then back to the language you do know.
+\begin{enumerate}
+\item How well does the system handle very rare words?
+\item Does the system properly rearrange the order of words when necessary?
+\item Do the translations encode biases?
+\item How does the system do on very long sentences (over 60 words)?
+\end{enumerate}
+\end{exercise}
+% name=24.SSMT section=24.3
+
+\begin{exercise}{SSOP}
+	Besides machine translation, describe some other tasks that can be solved by sequence-to-sequence models.
+\end{exercise}
+% name=24.SSOP section=24.3
+
+%%%% 24.4: The Transformer Architecture (3 exercises)
+%%%% ================================================
+
+\begin{exercise}{PRCV}
+	Since the publication of the textbook, a new architecture called {\bf Perceiver} was introduced by Jaegle {\em et al.} in their article {\em Perceiver: General Perception with Iterative Attention} \url{arxiv.org/abs/2103.03206}. Read the article and say which of the following are true or false.
+\begin{enumerate}
+	\item Perceiver is a kind of RNN model.
+	\item Perceiver is a kind of CNN model.
+	\item Perceiver is a kind of seq2seq model.
+	\item Perceiver is a kind of Transformer model.
+	\item Perceiver was specifically designed for large data sets.
+	\item Perceiver was specifically designed for audio/video inputs.
+	\item Perceiver performs worse on computer vision tasks than a
+	CNN model specifically designed for images, but Perceiver is more general.
+	\item Perceiver avoids overfitting.
+\end{enumerate}
+\end{exercise}
+% name=24.PRCV section=24.4
+
+\begin{exercise}{TRMT}
+	Run a tutorial notebook such as \url{www.tensorflow.org/text/tutorials/transformer}
+	to train a Transformer model on a bilingual corpus to do machine translation.
+	Test it to see how it performs. How does it handle unknown words?
+\end{exercise}
+% name=24.TRMT section=24.4
+
+\begin{exercise}{TRSW}
+	We have considered recurrent models that work a word at a time, and models that work a character at a time.
+	It is also possible to use a {\bf subword representation}, in which, say,
+	the word ``searchability'' is represented as two tokens, the word ``search''
+	followed by the suffix ``-ability.''
+
+Run a notebook such as \url{www.tensorflow.org/text/guide/subwords_tokenizer} that
+allows you to build a subword tokenizer. Train it on some text.
+What are the tokens that get represented? What words and what nonwords? How can you visualize the results?
+\end{exercise}
+% name=24.TRSW section=24.4
+
+%%%% 24.5: Pretraining and Transfer Learning (2 exercises)
+%%%% =====================================================
+
+\begin{exercise}{TFTR}
+	Run a notebook such as \url{www.tensorflow.org/hub/tutorials/tf2_text_classification}
+	that loads a pre-trained text embedding as the first layer and does {\bf transfer learning}
+	for the domain, which in this case is text classification of movie reviews.
+	How well does the transfer learning work?
+\end{exercise}
+% name=24.TFTR section=24.5
+
+\begin{exercise}{TFWV}
+Run a notebook such as \url{www.tensorflow.org/tutorials/text/word2vec} that learns
+word embeddings from a corpus using the skip-gram approach. Train the model on a corpus of Shakespeare, and separately on a corpus of contemporary language. Then test the resulting word embeddings on a downstream task such as classification of movie reviews. Does one word embedding model outperform the other?
+\end{exercise}
+% name=24.TFWV section=24.5
+
+%%%% 24.6: State of the art (3 exercises)
+%%%% ====================================
+
+\begin{exercise}{SOQA}
+Choose a dataset from \url{paperswithcode.com/task/question-answering} and report on
+the NLP Question-Answering model that performs best on that dataset.
+It will be easier if you choose a dataset for which
+both a paper and code are available. What made the highest-scoring model succesful and how does it compare to competing models?
+\end{exercise}
+% name=24.SOQA section=24.6
+
+\begin{exercise}{SOGP}
+Experiment with a large-scale NLP text generation system. Pretrained online versions come and go; you could
+try \url{6b.eleuther.ai/} or \url{transformer.huggingface.co/doc/distil-gpt2} or search for another one. Give the system some prompts and evaluate the text it generates.
+\begin{enumerate}
+\item Is the generated text grammatical?
+\item Is it relevant to the prompt's topic?
+\item Is it internally consistent from sentence-to-sentence and paragraph-to-paragraph?
+\end{enumerate}
+\end{exercise}
+% name=24.SOGP section=24.6
+
+\begin{exercise}{GPMM}
+	Read \url{medium.com/@melaniemitchell.me/can-gpt-3-make-analogies-16436605c446},
+	Melanie Mitchell's account of trying to replicate her 1980s work on analogy-making
+	with a standard GPT-3 model. Mitchell's 1980s program used symbolic AI to answer questions
+	like ``If a b c changes to a b d, what does i j k change to'' with ``i j l.'' In some
+	cases GPT-3 can replicate this behavior, using only its pretrained model plus about four lines of
+	prompt showing how the pattern of question and answer work.  Experiment with a large-scale NLP
+	text generation system to see how well it does with analogies using letters and numbers like this.
+\end{exercise}
+% name=24.GPMM section=24.6

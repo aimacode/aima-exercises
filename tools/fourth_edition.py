@@ -59,13 +59,18 @@ for C,t3,exs in chapters:
         c4=int(nm[0].split('.')[0]) if nm else SEC.get(e['sec'],MAP[C])
         e['names']=nm; e['c4']=c4
         (groups[c4] if c4 else orphans).append(e)
-# the exercises that only the 4th edition has, from latex/<perm>.tex, one folder
-# markdown/4e-<n>-<Title> per chapter; they have no 3rd-edition number, only
-# the name of the authors' source (\begin{exercise}{NAME})
-NEW={21:('4e-21-Deep-Learning','deep-learning-exercises')}
+# the exercises that only the 4th edition has, from latex/4e/<stem>-exercises.tex
+# (one file per chapter, the stems of the authors' sources), one folder
+# markdown/4e-<n>-<Title> per chapter written by tools/tex2site.py; they have no
+# 3rd-edition number, only the name of the authors' source (% name=<n>.NAME)
+def chapdir(c): return f'4e-{c}-'+'-'.join(re.sub(r'[^A-Za-z0-9 ]','',dict((c,t) for c,t,_ in CH4)[c]).split())
+NEW={}
+for tex in sorted(glob.glob(f'{R}/latex/4e/*-exercises.tex')):
+    nm4=re.findall(r'^% name=(\d+)\.(\S+) section=',open(tex).read(),re.M)
+    c=int(nm4[0][0]); assert all(int(x)==c for x,_ in nm4),tex
+    NEW[c]=(chapdir(c),[n for _,n in nm4])
 newex={}
-for c,(d,tex) in NEW.items():
-    nm4=re.findall(r'\\begin\{exercise\}\{([^}]*)\}',open(f'{R}/latex/{tex}.tex').read())
+for c,(d,nm4) in sorted(NEW.items()):
     assert len(nm4)==len(os.listdir(f'{MD}/{d}/exercises')),d
     for k,n in enumerate(nm4,1):
         e=dict(c4=c,k=k,dir=d,name=f'{c}.{n}',url=f'/4e/{c}/{n}/'); groups[c].append(e); newex[e['name']]=e

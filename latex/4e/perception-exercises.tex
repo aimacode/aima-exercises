@@ -1,0 +1,140 @@
+%%%% Exercises of chapter 25, Computer Vision, that are new in the 4th edition:
+%%%% the questions of the authors' source, without the answers.
+
+%%%% 25.1: Introduction (2 exercises)
+%%%% ================================
+
+\begin{exercise}{CVDT}
+Define the following terms in your own words.
+\begin{enumerate}
+\item Active and passive sensing
+\item Image feature
+\item Object model
+\item Rendering model
+\end{enumerate}
+\end{exercise}
+% name=25.CVDT section=25.1
+
+\begin{exercise}{OTCV}
+	Name as many perceptual channels as you can that are used by robots today.
+\end{exercise}
+% name=25.OTCV section=25.1
+
+%%%% 25.2: Image Formation (2 exercises)
+%%%% ===================================
+
+\begin{exercise}{DOFC}
+	Normally we think of more depth of field as a good thing: we want more of the image in focus.
+	But some photographers prize shallow depth of field, because it makes the subject of the
+	photograph stand out from a blurred background. It is known that if two cameras with the
+	same aperture number (say, f/2) take a picture of the same scene with the same angle of view,
+	then the cameras with a small sensor (such as a cell phone) will have a deeper depth of field
+	and less background blurring, while a large-sensor camera will have shallower depth of field
+	and more background blurring. Why is that?
+\end{exercise}
+% name=25.DOFC section=25.2
+
+\begin{exercise}{FTCL}
+	Does a small cell phone camera lens with an aperture of f/2 gather as much light
+	from each patch in the scene as an f/2 lens on a large SLR camera that is taking
+	an image of the same scene?
+\end{exercise}
+% name=25.FTCL section=25.2
+
+%%%% 25.3: Simple Image Features (1 exercise)
+%%%% ========================================
+
+\begin{exercise}{WALZ}
+	The Waltz algorithm takes as input a list of the vertices in a sketch diagram
+	of one or polyhedrons. Each vertex is described by the number of lines that meet
+	and whether the lines are colinear. From that, the algorithm outputs a description
+	of the 3D scene, by propagating constraints about the vertices through the connecting lines.
+	Implement a version and report on how well it works.
+\end{exercise}
+% name=25.WALZ section=25.3
+
+%%%% 25.4: Classifying Images (2 exercises)
+%%%% ======================================
+
+\begin{exercise}{CLIM}
+	Build an image classification model, by following a pre-built recipe, and report on what worked well and what you had problems with.
+
+	(One example: \url{https://www.kaggle.com/rohandeysarkar/ultimate-image-classification-guide-2020}.)
+
+\end{exercise}
+% name=25.CLIM section=25.4
+
+\begin{exercise}{CVML}
+Compare three architectures for computer vision image classification: (1) convolutional neural networks (CNN), (2) vision transformers (ViT), and (3) multi-layer perceptron mixers (MLP-Mixer). Find relevant research and report on your findings.
+\end{exercise}
+% name=25.CVML section=25.4
+
+%%%% 25.5: Detecting Objects (4 exercises)
+%%%% =====================================
+
+\begin{exercise}{YOLO}
+	Research the YOLO (You Only Look Once) approach to object detection, and compare it to the
+	RCNN region proposal approach described in the book.
+\end{exercise}
+% name=25.YOLO section=25.5
+
+\begin{exercise}{MAPV}
+	Object detectors are commonly evaluated with a metric known as mean average precision (mAP).
+	Research this method and explain how it works.
+\end{exercise}
+% name=25.MAPV section=25.5
+
+\begin{exercise}{CNTN}
+	A new object detection approach called CenterNet models an object as a single point,
+	the center of its bounding box. Research the approach and report on your findings.
+\end{exercise}
+% name=25.CNTN section=25.5
+
+\begin{exercise}{IMLB}
+    Image classification relies on labeled image data. Where does that come from? How accurate are the labels?
+    How hard is it to create the labels?
+
+    Read \url{http://karpathy.github.io/2014/09/02/what-i-learned-from-competing-against-a-convnet-on-imagenet/}
+    to see how one machine learning researcher, Andrej Karpathy, spent time labeling ImageNet data and measured
+    his own accuracy at 94\%. Try the task yourself and see what accuracy you achieve. Can you think of better
+    ways of collecting labels for images?
+\end{exercise}
+% name=25.IMLB section=25.5
+
+%%%% 25.7: Using Computer Vision (3 exercises)
+%%%% =========================================
+
+\begin{exercise}{ODED}
+	Suppose you have a CNN object detection algorithm that runs very well in a data center
+	on a large cluster of computers.
+	Now you want to deploy it onto cell phones (without draining users' batteries). What can you do?
+\end{exercise}
+% name=25.ODED section=25.7
+
+\begin{exercise}{STYT}
+Examine one of the available code repositories for {\bf style transfer}, such as
+\url{https://colab.research.google.com/github/tensorflow/models/blob/master/research/nst_blogpost/4_Neural_Style_Transfer_with_Eager_Execution.ipynb} or
+\url{https://www.tensorflow.org/tutorials/generative/style_transfer} or
+\url{https://github.com/hnarayanan/artistic-style-transfer} or
+\url{https://www.digitalocean.com/community/tutorials/how-to-perform-neural-style-transfer-with-python-3-and-pytorch}.
+Try it on some combinations of content image an style reference images.
+Experiment with changing some aspects of the model, such as the number of content layers and style layers,
+or the loss functions.
+What works well and what doesn't work?
+What does ``works well'' even mean in this context?
+\end{exercise}
+% name=25.STYT section=25.7
+
+\begin{exercise}{CRWD}
+	\bf{Crowd counting} is the task of estimating the number of people in an image (or images).
+	Whenever there is a big event, organizers of the event tend to exaggerate the crowd size,
+	and competitors try to minimize it. It would be helpful to have an accurate estimate.
+
+	Experiment with a crowd counting computer vision implementation such as one found at \url{https://github.com/topics/crowd-counting}.
+	How well does it work?
+
+	Contrast the computer vision approach with an approach described in the articel ``Quantifying crowd size with mobile phone and Twitter data'' (\url{https://royalsocietypublishing.org/doi/10.1098/rsos.150162}).
+	Crowd counting has societal benefits in traffic control and public safety,
+	but it also raises some ethical issues. Discuss.
+\end{exercise}
+% name=25.CRWD section=25.7
