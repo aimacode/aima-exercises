@@ -122,7 +122,7 @@ for v in ('Vcount',): MATH0[v]='d'
 MATH1={'J':r'\mathit{#1}','mbf':r'\mathbf{#1}','smbf':r'\mathbf{#1}','noprog':r'\text{#1}','prog':r'\text{#1}','textsc':r'\text{#1}',
  'Act':r'\text{Action: }#1','Pre':r'\text{Precond: }#1','Eff':r'\text{Effect: }#1','lefteqn':'#1','term':r'\textbf{#1}',
  'key':r'\textbf{#1}','emph':r'\textit{#1}','ensuremath':'#1','termi':r'\textbf{#1}','var':r'\mathit{#1}',
- 'ceiling':r'\lceil #1 \rceil', 'bnf':r'\mathit{#1}','bnft':r'\mathbf{#1}','qt':r'\text{``}#1\text{''}','All':r'\forall\,#1\;\;'}
+ 'ceiling':r'\lceil #1 \rceil', 'bnf':r'\mathit{#1}','bnft':r'\mathbf{#1}','qt':'\\text{\u201c}#1\\text{\u201d}','All':r'\forall\,#1\;\;'}
 MATH2={'citex':'#1'}
 def expand_macros(t,m0,m1,m2,user):
     for _ in range(20):
@@ -231,7 +231,7 @@ DROP1={'rule','label','index','tindex','ntindex','vspace','vspace*','hspace','hs
 DROP0={'tabhead','tabtop','tabbot','noindent','medskip','smallskip','bigskip','newpage','pagebreak','clearpage','hfill','vfill','centering','par','prgex',
        'TBstrut','Tstrut','Bstrut','columnbreak','raggedright','raggedleft','protect','relax','null','ignorespaces','suspend','resume',
        'tableofcontents','twolabel','linebreak','nolinebreak','break','strut','normalsize','small','footnotesize','enskip','quad','qquad'}
-TEXT0={'ldots':'...','dots':'...','cdots':'...','%':'%','&':'&amp;','#':'#','_':'_','$':r'\$','{':'{','}':'}',' ':' ',',':' ',
+TEXT0={'ldots':'...','dots':'...','cdots':'...','%':'%','&':'&amp;','#':'#','_':'_','$':r'\$','{':'{','}':'}',' ':' ',',':'&thinsp;',
        ';':' ','!':'','/':'','-':'','@':'','DollarSign':r'\$','etal':'<i>et al.</i>','LaTeX':'LaTeX','TeX':'TeX',
        'i':'i','ss':'ß','textbackslash':'\\','textasciitilde':'~','S':'§','copyright':'©','pounds':'£','textbar':'|',
        'textless':'&lt;','textgreater':'&gt;','slash':'/','lbrack':'[','rbrack':']','checkmark':'&#10003;','bullet':'&bull;','star':'*','ac':','}

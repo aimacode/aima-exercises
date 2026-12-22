@@ -53,8 +53,13 @@ def inline(t,defs):
                         f'  <figcaption><small>Figure <a class="{cls}" href="{src}">{label}</a></small></figcaption>\n'
                         f'</figure>')
         if figs:
-            end=re.search(r'\s*$',blocks[k]).start()
-            blocks[k]=blocks[k][:end]+''.join('\n\n'+f for f in figs)+blocks[k][end:]
+            # a sentence that goes on into a display keeps its display:
+            # the figures go after it
+            at=k
+            if k+2<len(blocks) and blocks[k+2].lstrip().startswith('$$') \
+               and not re.search(r'[.?!:)]["\u201d]?(<br>)?$',blocks[k].rstrip()): at=k+2
+            end=re.search(r'\s*$',blocks[at]).start()
+            blocks[at]=blocks[at][:end]+''.join('\n\n'+f for f in figs)+blocks[at][end:]
     return ''.join(blocks)
 
 def main(argv):

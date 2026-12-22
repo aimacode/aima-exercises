@@ -363,7 +363,8 @@ layout: null
       {"label": "3.ROMF", "value": "3.ROMF", "link": "{{site.baseurl}}/search-exercises/ex_5/"},
       {"label": "14.SLEP", "value": "14.SLEP", "link": "{{site.baseurl}}/dbn-exercises/ex_15/"},
       {"label": "19.LLAN", "value": "19.LLAN", "link": "{{site.baseurl}}/concept-learning-exercises/ex_1/"},
-      {"label": "20.BAYC", "value": "20.BAYC", "link": "{{site.baseurl}}/bayesian-learning-exercises/ex_1/"}
+      {"label": "20.BAYC", "value": "20.BAYC", "link": "{{site.baseurl}}/bayesian-learning-exercises/ex_1/"},
+      {"label": "13.TELE", "value": "13.TELE", "link": "{{site.baseurl}}/bayes-nets-exercises/ex_14/"}
     ],
     "insideBookFigRef":[
       {"label": "computer-brain-table", "value": "1.2"},
