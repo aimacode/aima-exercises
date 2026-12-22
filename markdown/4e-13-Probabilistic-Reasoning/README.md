@@ -1,0 +1,56 @@
+# 13. Probabilistic Reasoning (exercises new in the 4th edition)
+
+| **Exercise** | **Answers** | **Markdown** |
+|:------------|:-----------|:-----------------|
+| 13.MRFS | [authors' solution](exercises/ex_1/answers/authorsanswer.md) | [`Question`](exercises/ex_1/question.md) |
+| 13.DAGS | none yet | [`Question`](exercises/ex_2/question.md) |
+| 13.ABDE | [authors' solution](exercises/ex_3/answers/authorsanswer.md) | [`Question`](exercises/ex_3/question.md) |
+| 13.RMVE | none yet | [`Question`](exercises/ex_4/question.md) |
+| 13.REVB | [authors' solution](exercises/ex_5/answers/authorsanswer.md) | [`Question`](exercises/ex_5/question.md) |
+| 13.MINB | none yet | [`Question`](exercises/ex_6/question.md) |
+| 13.BFSH | [authors' solution](exercises/ex_7/answers/authorsanswer.md) | [`Question`](exercises/ex_7/question.md) |
+| 13.MRBL | none yet | [`Question`](exercises/ex_8/question.md) |
+| 13.BNTF | [authors' solution](exercises/ex_9/answers/authorsanswer.md) | [`Question`](exercises/ex_9/question.md) |
+| 13.BNCI | none yet | [`Question`](exercises/ex_10/question.md) |
+| 13.CIBN | [authors' solution](exercises/ex_11/answers/authorsanswer.md) | [`Question`](exercises/ex_11/question.md) |
+| 13.TFBN | none yet | [`Question`](exercises/ex_12/question.md) |
+| 13.BNNT | [authors' solution](exercises/ex_13/answers/authorsanswer.md) | [`Question`](exercises/ex_13/question.md) |
+| 13.PRRV | none yet | [`Question`](exercises/ex_14/question.md) |
+| 13.CDBV | [authors' solution](exercises/ex_15/answers/authorsanswer.md) | [`Question`](exercises/ex_15/question.md) |
+| 13.ABCE | none yet | [`Question`](exercises/ex_16/question.md) |
+| 13.DSEP | [authors' solution](exercises/ex_17/answers/authorsanswer.md) | [`Question`](exercises/ex_17/question.md) |
+| 13.MUMP | none yet | [`Question`](exercises/ex_18/question.md) |
+| 13.NINE | [authors' solution](exercises/ex_19/answers/authorsanswer.md) | [`Question`](exercises/ex_19/question.md) |
+| 13.EDGD | none yet | [`Question`](exercises/ex_20/question.md) |
+| 13.PABC | [authors' solution](exercises/ex_21/answers/authorsanswer.md) | [`Question`](exercises/ex_21/question.md) |
+| 13.GTEN | none yet | [`Question`](exercises/ex_22/question.md) |
+| 13.DOOM | [authors' solution](exercises/ex_23/answers/authorsanswer.md) | [`Question`](exercises/ex_23/question.md) |
+| 13.BGEN | none yet | [`Question`](exercises/ex_24/question.md) |
+| 13.BTST | [authors' solution](exercises/ex_25/answers/authorsanswer.md) | [`Question`](exercises/ex_25/question.md) |
+| 13.BJNT | none yet | [`Question`](exercises/ex_26/question.md) |
+| 13.BJTW | [authors' solution](exercises/ex_27/answers/authorsanswer.md) | [`Question`](exercises/ex_27/question.md) |
+| 13.PACL | none yet | [`Question`](exercises/ex_28/question.md) |
+| 13.VETF | [authors' solution](exercises/ex_29/answers/authorsanswer.md) | [`Question`](exercises/ex_29/question.md) |
+| 13.ELIM | none yet | [`Question`](exercises/ex_30/question.md) |
+| 13.ELMU | [authors' solution](exercises/ex_31/answers/authorsanswer.md) | [`Question`](exercises/ex_31/question.md) |
+| 13.SEQE | none yet | [`Question`](exercises/ex_32/question.md) |
+| 13.ELMO | [authors' solution](exercises/ex_33/answers/authorsanswer.md) | [`Question`](exercises/ex_33/question.md) |
+| 13.TANB | none yet | [`Question`](exercises/ex_34/question.md) |
+| 13.CHEA | none yet | [`Question`](exercises/ex_35/question.md) |
+| 13.VELT | [authors' solution](exercises/ex_36/answers/authorsanswer.md) | [`Question`](exercises/ex_36/question.md) |
+| 13.BPAH | none yet | [`Question`](exercises/ex_37/question.md) |
+| 13.LATT | none yet | [`Question`](exercises/ex_38/question.md) |
+| 13.CUTS | [authors' solution](exercises/ex_39/answers/authorsanswer.md) | [`Question`](exercises/ex_39/question.md) |
+| 13.WMCX | none yet | [`Question`](exercises/ex_40/question.md) |
+| 13.BLNK | [authors' solution](exercises/ex_41/answers/authorsanswer.md) | [`Question`](exercises/ex_41/question.md) |
+| 13.XYZS | none yet | [`Question`](exercises/ex_42/question.md) |
+| 13.HIJK | [authors' solution](exercises/ex_43/answers/authorsanswer.md) | [`Question`](exercises/ex_43/question.md) |
+| 13.DANC | none yet | [`Question`](exercises/ex_44/question.md) |
+| 13.MONY | [authors' solution](exercises/ex_45/answers/authorsanswer.md) | [`Question`](exercises/ex_45/question.md) |
+| 13.SMPL | none yet | [`Question`](exercises/ex_46/question.md) |
+| 13.RMVY | [authors' solution](exercises/ex_47/answers/authorsanswer.md) | [`Question`](exercises/ex_47/question.md) |
+| 13.SMP2 | none yet | [`Question`](exercises/ex_48/question.md) |
+| 13.ZGZG | [authors' solution](exercises/ex_49/answers/authorsanswer.md) | [`Question`](exercises/ex_49/question.md) |
+| 13.DMND | none yet | [`Question`](exercises/ex_50/question.md) |
+| 13.EFCT | [authors' solution](exercises/ex_51/answers/authorsanswer.md) | [`Question`](exercises/ex_51/question.md) |
+| 13.DOOR | none yet | [`Question`](exercises/ex_52/question.md) |
