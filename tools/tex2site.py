@@ -554,7 +554,12 @@ class Conv:
                 label=s.inline(lab or '').rstrip(':')+': '
             elif lab is not None: label=s.inline(lab)+' '
             elif o is not None: label=enumlabel(o,num)+' '
-            else: label=f'{num}.'.ljust(4)
+            else:
+                # the levels of the book: 1., then (i), then A. (aima4e.sty
+                # has a., (i), A.; the site keeps 1. for the first level)
+                lev=len(s.p.counters)
+                label=f'{num}.'.ljust(4) if lev==1 else f'({roman(num)}) ' if lev==2 else f'{chr(64+num)}. '
+            if len(s.p.counters)>1: label='&emsp;'*(len(s.p.counters)-1)+label
             inner=render(ch,1)
             if not inner: inner=['']
             first=inner[0].lstrip()

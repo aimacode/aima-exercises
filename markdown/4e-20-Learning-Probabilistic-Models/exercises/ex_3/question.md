@@ -4,11 +4,11 @@ Your friend claims that he can write an effective Naive Bayes spam detector with
 
 1.  Flesh out the following information about this Bayes net:<br>
 
-    1.  Graph structure.<br>
+    &emsp;(i) Graph structure.<br>
 
-    2.  Parameters.<br>
+    &emsp;(ii) Parameters.<br>
 
-    3.  Size of the set of parameters.<br>
+    &emsp;(iii) Size of the set of parameters.<br>
 
     Suppose now that you labeled three of the emails in your mailbox to test this idea:<br>
 
@@ -27,8 +27,8 @@ Your friend claims that he can write an effective Naive Bayes spam detector with
 
 4.  You observe that you tend to receive spam emails in batches. In particular, if you receive one spam message, the next message is more likely to be a spam message as well. Describe a new graphical model that most naturally captures this phenomenon.<br>
 
-    1.  Graph structure.<br>
+    &emsp;(i) Graph structure.<br>
 
-    2.  Parameters.<br>
+    &emsp;(ii) Parameters.<br>
 
-    3.  Size of the set of parameters.
+    &emsp;(iii) Size of the set of parameters.

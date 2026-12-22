@@ -3,6 +3,8 @@ layout: null
 ---
 {
     "paperRef":[
+      {"label": "Carter+al:2020", "value": "Carter, B., Jain, S., Mueller, J., and Gifford, D. (2020). Overinterpretation reveals image classification model pathologies. arXiv:2003.08907."},
+      {"label": "DAmour+al:2020", "value": "D'Amour, A., Heller, K., Moldovan, D., et al. (2020). Underspecification presents challenges for credibility in modern machine learning. arXiv:2011.03395."},
       {"label": "Turing:1950", "value": "Turing, A. (1950). Computing machinery and intelligence. Mind, 59, 433–460."},
       {"label": "Berlekamp+al:1982", "value": "Berlekamp, E. R., Conway, J. H., and Guy, R. K. (1982). Winning Ways, For Your Mathematical Plays. Academic Press. (3rd edition bibliography)"},
       {"label": "Amarel:1968", "value": "Amarel, S. (1968). On representations of problems of reasoning about actions. In Michie, D. (Ed.), Machine Intelligence 3, Vol. 3. Elsevier."},

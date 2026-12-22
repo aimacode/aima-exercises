@@ -4,20 +4,20 @@ Suppose we run value iteration in an MDP with only non-negative rewards (that is
 
 1.  Mark <i>all</i> of the options that are <i>guaranteed</i> to be true.<br>
 
-    (i) For any $s, a, s'$, $V_1(s) = R(s, a, s')$<br>
+    &emsp;(i) For any $s, a, s'$, $V_1(s) = R(s, a, s')$<br>
 
-    (ii) For any $s, a, s'$, $V_1(s) \leq R(s, a, s')$<br>
+    &emsp;(ii) For any $s, a, s'$, $V_1(s) \leq R(s, a, s')$<br>
 
-    (iii) For any $s, a, s'$, $V_1(s) \geq R(s, a, s')$<br>
+    &emsp;(iii) For any $s, a, s'$, $V_1(s) \geq R(s, a, s')$<br>
 
-    (iv) None of the above are guaranteed to be true.<br>
+    &emsp;(iv) None of the above are guaranteed to be true.<br>
 
 2.  Mark <i>all</i> of the options that are <i>guaranteed</i> to be true.<br>
 
-    (i) For any $k, s$, $V_k(s) = V^*(s)$<br>
+    &emsp;(i) For any $k, s$, $V_k(s) = V^*(s)$<br>
 
-    (ii) For any $k, s$, $V_k(s) \leq V^*(s)$<br>
+    &emsp;(ii) For any $k, s$, $V_k(s) \leq V^*(s)$<br>
 
-    (iii) For any $k, s$, $V_k(s) \geq V^*(s)$<br>
+    &emsp;(iii) For any $k, s$, $V_k(s) \geq V^*(s)$<br>
 
-    (iv) None of the above are guaranteed to be true.
+    &emsp;(iv) None of the above are guaranteed to be true.

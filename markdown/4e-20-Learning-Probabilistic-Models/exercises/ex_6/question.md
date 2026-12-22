@@ -34,21 +34,21 @@ The Naïve Bayes model has been famously used for classifying spam. We will use
 
 2.  You are given only three emails as a training set:<br>
 
-    (Spam): <code>dear sir, I write to you in hope of recovering my gold watch.</code><br>
+    &emsp;(Spam): <code>dear sir, I write to you in hope of recovering my gold watch.</code><br>
 
-    (Ham): <code>hey, lunch at 12?</code><br>
+    &emsp;(Ham): <code>hey, lunch at 12?</code><br>
 
-    (Ham): <code>fine, watch it tomorrow night.</code><br>
+    &emsp;(Ham): <code>fine, watch it tomorrow night.</code><br>
 
     Given the training set, what are the probability estimates for:<br>
 
-    1.  $P(W = \text{sir} \mid Y = \text{spam)}$<br>
+    &emsp;(i) $P(W = \text{sir} \mid Y = \text{spam)}$<br>
 
-    2.  $P(W = \text{watch} \mid Y = \text{ham)}$<br>
+    &emsp;(ii) $P(W = \text{watch} \mid Y = \text{ham)}$<br>
 
-    3.  $P(W = \text{gauntlet} \mid Y = \text{ham)}$<br>
+    &emsp;(iii) $P(W = \text{gauntlet} \mid Y = \text{ham)}$<br>
 
-    4.  $P(Y = \text{ham)}$<br>
+    &emsp;(iv) $P(Y = \text{ham)}$<br>
 
 3.  <b>Becoming less naïve</b><br>
 
@@ -60,12 +60,12 @@ The Naïve Bayes model has been famously used for classifying spam. We will use
     <img src="https://aimacode.github.io/aima-exercises/figures/20-BOWS-1.svg" alt="20-BOWS-1" style="max-width:100%">
     </div>
 
-    1.  With a vocabulary consisting of $V$ words, what is the <i>minimal</i> number of conditional <b>word</b> probabilities that need to be estimated for this model?<br>
+    &emsp;(i) With a vocabulary consisting of $V$ words, what is the <i>minimal</i> number of conditional <b>word</b> probabilities that need to be estimated for this model?<br>
 
-    2.  Which of the following are expected effects of using the new model instead of the old one, if both are trained with a very large set of emails (equal number of spam and ham examples)?<br>
+    &emsp;(ii) Which of the following are expected effects of using the new model instead of the old one, if both are trained with a very large set of emails (equal number of spam and ham examples)?<br>
 
-        1.  The entropy of the posterior $P(Y | W)$ should on average be lower with the new model. (In other words, the model will tend to be more confident in its answers.)<br>
+        &emsp;&emsp;A. The entropy of the posterior $P(Y | W)$ should on average be lower with the new model. (In other words, the model will tend to be more confident in its answers.)<br>
 
-        2.  The accuracy on the <b>training</b> data should be higher with the new model.<br>
+        &emsp;&emsp;B. The accuracy on the <b>training</b> data should be higher with the new model.<br>
 
-        3.  The accuracy on the <b>held-out</b> data should be higher with the new model.
+        &emsp;&emsp;C. The accuracy on the <b>held-out</b> data should be higher with the new model.

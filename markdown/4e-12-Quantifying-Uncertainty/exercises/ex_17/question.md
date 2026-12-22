@@ -29,19 +29,19 @@ A non-angler, curious to know what counts as a good day of fishing ($F$) at the 
 
     Given this model, calculate the following probabilities:<br>
 
-    1.  $P(F= \mathit{true} \,|\, R = \mathit{true}, C= \mathit{none}, W= \mathit{true})$.<br>
+    &emsp;(i) $P(F= \mathit{true} \,|\, R = \mathit{true}, C= \mathit{none}, W= \mathit{true})$.<br>
 
-    2.  $P(F= \mathit{true} \,|\, R = \mathit{false}, C= \mathit{lots}, W= \mathit{false})$.<br>
+    &emsp;(ii) $P(F= \mathit{true} \,|\, R = \mathit{false}, C= \mathit{lots}, W= \mathit{false})$.<br>
 
-    3.  $P(F= \mathit{true} \,|\, R = \mathit{true}, C= \mathit{some}, W= \mathit{false})$.<br>
+    &emsp;(iii) $P(F= \mathit{true} \,|\, R = \mathit{true}, C= \mathit{some}, W= \mathit{false})$.<br>
 
 2.  Derive symbolic expressions for the following probabilities in terms of $\mathbf{P}(R\,|\, F)$, $\mathbf{P}(C\,|\, F)$, $\mathbf{P}(W\,|\, F)$, and $\mathbf{P}(F)$:<br>
 
-    1.  $\mathbf{P}(R)$.<br>
+    &emsp;(i) $\mathbf{P}(R)$.<br>
 
-    2.  $\mathbf{P}(R\,|\, C,W)$.<br>
+    &emsp;(ii) $\mathbf{P}(R\,|\, C,W)$.<br>
 
-    3.  $\mathbf{P}(R,C,W\,|\, F)$.<br>
+    &emsp;(iii) $\mathbf{P}(R,C,W\,|\, F)$.<br>
 
 3.  Comment on the plausibility of the conditional independence assumptions made by the naive Bayes model.<br>
 

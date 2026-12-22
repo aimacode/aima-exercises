@@ -6,9 +6,9 @@ A vehicle is trying to identify the situation of the world around it using a set
 
     <img src="https://aimacode.github.io/aima-exercises/figures/fa19_final_VPI1.png" alt="fa19_final_VPI1" style="width:480px"><br>
 
-    1.  Based on the diagram above, is it <b>possibly</b> true that $VPI (SMove, SRead) \gt VPI (SRead)$ ?<br>
+    &emsp;(i) Based on the diagram above, is it <b>possibly</b> true that $VPI (SMove, SRead) \gt VPI (SRead)$ ?<br>
 
-    2.  Based on the diagram above, is it <b>necessarily</b> true that $VPI(SRead) = 0$?<br>
+    &emsp;(ii) Based on the diagram above, is it <b>necessarily</b> true that $VPI(SRead) = 0$?<br>
 
 2.  For the remainder of this problem, let's assume that your startup has less money, so we use a simpler sensor network. One possible sensor network can be represented as follows.<br>
 
@@ -18,6 +18,6 @@ A vehicle is trying to identify the situation of the world around it using a set
 
 3.  Your colleague Bob invented a new sensor to observe values of $SLoc$.<br>
 
-    1.  Suppose that your company had no sensors till this point. What is $VPI (SLoc)$ in terms of the given distributions?<br>
+    &emsp;(i) Suppose that your company had no sensors till this point. What is $VPI (SLoc)$ in terms of the given distributions?<br>
 
-    2.  Gaagle, an established company, wants to sell your startup a device that gives you $SRead$. Given that you already have Bob's device (that gives you $SLoc$), what is the maximum amount of money you should pay for Gaagle's device? Suppose you value \$1 at 1 utility.
+    &emsp;(ii) Gaagle, an established company, wants to sell your startup a device that gives you $SRead$. Given that you already have Bob's device (that gives you $SLoc$), what is the maximum amount of money you should pay for Gaagle's device? Suppose you value \$1 at 1 utility.

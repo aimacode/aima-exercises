@@ -6,15 +6,15 @@
 
     Consider the original query $P(H \,|\, +f)$, but let $A$ be the instantiation set so $A= a$ is observed. Now the query is $H$ with observations $F = +f, A = a$.<br>
 
-    1.  What is the size of the largest factor made during variable elimination with the $A = a$ instantiation?<br>
+    &emsp;(i) What is the size of the largest factor made during variable elimination with the $A = a$ instantiation?<br>
 
-    2.  Given a Bayes net over $n$ binary variables with $k$ variables chosen for the instantiation set, how many instantiations of the set are there?<br>
+    &emsp;(ii) Given a Bayes net over $n$ binary variables with $k$ variables chosen for the instantiation set, how many instantiations of the set are there?<br>
 
 3.  Let's answer $P(H \,|\, +f)$ by variable elimination with the instantiations of $A$.<br>
 
-    1.  What quantity does variable elimination for $P(H \,|\, +f)$ with the $A = +a$ instantiation compute <i>without normalization</i>? That is, what is the last factor made by elimination?<br>
+    &emsp;(i) What quantity does variable elimination for $P(H \,|\, +f)$ with the $A = +a$ instantiation compute <i>without normalization</i>? That is, what is the last factor made by elimination?<br>
 
-    2.  Let $I_+(H) = F(H,+a,+f)$ and $I_-(H) = F(H,-a,+f)$ be the last factors made by variable elimination with instantiations $A = +a$ and $A = -a$. How do we calculate the desired answer $P(+h \,|\, +f)$?<br>
+    &emsp;(ii) Let $I_+(H) = F(H,+a,+f)$ and $I_-(H) = F(H,-a,+f)$ be the last factors made by variable elimination with instantiations $A = +a$ and $A = -a$. How do we calculate the desired answer $P(+h \,|\, +f)$?<br>
 
 4.  What is the time complexity of instantiated elimination, expressed in terms of $n$ (the number of variables), $k$ (the instantiation set size), $f$ (the dimension of the largest factor made by elimination without instantiation), and $i$ (the dimension of the largest factor made by elimination with instantiation)?<br>
 

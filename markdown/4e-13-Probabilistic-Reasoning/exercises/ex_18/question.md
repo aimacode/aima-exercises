@@ -23,17 +23,17 @@ Denote these random variables by $I$ and $R$. Let the random variable $M$ take t
 
 4.  You're still not sure if you have enough information about your chances of having the mumps, so you decide to include two new variables in the Bayes net. Your roommate went to a party over the weekend, and there's some chance another person at the party had the mumps ($+f$). Furthermore, both you and your roommate were vaccinated at a clinic that reported a vaccine mix-up. Whether or not you got the right vaccine ($+v$ or $-v$) has ramifications for both your immunity ($I$) and the probability that your roommate has since contracted the disease ($R$). Accounting for these, you draw the modified Bayes net shown in Figure 2. Which of the following statements are <i>guaranteed</i> to be true for this Bayes net?<br>
 
-    1.  $V \perp\!\!\!\perp M\,|\, I,\ R$<br>
+    &emsp;(i) $V \perp\!\!\!\perp M\,|\, I,\ R$<br>
 
-    2.  $V \perp\!\!\!\perp M\,|\, R$<br>
+    &emsp;(ii) $V \perp\!\!\!\perp M\,|\, R$<br>
 
-    3.  $M \perp\!\!\!\perp F\,|\, R$<br>
+    &emsp;(iii) $M \perp\!\!\!\perp F\,|\, R$<br>
 
-    4.  $V \perp\!\!\!\perp F$<br>
+    &emsp;(iv) $V \perp\!\!\!\perp F$<br>
 
-    5.  $V \perp\!\!\!\perp F\,|\, M$<br>
+    &emsp;(v) $V \perp\!\!\!\perp F\,|\, M$<br>
 
-    6.  $V \perp\!\!\!\perp F\,|\, I$<br>
+    &emsp;(vi) $V \perp\!\!\!\perp F\,|\, I$<br>
 
 <figure id="mump-figure">
   <img src="https://aimacode.github.io/aima-exercises/figures/fa11_midterm_basic_net-crop.svg" alt="fa11_midterm_basic_net-crop" style="width:70%">

@@ -14,22 +14,22 @@
 
 7.  Which of the following expressions are equal to $1$, given no independence assumptions?<br>
 
-    1.  $\sum_a \mathbf{P}(A=a \,|\, B)$.<br>
+    &emsp;(i) $\sum_a \mathbf{P}(A=a \,|\, B)$.<br>
 
-    2.  $\sum_b \mathbf{P}(A \,|\, B = b)$.<br>
+    &emsp;(ii) $\sum_b \mathbf{P}(A \,|\, B = b)$.<br>
 
-    3.  $\sum_a \sum_b P(A = a, B = b)$.<br>
+    &emsp;(iii) $\sum_a \sum_b P(A = a, B = b)$.<br>
 
-    4.  $\sum_a \sum_b P(A = a \,|\, B = b)$.<br>
+    &emsp;(iv) $\sum_a \sum_b P(A = a \,|\, B = b)$.<br>
 
-    5.  $\sum_a \sum_b P(A = a)~P( B = b)$.<br>
+    &emsp;(v) $\sum_a \sum_b P(A = a)~P( B = b)$.<br>
 
 8.  Which of the following expressions hold for any distribution over four random variables $A$, $B$, $C$ and $D$?<br>
 
-    1.  $\mathbf{P}(A,B \,|\, C, D) = \mathbf{P}(A \,|\, C, D) \mathbf{P}(B \,|\, A, C, D)$.<br>
+    &emsp;(i) $\mathbf{P}(A,B \,|\, C, D) = \mathbf{P}(A \,|\, C, D) \mathbf{P}(B \,|\, A, C, D)$.<br>
 
-    2.  $\mathbf{P}(A,B) = \mathbf{P}(A, B \,|\, C,D) \mathbf{P}(C,D)$.<br>
+    &emsp;(ii) $\mathbf{P}(A,B) = \mathbf{P}(A, B \,|\, C,D) \mathbf{P}(C,D)$.<br>
 
-    3.  $\mathbf{P}(A,B\,|\, C, D) = \mathbf{P}(A,B) \mathbf{P}(C,D) \mathbf{P}(C,D \,|\, A, B)$.<br>
+    &emsp;(iii) $\mathbf{P}(A,B\,|\, C, D) = \mathbf{P}(A,B) \mathbf{P}(C,D) \mathbf{P}(C,D \,|\, A, B)$.<br>
 
-    4.  $\mathbf{P}(A,B\,|\, C, D) = \mathbf{P}(A,B) \mathbf{P}(D) \mathbf{P}(C,D \,|\, A, B)$.
+    &emsp;(iv) $\mathbf{P}(A,B\,|\, C, D) = \mathbf{P}(A,B) \mathbf{P}(D) \mathbf{P}(C,D \,|\, A, B)$.

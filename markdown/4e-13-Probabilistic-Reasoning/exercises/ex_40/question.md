@@ -10,8 +10,8 @@ A WMC algorithm is a particular kind of SAT-solver that, given a CNF sentence $S
 
 3.  Implementation project:<br>
 
-    1.  Identify a suitable Bayes net input format from one of the standard Bayes net packages, and find an efficient WMC solver.<br>
+    &emsp;(i) Identify a suitable Bayes net input format from one of the standard Bayes net packages, and find an efficient WMC solver.<br>
 
-    2.  Implement the translation algorithm to convert any given Boolean-variable Bayes net, evidence set, and query into weighted CNF.<br>
+    &emsp;(ii) Implement the translation algorithm to convert any given Boolean-variable Bayes net, evidence set, and query into weighted CNF.<br>
 
-    3.  Compare the computation time and memory requirements of exact inference in the Bayes net package versus running the WMC solver, for a range of networks, evidence sets, and queries. Comment on your results.
+    &emsp;(iii) Compare the computation time and memory requirements of exact inference in the Bayes net package versus running the WMC solver, for a range of networks, evidence sets, and queries. Comment on your results.

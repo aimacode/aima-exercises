@@ -13,18 +13,18 @@ Abhishek has been getting a lot of spam recently and is not satisfied with his e
 
 2.  It's now time to train the Bayes Nets. Abhishek has training datasets $D_{l},D_{m}, D_s$ and a test dataset $D_t$. The number of training examples in each set vary as $|D_{l}| \gt |D_{m}| \gt |D_s|$. $e_{tr}$ and $e_{te}$ represent train and test errors and their arguments represent which dataset a model was trained on. For example, $e_{tr}(A,D_l)$ refers to the training error of model A on dataset $D_l$.<br>
 
-    1.  Abhishek tries a bunch of experiments using model $D$. In a typical scenario (where train and test data are sampled from the same underlying distribution), order the following errors by their expected value.<br>
+    &emsp;(i) Abhishek tries a bunch of experiments using model $D$. In a typical scenario (where train and test data are sampled from the same underlying distribution), order the following errors by their expected value.<br>
 
-        1.  Order $e_{tr}(D, D_l), e_{tr}(D, D_m), e_{tr}(D,D_s)$<br>
+        &emsp;&emsp;A. Order $e_{tr}(D, D_l), e_{tr}(D, D_m), e_{tr}(D,D_s)$<br>
 
-        2.  Order $e_{te}(D, D_l), e_{te}(D, D_m), e_{te}(D, D_s)$<br>
+        &emsp;&emsp;B. Order $e_{te}(D, D_l), e_{te}(D, D_m), e_{te}(D, D_s)$<br>
 
-        3.  Order $e_{tr}(D, D_l), e_{te}(D, D_l)$<br>
+        &emsp;&emsp;C. Order $e_{tr}(D, D_l), e_{te}(D, D_l)$<br>
 
-        4.  Order $e_{tr}(D, D_s), e_{te}(D, D_s)$<br>
+        &emsp;&emsp;D. Order $e_{tr}(D, D_s), e_{te}(D, D_s)$<br>
 
-    2.  Abhishek is now trying to compare performance across different models. Order the following errors by their expected value:<br>
+    &emsp;(ii) Abhishek is now trying to compare performance across different models. Order the following errors by their expected value:<br>
 
-        1.  $e_{tr}(A,D_l), e_{tr}(B,D_l), e_{tr}(D,D_l)$<br>
+        &emsp;&emsp;A. $e_{tr}(A,D_l), e_{tr}(B,D_l), e_{tr}(D,D_l)$<br>
 
-        2.  $e_{te}(A,D_l), e_{te}(B,D_l), e_{te}(D,D_l)$
+        &emsp;&emsp;B. $e_{te}(A,D_l), e_{te}(B,D_l), e_{te}(D,D_l)$

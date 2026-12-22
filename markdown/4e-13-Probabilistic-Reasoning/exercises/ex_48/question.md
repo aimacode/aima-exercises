@@ -6,11 +6,11 @@ Assume you are given the Bayes net and the corresponding CPTs shown in Figure 1.
 
 2.  Next, assume we observed both $A= +a$ and $D= +d$. What are the weights for the following samples under likelihood weighting sampling?<br>
 
-    1.  $(+a, -b, +c, +d)$<br>
+    &emsp;(i) $(+a, -b, +c, +d)$<br>
 
-    2.  $(+a, -b, -c, +d)$<br>
+    &emsp;(ii) $(+a, -b, -c, +d)$<br>
 
-    3.  $(+a, +b, -c, +d)$<br>
+    &emsp;(iii) $(+a, +b, -c, +d)$<br>
 
 3.  Given the samples in the previous question, estimate $P(-b \,|\, +a, +d)$.<br>
 

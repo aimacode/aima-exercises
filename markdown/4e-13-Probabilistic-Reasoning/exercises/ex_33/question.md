@@ -10,17 +10,17 @@ When eliminating a specific variable, $Y$, we start by joining the appropriate f
 
 3.  Let $W$ be the set of variables remaining to be eliminated and let $parents(X)$ and $children(X)$ denote the sets containing all of X's parents/children in the Bayes net. Which of the following are admissible heuristics for the search problem you defined in part (b)?<br>
 
-    (i) $|W|$<br>
+    &emsp;(i) $|W|$<br>
 
-    (ii) $|\mathcal{F}|$<br>
+    &emsp;(ii) $|\mathcal{F}|$<br>
 
-    (iii) $\sum_{\text{X} \in W} |\text{X}|$<br>
+    &emsp;(iii) $\sum_{\text{X} \in W} |\text{X}|$<br>
 
-    (iv) $\prod_{\text{X} \in W} |\text{X}|$<br>
+    &emsp;(iv) $\prod_{\text{X} \in W} |\text{X}|$<br>
 
-    (v) $\sum_{\text{X} \in W} \left(|\text{X}| \prod_{\text{Y} \in \text{parents(X)}} |\text{Y}| \right)$<br>
+    &emsp;(v) $\sum_{\text{X} \in W} \left(|\text{X}| \prod_{\text{Y} \in \text{parents(X)}} |\text{Y}| \right)$<br>
 
-    (vi) $\sum_{\text{X} \in W} \left(|\text{X}| \prod_{\text{Y} \in \text{children(X)}} |\text{Y}| \right)$<br>
+    &emsp;(vi) $\sum_{\text{X} \in W} \left(|\text{X}| \prod_{\text{Y} \in \text{children(X)}} |\text{Y}| \right)$<br>
 
 4.  Consider the query $P(D \,|\, +e, +c)$ on the Bayes net given in Figure 1. Draw the complete search tree for finding the optimal elimination order for this problem. Annotate nodes with states, and annotate costs and actions on the edges. Hint: the start state is $( \{ P(A), P(B\,|\, A), P(+c\,|\, B), P(D\,|\, B), P(+e\,|\, +c, D) \}, \{ A, B \} )$, and your tree should have five nodes in all. What is the optimal plan and what is its cost?<br>
 

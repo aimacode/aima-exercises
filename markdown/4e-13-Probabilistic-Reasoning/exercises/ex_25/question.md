@@ -14,15 +14,15 @@ Suppose that a patient can have a symptom ($S$) that can be caused by two differ
 
 6.  Based only on the structure of the (new) Bayes net given in Figure 2, decide whether the following conditional independence assertions are guaranteed to be true, guaranteed to be false, or cannot be determined by the structure alone.<br>
 
-    1.  $V \perp\!\!\!\perp W$<br>
+    &emsp;(i) $V \perp\!\!\!\perp W$<br>
 
-    2.  $V \perp\!\!\!\perp W \mid U$<br>
+    &emsp;(ii) $V \perp\!\!\!\perp W \mid U$<br>
 
-    3.  $V \perp\!\!\!\perp W \mid U,Y$<br>
+    &emsp;(iii) $V \perp\!\!\!\perp W \mid U,Y$<br>
 
-    4.  $V \perp\!\!\!\perp Z \mid U, X$<br>
+    &emsp;(iv) $V \perp\!\!\!\perp Z \mid U, X$<br>
 
-    5.  $X \perp\!\!\!\perp Z \mid W$<br>
+    &emsp;(v) $X \perp\!\!\!\perp Z \mid W$<br>
 
 <figure id="btst-figure">
   <img src="https://aimacode.github.io/aima-exercises/figures/btst-figure.svg" alt="btst-figure" style="max-width:100%">

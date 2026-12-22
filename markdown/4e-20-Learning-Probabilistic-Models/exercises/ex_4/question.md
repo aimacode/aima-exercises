@@ -31,6 +31,6 @@ Stoplights $S_1$ and $S_2$ can each be in one of two states: green ($g$) or red 
     <img src="https://aimacode.github.io/aima-exercises/figures/20-STOP-2.svg" alt="20-STOP-2" style="max-width:100%">
     </div>
 
-    1.  What's the posterior probability $P(W=b | S_1=r, S_2=r)$? (Hint: you should not have to do a lot of work.)<br>
+    &emsp;(i) What's the posterior probability $P(W=b | S_1=r, S_2=r)$? (Hint: you should not have to do a lot of work.)<br>
 
-    2.  What is it about the problem that makes the second graphical model more suitable than the first?
+    &emsp;(ii) What is it about the problem that makes the second graphical model more suitable than the first?

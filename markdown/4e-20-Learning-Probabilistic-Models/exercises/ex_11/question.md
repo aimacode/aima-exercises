@@ -65,8 +65,8 @@ We have a training set that contains all of the following:<br>
 
 2.  For each of the following values of $\lambda$, $p$, $X_1$, and $X_2$, classify the value of $Y$<br>
 
-    1.  $(\lambda = \frac{3}{4}, p = \frac{5}{8}, X_1 = 0, X_2 = 0)$<br>
+    &emsp;(i) $(\lambda = \frac{3}{4}, p = \frac{5}{8}, X_1 = 0, X_2 = 0)$<br>
 
-    2.  $(\lambda = \frac{3}{5}, p = \frac{3}{7}, X_1 = 0, X_2 = 0)$<br>
+    &emsp;(ii) $(\lambda = \frac{3}{5}, p = \frac{3}{7}, X_1 = 0, X_2 = 0)$<br>
 
 3.  Now let's consider a new model M2, which has the same Bayes' Net structure as M1, but where we have a $p_1$ value for $P(X_1 = 0 \mid Y = 0) = P(X_1 = 1 \mid Y = 1) = p_1$ and a separate $p_2$ value for $P(X_2 = 0 \mid Y = 0) = P(X_2 = 1 \mid Y = 1) = p_2$, and we don't constrain $p_1 = p_2$. Let $L_{M1}$ be the likelihood of the training data under model M1 with the maximum likelihood parameters for M1. Let $L_{M2}$ be the likelihood of the training data under model M2 with the maximum likelihood parameters for M2. Are we guaranteed to have $L_{M1} \leq L_{M2}$?

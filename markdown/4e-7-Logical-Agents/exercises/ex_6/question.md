@@ -37,13 +37,13 @@ In this question we consider the problem of searching for the smallest propositi
 
 8.  Suppose we are running a uniform-cost graph search, which maintains the property that $g(n)$ for every node in the frontier is the optimal cost to reach $n$ from the root. In a standard graph search, we discard a newly generated successor state without adding it to the frontier if and only if the <i>identical</i> state is already in the frontier set or explored set. Assuming we have a semantic condition $G$, when is it possible to discard a newly generated successor state?<br>
 
-    1.  Sentences that are identical to a sentence already in the frontier or explored set<br>
+    &emsp;(i) Sentences that are identical to a sentence already in the frontier or explored set<br>
 
-    2.  Sentences that logically entail a sentence already in the frontier or explored set<br>
+    &emsp;(ii) Sentences that logically entail a sentence already in the frontier or explored set<br>
 
-    3.  Sentences that are logically equivalent to a sentence already in the frontier or explored set<br>
+    &emsp;(iii) Sentences that are logically equivalent to a sentence already in the frontier or explored set<br>
 
-    4.  Sentences that are logically entailed by a sentence already in the frontier or explored set<br>
+    &emsp;(iv) Sentences that are logically entailed by a sentence already in the frontier or explored set<br>
 
 9.  Now we will apply this general search machinery for sentences to supervised machine learning: the problem of finding concise hypotheses that are consistent with a set of labeled examples and predict labels for unlabeled examples.<br>
 
@@ -65,13 +65,13 @@ In this question we consider the problem of searching for the smallest propositi
 
 11. For supervised machine learning, then, we want to find an $H$, by searching among formulas $\phi$, that entails all the examples. Suppose you have available a solver $SAT(\alpha)$ that returns <i>true</i> if $\alpha$ is satisfiable and <i>false</i> otherwise. Which of the following expressions correctly implements $G(\phi)$?<br>
 
-    1.  $SAT(H\land E_1\land E_2\land E_3)$<br>
+    &emsp;(i) $SAT(H\land E_1\land E_2\land E_3)$<br>
 
-    2.  $SAT(H\land \lnot(E_1\land E_2\land E_3))$<br>
+    &emsp;(ii) $SAT(H\land \lnot(E_1\land E_2\land E_3))$<br>
 
-    3.  $\lnot SAT(H\land \lnot(E_1\land E_2\land E_3))$<br>
+    &emsp;(iii) $\lnot SAT(H\land \lnot(E_1\land E_2\land E_3))$<br>
 
-    4.  $\lnot SAT(H\land E_1\land E_2\land E_3)$<br>
+    &emsp;(iv) $\lnot SAT(H\land E_1\land E_2\land E_3)$<br>
 
 12. Now suppose we have an unlabeled test example $U_4$ described only by the $\psi$-part:<br>
 

@@ -2,7 +2,7 @@
 
 1.  A certain procedure to convert a sentence to CNF contains four steps (1&ndash;4 below); each step is based on a logical equivalence. For each step, which of the stated equivalences are valid?<br>
 
-    1.  Step 1: drop biconditionals<br>
+    &emsp;(i) Step 1: drop biconditionals<br>
 
         <table style="border-collapse:collapse; margin:0.5em auto">
           <tr><td style="padding:2px 8px; text-align:right">a)</td><td style="padding:2px 8px; text-align:left">$(\alpha \Leftrightarrow \beta) \equiv ((\alpha \Rightarrow \beta) \land (\beta \Rightarrow \alpha))$</td></tr>
@@ -10,7 +10,7 @@
           <tr><td style="padding:2px 8px; text-align:right">c)</td><td style="padding:2px 8px; text-align:left">$(\alpha \Leftrightarrow \beta) \equiv (\alpha \land \beta )$</td></tr>
         </table>
 
-    2.  Step 2: drop implications<br>
+    &emsp;(ii) Step 2: drop implications<br>
 
         <table style="border-collapse:collapse; margin:0.5em auto">
           <tr><td style="padding:2px 8px; text-align:right">a)</td><td style="padding:2px 8px; text-align:left">$(\alpha \Rightarrow \beta) \equiv (\alpha \lor \lnot \beta)$</td></tr>
@@ -18,7 +18,7 @@
           <tr><td style="padding:2px 8px; text-align:right">c)</td><td style="padding:2px 8px; text-align:left">$(\alpha \Rightarrow \beta) \equiv (\lnot \alpha \land \beta)$</td></tr>
         </table>
 
-    3.  Step 3: move not inwards<br>
+    &emsp;(iii) Step 3: move not inwards<br>
 
         <table style="border-collapse:collapse; margin:0.5em auto">
           <tr><td style="padding:2px 8px; text-align:right">a)</td><td style="padding:2px 8px; text-align:left">$\lnot(\alpha \lor \beta) \equiv (\lnot \alpha \land \lnot \beta)$</td></tr>
@@ -26,7 +26,7 @@
           <tr><td style="padding:2px 8px; text-align:right">c)</td><td style="padding:2px 8px; text-align:left">$\lnot(\alpha \land \beta) \equiv (\lnot \alpha \lor \lnot \beta)$</td></tr>
         </table>
 
-    4.  Step 4: move "or" inwards and "and" outwards<br>
+    &emsp;(iv) Step 4: move "or" inwards and "and" outwards<br>
 
         <table style="border-collapse:collapse; margin:0.5em auto">
           <tr><td style="padding:2px 8px; text-align:right">a)</td><td style="padding:2px 8px; text-align:left">$(\alpha \lor (\beta \land \gamma)) \equiv (\alpha \lor \beta \lor \gamma)$</td></tr>

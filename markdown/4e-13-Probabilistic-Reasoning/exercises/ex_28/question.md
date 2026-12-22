@@ -14,19 +14,19 @@ Pacman just ate a snack ($P$), which was either a mini-pellet ($+p$), or a regul
 
 4.  Which of the following conditional independence statements are guaranteed to be true by the Bayes net graph structure?<br>
 
-    1.  $W \perp\!\!\!\perp B$<br>
+    &emsp;(i) $W \perp\!\!\!\perp B$<br>
 
-    2.  $W \perp\!\!\!\perp B \,|\, P$<br>
+    &emsp;(ii) $W \perp\!\!\!\perp B \,|\, P$<br>
 
-    3.  $M \perp\!\!\!\perp P$<br>
+    &emsp;(iii) $M \perp\!\!\!\perp P$<br>
 
-    4.  $M \perp\!\!\!\perp P \,|\, W$<br>
+    &emsp;(iv) $M \perp\!\!\!\perp P \,|\, W$<br>
 
-    5.  $M \perp\!\!\!\perp B$<br>
+    &emsp;(v) $M \perp\!\!\!\perp B$<br>
 
-    6.  $M \perp\!\!\!\perp B \,|\, P$<br>
+    &emsp;(vi) $M \perp\!\!\!\perp B \,|\, P$<br>
 
-    7.  $M \perp\!\!\!\perp B \,|\, W$<br>
+    &emsp;(vii) $M \perp\!\!\!\perp B \,|\, W$<br>
 
     For the remainder of this question, use the half of the joint probability table that has been computed for you in Figure 2.<br>
 
