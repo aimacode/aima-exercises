@@ -3,27 +3,28 @@
 Consider the sentence “Someone walked slowly to the supermarket” and a
 lexicon consisting of the following words:<br>
 
-$Pronoun \rightarrow \textbf{someone} \quad Verb \rightarrow \textbf{walked}$<br>
+$\mathit{Pronoun} \;\rightarrow\; \mathbf{someone} \qquad \mathit{Verb} \;\rightarrow\; \mathbf{walked}$<br>
 
-$Adv \rightarrow \textbf{slowly} \quad Prep \rightarrow \textbf{to}$<br>
+$\mathit{Adv} \;\rightarrow\; \mathbf{slowly} \qquad \mathit{Prep} \;\rightarrow\; \mathbf{to}$<br>
 
-$Article \rightarrow \textbf{the} \quad Noun \rightarrow \textbf{supermarket}$<br>
+$\mathit{Article} \;\rightarrow\; \mathbf{the} \qquad \mathit{Noun} \;\rightarrow\; \mathbf{supermarket}$<br>
 
 Which of the following three grammars, combined with the lexicon,
 generates the given sentence? Show the corresponding parse tree(s).<br>
 
 $$
-\quad\quad\quad\quad (A):\quad\quad\quad\quad  \quad\quad\quad\quad(B):\quad\quad\quad\quad  \quad\quad\quad\quad(C):\\
-\quad\quad\quad\quad S \rightarrow NP \space VP \quad\quad\quad\quad \quad\quad\quad\quad S\rightarrow NP\space VP \quad\quad\quad\quad S\rightarrow NP\space VP\\
-\quad\quad\quad\quad NP\rightarrow Pronoun \quad\quad\quad\quad  NP\rightarrow Pronoun \quad\quad\quad\quad  NP\rightarrow Pronoun\\
-\quad\quad\quad\quad NP\rightarrow Article\space Noun \quad\quad\quad\quad  NP\rightarrow Noun \quad\quad\quad\quad  NP\rightarrow Article\space NP\\
-\quad\quad\quad\quad VP\rightarrow VP\space PP \quad\quad\quad\quad NP\rightarrow Article\space NP \quad\quad\quad\quad  VP\rightarrow Verb\space Adv\\
-\quad\quad\quad\quad  VP\rightarrow VP\space Adv\space Adv \quad\quad\quad\quad  VP\rightarrow Verb\space Vmod \quad\quad\quad\quad  Adv\rightarrow Adv\space Adv\\
-\quad\quad\quad\quad  VP\rightarrow Verb \quad\quad\quad\quad  Vmod\rightarrow Adv\space Vmod \quad\quad\quad\quad   Adv\rightarrow PP\\
-\quad\quad\quad\quad PP\rightarrow Prep\space NP \quad\quad\quad\quad Vmod\rightarrow Adv \quad\quad\quad\quad PP\rightarrow Prep\space NP\\
-\quad\quad\quad\quad NP\rightarrow Noun \quad\quad\quad\quad Adv\rightarrow PP \quad\quad\quad\quad NP\rightarrow Noun\\
-\quad\quad\quad\quad\quad \quad\quad\quad\quad PP\rightarrow Prep\space NP \quad\quad\quad\quad \quad\quad\quad\quad
-
+\begin{array}{lll}
+\text{(A):}\qquad & \text{(B):}\qquad & \text{(C):} \\
+\mathit{S} \;\rightarrow\; \mathit{NP}\; \mathit{VP}\qquad & \mathit{S} \;\rightarrow\; \mathit{NP}\; \mathit{VP}\qquad & \mathit{S} \;\rightarrow\; \mathit{NP}\; \mathit{VP} \\
+\mathit{NP} \;\rightarrow\; \mathit{Pronoun}\qquad & \mathit{NP} \;\rightarrow\; \mathit{Pronoun}\qquad & \mathit{NP} \;\rightarrow\; \mathit{Pronoun} \\
+\mathit{NP} \;\rightarrow\; \mathit{Article}\; \mathit{Noun}\qquad & \mathit{NP} \;\rightarrow\; \mathit{Noun}\qquad & \mathit{NP} \;\rightarrow\; \mathit{Article}\; \mathit{NP} \\
+\mathit{VP} \;\rightarrow\; \mathit{VP}\; \mathit{PP}\qquad & \mathit{NP} \;\rightarrow\; \mathit{Article}\; \mathit{NP}\qquad & \mathit{VP} \;\rightarrow\; \mathit{Verb}\; \mathit{Adv} \\
+\mathit{VP} \;\rightarrow\; \mathit{VP}\; \mathit{Adv}\; \mathit{Adv}\qquad & \mathit{VP} \;\rightarrow\; \mathit{Verb}\; \mathit{Vmod}\qquad & \mathit{Adv} \;\rightarrow\; \mathit{Adv}\; \mathit{Adv} \\
+\mathit{VP} \;\rightarrow\; \mathit{Verb}\qquad & \mathit{Vmod} \;\rightarrow\; \mathit{Adv}\; \mathit{Vmod}\qquad & \mathit{Adv} \;\rightarrow\; \mathit{PP} \\
+\mathit{PP} \;\rightarrow\; \mathit{Prep}\; \mathit{NP}\qquad & \mathit{Vmod} \;\rightarrow\; \mathit{Adv}\qquad & \mathit{PP} \;\rightarrow\; \mathit{Prep}\; \mathit{NP} \\
+\mathit{NP} \;\rightarrow\; \mathit{Noun}\qquad & \mathit{Adv} \;\rightarrow\; \mathit{PP}\qquad & \mathit{NP} \;\rightarrow\; \mathit{Noun} \\
+\qquad & \mathit{PP} \;\rightarrow\; \mathit{Prep}\; \mathit{NP}\qquad & 
+\end{array}
 $$
 
 For each of the preceding three grammars, write down three sentences of

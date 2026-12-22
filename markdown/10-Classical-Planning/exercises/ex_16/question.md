@@ -3,9 +3,9 @@
 Up to now we have assumed that the
 plans we create always make sure that an action’s preconditions are
 satisfied. Let us now investigate what propositional successor-state
-axioms such as ${HaveArrow}^{t+1} {\;\;{\Leftrightarrow}\;\;}{}$
-$({HaveArrow}^t
-\land \lnot {Shoot}^t)$ have to say about actions whose preconditions
+axioms such as ${\mathit{HaveArrow}}^{t+1} {\;\;{\Leftrightarrow}\;\;}{}$
+$({\mathit{HaveArrow}}^t
+\land \lnot {\mathit{Shoot}}^t)$ have to say about actions whose preconditions
 are not satisfied.<br>
 
 1.  Show that the axioms predict that nothing will happen when an action

@@ -12,11 +12,11 @@ squares missing, a $10\times 1$ row of squares, etc.).<br>
 
 2.  Formulate this problem precisely as a CSP where the squares are the
     variables, keeping the state space as small as possible.
-    (*Hint:* does it matter which particular domino goes on
+    (<i>Hint:</i> does it matter which particular domino goes on
     a given pair of squares?)<br>
 
 3.  Construct a surface consisting of 6 squares such that your CSP
-    formulation from part (b) has a *tree-structured*
+    formulation from part (b) has a <i>tree-structured</i>
     constraint graph.<br>
 
 4.  Describe exactly the set of solvable instances that have a

@@ -11,9 +11,22 @@ possible worlds. (You should find 32 of them.) Mark the worlds in which
 the KB is true and those in which each of the following sentences is
 true:<br>
 
-$\alpha_2$ = “There is no pit in [2,2].”<br>
+<figure class="citedfig" style="text-align:center">
+  <img src="https://aimacode.github.io/aima-exercises/figures/wumpus-seq35-figure.png" alt="wumpus-seq35-figure" style="max-width:70%">
+  <figcaption><small>Figure <a class="insideBookFigRef" href="https://aimacode.github.io/aima-exercises/figures/wumpus-seq35-figure.png">wumpus-seq35-figure</a></small></figcaption>
+</figure>
 
-$\alpha_3$ = “There is a wumpus in [1,3].”<br>
+<figure class="citedfig" style="text-align:center">
+  <img src="https://aimacode.github.io/aima-exercises/figures/wumpus-entailment-figure.png" alt="wumpus-entailment-figure" style="max-width:70%">
+  <figcaption><small>Figure <a class="insideBookFigRef" href="https://aimacode.github.io/aima-exercises/figures/wumpus-entailment-figure.png">wumpus-entailment-figure</a></small></figcaption>
+</figure>
 
-Hence show that ${KB} {\models}\alpha_2$ and
-${KB} {\models}\alpha_3$.
+$$
+\begin{array}{l}
+\alpha_2 = \mbox{“There is no pit in [2,2].”}\\
+\alpha_3 = \mbox{“There is a wumpus in [1,3].”}
+\end{array}
+$$
+
+Hence show that ${\mathit{KB}} {\models}\alpha_2$ and
+${\mathit{KB}} {\models}\alpha_3$.

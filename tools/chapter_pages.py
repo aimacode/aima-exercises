@@ -1,6 +1,7 @@
 """Keep the 3rd-edition pages consistent with the exercise folders and
 latex/: the front matter of every exercise (title, permalink, canonical_id,
-redirect_from kept), the cards of every chapter page, the question bank, and
+redirect_from kept), the cards of every chapter page and its README (with the
+answers each exercise has), the question bank, and
 the exercise references of crossref.json. Run it after adding, moving or
 splitting an exercise, then tools/fourth_edition.py.
 
@@ -36,6 +37,19 @@ for d in sorted(x for x in glob.glob('[0-9]*-*') if os.path.isdir(x) and re.matc
         if [e for e in extra if e.strip()]: print('EXTRA FM',f,extra)
         t2='---\n'+new+'---\n'+body
         if t2!=t: open(f,'w').write(t2)
+    # README: the table of the exercises of the chapter and their answers
+    title=open(d+'/README.md').readline().strip() if os.path.exists(d+'/README.md') else f'# {C}. '+' '.join(d.split('-')[1:])
+    rows=[title,'','| **Exercise #** | **Answers** | **Markdown** |','|:------------|:-----------|:-----------------|']
+    for k in range(1,n+1):
+        a=f'{d}/exercises/ex_{k}/answers'; fs=sorted(os.listdir(a)) if os.path.isdir(a) else []
+        st=[]
+        if 'authorsanswer.md' in fs: st.append(f"[authors' solution](exercises/ex_{k}/answers/authorsanswer.md)")
+        if 'communityanswer.md' in fs: st.append(f'[community solution](exercises/ex_{k}/answers/communityanswer.md)')
+        q=f'[`Question`](exercises/ex_{k}/question.md)'
+        if os.path.exists(f'{d}/exercises/ex_{k}/question4e.md'): q+=f', [`4th edition`](exercises/ex_{k}/question4e.md)'
+        rows.append(f"| {k} | {', '.join(st) or 'none yet'} | {q} |")
+    readme='\n'.join(rows)+'\n'
+    if not os.path.exists(d+'/README.md') or open(d+'/README.md').read()!=readme: open(d+'/README.md','w').write(readme)
     # cards
     blocks=re.split(r'(<div class="card">.*?exercises/ex_\d+/question\.md %\}</p>)',idx,flags=re.S)
     cards=[b for b in blocks if b.startswith('<div class="card">')]
@@ -57,6 +71,7 @@ for d in sorted(x for x in glob.glob('[0-9]*-*') if os.path.isdir(x) and re.matc
             b=re.sub(r'exercises/ex_\d+/question',f'exercises/ex_{k}/question',b)
             lab=f' ({L[k-1]})' if L[k-1] else ''
             b=re.sub(r"<a href='[^']*' class=\"p-2\">Exercise [^<]*<",f"<a href='ex_{k}/' class=\"p-2\">Exercise {k}{lab}<",b)
+            b=re.sub(r"(class=\"p-2\">Exercise [^<]*</a>)(?:\{% include answered\.html[^%]*%\})?",lambda m:m.group(1)+f'{{% include answered.html ex="{d}/exercises/ex_{k}" %}}',b)
             b=re.sub(r"bookmark\('[^']*'\)",f"bookmark('ch{C}ex{k}')",b)
             b=re.sub(r'<i id="[^"]*"',f'<i id="ch{C}ex{k}"',b)
             return b
@@ -94,7 +109,7 @@ for d in sorted((x for x in glob.glob('[0-9]*-*') if os.path.isdir(x) and re.mat
         QB.append(f"""<br>
 <div class="card">
     <div class="card-header p-2">
-        <a href='{{{{ site.baseurl }}}}{perm}ex_{k}/' class="p-2">Exercise {C}.{k}{lab}</a>
+        <a href='{{{{ site.baseurl }}}}{perm}ex_{k}/' class="p-2">Exercise {C}.{k}{lab}</a>{{% include answered.html ex="{d}/exercises/ex_{k}" %}}
         <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch{C}ex{k}');" href="#"><i id="ch{C}ex{k}" class="fas fa-bookmark" style="color:white"></i></button>
     </div>
     <div class="card-body">
@@ -111,7 +126,7 @@ for d in sorted(glob.glob('4e-*-*/'),key=lambda x:int(x.split('-')[1])):
         QB.append(f"""<br>
 <div class="card">
     <div class="card-header p-2">
-        <a href='{{{{ site.baseurl }}}}{url}' class="p-2">{title} (new in the 4th edition)</a>
+        <a href='{{{{ site.baseurl }}}}{url}' class="p-2">{title} (new in the 4th edition)</a>{{% include answered.html ex="{d}/exercises/ex_{k}" %}}
         <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch4e{c}ex{k}');" href="#"><i id="ch4e{c}ex{k}" class="fas fa-bookmark" style="color:white"></i></button>
     </div>
     <div class="card-body">

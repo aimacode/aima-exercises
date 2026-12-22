@@ -1,0 +1,1 @@
+Each student will have their own approach to this exercise. To determine the most predictive (positive/negative) words, students can either examine the weights in their model, or they can vary the input: replace a word in the input with [UNK] and see how the predicted score changes. Repeat over all words.

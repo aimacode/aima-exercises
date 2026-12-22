@@ -1,0 +1,1 @@
+It should be straightforward to run the given notebook. Common words get their own representation. Uncommon words or long words with common prefixes or suffixes are broken into subwords. Punctuation gets its own tokens. Helpful visualizations include plots that consider whether a token is a word or non-word, how frequently it occurs, and how many letters it contains.

@@ -1,7 +1,7 @@
 Write axioms describing the predicates
-${Grandchild}$, ${Greatgrandparent}$, ${Ancestor}$, ${Brother}$,
-${Sister}$, ${Daughter}$, ${Son}$, ${FirstCousin}$,
-${BrotherInLaw}$, ${SisterInLaw}$, ${Aunt}$, and ${Uncle}$. Find
+${\mathit{Grandchild}}$, ${\mathit{Greatgrandparent}}$, ${\mathit{Ancestor}}$, ${\mathit{Brother}}$,
+${\mathit{Sister}}$, ${\mathit{Daughter}}$, ${\mathit{Son}}$, ${\mathit{FirstCousin}}$,
+${\mathit{BrotherInLaw}}$, ${\mathit{SisterInLaw}}$, ${\mathit{Aunt}}$, and ${\mathit{Uncle}}$. Find
 out the proper definition of $m$th cousin $n$ times removed, and write
 the definition in first-order logic. Now write down the basic facts
 depicted in the family tree in Figure <a class="insideExerciseFigRef" href="#family1-figure">family1-figure</a>.

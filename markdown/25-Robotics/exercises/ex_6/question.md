@@ -7,3 +7,8 @@ argued on page <a class="pageRef" title="" href="#">inverse-kinematics-not-uniq
 not unique. State an explicit closed-form solution of the inverse
 kinematics for this arm. Under what exact conditions is the solution
 unique?
+
+<figure class="citedfig" style="text-align:center">
+  <img src="https://aimacode.github.io/aima-exercises/figures/FigArm1.png" alt="FigArm1" style="max-width:70%">
+  <figcaption><small>Figure <a class="insideBookFigRef" href="https://aimacode.github.io/aima-exercises/figures/FigArm1.png">FigArm1</a></small></figcaption>
+</figure>

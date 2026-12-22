@@ -1,7 +1,7 @@
 
 
-Assuming predicates ${Parent}(p,q)$ and ${Female}(p)$ and constants
-${Joan}$ and ${Kevin}$, with the obvious meanings, express each of
+Assuming predicates ${\mathit{Parent}}(p,q)$ and ${\mathit{Female}}(p)$ and constants
+${\mathit{Joan}}$ and ${\mathit{Kevin}}$, with the obvious meanings, express each of
 the following sentences in first-order logic. (You may use the
 abbreviation $\exists^{1}$ to mean “there exists exactly one.”)<br>
 

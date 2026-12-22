@@ -37,6 +37,15 @@ display: none;
 #hideandviewcommunitysolution {
 display: none;
 }
+#hideandviewauthorssolution {
+display: none;
+}
+#hideandview4etext {
+display: none;
+}
+.badge.answered {
+font-weight: normal;
+}
 #hideandviewusersolution {
 display: none;
 }

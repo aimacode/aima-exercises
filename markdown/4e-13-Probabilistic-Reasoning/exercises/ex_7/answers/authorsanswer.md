@@ -1,0 +1,3 @@
+**a.** The naive Bayes assumption does not hold as $W$ is not independent of $R$ given the class $F$. However, based on the true distribution model, we can conclude that $P(F|W, R, C) = P(F|W, C)$. In other words, $R$ is not required to model the conditional distribution. If we set $P(R|F) = constant$ (same for both values of $F$), the naive Bayes model will also have $P(F|W, R, C) = P(F|W, C)$ and can exactly model the conditional distribution for $F$ implied by this Bayes net.
+
+**b.** The naive Bayes assumption does not hold as $R$ is not independent of $C$ given the class $F$ and it is not guaranteed to represent the true conditional distribution.

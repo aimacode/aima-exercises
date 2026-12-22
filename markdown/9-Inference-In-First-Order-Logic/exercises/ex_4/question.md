@@ -7,6 +7,6 @@ exists:<br>
 
 2.  $Q(y,G(A,B))$, $Q(G(x,x),y)$.<br>
 
-3.  ${Older}({Father}(y),y)$, ${Older}({Father}(x),{John})$.<br>
+3.  ${\mathit{Older}}({\mathit{Father}}(y),y)$, ${\mathit{Older}}({\mathit{Father}}(x),{\mathit{John}})$.<br>
 
-4.  ${Knows}({Father}(y),y)$, ${Knows}(x,x)$.<br>
+4.  ${\mathit{Knows}}({\mathit{Father}}(y),y)$, ${\mathit{Knows}}(x,x)$.<br>

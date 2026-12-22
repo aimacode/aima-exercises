@@ -78,18 +78,18 @@ for c,(d,nm4) in sorted(NEW.items()):
 CARD="""<br>
 <div class="card">
     <div class="card-header p-2">
-        <a href='{{{{ site.baseurl }}}}/{perm}/ex_{n}/' class="p-2">{head}</a>
+        <a href='{{{{ site.baseurl }}}}/{perm}/ex_{n}/' class="p-2">{head}</a>{{% include answered.html ex="{dir}/exercises/ex_{n}" %}}
         <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch{c3}ex{n}');" href="#"><i id="ch{c3}ex{n}" class="fas fa-bookmark" style="color:white"></i></button>
     </div>
     <div class="card-body">
-        <p class="card-text">{{% include_relative {dir}/exercises/ex_{n}/question.md %}}</p>
+        <p class="card-text">{{% include_relative {dir}/exercises/ex_{n}/{qfile} %}}</p>
     </div>
 </div>
 """
 CARD4="""<br>
 <div class="card">
     <div class="card-header p-2">
-        <a href='{{{{ site.baseurl }}}}{url}' class="p-2">Exercise {name} (new in the 4th edition)</a>
+        <a href='{{{{ site.baseurl }}}}{url}' class="p-2">Exercise {name} (new in the 4th edition)</a>{{% include answered.html ex="{dir}/exercises/ex_{k}" %}}
         <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch4e{c4}ex{k}');" href="#"><i id="ch4e{c4}ex{k}" class="fas fa-bookmark" style="color:white"></i></button>
     </div>
     <div class="card-body">
@@ -100,8 +100,16 @@ CARD4="""<br>
 def head(e):
     old=f'{e["c3"]}.{e["n"]} in the 3rd edition'
     return f'Exercise {" = ".join(e["names"])} ({old})' if e['names'] else f'Exercise {old}'
+def qfile(e):
+    """a 3rd-edition exercise whose text changed in the 4th edition shows the new text"""
+    return 'question4e.md' if os.path.exists(f'{MD}/{e["dir"]}/exercises/ex_{e["n"]}/question4e.md') else 'question.md'
+def has_authors(e):
+    k=e['k'] if 'k' in e else e['n']
+    return os.path.exists(f'{MD}/{e["dir"]}/exercises/ex_{k}/answers/authorsanswer.md')
+BADGES=('A badge next to the title tells whether the exercise has the solution of the authors of the book, '
+        'a community solution or student answers. ')
 def page(fname,perm,title,intro,exs):
-    body=''.join(CARD4.format(**e) if 'k' in e else CARD.format(head=head(e),**e) for e in exs)
+    body=''.join(CARD4.format(**e) if 'k' in e else CARD.format(head=head(e),qfile=qfile(e),**e) for e in exs)
     if not exs: body='\n<p>No exercises for this chapter yet.</p>\n'
     open(f'{MD}/{fname}','w').write(f"""---
 layout: chapter
@@ -120,9 +128,9 @@ for c,t,p in CH4:
     prev=f'<a href="{{{{ site.baseurl }}}}/4e/{c-1}/">&larr; Chapter {c-1}</a>' if c>1 else ''
     nxt=f'<a href="{{{{ site.baseurl }}}}/4e/{c+1}/">Chapter {c+1} &rarr;</a>' if c<28 else ''
     intro=(f'The exercises of chapter {c} of the 4th edition: each card links to the page of the exercise, which '
-           'keeps its 3rd-edition number, and shows the name under which the book cites it, if any'
+           'keeps its 3rd-edition number, and shows the name under which the book cites it, if any, and the text of the 4th edition'
            +('; the exercises new in the 4th edition have only their name. ' if any('k' in e for e in groups[c]) else '. ')+
-           f'<a href="{{{{ site.baseurl }}}}/4e/">All chapters</a>. {prev} {nxt}')
+           BADGES+f'<a href="{{{{ site.baseurl }}}}/4e/">All chapters</a>. {prev} {nxt}')
     page(f'4e-{c}.md',f'/4e/{c}/',f'{c}. {t}',intro,groups[c])
 page('4e-other.md','/4e/other/','Exercises without a 4th-edition chapter',
      'The 3rd edition had a chapter, Knowledge in Learning, that the 4th edition no longer has; its exercises stay here. '
@@ -133,7 +141,8 @@ for c,t,p in CH4:
     if p!=part:
         if part: toc.append('    </ul>\n  </li>')
         toc.append(f'  <li>\n    <span>Part {p} {PARTS[p]}</span>\n    <ul>'); part=p
-    toc.append(f'      <li><a href="{{{{ site.baseurl }}}}/4e/{c}/">{c}. {t}</a> ({len(groups[c])})</li>')
+    na=sum(map(has_authors,groups[c]))
+    toc.append(f'      <li><a href="{{{{ site.baseurl }}}}/4e/{c}/">{c}. {t}</a> ({len(groups[c])}'+(f', {na} with the authors\' solution' if na else '')+')</li>')
 toc.append('    </ul>\n  </li>\n  <li><a href="{{ site.baseurl }}/4e/other/">Exercises without a 4th-edition chapter</a> ('+str(len(orphans))+')</li>\n</ul>')
 open(R+'/_includes/toc4e.html','w').write('\n'.join(toc)+'\n')
 rows=[]

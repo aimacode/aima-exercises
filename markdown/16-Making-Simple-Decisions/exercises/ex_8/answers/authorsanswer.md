@@ -1,0 +1,1 @@
+First observe that $C \sim [0.25, A; 0.75, \$0]$ and $D \sim [0.25, B; 0.75, \$0]$. This follows from the axiom of decomposability. But by substitutability this means that the preference ordering between the lotteries $A$ and $B$ must be the same as that between $C$ and $D$.

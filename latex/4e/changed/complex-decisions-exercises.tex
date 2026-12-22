@@ -1,0 +1,77 @@
+%%%% Exercises of chapter 17 of the 4th edition that the site has from the 3rd edition, with a
+%%%% different text: the questions of the authors' source, without the answers.
+
+\begin{exercise}{VICT}%
+\eqref{vi-contraction-equation} on \pgref{vi-contraction-equation} states
+that the Bellman operator is a contraction.
+\begin{enumerate}
+\item Show that, for any functions \(f\) and \(g\),
+\[ |\max_a f(a) - \max_a g(a)| \leq \max_a |f(a) - g(a)|\ .\]
+\item Write out an expression for \(|(B\,U_i - B\,U'_i)(s)|\)
+and then apply the result from (a) to complete the proof
+that the Bellman operator is a contraction.
+\end{enumerate}
+\end{exercise}
+% name=17.VICT section=17.2 page=17.8
+
+\begin{exercise}{TMDP}%
+Consider the \(3 \times 3\) world shown in
+\figref{grid-mdp-figure}(a).
+The transition model is the same as in the \(4\stimes 3\)
+\figref{sequential-decision-world-figure}: 80\% of the time the agent
+goes in the direction it selects; the rest of the time it moves at
+right angles to the intended direction.
+
+Implement value iteration for this world for each value of
+\(r\) below.  Use discounted rewards with a discount factor of 0.99.  Show
+the policy obtained in each case.  Explain intuitively why the value
+of \(r\) leads to each policy.
+\begin{enumerate}
+\item \(r = 100\)
+\item \(r = -3\)
+\item \(r = 0\)
+\item \(r = +3\)
+\end{enumerate}
+\end{exercise}
+% name=17.TMDP section=17.2 page=17.10
+
+\begin{exercise}{MDPO}%
+Consider the \(101 \times 3\) world shown in \figref{grid-mdp-figure}(b).
+In the start state the agent has a choice of
+two deterministic actions, {\em Up} or {\em Down}, but in the other
+states the agent has one deterministic action, {\em Right}.  Assuming a discounted
+reward function, for what values of the discount \(\gamma\) should the
+agent choose {\em Up} and for which {\em Down}? Compute the utility of
+each action as a function of \(\gamma\). (Note that this simple
+example actually reflects many real-world situations in which one must
+weigh the value of an immediate action versus the potential continual
+long-term consequences, such as choosing to dump pollutants into a
+lake.)
+\end{exercise}
+% name=17.MDPO section=17.2 page=17.11
+
+\begin{exercise}{MDPF}
+\prgex
+Consider the \(4\stimes 3\) world shown in \figref{sequential-decision-world-figure}.
+\begin{enumerate}
+\item Implement an environment simulator for this environment, such
+that the specific geography of the environment is easily altered.
+Some code for doing this is already in the online code repository.
+\item Create an agent that uses policy iteration, and measure its
+performance in the environment simulator from various starting
+states. Perform several experiments from each starting state, and
+compare the average total reward received per run with the utility of
+the state, as determined by your algorithm.
+\item Experiment with increasing the size of the environment. How does
+the run time for policy iteration vary with the size of the environment?
+\end{enumerate}
+\end{exercise}
+% name=17.MDPF section=17.2 page=17.13
+
+\begin{exercise}{POLL}%
+How can the policy evaluation algorithm
+be used to calculate the expected loss experienced by an agent using a
+given set of utility estimates \var{U} and an estimated model \var{P},
+compared with an agent using correct values?
+\end{exercise}
+% name=17.POLL section=17.2 page=17.14

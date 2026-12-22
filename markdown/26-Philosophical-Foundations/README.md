@@ -1,16 +1,16 @@
 # 26. Philosphical Foundations
 
-| **Exercise #** | **Status** | **Markdown** |
+| **Exercise #** | **Answers** | **Markdown** |
 |:------------|:-----------|:-----------------|
-| 1 | [Answered](exercises/ex_1/answers/) | [`Question`](exercises/ex_1/question.md)|  
-| 2 | [Answered](exercises/ex_2/answers/) | [`Question`](exercises/ex_2/question.md)|
-| 3 | [Answered](exercises/ex_3/answers/) | [`Question`](exercises/ex_3/question.md)|
-| 4 | [Answered](exercises/ex_4/answers/) | [`Question`](exercises/ex_4/question.md)|
-| 5 | [Answered](exercises/ex_5/answers/) | [`Question`](exercises/ex_5/question.md)|
-| 6 | [Answered](exercises/ex_6/answers/) | [`Question`](exercises/ex_6/question.md)|
-| 7 | [Answered](exercises/ex_7/answers/) | [`Question`](exercises/ex_7/question.md)|
-| 8 | [Answered](exercises/ex_8/answers/) | [`Question`](exercises/ex_8/question.md)|
-| 9 | [Answered](exercises/ex_9/answers/) | [`Question`](exercises/ex_9/question.md)|
-| 10 | [Answered](exercises/ex_10/answers/) | [`Question`](exercises/ex_10/question.md)|
-| 11 | [Answered](exercises/ex_11/answers/) | [`Question`](exercises/ex_11/question.md)|
-| 12 | [Answered](exercises/ex_12/answers/) | [`Question`](exercises/ex_12/question.md)|
+| 1 | [authors' solution](exercises/ex_1/answers/authorsanswer.md), [community solution](exercises/ex_1/answers/communityanswer.md) | [`Question`](exercises/ex_1/question.md) |
+| 2 | [community solution](exercises/ex_2/answers/communityanswer.md) | [`Question`](exercises/ex_2/question.md) |
+| 3 | [authors' solution](exercises/ex_3/answers/authorsanswer.md), [community solution](exercises/ex_3/answers/communityanswer.md) | [`Question`](exercises/ex_3/question.md) |
+| 4 | [community solution](exercises/ex_4/answers/communityanswer.md) | [`Question`](exercises/ex_4/question.md) |
+| 5 | [community solution](exercises/ex_5/answers/communityanswer.md) | [`Question`](exercises/ex_5/question.md) |
+| 6 | [community solution](exercises/ex_6/answers/communityanswer.md) | [`Question`](exercises/ex_6/question.md) |
+| 7 | [authors' solution](exercises/ex_7/answers/authorsanswer.md), [community solution](exercises/ex_7/answers/communityanswer.md) | [`Question`](exercises/ex_7/question.md) |
+| 8 | [community solution](exercises/ex_8/answers/communityanswer.md) | [`Question`](exercises/ex_8/question.md) |
+| 9 | [community solution](exercises/ex_9/answers/communityanswer.md) | [`Question`](exercises/ex_9/question.md) |
+| 10 | [authors' solution](exercises/ex_10/answers/authorsanswer.md), [community solution](exercises/ex_10/answers/communityanswer.md) | [`Question`](exercises/ex_10/question.md) |
+| 11 | [authors' solution](exercises/ex_11/answers/authorsanswer.md), [community solution](exercises/ex_11/answers/communityanswer.md) | [`Question`](exercises/ex_11/question.md) |
+| 12 | [authors' solution](exercises/ex_12/answers/authorsanswer.md), [community solution](exercises/ex_12/answers/communityanswer.md) | [`Question`](exercises/ex_12/question.md) |

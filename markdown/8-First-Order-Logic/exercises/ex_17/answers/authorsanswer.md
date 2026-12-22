@@ -1,0 +1,13 @@
+Make sure you write definitions with $\Leftrightarrow$. If you use $\Rightarrow$, you are only imposing constraints, not writing a real definition. Note that for aunts and uncles, we include the relations whom the OED says are more strictly defined as aunts-in-law and uncles-in-law, since the latter terms are not in common use.
+
+$$\begin{array}{lll} Grandchild(c,a) \Leftrightarrow \exists\,b\; Child(c,b) \land Child(b,a) \\ Greatgrandparent(a,d) \Leftrightarrow \exists\,b,c\; Child(d,c) \land Child(c,b) \land Child(b,a) \\ Ancestor(a,x) \Leftrightarrow Child(x,a) \lor \exists\,b\; Child(b,a) \land Ancestor(b,x) \\ Brother(x,y) \Leftrightarrow Male(x) \land Sibling(x,y) \\ Sister(x,y) \Leftrightarrow Female(x) \land Sibling(x,y) \\ Daughter(d,p) \Leftrightarrow Female(d) \land Child(d,p) \\ Son(s,p) \Leftrightarrow Male(s) \land Child(s,p) \\ FirstCousin(c,d) \Leftrightarrow \exists\,p_1,p_2\; Child(c,p_1) \land Child(d,p_2) \land Sibling(p_1,p_2) \\ BrotherInLaw(b,x) \Leftrightarrow \exists\,m\; [Spouse(x,m) \land Brother(b,m)] \lor [Sibling(m,x) \land Spouse(m,b) \land Male(b)] \\ SisterInLaw(s,x) \Leftrightarrow \exists\,m\; [Spouse(x,m) \land Sister(s,m)] \lor [Sibling(m,x) \land Spouse(m,s) \land Female(s)] \\ Aunt(a,c) \Leftrightarrow \exists\,p\; Child(c,p) \land [Sister(a,p) \lor SisterInLaw(a,p)]\\ Uncle(u,c) \Leftrightarrow \exists\,p\; Child(c,p) \land [Brother(u,p) \lor BrotherInLaw(u,p)]\\ \end{array}$$
+
+There are several equivalent ways to define an $m$th cousin $n$ times removed. One way is to look at the distance of each person to the nearest common ancestor. Define $Distance(c,a)$ as follows:
+
+$$\begin{array}{lll} Distance(c,c)=0\\ Child(c,b) \land Distance(b,a)=k \Rightarrow Distance(c,a) = k+1\ . \end{array}$$
+
+Thus, the distance to one's grandparent is 2, great-great-grandparent is 4, and so on. The two lines of descent must separate at the nearest common ancestor $a$, i.e., go through two different children $p$ and $q$ of $a$ (otherwise, for instance, two siblings would be first cousins through their grandparents). Now we have
+
+$$\begin{array}{lll} MthCousinNTimesRemoved(c,d,m,n) \Leftrightarrow {}\\ \qquad \exists\,a,p,q\; Child(p,a) \land Child(q,a) \land p \neq q \land Distance(c,p)= m \land Distance(d,q)= m+n\ . \end{array}$$
+
+The facts in the family tree are simple: each arrow represents two instances of $Child$ (e.g., $Child(William,Diana)$ and $Child(William,Charles)$), each name represents a sex proposition (e.g., $Male(William)$ or $Female(Diana)$), each "bowtie" symbol indicates a $Spouse$ proposition (e.g., $Spouse(Charles, Diana)$). Making the queries of the logical reasoning system is just a way of debugging the definitions.

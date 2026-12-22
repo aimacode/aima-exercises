@@ -10,7 +10,7 @@ permalink: /nlp-communicating-exercises/
 
 <div class="card">
 <div class="card-header p-2">
-<a href='ex_1/' class="p-2">Exercise 1</a>
+<a href='ex_1/' class="p-2">Exercise 1</a>{% include answered.html ex="22-Natural-Language-Processing/exercises/ex_1" %}
 <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch22ex1');" href="#"><i id="ch22ex1" class="fas fa-bookmark" style="color:white"></i></button>
 </div>
 <div class="card-body">
@@ -20,7 +20,7 @@ permalink: /nlp-communicating-exercises/
 <br>
 <div class="card">
 <div class="card-header p-2">
-<a href='ex_2/' class="p-2">Exercise 2</a>
+<a href='ex_2/' class="p-2">Exercise 2</a>{% include answered.html ex="22-Natural-Language-Processing/exercises/ex_2" %}
 <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch22ex2');" href="#"><i id="ch22ex2" class="fas fa-bookmark" style="color:white"></i></button>
 </div>
 <div class="card-body">
@@ -30,7 +30,7 @@ permalink: /nlp-communicating-exercises/
 <br>
 <div class="card">
 <div class="card-header p-2">
-<a href='ex_3/' class="p-2">Exercise 3</a>
+<a href='ex_3/' class="p-2">Exercise 3</a>{% include answered.html ex="22-Natural-Language-Processing/exercises/ex_3" %}
 <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch22ex3');" href="#"><i id="ch22ex3" class="fas fa-bookmark" style="color:white"></i></button>
 </div>
 <div class="card-body">
@@ -40,7 +40,7 @@ permalink: /nlp-communicating-exercises/
 <br>
 <div class="card">
 <div class="card-header p-2">
-<a href='ex_4/' class="p-2">Exercise 4</a>
+<a href='ex_4/' class="p-2">Exercise 4</a>{% include answered.html ex="22-Natural-Language-Processing/exercises/ex_4" %}
 <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch22ex4');" href="#"><i id="ch22ex4" class="fas fa-bookmark" style="color:white"></i></button>
 </div>
 <div class="card-body">
@@ -50,7 +50,7 @@ permalink: /nlp-communicating-exercises/
 <br>
 <div class="card">
 <div class="card-header p-2">
-<a href='ex_5/' class="p-2">Exercise 5</a>
+<a href='ex_5/' class="p-2">Exercise 5</a>{% include answered.html ex="22-Natural-Language-Processing/exercises/ex_5" %}
 <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch22ex5');" href="#"><i id="ch22ex5" class="fas fa-bookmark" style="color:white"></i></button>
 </div>
 <div class="card-body">
@@ -60,7 +60,7 @@ permalink: /nlp-communicating-exercises/
 <br>
 <div class="card">
 <div class="card-header p-2">
-<a href='ex_6/' class="p-2">Exercise 6</a>
+<a href='ex_6/' class="p-2">Exercise 6</a>{% include answered.html ex="22-Natural-Language-Processing/exercises/ex_6" %}
 <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch22ex6');" href="#"><i id="ch22ex6" class="fas fa-bookmark" style="color:white"></i></button>
 </div>
 <div class="card-body">
@@ -70,7 +70,7 @@ permalink: /nlp-communicating-exercises/
 <br>
 <div class="card">
 <div class="card-header p-2">
-<a href='ex_7/' class="p-2">Exercise 7</a>
+<a href='ex_7/' class="p-2">Exercise 7</a>{% include answered.html ex="22-Natural-Language-Processing/exercises/ex_7" %}
 <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch22ex7');" href="#"><i id="ch22ex7" class="fas fa-bookmark" style="color:white"></i></button>
 </div>
 <div class="card-body">
@@ -80,7 +80,7 @@ permalink: /nlp-communicating-exercises/
 <br>
 <div class="card">
 <div class="card-header p-2">
-<a href='ex_8/' class="p-2">Exercise 8</a>
+<a href='ex_8/' class="p-2">Exercise 8</a>{% include answered.html ex="22-Natural-Language-Processing/exercises/ex_8" %}
 <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch22ex8');" href="#"><i id="ch22ex8" class="fas fa-bookmark" style="color:white"></i></button>
 </div>
 <div class="card-body">
@@ -90,7 +90,7 @@ permalink: /nlp-communicating-exercises/
 <br>
 <div class="card">
 <div class="card-header p-2">
-<a href='ex_9/' class="p-2">Exercise 9</a>
+<a href='ex_9/' class="p-2">Exercise 9</a>{% include answered.html ex="22-Natural-Language-Processing/exercises/ex_9" %}
 <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch22ex9');" href="#"><i id="ch22ex9" class="fas fa-bookmark" style="color:white"></i></button>
 </div>
 <div class="card-body">
@@ -100,7 +100,7 @@ permalink: /nlp-communicating-exercises/
 <br>
 <div class="card">
 <div class="card-header p-2">
-<a href='ex_10/' class="p-2">Exercise 10</a>
+<a href='ex_10/' class="p-2">Exercise 10</a>{% include answered.html ex="22-Natural-Language-Processing/exercises/ex_10" %}
 <button type="button" class="btn btn-dark float-right" title="Bookmark Exercise" onclick="bookmark('ch22ex10');" href="#"><i id="ch22ex10" class="fas fa-bookmark" style="color:white"></i></button>
 </div>
 <div class="card-body">

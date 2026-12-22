@@ -1,0 +1,7 @@
+**a.** The negated goal is $\lnot G$. Resolve with the last two clauses to produce $\lnot C$ and $\lnot D$. Resolve with the second and third clauses to produce $\lnot A$ and $\lnot B$. Resolve these successively against the first clause to produce the empty clause.
+
+**b.** This can be answered with or without $True$ and $False$ symbols; we'll omit them for simplicity. First, each 2-CNF clause has two places to put literals. There are $2n$ distinct literals, so there are $(2n)^2$ syntactically distinct clauses. Now, many of these clauses are semantically identical. Let us handle them in groups. There are $C(2n,2)=(2n)(2n-1)/2=2n^2-n$ clauses with two different literals, if we ignore ordering. All these clauses are semantically distinct except those that are equivalent to $True$ (e.g., $(A\lor \lnot A)$), of which there are $n$, so that makes $2n^2-2n+1$ clauses with distinct literals. There are $2n$ clauses with repeated literals, all distinct. So there are $2n^2 + 1$ distinct clauses in all.
+
+**c.** Resolving two 2-CNF clauses cannot increase the clause size; therefore, resolution can generate only $O(n^2)$ distinct clauses before it must terminate.
+
+**d.** First, note that the number of 3-CNF clauses is $O(n^3)$, so we cannot argue for nonpolynomial complexity on the basis of the number of different clauses! The key observation is that resolving two 3-CNF clauses can *increase* the clause size to 4, and so on, so clause size can grow to $O(n)$, giving $3^n$ possible clauses.

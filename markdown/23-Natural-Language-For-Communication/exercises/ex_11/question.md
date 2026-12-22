@@ -2,27 +2,27 @@
 
 Consider the following toy grammar:<br>
 
-> $S \rightarrow NP\space VP$<br>
+> $\mathit{S} \;\rightarrow\; \mathit{NP}\; \mathit{VP}$<br>
 
-> $NP \rightarrow Noun$<br>
+> $\mathit{NP} \;\rightarrow\; \mathit{Noun}$<br>
 
-> $NP \rightarrow NP\space and\space NP$<br>
+> $\mathit{NP} \;\rightarrow\; \mathit{NP}\; \mathbf{and}\; \mathit{NP}$<br>
 
-> $NP \rightarrow NP\space PP$<br>
+> $\mathit{NP} \;\rightarrow\; \mathit{NP}\; \mathit{PP}$<br>
 
-> $VP \rightarrow Verb$<br>
+> $\mathit{VP} \;\rightarrow\; \mathit{Verb}$<br>
 
-> $VP \rightarrow VP\space and \space VP$<br>
+> $\mathit{VP} \;\rightarrow\; \mathit{VP}\; \mathbf{and}\; \mathit{VP}$<br>
 
-> $VP \rightarrow VP\space PP$<br>
+> $\mathit{VP} \;\rightarrow\; \mathit{VP}\; \mathit{PP}$<br>
 
-> $PP \rightarrow Prep\space NP$<br>
+> $\mathit{PP} \;\rightarrow\; \mathit{Prep}\; \mathit{NP}$<br>
 
-> $Noun \rightarrow Sally\space; pools\space; streams\space; swims$<br>
+> $\mathit{Noun} \;\rightarrow\; \mathbf{Sally} \mid \mathbf{pools} \mid \mathbf{streams} \mid \mathbf{swims}$<br>
 
-> $Prep \rightarrow in$<br>
+> $\mathit{Prep} \;\rightarrow\; \mathbf{in}$<br>
 
-> $Verb \rightarrow pools\space; streams\space; swims$<br>
+> $\mathit{Verb} \;\rightarrow\; \mathbf{pools} \mid \mathbf{streams} \mid \mathbf{swims}$<br>
 
 1.  Show all the parse trees in this grammar for the sentence “Sally
     swims in streams and pools.”<br>

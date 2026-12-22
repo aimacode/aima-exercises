@@ -1,0 +1,1 @@
+The answers are changing quickly, and will depend on exactly what month this assignment is given. Components to compare include CPUs, GPUs, other specialized processors, cloud computing services, light sensors such as digital cameras, active sensors such as lidar and radar, and actuators such as robot arms, motors, and chassis.

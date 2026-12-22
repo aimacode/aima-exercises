@@ -4,11 +4,10 @@ Suppose a knowledge base contains just the following first-order Horn
 clauses:<br>
 
 $$
-Ancestor(Mother(x),x)
-$$
-
-$$
-Ancestor(x,y) \land Ancestor(y,z) \implies Ancestor(x,z)
+\begin{array}{l}
+Ancestor(Mother(x),x)\\
+Ancestor(x,y) \land Ancestor(y,z) {\:\;{\Rightarrow}\:\;}Ancestor(x,z)
+\end{array}
 $$
 
 Consider a forward chaining algorithm that, on the $j$th iteration,

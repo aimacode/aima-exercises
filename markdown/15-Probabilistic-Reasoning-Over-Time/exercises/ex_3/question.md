@@ -7,6 +7,11 @@ We wish to compute $\textbf{P} (\textbf{X}_k|\textbf{e}_{1:t})$ for
 $k=1,\ldots ,t$. This will be done with a divide-and-conquer
 approach.<br>
 
+<figure class="citedfig" style="text-align:center">
+  <img src="https://aimacode.github.io/aima-exercises/figures/forward-backward-algorithm.png" alt="forward-backward-algorithm" style="max-width:70%">
+  <figcaption><small>Figure <a class="insideBookFigRef" href="https://aimacode.github.io/aima-exercises/figures/forward-backward-algorithm.png">forward-backward-algorithm</a></small></figcaption>
+</figure>
+
 1.  Suppose, for simplicity, that $t$ is odd, and let the halfway point
     be $h=(t+1)/2$. Show that $\textbf{P} (\textbf{X}_k|\textbf{e}_{1:t}) $
      can be computed for

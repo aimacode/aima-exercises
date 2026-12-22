@@ -1,3 +1,3 @@
 
 
-Relate the time complexity of LRTA* to its space complexity.
+Relate the time complexity of LRTA$^*$ to its space complexity.

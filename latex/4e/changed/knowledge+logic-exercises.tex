@@ -1,0 +1,166 @@
+%%%% Exercises of chapter 7 of the 4th edition that the site has from the 3rd edition, with a
+%%%% different text: the questions of the authors' source, without the answers.
+
+\begin{exercise}{TRUV}%
+Consider the problem of deciding whether a propositional logic sentence is
+true in a given model.
+\begin{enumerate}
+ \item Write a recursive algorithm
+ \prog{PL-True?}(\var{s}{\ac}\var{m}) that returns \var{true} if and
+ only if the sentence \(s\) is true in the model \(m\) (where \(m\) assigns
+ a truth value for every symbol in \(s\)). The algorithm should run in
+ time linear in the size of the sentence. (Alternatively, use a version
+ of this function from the online code repository.)
+\item A {\em partial} model is one that specifies a truth value for a subset of the symbols.
+Give three examples of (non-tautologous, non-contradictory) sentences and associated (non-empty) partial models such that the sentence  can be determined to be true or false in the partial model.
+\item Show that the truth value (if any) of a sentence in a partial model
+cannot be determined efficiently in general.
+\item Modify your \prog{PL-True?} algorithm so that it can sometimes judge truth
+from partial models, while retaining its recursive structure and linear run time.
+Give three examples of sentences whose truth in a partial model is {\em not} detected by your algorithm.
+\item Investigate whether the modified algorithm makes \prog{TT-Entails?} more efficient.
+\end{enumerate}
+\end{exercise}
+% name=7.TRUV section=7.4 page=7.3
+
+\begin{exercise}{LGEQ}%
+Using a method of your choice, verify each of the equivalences
+in \tabref{logical-equivalence-table} (\pgref{logical-equivalence-table}).
+\end{exercise}
+% name=7.LGEQ section=7.5 page=7.11
+
+\begin{exercise}{VUNN}%
+Decide whether each of the following sentences is valid,
+unsatisfiable, or neither.  Verify your decisions using truth tables
+or the equivalence rules of \tabref{logical-equivalence-table} (\pgref{logical-equivalence-table}).
+\begin{enumerate}
+\item \(\J{Smoke} \implies \J{Smoke}\)
+\item \(\J{Smoke} \implies \J{Fire}\)
+\item \((\J{Smoke} \implies \J{Fire}) \implies (\lnot \J{Smoke} \implies \lnot \J{Fire})\)
+\item \(\J{Smoke} \lor \J{Fire} \lor \lnot \J{Fire}\)
+\item \(((\J{Smoke} \land \J{Heat}) \implies \J{Fire})
+        \lequiv ((\J{Smoke} \implies \J{Fire}) \lor (\J{Heat} \implies \J{Fire}))\)
+\item \((\J{Smoke} \implies \J{Fire}) \implies
+        ((\J{Smoke} \land \J{Heat}) \implies \J{Fire}) \)
+\item \(\J{Big} \lor \J{Dumb} \lor (\J{Big} \implies \J{Dumb})\)
+\end{enumerate}
+\end{exercise}
+% name=7.VUNN section=7.5 page=7.12
+
+\begin{exercise}{TFMO}%
+Which of the following are correct?
+\begin{enumerate}
+\item \(\J{False} \models \J{True}\).
+\item \(\J{True} \models \J{False}\).
+\item \((A\land B)  \models (A\lequiv B)\).
+\item \(A\lequiv B \models A \lor B\).
+\item \(A\lequiv B \models \lnot A \lor B\).
+\item \((A\land B)\implies C \models (A\implies C)\lor(B\implies C)\).
+\item \((C\lor (\lnot A \land \lnot B)) \equiv ((A\implies C) \land (B \implies C))\).
+\item \((A\lor B) \land (\lnot C\lor\lnot D\lor E) \models (A\lor B)\).
+\item \((A\lor B) \land (\lnot C\lor\lnot D\lor E) \models (A\lor B) \land (\lnot D\lor E)\).
+\item \((A\lor B) \land \lnot(A \implies B)\) is satisfiable.
+\item \((A\lequiv B) \land (\lnot A \lor B)\) is satisfiable.
+\item \((A\lequiv B) \lequiv C\) has the same number of models as \((A\lequiv B)\) for any fixed
+set of proposition symbols that includes \(A\), \(B\), \(C\).
+\end{enumerate}
+\end{exercise}
+% name=7.TFMO section=7.5 page=7.4
+
+\begin{exercise}{DEDU}%
+Prove each of the following assertions:
+\begin{enumerate}
+\item \(\alpha\) is valid if and only if \(\J{True}\entails \alpha\).
+\item For any \(\alpha\), \(\J{False}\entails\alpha\).
+\item \(\alpha\entails \beta\) if and only if the sentence \((\alpha \implies \beta)\) is valid.
+\item \(\alpha \equiv \beta\) if and only if the sentence \((\alpha\lequiv\beta)\) is valid.
+\item \(\alpha\entails \beta\) if and only if the sentence \((\alpha \land \lnot \beta)\) is unsatisfiable.
+\end{enumerate}
+\end{exercise}
+% name=7.DEDU section=7.5 page=7.6
+
+\begin{exercise}{LEPW}%
+Any propositional logic sentence is logically equivalent to the
+assertion that each possible world in which it would be false
+is not the case. From this observation, prove that any sentence can be written in CNF.
+\end{exercise}
+% name=7.LEPW section=7.5 page=7.14
+
+\begin{exercise}{RADI}%
+According to some political pundits, a person who is radical (\(R\)) is electable (\(E\))
+if he/she is conservative (\(C\)), but otherwise is not electable.
+\begin{enumerate}
+\item  Which of the following are correct representations of this assertion?
+\begin{enumerate}
+\item \((R\land E)\iff C\)
+\item \(R\implies (E\iff C)\)
+\item \(R\implies ((C\implies E) \lor \lnot E)\)
+\end{enumerate}
+\item  Which of the sentences in (a) can be expressed in Horn form?
+\end{enumerate}
+\end{exercise}
+% name=7.RADI section=7.5 page=7.17
+
+\begin{exercise}{PRPC}%
+Prove each of the following assertions:
+\begin{enumerate}
+\item Every pair of propositional clauses either has no resolvents,
+or all their resolvents are logically equivalent.
+\item  There is no clause that, when resolved with itself, yields
+(after factoring) the clause \((\lnot P \lor \lnot Q)\).
+\item  If a propositional clause \(C\) can be resolved with a copy
+of itself, it must be logically equivalent to \(\J{True}\).
+\end{enumerate}
+\end{exercise}
+% name=7.PRPC section=7.5 page=7.22
+
+\begin{exercise}{ESAT}%
+Explain why every nonempty propositional clause, by itself, is
+satisfiable.  Prove rigorously that every set of five 3-SAT clauses is
+satisfiable, provided that each clause mentions exactly three distinct
+variables. What is the smallest set of such clauses that is unsatisfiable?
+Construct such a set.
+\end{exercise}
+% name=7.ESAT section=7.6 page=7.20
+
+\begin{exercise}{CCLX}%
+Convert the following set of sentences to clausal form.
+\begin{quote}
+S1: \(A \lequiv (B \lor E)\). \\
+S2: \(E \implies D\). \\
+S3: \(C \land F \implies \lnot B\). \\
+S4: \(E \implies B\). \\
+S5: \(B \implies F\). \\
+S6: \(B \implies C\)
+\end{quote}
+Give a trace of the execution of DPLL on the conjunction of
+these clauses.
+\end{exercise}
+% name=7.CCLX section=7.6 page=7.25
+
+\begin{exercise}{KNOW}%
+How long does it take to prove \(\J{KB}\entails\alpha\) using \prog{DPLL} when \(\alpha\) is a literal
+{\em already contained in} \(\J{KB}\)? Explain.
+\end{exercise}
+% name=7.KNOW section=7.6 page=7.29
+
+\begin{exercise}{TSWA}%
+Suppose an agent inhabits a world with two states, \(S\) and \(\lnot S\), and
+can do exactly one of two actions, \(a\) and \(b\). Action \(a\) does nothing and action \(b\) flips from
+one state to the other. Let \(S^t\) be the proposition that the agent is in state \(S\) at time \(t\),
+and let \(a^t\) be the proposition that the agent does action \(a\) at time \(t\) (similarly for \(b^t\)).
+\begin{enumerate}
+\item  Write a successor-state axiom for \(S^{t+1}\).
+\item  Convert the sentence in (a) into CNF.
+\item  Show a resolution refutation proof that if the agent is in \(\lnot S\) at time \(t\) and does \(a\),
+it will still be in \(\lnot S\) at time \(t+1\).
+\end{enumerate}
+\end{exercise}
+% name=7.TSWA section=7.7 page=7.33
+
+\begin{exercise}{SSAX}%
+\secref{successor-state-section} provides some of the successor-state
+axioms required for the wumpus world. Write down axioms for all
+remaining fluent symbols.
+\end{exercise}
+% name=7.SSAX section=7.7 page=7.34

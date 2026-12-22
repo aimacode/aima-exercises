@@ -5,15 +5,15 @@ containing people, songs, albums (e.g., “Meet the Beatles”) and disks
 (i.e., particular physical instances of CDs). The vocabulary contains
 the following symbols:<br>
 
-> ${CopyOf}(d,a)$: Predicate. Disk $d$ is a copy of album $a$.
+> ${\mathit{CopyOf}}(d,a)$: Predicate. Disk $d$ is a copy of album $a$.
 
-> ${Owns}(p,d)$: Predicate. Person $p$ owns disk $d$.
+> ${\mathit{Owns}}(p,d)$: Predicate. Person $p$ owns disk $d$.
 
-> ${Sings}(p,s,a)$: Album $a$ includes a recording of song $s$ sung by person $p$.
+> ${\mathit{Sings}}(p,s,a)$: Album $a$ includes a recording of song $s$ sung by person $p$.
 
-> ${Wrote}(p,s)$: Person $p$ wrote song $s$.
+> ${\mathit{Wrote}}(p,s)$: Person $p$ wrote song $s$.
 
-> ${McCartney}$, ${Gershwin}$, ${BHoliday}$, ${Joe}$, ${EleanorRigby}$, ${TheManILove}$, ${Revolver}$: Constants with the obvious meanings.
+> ${\mathit{McCartney}}$, ${\mathit{Gershwin}}$, ${\mathit{BHoliday}}$, ${\mathit{Joe}}$, ${\mathit{EleanorRigby}}$, ${\mathit{TheManILove}}$, ${\mathit{Revolver}}$: Constants with the obvious meanings.
 
 Express the following statements in first-order logic:<br>
 
@@ -25,12 +25,12 @@ Express the following statements in first-order logic:<br>
 
 4.  Joe has written at least one song.<br>
 
-5.  Joe owns a copy of *Revolver*.<br>
+5.  Joe owns a copy of <i>Revolver</i>.<br>
 
-6.  Every song that McCartney sings on *Revolver* was
+6.  Every song that McCartney sings on <i>Revolver</i> was
     written by McCartney.<br>
 
-7.  Gershwin did not write any of the songs on *Revolver*.<br>
+7.  Gershwin did not write any of the songs on <i>Revolver</i>.<br>
 
 8.  Every song that Gershwin wrote has been recorded on some album.
     (Possibly different songs are recorded on different albums.)<br>

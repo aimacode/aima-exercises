@@ -1,0 +1,85 @@
+%%%% Exercises of chapter 8 of the 4th edition that the site has from the 3rd edition, with a
+%%%% different text: the questions of the authors' source, without the answers.
+
+\begin{exercise}{LAND}%
+Complete the following exercises about logical sentences:
+\begin{enumerate}
+\item Translate into {\em good, natural} English (no \(x\)s or \(y\)s!):
+\begin{formula}
+  \All{x,y,l} \J{SpeaksLanguage}(x,l) \land \J{SpeaksLanguage}(y,l)\\
+  \qquad\qquad \implies \J{Understands}(x,y) \land \J{Understands}(y,x).
+\end{formula}
+\item Explain why this sentence is entailed by the sentence
+\begin{formula}
+  \All{x,y,l} \J{SpeaksLanguage}(x,l) \land \J{SpeaksLanguage}(y,l)\\
+  \qquad\qquad \implies \J{Understands}(x,y).
+\end{formula}
+\item Translate into first-order logic the following sentences:
+\begin{enumerate}
+\item Understanding leads to friendship.
+\item Friendship is transitive.
+\end{enumerate}
+Remember to define all predicates, functions, and constants you use.
+\end{enumerate}
+\end{exercise}
+% name=8.LAND section=8.3 page=8.13
+
+\begin{exercise}{KINS}%
+\prgex
+Write axioms describing the predicates \(\J{Grandchild}\), \(\J{Greatgrandparent}\), \(\J{Ancestor}\),
+\(\J{Brother}\), \(\J{Sister}\), \(\J{Daughter}\), \(\J{Son}\), \(\J{FirstCousin}\), \(\J{BrotherInLaw}\),
+\(\J{SisterInLaw}\), \(\J{Aunt}\), and \(\J{Uncle}\). Find out the proper
+definition of \(m\)th cousin \(n\) times removed, and write the
+definition in first-order
+logic.
+Now write down the basic facts depicted in the family tree in
+\figref{family1-figure}. Using a suitable logical reasoning system,
+\prog{Tell} it all the sentences you have written down, and \prog{Ask}
+it who are Elizabeth's grandchildren, Diana's brothers-in-law,
+Zara's great-grandparents, and Eugenie's ancestors.
+\end{exercise}
+% name=8.KINS section=8.3 page=8.17
+
+\begin{exercise}{LIST}%
+Using the set axioms as examples, write axioms for the list domain, including
+all the constants, functions, and predicates mentioned in the chapter.
+\end{exercise}
+% name=8.LIST section=8.3 page=8.20
+
+\begin{exercise}{ADJX}%
+Explain what is wrong with the following proposed definition of
+adjacent squares in the wumpus world:
+\[
+\All{x,y} \J{Adjacent}([x,y], [x+1, y]) \land \J{Adjacent}([x,y], [x, y+1])\ .
+\]
+\end{exercise}
+% name=8.ADJX section=8.3 page=8.21
+
+\begin{exercise}{WUML}
+Write out the axioms required for reasoning about the wumpus's
+location, using a constant symbol \(\J{Wumpus}\) and a binary predicate
+\(\J{At}(\J{Wumpus}, \J{Location})\).  Remember that there is only one wumpus.
+\end{exercise}
+% name=8.WUML section=8.3 page=8.22
+
+\begin{exercise}{ARTH}%
+Arithmetic assertions can be written in first-order logic with the
+predicate symbol \(<\), the function symbols \({+}\) and \({\times}\),
+and the constant symbols 0 and 1. Additional predicates can also be
+defined with biconditionals.
+\begin{enumerate}
+\item Represent the property ``\(x\) is an even number.''
+\item Represent the property ``\(x\) is prime.''
+\item Goldbach's conjecture is the conjecture (unproven as yet)
+that every even number is equal to the sum of two primes.  Represent this conjecture as a logical sentence.
+\end{enumerate}
+\end{exercise}
+% name=8.ARTH section=8.3 page=8.24
+
+\begin{exercise}{ADDR}%
+\prgex Extend the vocabulary from \secref{circuits-section} to define
+addition for \(n\)-bit binary numbers.
+Then encode the description of the four-bit adder in \figref{4bit-adder-figure},
+and pose the queries needed to verify that it is in fact correct.
+\end{exercise}
+% name=8.ADDR section=8.4 page=8.33

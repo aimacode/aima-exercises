@@ -3,6 +3,11 @@
 Consider the two-player game described in
 Figure <a class="insideExerciseFigRef" href="#line-game4-figure">line-game4-figure</a><br>
 
+<figure class="citedfig" style="text-align:center">
+  <img src="https://aimacode.github.io/aima-exercises/figures/line-game4-figure.png" alt="line-game4-figure" style="max-width:70%">
+  <figcaption><small>Figure <a class="insideExerciseFigRef" href="https://aimacode.github.io/aima-exercises/figures/line-game4-figure.png">line-game4-figure</a></small></figcaption>
+</figure>
+
 1.  Draw the complete game tree, using the following conventions:<br>
 
     -   Write each state as $(s_A,s_B)$, where $s_A$ and $s_B$ denote

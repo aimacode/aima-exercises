@@ -11,5 +11,5 @@ of executing an action in a belief state; for example, we could use the
 <i>maximum</i>; or a cost <i>interval</i> with the lower
 bound being the minimum cost and the upper bound being the maximum; or
 just keep the set of all possible costs for that action. For each of
-these, explore whether A* (with modifications if necessary) can return
+these, explore whether A$^*$ (with modifications if necessary) can return
 optimal solutions.

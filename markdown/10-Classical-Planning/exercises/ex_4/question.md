@@ -4,12 +4,12 @@ The monkey-and-bananas problem is faced by a monkey in a laboratory with
 some bananas hanging out of reach from the ceiling. A box is available
 that will enable the monkey to reach the bananas if he climbs on it.
 Initially, the monkey is at $A$, the bananas at $B$, and the box at $C$.
-The monkey and box have height ${Low}$, but if the monkey climbs onto
-the box he will have height ${High}$, the same as the bananas. The
-actions available to the monkey include ${Go}$ from one place to
-another, ${Push}$ an object from one place to another, ${ClimbUp}$
-onto or ${ClimbDown}$ from an object, and ${Grasp}$ or ${Ungrasp}$
-an object. The result of a ${Grasp}$ is that the monkey holds the
+The monkey and box have height ${\mathit{Low}}$, but if the monkey climbs onto
+the box he will have height ${\mathit{High}}$, the same as the bananas. The
+actions available to the monkey include ${\mathit{Go}}$ from one place to
+another, ${\mathit{Push}}$ an object from one place to another, ${\mathit{ClimbUp}}$
+onto or ${\mathit{ClimbDown}}$ from an object, and ${\mathit{Grasp}}$ or ${\mathit{Ungrasp}}$
+an object. The result of a ${\mathit{Grasp}}$ is that the monkey holds the
 object if the monkey and object are in the same place at the same
 height.<br>
 
@@ -24,6 +24,6 @@ height.<br>
     goal be solved by a classical planning system?<br>
 
 4.  Your schema for pushing is probably incorrect, because if the object
-    is too heavy, its position will remain the same when the ${Push}$
+    is too heavy, its position will remain the same when the ${\mathit{Push}}$
     schema is applied. Fix your action schema to account for
     heavy objects.<br>

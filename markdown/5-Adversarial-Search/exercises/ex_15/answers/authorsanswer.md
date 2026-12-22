@@ -1,0 +1,1 @@
+The result is given in Section 6 of Knuth and Moore (1975). The exact statement (Corollary 1 of Theorem 1) is that the algorithm examines $b^{\lfloor m/2\rfloor} + b^{\lceil m/2\rceil} -1$ nodes at level $m$. These are exactly the nodes reached when MIN plays only optimal moves and/or MAX plays only optimal moves. The proof is by induction on $m$.

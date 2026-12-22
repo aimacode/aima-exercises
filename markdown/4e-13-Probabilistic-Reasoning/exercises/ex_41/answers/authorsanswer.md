@@ -1,0 +1,1 @@
+$\mathbf{A}: B, E; \mathbf{B}: A, C, E, F, I; \mathbf{C}: B, F, G, D; \mathbf{D}: C, F, G, K; \mathbf{E}: A, B, F, H, I; \mathbf{F}: B, C, D, E, G, I, J; \mathbf{G}: C, D, F, J, K; \mathbf{H}: E; \mathbf{I}: B, E, F; \mathbf{J}: F, G; \mathbf{K}: D, G$

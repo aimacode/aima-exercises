@@ -1,0 +1,3 @@
+Optimal behavior for the Wumpus world is defined by the task environment in Section 7.2: optimal behavior maximizes the expected performance measure. We need to take an expectation because we are unsure of the initial state of the world.
+
+The hybrid agent is not optimal as, for example, when it decides to risk a square with a pit it doesn't necessarily pick a square with minimal probability of having a pit: a breezy square that has three unvisited neighbours is safer to explore from than one which has two. One improvement, therefore, would explore from breezy squares with the most unexplored neighbours when there are no non-breezy square to explore from.

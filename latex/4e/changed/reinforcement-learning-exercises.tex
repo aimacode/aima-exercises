@@ -1,0 +1,20 @@
+%%%% Exercises of chapter 22 of the 4th edition that the site has from the 3rd edition, with a
+%%%% different text: the questions of the authors' source, without the answers.
+
+\begin{exercise}{PRSW}%
+\prgex
+Starting with the passive ADP\index{adaptive dynamic programming} agent\index{agent!passive ADP}, modify it to use an approximate
+\index{adaptive dynamic programming}\index{dynamic programming!adaptive}
+ADP algorithm as discussed in the text. Do this in two steps:
+\begin{enumerate}
+\item Implement a priority queue\index{queue!priority}\index{priority queue} for adjustments to the utility
+estimates. Whenever a state is adjusted, all of its predecessors also
+become candidates for adjustment and should be added to the queue.
+The queue is initialized with the state from which the most recent
+transition took place.  Allow only a fixed
+number of adjustments.
+\item Experiment with various heuristics for ordering the priority
+queue, examining their effect on learning rates and computation time.
+\end{enumerate}
+\end{exercise}
+% name=22.PRSW section=22.2 page=21.3

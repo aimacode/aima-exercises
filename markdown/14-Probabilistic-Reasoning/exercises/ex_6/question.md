@@ -1,7 +1,7 @@
 
 
 Suppose that in a Bayesian network containing an unobserved variable
-$Y$, all the variables in the Markov blanket ${MB}(Y)$ have been
+$Y$, all the variables in the Markov blanket ${\mathit{MB}}(Y)$ have been
 observed.<br>
 
 1.  Prove that removing the node $Y$ from the network will not affect

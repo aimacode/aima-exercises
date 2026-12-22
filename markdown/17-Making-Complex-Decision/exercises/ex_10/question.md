@@ -5,6 +5,11 @@ Figure <a class="insideBookFigRef" id="insidebookfigref" target="_blank" href="
 time the agent goes in the direction it selects; the rest of the time it
 moves at right angles to the intended direction.<br>
 
+<figure class="citedfig" style="text-align:center">
+  <img src="https://aimacode.github.io/aima-exercises/figures/sequential-decision-world-figure.png" alt="sequential-decision-world-figure" style="max-width:70%">
+  <figcaption><small>Figure <a class="insideBookFigRef" href="https://aimacode.github.io/aima-exercises/figures/sequential-decision-world-figure.png">sequential-decision-world-figure</a></small></figcaption>
+</figure>
+
 Implement value iteration for this world for each value of $r$ below.
 Use discounted rewards with a discount factor of 0.99. Show the policy
 obtained in each case. Explain intuitively why the value of $r$ leads to

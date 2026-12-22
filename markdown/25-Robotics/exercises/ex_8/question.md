@@ -11,6 +11,11 @@ Figure <a class="insideExercisesFigRef"  href="#FigEx2">FigEx2</a>.
     arm configuration maps to a single point in configuration space, as
     illustrated in Figure <a class="insideBookFigRef"  href="#">FigArm1</a>(b).)<br>
 
+<figure class="citedfig" style="text-align:center">
+  <img src="https://aimacode.github.io/aima-exercises/figures/FigArm1.png" alt="FigArm1" style="max-width:70%">
+  <figcaption><small>Figure <a class="insideBookFigRef" href="https://aimacode.github.io/aima-exercises/figures/FigArm1.png">FigArm1</a></small></figcaption>
+</figure>
+
 2.  Draw the configuration space for each of the workspace diagrams in
     Figure <a class="insideExercisesFigRef"  href="#FigEx2">FigEx2</a>(a)–(c). (<i>Hint:</i> The
     configuration spaces share with the one shown in

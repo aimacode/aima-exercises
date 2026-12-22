@@ -1,7 +1,7 @@
 
 
-This exercise uses the function ${MapColor}$ and predicates
-${In}(x,y)$, ${Borders}(x,y)$, and ${Country}(x)$, whose arguments
+This exercise uses the function ${\mathit{MapColor}}$ and predicates
+${\mathit{In}}(x,y)$, ${\mathit{Borders}}(x,y)$, and ${\mathit{Country}}(x)$, whose arguments
 are geographical regions, along with constant symbols for various
 regions. In each of the following we give an English sentence and a
 number of candidate logical expressions. For each of the logical
@@ -12,57 +12,57 @@ sentence.<br>
 
 1.  Paris and Marseilles are both in France.<br>
 
-    1.  ${In}({Paris} \land {Marseilles}, {France})$.<br>
+    1.  ${\mathit{In}}({\mathit{Paris}} \land {\mathit{Marseilles}}, {\mathit{France}})$.<br>
 
-    2.  ${In}({Paris},{France}) \land {In}({Marseilles},{France})$.<br>
+    2.  ${\mathit{In}}({\mathit{Paris}},{\mathit{France}}) \land {\mathit{In}}({\mathit{Marseilles}},{\mathit{France}})$.<br>
 
-    3.  ${In}({Paris},{France}) \lor {In}({Marseilles},{France})$.<br>
+    3.  ${\mathit{In}}({\mathit{Paris}},{\mathit{France}}) \lor {\mathit{In}}({\mathit{Marseilles}},{\mathit{France}})$.<br>
 
 2.  There is a country that borders both Iraq and Pakistan.<br>
 
     1.  ${\exists\,c\;\;}$
-        ${Country}(c) \land {Border}(c,{Iraq}) \land {Border}(c,{Pakistan})$.<br>
+        ${\mathit{Country}}(c) \land {\mathit{Border}}(c,{\mathit{Iraq}}) \land {\mathit{Border}}(c,{\mathit{Pakistan}})$.<br>
 
     2.  ${\exists\,c\;\;}$
-        ${Country}(c) {\:\;{\Rightarrow}\:\;}[{Border}(c,{Iraq}) \land {Border}(c,{Pakistan})]$.<br>
+        ${\mathit{Country}}(c) {\:\;{\Rightarrow}\:\;}[{\mathit{Border}}(c,{\mathit{Iraq}}) \land {\mathit{Border}}(c,{\mathit{Pakistan}})]$.<br>
 
     3.  $[{\exists\,c\;\;}$
-        ${Country}(c)] {\:\;{\Rightarrow}\:\;}[{Border}(c,{Iraq}) \land {Border}(c,{Pakistan})]$.<br>
+        ${\mathit{Country}}(c)] {\:\;{\Rightarrow}\:\;}[{\mathit{Border}}(c,{\mathit{Iraq}}) \land {\mathit{Border}}(c,{\mathit{Pakistan}})]$.<br>
 
     4.  ${\exists\,c\;\;}$
-        ${Border}({Country}(c),{Iraq} \land {Pakistan})$.<br>
+        ${\mathit{Border}}({\mathit{Country}}(c),{\mathit{Iraq}} \land {\mathit{Pakistan}})$.<br>
 
 3.  All countries that border Ecuador are in South America.<br>
 
-    1.  ${\forall\,c\;\;}  Country(c) \land {Border}(c,{Ecuador}) {\:\;{\Rightarrow}\:\;}{In}(c,{SouthAmerica})$.<br>
+    1.  ${\forall\,c\;\;}  Country(c) \land {\mathit{Border}}(c,{\mathit{Ecuador}}) {\:\;{\Rightarrow}\:\;}{\mathit{In}}(c,{\mathit{SouthAmerica}})$.<br>
 
-    2.  ${\forall\,c\;\;}  {Country}(c) {\:\;{\Rightarrow}\:\;}[{Border}(c,{Ecuador}) {\:\;{\Rightarrow}\:\;}{In}(c,{SouthAmerica})]$.<br>
+    2.  ${\forall\,c\;\;}  {\mathit{Country}}(c) {\:\;{\Rightarrow}\:\;}[{\mathit{Border}}(c,{\mathit{Ecuador}}) {\:\;{\Rightarrow}\:\;}{\mathit{In}}(c,{\mathit{SouthAmerica}})]$.<br>
 
-    3.  ${\forall\,c\;\;}  [{Country}(c) {\:\;{\Rightarrow}\:\;}{Border}(c,{Ecuador})] {\:\;{\Rightarrow}\:\;}{In}(c,{SouthAmerica})$.<br>
+    3.  ${\forall\,c\;\;}  [{\mathit{Country}}(c) {\:\;{\Rightarrow}\:\;}{\mathit{Border}}(c,{\mathit{Ecuador}})] {\:\;{\Rightarrow}\:\;}{\mathit{In}}(c,{\mathit{SouthAmerica}})$.<br>
 
-    4.  ${\forall\,c\;\;}  Country(c) \land {Border}(c,{Ecuador}) \land {In}(c,{SouthAmerica})$.<br>
+    4.  ${\forall\,c\;\;}  Country(c) \land {\mathit{Border}}(c,{\mathit{Ecuador}}) \land {\mathit{In}}(c,{\mathit{SouthAmerica}})$.<br>
 
 4.  No region in South America borders any region in Europe.<br>
 
-    1.  $\lnot [{\exists\,c,d\;\;}  {In}(c,{SouthAmerica}) \land {In}(d,{Europe}) \land {Borders}(c,d)]$.<br>
+    1.  $\lnot [{\exists\,c,d\;\;}  {\mathit{In}}(c,{\mathit{SouthAmerica}}) \land {\mathit{In}}(d,{\mathit{Europe}}) \land {\mathit{Borders}}(c,d)]$.<br>
 
-    2.  ${\forall\,c,d\;\;}  [{In}(c,{SouthAmerica}) \land {In}(d,{Europe})] {\:\;{\Rightarrow}\:\;}\lnot {Borders}(c,d)]$.<br>
+    2.  ${\forall\,c,d\;\;}  [{\mathit{In}}(c,{\mathit{SouthAmerica}}) \land {\mathit{In}}(d,{\mathit{Europe}})] {\:\;{\Rightarrow}\:\;}\lnot {\mathit{Borders}}(c,d)]$.<br>
 
-    3.  $\lnot {\forall\,c\;\;}  {In}(c,{SouthAmerica}) {\:\;{\Rightarrow}\:\;}{\exists\,d\;\;} {In}(d,{Europe}) \land<br>
-        \lnot {Borders}(c,d)$.
+    3.  $\lnot {\forall\,c\;\;}  {\mathit{In}}(c,{\mathit{SouthAmerica}}) {\:\;{\Rightarrow}\:\;}{\exists\,d\;\;} {\mathit{In}}(d,{\mathit{Europe}}) \land
+        \lnot {\mathit{Borders}}(c,d)$.
 
-    4.  ${\forall\,c\;\;} {In}(c,{SouthAmerica}) {\:\;{\Rightarrow}\:\;}{\forall\,d\;\;} {In}(d,{Europe}) {\:\;{\Rightarrow}\:\;}\lnot {Borders}(c,d)$.<br>
+    4.  ${\forall\,c\;\;} {\mathit{In}}(c,{\mathit{SouthAmerica}}) {\:\;{\Rightarrow}\:\;}{\forall\,d\;\;} {\mathit{In}}(d,{\mathit{Europe}}) {\:\;{\Rightarrow}\:\;}\lnot {\mathit{Borders}}(c,d)$.<br>
 
 5.  No two adjacent countries have the same map color.<br>
 
-    1.  ${\forall\,x,y\;\;} \lnot {Country}(x) \lor \lnot {Country}(y) \lor \lnot {Borders}(x,y) \lor {}$\
-        $\lnot ({MapColor}(x) = {MapColor}(y))$.<br>
+    1.  ${\forall\,x,y\;\;} \lnot {\mathit{Country}}(x) \lor \lnot {\mathit{Country}}(y) \lor \lnot {\mathit{Borders}}(x,y) \lor {}$\
+        $\lnot ({\mathit{MapColor}}(x) = {\mathit{MapColor}}(y))$.<br>
 
-    2.  ${\forall\,x,y\;\;} ({Country}(x) \land {Country}(y) \land {Borders}(x,y) \land \lnot(x=y)) {\:\;{\Rightarrow}\:\;}{}$\
-        $\lnot ({MapColor}(x) = {MapColor}(y))$.<br>
+    2.  ${\forall\,x,y\;\;} ({\mathit{Country}}(x) \land {\mathit{Country}}(y) \land {\mathit{Borders}}(x,y) \land \lnot(x=y)) {\:\;{\Rightarrow}\:\;}{}$\
+        $\lnot ({\mathit{MapColor}}(x) = {\mathit{MapColor}}(y))$.<br>
 
-    3.  ${\forall\,x,y\;\;} {Country}(x) \land {Country}(y) \land {Borders}(x,y) \land {}$\
-        $\lnot ({MapColor}(x) = {MapColor}(y))$.<br>
+    3.  ${\forall\,x,y\;\;} {\mathit{Country}}(x) \land {\mathit{Country}}(y) \land {\mathit{Borders}}(x,y) \land {}$\
+        $\lnot ({\mathit{MapColor}}(x) = {\mathit{MapColor}}(y))$.<br>
 
-    4.  ${\forall\,x,y\;\;} ({Country}(x) \land {Country}(y) \land {Borders}(x,y) ) {\:\;{\Rightarrow}\:\;}{MapColor}(x\neq y)$.
+    4.  ${\forall\,x,y\;\;} ({\mathit{Country}}(x) \land {\mathit{Country}}(y) \land {\mathit{Borders}}(x,y) ) {\:\;{\Rightarrow}\:\;}{\mathit{MapColor}}(x\neq y)$.
 <br>

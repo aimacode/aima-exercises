@@ -3,6 +3,11 @@
 Consider the $4\times 3$ world shown in
 Figure <a class="insideBookFigRef" target="_blank" href="https://aimacode.github.io/aima-exercises/figures/sequential-decision-world-figure.png">sequential-decision-world-figure</a>.<br>
 
+<figure class="citedfig" style="text-align:center">
+  <img src="https://aimacode.github.io/aima-exercises/figures/sequential-decision-world-figure.png" alt="sequential-decision-world-figure" style="max-width:70%">
+  <figcaption><small>Figure <a class="insideBookFigRef" href="https://aimacode.github.io/aima-exercises/figures/sequential-decision-world-figure.png">sequential-decision-world-figure</a></small></figcaption>
+</figure>
+
 1.  Implement an environment simulator for this environment, such that
     the specific geography of the environment is easily altered. Some
     code for doing this is already in the online code repository.<br>

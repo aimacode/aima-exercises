@@ -9,23 +9,16 @@ specify minimum and maximum values for various attributes. The buyer
 must use the following grammar for product descriptions:<br>
 
 $$
-Description \rightarrow Category \space [Connector \space Modifier]*
+\begin{array}{lll}
+{\mathit{Description}} & \;\rightarrow\; & {\mathit{Category}} \; [{\mathit{Connector}} \; {\mathit{Modifier}}]* \\
+{\mathit{Connector}} & \;\rightarrow\; & \mbox{“}with\mbox{”} \mid\; \mbox{“}and\mbox{”} \mid\; \mbox{“},\mbox{”} \\
+{\mathit{Modifier}} & \;\rightarrow\; & {\mathit{Attribute}} \mid\; {\mathit{Attribute}} \; {\mathit{Op}} \; {\mathit{Value}} \\
+{\mathit{Op}} & \;\rightarrow\; & \mbox{“}=\mbox{”} \mid\; \mbox{“}\gt\mbox{”} \mid\; \mbox{“}\lt\mbox{”}
+\end{array}
 $$
 
-$$
-Connector \rightarrow "with" \space | "and" | ","
-$$
-
-$$
-Modifier \rightarrow Attribute \space |\space Attribute \space Op \space Value
-$$
-
-$$
-Op \rightarrow "=" | "\gt" | "\lt"
-$$
-
-Here, ${Category}$ names a product category, ${Attribute}$ is some
-feature such as “CPU” or “price,” and ${Value}$ is the target value
+Here, ${\mathit{Category}}$ names a product category, ${\mathit{Attribute}}$ is some
+feature such as “CPU” or “price,” and ${\mathit{Value}}$ is the target value
 for the attribute. So the query “computer with at least a 2.5 GHz CPU
 for under \$500” must be re-expressed as “computer with CPU $>$ 2.5 GHz
 and price $<$ \$500.” Implement a shopping agent that accepts descriptions

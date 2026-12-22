@@ -3,7 +3,7 @@
 Consider the problem of deciding whether a
 propositional logic sentence is true in a given model.<br>
 
-1.  Write a recursive algorithm PL-TRUE?$(s, m)$ that returns ${true}$ if and
+1.  Write a recursive algorithm PL-TRUE?$(s, m)$ that returns ${\mathit{true}}$ if and
     only if the sentence $s$ is true in the model $m$ (where $m$ assigns
     a truth value for every symbol in $s$). The algorithm should run in
     time linear in the size of the sentence. (Alternatively, use a

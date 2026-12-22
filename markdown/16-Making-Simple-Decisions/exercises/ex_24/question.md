@@ -14,7 +14,7 @@ information</i> in Section <a class="sectionRef" title="" class="sectionRef" hr
     and $B$ such that $A\subseteq B$, adding $x$ to $A$ gives a greater
     increase in $f$ than adding $x$ to $B$:
 
-    $$A\subseteq B \Rightarrow (f(A \cup \{x\}) - f(A)) \geq (f(B\cup \{x\}) - f(B))\ .$$
+    $$A\subseteq B \implies (f(A \cup \{x\}) - f(A)) \geq (f(B\cup \{x\}) - f(B))\ .$$
 
     Submodularity captures the intuitive notion of <i>diminishing
     returns</i>. Is the value of information, viewed as a function

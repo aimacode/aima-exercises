@@ -8,6 +8,11 @@ undercount by three or more stars (or if $N$ is less than 3, fail to
 detect any stars at all). Consider the three networks shown in
 Figure <a class="insideExercisesFigRef"  href="#telescope-nets-figure">telescope-nets-figure</a>.<br>
 
+<figure class="citedfig" style="text-align:center">
+  <img src="https://aimacode.github.io/aima-exercises/figures/telescope-nets.svg" alt="telescope-nets-figure" style="max-width:70%">
+  <figcaption><small>Figure <a class="insideExercisesFigRef" href="https://aimacode.github.io/aima-exercises/figures/telescope-nets.svg">telescope-nets-figure</a></small></figcaption>
+</figure>
+
 1.  Which of these Bayesian networks are correct (but not
     necessarily efficient) representations of the preceding information?<br>
 
@@ -15,7 +20,7 @@ Figure <a class="insideExercisesFigRef"  href="#telescope-nets-figure">telescop
 
 3.  Write out a conditional distribution for
     ${\textbf{P}}(M_1{ {\,|\,}}N)$, for the case where
-    $N{ {\,\in\\,}}\{1,2,3\}$ and $M_1{ {\,\in\\,}}\{0,1,2,3,4\}$. Each
+    $N{ {\,\in\,}}\{1,2,3\}$ and $M_1{ {\,\in\,}}\{0,1,2,3,4\}$. Each
     entry in the conditional distribution should be expressed as a
     function of the parameters $e$ and/or $f$.<br>
 

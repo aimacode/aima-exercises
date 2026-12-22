@@ -10,25 +10,25 @@ The robot itself could not climb on a box or toggle a switch, but the
 planner was capable of finding and printing out plans that were beyond
 the robot’s abilities. Shakey’s six actions are the following:<br>
 
--   ${Go}(x,y,r)$, which requires that Shakey be ${At}$ $x$ and that
-    $x$ and $y$ are locations ${In}$ the same room $r$. By convention
+-   ${\mathit{Go}}(x,y,r)$, which requires that Shakey be ${\mathit{At}}$ $x$ and that
+    $x$ and $y$ are locations ${\mathit{In}}$ the same room $r$. By convention
     a door between two rooms is in both of them.<br>
 
 -   Push a box $b$ from location $x$ to location $y$ within the same
-    room: ${Push}(b,x,y,r)$. You will need the predicate ${Box}$ and
+    room: ${\mathit{Push}}(b,x,y,r)$. You will need the predicate ${\mathit{Box}}$ and
     constants for the boxes.<br>
 
--   Climb onto a box from position $x$: ${ClimbUp}(x, b)$; climb down
-    from a box to position $x$: ${ClimbDown}(b, x)$. We will need the
-    predicate ${On}$ and the constant ${Floor}$.<br>
+-   Climb onto a box from position $x$: ${\mathit{ClimbUp}}(x, b)$; climb down
+    from a box to position $x$: ${\mathit{ClimbDown}}(b, x)$. We will need the
+    predicate ${\mathit{On}}$ and the constant ${\mathit{Floor}}$.<br>
 
--   Turn a light switch on or off: ${TurnOn}(s,b)$;
-    ${TurnOff}(s,b)$. To turn a light on or off, Shakey must be on top
+-   Turn a light switch on or off: ${\mathit{TurnOn}}(s,b)$;
+    ${\mathit{TurnOff}}(s,b)$. To turn a light on or off, Shakey must be on top
     of a box at the light switch’s location.<br>
 
 Write PDDL sentences for Shakey’s six actions and the initial state from
-Construct a plan for Shakey to
-get ${Box}{}_2$ into ${Room}{}_2$.<br>
+Figure <a class="insideExercisesFigRef" href="#shakey-figure">shakey-figure</a>. Construct a plan for Shakey to
+get ${\mathit{Box}}{}_2$ into ${\mathit{Room}}{}_2$.<br>
 
   <figure>
     <img src="https://aimacode.github.io/aima-exercises/figures/shakey2.svg" alt="shakey-figure" id="shakey-figure" style="width:100%">

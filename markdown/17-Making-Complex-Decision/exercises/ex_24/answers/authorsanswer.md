@@ -1,0 +1,1 @@
+In such an auction it is rational to continue bidding as long as winning the item would yield a profit, i.e., one is willing to bid up to $2v_i$. The auction will end at $2v_o+d$ (where $v_o$ is the highest value among the other bidders and $d$ is the bid increment), so the winner will pay $v_o+d/2$, slightly less than in the regular version.

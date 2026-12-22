@@ -12,3 +12,8 @@ even though the table shows one case that is a loss and three that just
 break even. (<i>Hint:</i> what is Agent 1 committed to about the
 probability of each of the four cases, especially the case that is a
 loss?)
+
+<figure class="citedfig" style="text-align:center">
+  <img src="https://aimacode.github.io/aima-exercises/figures/de-finetti-table.png" alt="de-finetti-table" style="max-width:70%">
+  <figcaption><small>Figure <a class="insideBookFigRef" href="https://aimacode.github.io/aima-exercises/figures/de-finetti-table.png">de-finetti-table</a></small></figcaption>
+</figure>

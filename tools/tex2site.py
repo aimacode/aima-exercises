@@ -4,8 +4,11 @@ exercises new in the 4th edition: markdown/4e-<n>-<Chapter>/exercises/ex_<k>/
 (the PDFs of latex/figures/ as SVG, PNG and JPG as they are, every TikZ
 picture compiled with pdflatex), and the references of the questions as
 crossref anchors, whose missing labels are added to crossref.json when --aux
-gives the .aux files of the book. Run it after editing a latex/4e file, then
-tools/chapter_pages.py and tools/fourth_edition.py.
+gives the .aux files of the book. The published exercises whose
+4th-edition text differs are in latex/4e/changed/, each with the page of the
+site it belongs to (page=<chapter>.<n> of the 3rd edition): their text goes
+to question4e.md in that page's folder. Run it after editing a latex/4e file, then
+tools/inline_figures.py, tools/chapter_pages.py and tools/fourth_edition.py.
 
 The chapter 21 pages were laid out by hand (#1127) and are skipped unless
 named. The same converter, in Markdown mode (answer_markdown), turns the body
@@ -29,8 +32,14 @@ def chapdir(c): return f'4e-{c}-'+'-'.join(re.sub(r'[^A-Za-z0-9 ]','',CH4[c]).sp
 
 # ---------------------------------------------------------------- LaTeX basics
 def strip_comments(t):
-    out=[]
+    out=[]; verb=False
     for line in t.split('\n'):
+        # a % inside verbatim is text, not a comment
+        if re.search(r'\\begin\{(verbatim|lstlisting)\}',re.split(r'(?<!\\)%',line)[0]): verb=True
+        if verb:
+            out.append(line)
+            if re.search(r'\\end\{(verbatim|lstlisting)\}',line): verb=False
+            continue
         m=re.search(r'(?<!\\)%',line)
         if not m: out.append(line); continue
         if line[:m.start()].strip()=='': continue
@@ -105,12 +114,15 @@ def split_top(t,sep):
 MATH0={'given':r'\,|\,','eq':'=','pv':r'\mathbf{P}','P':r'\mathbf{P}','indep':r'\perp\!\!\!\perp','ci':r'\perp\!\!\!\perp',
  '<':r'\langle ','>':r'\rangle ','ra':r'\rangle ','bell':r'\boldsymbol{\ell}','argmax':r'\mathop{\rm argmax}',
  'argmin':r'\mathop{\rm argmin}','sgn':r'\mathop{\rm sign}','tab':r'\qquad','zt':'','1':r'\mathbf{1}','DollarSign':r'\$',
- 'bnfeq':r'\rightarrow','Pac':r'\lt','etal':r'\textit{et al.}','prgex':''}
+ 'bnfeq':r'\rightarrow','bnfor':r'\mid ','ac':r',\,', 'bl':r'\;','JFK':r'\mathit{JFK}','SFO':r'\mathit{SFO}','elt':r'\,\in\,','stimes':r'\,\times\,',
+ 'covariance':r'\boldsymbol{\Sigma}','mean':r'\boldsymbol{\mu}','transpose':r'^\top','parents':r'\mathit{parents}',
+ 'sbv':r'\mathbf{v}','sx':r'\mathbf{x}','sbu':r'\mathbf{u}', 'Ecount':'K','Datum':'D','hmap':r'h_{\rm MAP}','hml':r'h_{\rm ML}','entails':r'\models','lequiv':r'\;\;\Leftrightarrow\;\;','Pac':r'\lt','etal':r'\textit{et al.}','prgex':''}
 for v in 'XYEUZWVxyzue': MATH0[v]=r'\mathbf{%s}'%v
 for v in ('Vcount',): MATH0[v]='d'
-MATH1={'J':r'\mathit{#1}','mbf':r'\mathbf{#1}','smbf':r'\mathbf{#1}','noprog':r'\text{#1}','textsc':r'\text{#1}',
+MATH1={'J':r'\mathit{#1}','mbf':r'\mathbf{#1}','smbf':r'\mathbf{#1}','noprog':r'\text{#1}','prog':r'\text{#1}','textsc':r'\text{#1}',
  'Act':r'\text{Action: }#1','Pre':r'\text{Precond: }#1','Eff':r'\text{Effect: }#1','lefteqn':'#1','term':r'\textbf{#1}',
- 'key':r'\textbf{#1}','emph':r'\textit{#1}','ensuremath':'#1'}
+ 'key':r'\textbf{#1}','emph':r'\textit{#1}','ensuremath':'#1','termi':r'\textbf{#1}','var':r'\mathit{#1}',
+ 'ceiling':r'\lceil #1 \rceil', 'bnf':r'\mathit{#1}','bnft':r'\mathbf{#1}','qt':r'\text{``}#1\text{''}','All':r'\forall\,#1\;\;'}
 MATH2={'citex':'#1'}
 def expand_macros(t,m0,m1,m2,user):
     for _ in range(20):
@@ -214,15 +226,15 @@ class Figures:
 # ---------------------------------------------------------------- the converter
 DECL={'bf':'b','bfseries':'b','em':'i','it':'i','itshape':'i','sl':'i','sc':'sc','scshape':'sc','tt':'code','ttfamily':'code',
       'rm':None,'small':None,'footnotesize':None,'large':None,'Large':None,'normalsize':None,'scriptsize':None,'centering':None}
-WRAP={'textbf':'b','term':'b','key':'b','emph':'i','textit':'i','textsl':'i','J':'i','texttt':'code','underline':'u','textsc':'sc','noprog':'sc'}
-DROP1={'rule','label','index','vspace','vspace*','hspace','hspace*','vskip','setlength','epsfxsize','phantom','vphantom','caption*'}
-DROP0={'noindent','medskip','smallskip','bigskip','newpage','pagebreak','clearpage','hfill','vfill','centering','par','prgex',
+WRAP={'textbf':'b','term':'b','key':'b','emph':'i','textit':'i','textsl':'i','J':'i','texttt':'code','underline':'u','textsc':'sc','noprog':'sc','prog':'sc','termi':'b','var':'i','bnf':'i','bnft':'b'}
+DROP1={'rule','label','index','tindex','ntindex','vspace','vspace*','hspace','hspace*','vskip','setlength','epsfxsize','phantom','vphantom','caption*'}
+DROP0={'tabhead','tabtop','tabbot','noindent','medskip','smallskip','bigskip','newpage','pagebreak','clearpage','hfill','vfill','centering','par','prgex',
        'TBstrut','Tstrut','Bstrut','columnbreak','raggedright','raggedleft','protect','relax','null','ignorespaces','suspend','resume',
        'tableofcontents','twolabel','linebreak','nolinebreak','break','strut','normalsize','small','footnotesize','enskip','quad','qquad'}
 TEXT0={'ldots':'...','dots':'...','cdots':'...','%':'%','&':'&amp;','#':'#','_':'_','$':r'\$','{':'{','}':'}',' ':' ',',':' ',
        ';':' ','!':'','/':'','-':'','@':'','DollarSign':r'\$','etal':'<i>et al.</i>','LaTeX':'LaTeX','TeX':'TeX',
        'i':'i','ss':'ß','textbackslash':'\\','textasciitilde':'~','S':'§','copyright':'©','pounds':'£','textbar':'|',
-       'textless':'&lt;','textgreater':'&gt;','slash':'/','lbrack':'[','rbrack':']','checkmark':'&#10003;','bullet':'&bull;'}
+       'textless':'&lt;','textgreater':'&gt;','slash':'/','lbrack':'[','rbrack':']','checkmark':'&#10003;','bullet':'&bull;','star':'*','ac':','}
 ACC={"'":'\u0301','`':'\u0300','^':'\u0302','"':'\u0308','~':'\u0303','c':'\u0327','v':'\u030c','=':'\u0304','u':'\u0306'}
 class Page:
     """the state of one exercise page"""
@@ -312,7 +324,12 @@ class Conv:
         if label in fl: s.emit(f'Figure {fl[label]}'); return
         if label in s.p.owner:
             s.emit('the figure of Exercise '); s.ref('exerciseRef',s.p.owner[label]); return
-        s.ref('insideBookFigRef',label,'Figure ')
+        # a figure that a 3rd-edition page shows without a number: as that page says, "the figure below"
+        if label in PAGEIMGS and not EXFIGS.get(label):
+            s.emit('the figure below')
+            s.p.pending_floats.append(['<figure>',f'  <img src="{PAGEIMGS[label]}" alt="{label}" style="max-width:100%">','</figure>']); return
+        # a figure of a 3rd-edition exercise page (crossref kind insideExerciseFigRef)
+        s.ref('insideExerciseFigRef' if label in EXFIGS else 'insideBookFigRef',label,'Figure ')
     def _cmd(s,t,i):
         m=re.match(r'\\([A-Za-z]+\*?|.)',t[i:]); name=m.group(1); j=i+m.end()
         if name=='\\':
@@ -368,18 +385,19 @@ class Conv:
             u=a[0].strip(); txt=a[-1].strip() if name=='href' else u
             full=u if re.match(r'[a-z]+:',u) else 'https://'+u
             s.emit(f'[{txt}]({full})' if s.p.md else f'<a href="{html.escape(full,quote=True)}">{html.escape(txt.replace(chr(92),""))}</a>'); return j
-        if name in ('sfigref','figref'):
+        if name in ('sfigref','figref','tabref'):
             a,j=args(t,j,1)
             if not a[0].strip(): s.p.figs.problems.append(f'{s.p.c}.{s.p.name}: empty \\{name}{{}}'); s.emit('Figure ??'); return j
             s.figref(a[0].strip()); return j
         if name=='ref':
             a,j=args(t,j,1)
             if t[max(0,i-7):i].rstrip('~ ').endswith('Figure'): s.out[-1]=('t',re.sub(r'Figure[~ ]*$','',s.out[-1][1])); s.figref(a[0])
-            else: s.ref('sectionRef',a[0])
+            else: s.ref('chapterRef' if a[0].strip().endswith('-chapter') else 'sectionRef',a[0].strip())
             return j
         if name=='secref': a,j=args(t,j,1); s.ref('sectionRef',a[0],'Section '); return j
         if name=='chapref': a,j=args(t,j,1); s.ref('chapterRef',a[0],'Chapter '); return j
         if name=='pageref': a,j=args(t,j,1); s.ref('pageRef',a[0]); return j
+        if name=='pgref': a,j=args(t,j,1); s.ref('pageRef',a[0],'page '); return j
         if name=='eqref':
             a,j=args(t,j,1); s.emit('Equation ('); s.ref('equationRef',a[0]); s.emit(')'); return j
         if name=='eqrefs':
@@ -701,8 +719,9 @@ def render(ch,depth):
 def parse_file(path):
     raw=open(path).read()
     units=[]; last=0
-    for m in re.finditer(r'^% name=(\S+) section=(\S+)[ \t]*$',raw,re.M):
-        units.append(dict(text=raw[last:m.start()],name=m.group(1),section=m.group(2))); last=m.end()
+    for m in re.finditer(r'^% name=(\S+) section=(\S+)(?: page=(\d+)\.(\d+))?[ \t]*$',raw,re.M):
+        units.append(dict(text=raw[last:m.start()],name=m.group(1),section=m.group(2),
+                          page=(int(m.group(3)),int(m.group(4))) if m.group(3) else None)); last=m.end()
     return units
 def toplevel(t):
     """the parts of a unit outside the exercise: definitions and figure environments, and the exercise body"""
@@ -764,12 +783,48 @@ def convert_body(c,name,body,floats,user,preamble,figs,refs,owner):
         lines+=['']+fl_lines
     return final(lines),p
 
-def answer_markdown(c,name,body,user=None):
-    """an answer body -> Markdown with $ math (for answers/*.md); nothing is written"""
-    figs=Figures(True); p=Page(c,name,dict(user or {}),'',figs,set(),{},{}); p.pending_floats=[]; p.md=True
-    ch=Conv(p).run(strip_comments(body).strip())
-    t='\n'.join(render(ch,0)).replace('<br>','')
-    return re.sub(r'\n{3,}','\n\n',t).strip()+'\n'
+def answer_markdown(c,name,body,user=None,first_figure=1):
+    """an answer body -> Markdown with $ math (for answers/*.md); nothing is written.
+    Its captioned figures are numbered from first_figure (after those of the question)."""
+    body=strip_comments(body)
+    fl={}; n=first_figure-1
+    for f in re.findall(r'\\begin\{figure\*?\}.*?\\end\{figure\*?\}',body,re.S):
+        if re.search(r'\\s?caption|\\label',f):
+            n+=1
+            for l in re.findall(r'\\label\{([^}]*)\}',f): fl[l]=n
+    figs=Figures(True); p=Page(c,name,dict(user or {}),'',figs,set(),{},fl); p.pending_floats=[]; p.md=True
+    lines=render(Conv(p).run(body.strip()),0)
+    for x in p.pending_floats: lines+=['']+x
+    t=re.sub(r'\n{3,}','\n\n','\n'.join(lines).replace('<br>','')).strip()+'\n'
+    return md_lists(md_html_images(t))
+
+def md_html_images(t):
+    """marked does not read Markdown inside an HTML block: images there become <img>"""
+    out=[]; depth=0
+    for l in t.split('\n'):
+        if depth>0: l=re.sub(r'!\[([^\]]*)\]\(([^)]*)\)',r'<img src="\2" alt="\1" style="max-width:100%">',l)
+        depth+=l.count('<div')+l.count('<figure')-l.count('</div>')-l.count('</figure>')
+        out.append(l)
+    return '\n'.join(out)
+
+def md_lists(t):
+    """the parts of an answer as **a.**, **b.** (an indented line after them would be code),
+    and the simple HTML lists as Markdown lists"""
+    out=[]; inlist=False
+    for l in t.split('\n'):
+        m=re.match(r'(\d+|[a-z])\. +(.*)',l)
+        if m:
+            inlist=True; k=m.group(1)
+            out.append('**%s.** %s'%(chr(96+int(k)) if k.isdigit() else k,m.group(2))); continue
+        if inlist and l.startswith('    '): out.append(l[4:]); continue
+        if l.strip() and not l.startswith(' '): inlist=False
+        out.append(l)
+    t=re.sub(r'(\*\*[a-z]\.\*\*) (<ul>|<table>)',r'\1\n\n\2','\n'.join(out))
+    def ul(m):
+        items=re.findall(r'<li>\s*(.*?)\s*</li>',m.group(0),re.S)
+        if any('\n\n' in i or '<ul>' in i for i in items): return m.group(0)
+        return '\n'.join(m.group(1)+'- '+re.sub(r'\s*\n\s*',' ',i) for i in items)
+    return re.sub(r'(?m)^([ \t]*)<ul>\n.*?\n[ \t]*</ul>',ul,t,flags=re.S)
 
 # ---------------------------------------------------------------- crossref
 def load_aux(d):
@@ -813,6 +868,18 @@ canonical_id: ch4e{c}ex{k}
 
 {{% include mathjax_support %}}
 <div id="hiddden">{{% include_relative question.md %}}</div>"""
+def exercise_figures():
+    t=open(os.path.join(R,'crossref.json')).read().split('---',2)[2]
+    return {e['label']:e.get('value','') for e in json.loads(t).get('insideExerciseFigRef',[])}
+def page_images():
+    """label -> image of the figures that the 3rd-edition pages show with their label as id"""
+    out={}
+    for f in glob.glob(os.path.join(R,'markdown','[0-9]*','exercises','*','question.md')):
+        for m in re.finditer(r'<img [^>]*>',open(f).read()):
+            i=re.search(r'id="([^"]+)"',m.group(0)); src=re.search(r'src="([^"]+)"',m.group(0))
+            if i and src: out.setdefault(i.group(1),src.group(1))
+    return out
+EXFIGS=exercise_figures(); PAGEIMGS=page_images()
 def site_urls():
     urls={}
     for d in glob.glob(os.path.join(R,'markdown','4e-*-*','exercises','ex_*','index.md')):
@@ -834,15 +901,28 @@ def main(argv):
     files=sorted(glob.glob(os.path.join(R,'latex','4e','*-exercises.tex')))
     if stems: files=[f for f in files if os.path.basename(f)[:-len('-exercises.tex')] in stems]
     else: files=[f for f in files if os.path.basename(f)[:-len('-exercises.tex')] not in HAND]
+    changed=sorted(glob.glob(os.path.join(R,'latex','4e','changed','*-exercises.tex')))
+    if stems: changed=[f for f in changed if os.path.basename(f)[:-len('-exercises.tex')] in stems]
     figs=Figures(keep); refs=set(); pages={}
     # which exercise each figure label belongs to, over all the files
     owner={}; parsed={}
-    for f in files:
+    for f in files+changed:
         parsed[f]=parse_file(f)
         for u in parsed[f]:
             _d,fls,_b=toplevel(u['text'])
             for x in fls:
                 for l in re.findall(r'\\label\{([^}]*)\}',x): owner[l]=u['name']
+    for f in changed:
+        user={}; preamble=[]
+        for u in parsed[f]:
+            c=int(u['name'].split('.')[0]); name=u['name'].split('.',1)[1]
+            defs,fls,body=toplevel(u['text']); collect_defs(defs,user,preamble)
+            mine={l for x in fls for l in re.findall(r'\\label\{([^}]*)\}',x)}
+            ow={l:v for l,v in owner.items() if l not in mine}
+            q,p=convert_body(c,name,body,fls,user,preamble,figs,refs,ow)
+            c3,n3=u['page']; d=glob.glob(os.path.join(R,'markdown',f'{c3}-*','exercises',f'ex_{n3}'))
+            assert len(d)==1,(u['name'],u['page'],d)
+            open(os.path.join(d[0],'question4e.md'),'w').write(q); pages[u['name']+'@'+str(c3)]=d[0]
     for f in files:
         user={}; preamble=[]
         for k,u in enumerate(parsed[f],1):

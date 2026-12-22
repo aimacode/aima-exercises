@@ -353,7 +353,17 @@ layout: null
       {"label": "14.PFDP", "value": "14.PFDP", "link": "{{site.baseurl}}/4e/14/PFDP/"},
       {"label": "14.TRFC", "value": "14.TRFC", "link": "{{site.baseurl}}/4e/14/TRFC/"},
       {"label": "17.DLR", "value": "17.DLR", "link": "{{site.baseurl}}/4e/17/DLR/"},
-      {"label": "17.GMDP", "value": "17.GMDP", "link": "{{site.baseurl}}/4e/17/GMDP/"}
+      {"label": "17.GMDP", "value": "17.GMDP", "link": "{{site.baseurl}}/4e/17/GMDP/"},
+      {"label": "13.BATF", "value": "13.BATF", "link": "{{site.baseurl}}/bayes-nets-exercises/ex_16/"},
+      {"label": "13.DCAR", "value": "13.DCAR", "link": "{{site.baseurl}}/bayes-nets-exercises/ex_9/"},
+      {"label": "14.HMMR", "value": "14.HMMR", "link": "{{site.baseurl}}/dbn-exercises/ex_7/"},
+      {"label": "14.ROOM", "value": "14.ROOM", "link": "{{site.baseurl}}/dbn-exercises/ex_8/"},
+      {"label": "16.ASSU", "value": "16.ASSU", "link": "{{site.baseurl}}/decision-theory-exercises/ex_11/"},
+      {"label": "23.TXUN", "value": "23.TXUN", "link": "{{site.baseurl}}/nlp-english-exercises/ex_1/"},
+      {"label": "3.ROMF", "value": "3.ROMF", "link": "{{site.baseurl}}/search-exercises/ex_5/"},
+      {"label": "14.SLEP", "value": "14.SLEP", "link": "{{site.baseurl}}/dbn-exercises/ex_15/"},
+      {"label": "19.LLAN", "value": "19.LLAN", "link": "{{site.baseurl}}/concept-learning-exercises/ex_1/"},
+      {"label": "20.BAYC", "value": "20.BAYC", "link": "{{site.baseurl}}/bayesian-learning-exercises/ex_1/"}
     ],
     "insideBookFigRef":[
       {"label": "computer-brain-table", "value": "1.2"},

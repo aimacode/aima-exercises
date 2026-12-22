@@ -1,0 +1,89 @@
+%%%% Exercises of chapter 23 of the 4th edition that the site has from the 3rd edition, with a
+%%%% different text: the questions of the authors' source, without the answers.
+
+\begin{exercise}{AUTH}\prgex
+In this exercise you
+will develop a classifier for authorship: given a text, the classifier
+predicts which of two candidate authors wrote the text.  Obtain
+samples of text from two different authors.  Separate them into
+training and test sets. Now train a language model on the training
+set. You can choose what features to use; \(n\)-grams of words or
+letters are the easiest, but you can add additional features that you
+think may help. Then compute the probability of the text under each
+language model and chose the most probable model. Assess the accuracy
+of this technique. How does accuracy change as you alter the set of
+features? This subfield of linguistics is called
+\term{stylometry}; its successes include the identification of the
+author of the disputed {\em Federalist Papers}
+and some disputed works of Shakespeare. (Adapted from \citex{Jurafsky and Martin (2000)}{Jurafsky+Martin:2000}.)
+\end{exercise}
+% name=23.AUTH section=23.1 page=22.4
+
+\begin{exercise}{PSFG}
+Consider the following PCFG:
+\begin{squote}
+\bnf{S} \bnfeq \bnf{NP} \bnf{VP} [1.0] \\
+\bnf{NP} \bnfeq \bnf{Noun} [0.6] \bnfor \bnf{Pronoun} [0.4] \\
+\bnf{VP} \bnfeq \bnf{Verb} \bnf{NP} [0.8] \bnfor \bnf{Modal} \bnf{Verb} [0.2] \\
+\\
+\bnf{Noun} \bnfeq \bnft{can} [0.1] \bnfor \bnft{fish} [0.3] \bnfor \ldots \\
+\bnf{Pronoun} \bnfeq \bnft{I} [0.4] \bnfor \ldots \\
+\bnf{Verb} \bnfeq \bnft{can} [0.01] \bnfor \bnft{fish} [0.1] \bnfor \ldots\\
+\bnf{Modal} \bnfeq \bnft{can} [0.3] \bnfor \ldots
+\end{squote}
+The sentence ``I can fish'' has two parse trees with this grammar.
+Explain the semantic difference between the two. Show the two trees,
+their prior probabilities, and their conditional probabilities, given the sentence.
+\end{exercise}
+% name=23.PSFG section=23.4 page=23.13
+
+\begin{exercise}{JAVA}
+Outline the major differences between a programming language such as Java
+and a natural language such as English, commenting on the
+``understanding'' problem in each case.  Think about such things as
+grammar, syntax, semantics, pragmatics, compositionality,
+context-dependence, lexical ambiguity, syntactic ambiguity,
+reference finding (including pronouns), background knowledge, and what
+it means to ``understand'' in the first place.
+\end{exercise}
+% name=23.JAVA section=23.5 page=23.5
+
+\begin{exercise}{SEEN}
+Create a test set of ten queries, and pose them to two different Web
+search engines. Evaluate each one for precision at the top 1, 3, and 10
+documents. Can you explain the
+differences between engines?
+\end{exercise}
+% name=23.SEEN section=23.6 page=22.6
+
+\begin{exercise}{TXUT}%
+Without looking back at \exref{23.TXUN}, answer the following
+questions:
+\begin{enumerate}
+\item What are the four steps that are mentioned?
+\item What step is left out?
+\item What is ``the material'' that is mentioned in the text?
+\item What kind of mistake would be expensive?
+\item Is it better to do too few things or too many? Why?
+\end{enumerate}
+\end{exercise}
+% name=23.TXUT section=23.6 page=23.17
+
+\begin{exercise}{TXUZ}
+We forgot to mention that the text in
+\exref{23.TXUN} is entitled ``Washing\index{washing clothes} Clothes.''  Reread
+the text and answer the questions again:
+\begin{enumerate}
+\item What are the four steps that are mentioned?
+\item What step is left out?
+\item What is ``the material'' that is mentioned in the text?
+\item What kind of mistake would be expensive?
+\item Is it better to do too few things or too many? Why?
+\end{enumerate}
+Did
+you do better this time?  Bransford and
+Johnson~\citex{(1973)}{Bransford+Johnson:1973} used this text in a
+controlled experiment and found that the title helped significantly.
+What does this tell you about how language and memory works?
+\end{exercise}
+% name=23.TXUZ section=23.6 page=23.22

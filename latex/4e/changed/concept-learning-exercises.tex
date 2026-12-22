@@ -1,0 +1,69 @@
+%%%% Exercises of chapter 19 of the 4th edition that the site has from the 3rd edition, with a
+%%%% different text: the questions of the authors' source, without the answers.
+
+\begin{exercise}{LTEN}
+Repeat \exref{19.LLAN} for the case of learning to
+play tennis (or some other  sport with which you are
+familiar). Is this supervised learning or reinforcement
+learning?
+\end{exercise}
+% name=19.LTEN section=19.1 page=18.2
+
+\begin{exercise}{TBIN}
+Consider the following data set comprised of three binary input
+attributes (\(A_1, A_2\), and \(A_3\)) and one binary output:
+
+\medskip
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+{\bf Example} & \(A_1\) & \(A_2\) & \(A_3\) & Output \(y\) \\
+\hline
+\(\x_1\) & 1 & 0 & 0 & 0 \\
+\(\x_2\) & 1 & 0 & 1 & 0 \\
+\(\x_3\) & 0 & 1 & 0 & 0 \\
+\(\x_4\) & 1 & 1 & 1 & 1 \\
+\(\x_5\) & 1 & 1 & 0 & 1 \\
+\hline
+\end{tabular}
+
+\medskip\noindent Use the algorithm in \figref{DTL-algorithm}
+(\pgref{DTL-algorithm}) to learn a decision tree for these data.  Show
+the computations made to determine the attribute to split at each
+node.
+\end{exercise}
+% name=19.TBIN section=19.3 page=18.8
+
+\begin{exercise}{EMBE}%
+Consider the problem of separating \(N\) data points into positive and negative
+examples using a linear separator. Clearly, this can always be done
+for \(N\eq2\) points on a line of dimension \(d\eq1\),
+regardless of how the points are labeled or where they are located
+(unless the points are in the same place).
+\begin{enumerate}
+\item Show that it can always be done for \(N\eq3\) points
+on a plane of dimension \(d\eq2\), unless they are collinear.
+\item Show that it cannot always be done for \(N\eq4\) points
+on a plane of dimension \(d\eq2\).
+\item Show that it can always be done for \(N\eq4\) points
+in a space of dimension \(d\eq3\), unless they are coplanar.
+\item Show that it cannot always be done for \(N\eq5\) points
+in a space of dimension \(d\eq3\).
+\item The ambitious student may wish to prove that
+\(N\) points in general position (but not \(N+1\)) are linearly separable in a
+space of dimension \(N-1\).
+\end{enumerate}
+
+\end{exercise}
+% name=19.EMBE section=19.5 page=18.33
+
+\begin{exercise}{EERE}%
+Consider a binary classification problem with an ensemble learning algorithm that uses simple majority
+voting among \({\Ecount}\) learned hypotheses.  Suppose that each hypothesis has
+error \(\epsilon\) and that the errors made by each hypothesis are
+independent of the others'. Calculate a formula for the error of the
+ensemble algorithm in terms of \({\Ecount}\) and \(\epsilon\), and evaluate it for
+the cases where \({\Ecount}\eq 5\), 11, and 21 and \(\epsilon\eq {0.1}\), 0.2, and
+0.4. If the independence assumption is removed, is it possible for the
+ensemble error to be {\em worse} than \(\epsilon\)?
+\end{exercise}
+% name=19.EERE section=19.8 page=18.23

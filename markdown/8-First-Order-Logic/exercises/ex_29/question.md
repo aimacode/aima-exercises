@@ -8,20 +8,27 @@ explain why not and correct it.<br>
     in Paris.<br>
 
     $$
-    \forall {x} [{Apt}(x) \land {In}(x,{London})]
-    \implies \exists {y} ([{Apt}(y) \land {In}(y,{Paris})] \implies ({Rent}(x) < {Rent}(y)))
+    \begin{array}{l}
+    {\forall\,x\;\;} [{\mathit{Apt}}(x) \land {\mathit{In}}(x,{\mathit{London}})] {\:\;{\Rightarrow}\:\;}{\exists\,y\;\;} ([{\mathit{Apt}}(y) \land {\mathit{In}}(y,{\mathit{Paris}})] {\:\;{\Rightarrow}\:\;}{}\\
+    \ \ \ \ \ \ ({\mathit{Rent}}(x) \lt {\mathit{Rent}}(y))) \ .
+    \end{array}
     $$
 
 2.  There is exactly one apartment in Paris with rent below \$1000.<br>
 
     $$
-    \exists {x} {Apt}(x) \land {In}(x,{Paris}) \land \forall{y} [{Apt}(y) \land {In}(y,{Paris}) \land ({Rent}(y) < {Dollars}(1000))] \implies (y = x)
+    \begin{array}{l}
+    {\exists\,x\;\;} {\mathit{Apt}}(x) \land {\mathit{In}}(x,{\mathit{Paris}}) \land {}\\
+    \ \ \ \ \ \ {\forall\,y\;\;} [{\mathit{Apt}}(y) \land {\mathit{In}}(y,{\mathit{Paris}}) \land ({\mathit{Rent}}(y) \lt {\mathit{Dollars}}(1000)) ]{\:\;{\Rightarrow}\:\;}(y{ {\,=\,}}x).
+    \end{array}
     $$
 
 3.  If an apartment is more expensive than all apartments in London, it
     must be in Moscow.<br>
 
     $$
-    \forall{x} {Apt}(x) \land [\forall{y} {Apt}(y) \land {In}(y,{London}) \land ({Rent}(x) > {Rent}(y))] \implies
-    {In}(x,{Moscow}).
+    \begin{array}{l}
+    {\forall\,x\;\;} {\mathit{Apt}}(x) \land [{\forall\,y\;\;} {\mathit{Apt}}(y) \land {\mathit{In}}(y,{\mathit{London}}) \land ({\mathit{Rent}}(x) \gt {\mathit{Rent}}(y))] {\:\;{\Rightarrow}\:\;}{}\\
+    \ \ \ \ \ \ {\mathit{In}}(x,{\mathit{Moscow}}).
+    \end{array}
     $$

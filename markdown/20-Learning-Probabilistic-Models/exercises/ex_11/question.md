@@ -4,6 +4,11 @@ Consider the application of EM to learn the parameters for the network
 in Figure <a class="insideBookFigRef" target="_blank" href="https://aimacode.github.io/aima-exercises/figures/mixture-networks-figure.png">mixture-networks-figure</a>(a), given the true
 parameters in Equation (<a class="equationRef" title="" href="#">candy-true-equation</a>).
 
+<figure class="citedfig" style="text-align:center">
+  <img src="https://aimacode.github.io/aima-exercises/figures/mixture-networks-figure.png" alt="mixture-networks-figure" style="max-width:70%">
+  <figcaption><small>Figure <a class="insideBookFigRef" href="https://aimacode.github.io/aima-exercises/figures/mixture-networks-figure.png">mixture-networks-figure</a></small></figcaption>
+</figure>
+
 1.  Explain why the EM algorithm would not work if there were just two
     attributes in the model rather than three.
 

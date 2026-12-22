@@ -23,5 +23,10 @@ reward for $B$ is always equal and opposite.)<br>
     $(s_A,s_B)$ on a two-dimensional grid, using $s_A$ and $s_B$ as
     “coordinates.”<br>
 
+<figure class="citedfig" style="text-align:center">
+  <img src="https://aimacode.github.io/aima-exercises/figures/line-game4-figure.png" alt="line-game4-figure" style="max-width:70%">
+  <figcaption><small>Figure <a class="insideBookFigRef" href="https://aimacode.github.io/aima-exercises/figures/line-game4-figure.png">line-game4-figure</a></small></figcaption>
+</figure>
+
 4.  Now apply two-player value iteration to solve this game, and derive
     the optimal policy.<br>

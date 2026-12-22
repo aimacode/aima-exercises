@@ -3,5 +3,9 @@ page <a class="pageRef" title="" href="#">description-logic-ex</a>) into first-
 <br>
 
 $$
-And(Man, AtLeast(3,Son), AtMost(2,Daughter), \\All(Son,And(Unemployed,Married, All(Spouse,Doctor ))), \\All(Daughter,And(Professor, Fills(Department ,Physics,Math))))
+\begin{array}{lll}
+{\mathit{And}}({\mathit{Man}},{\mathit{AtLeast}}(3,{\mathit{Son}}), {\mathit{AtMost}}(2,{\mathit{Daughter}}),\\
+\qquad {\mathit{All}}({\mathit{Son}},{\mathit{And}}({\mathit{Unemployed}},{\mathit{Married}},{\mathit{All}}({\mathit{Spouse}},{\mathit{Doctor}}))),\\
+\qquad {\mathit{All}}({\mathit{Daughter}},{\mathit{And}}({\mathit{Professor}},{\mathit{Fills}}({\mathit{Department}},{\mathit{Physics}},{\mathit{Math}}))))\ .
+\end{array}
 $$

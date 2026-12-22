@@ -2,9 +2,9 @@
 
 Which of the following are correct?<br>
 
-1.  ${False} \models {True}$.<br>
+1.  ${\mathit{False}} \models {\mathit{True}}$.<br>
 
-2.  ${True} \models {False}$.<br>
+2.  ${\mathit{True}} \models {\mathit{False}}$.<br>
 
 3.  $(A\land B)  \models (A{\;\;{\Leftrightarrow}\;\;}B)$.<br>
 

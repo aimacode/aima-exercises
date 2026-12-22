@@ -1,0 +1,1 @@
+Although these axioms are sufficient to prove set membership when $x$ is in fact a member of a given set, they have nothing to say about cases where $x$ is not a member. For example, it is not possible to prove that $x$ is not a member of the empty set. These axioms may therefore be suitable for a logical system, such as Prolog, that uses negation-as-failure.
