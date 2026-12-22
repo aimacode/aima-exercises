@@ -74,6 +74,15 @@ for c,(d,nm4) in sorted(NEW.items()):
     assert len(nm4)==len(os.listdir(f'{MD}/{d}/exercises')),d
     for k,n in enumerate(nm4,1):
         e=dict(c4=c,k=k,dir=d,name=f'{c}.{n}',url=f'/4e/{c}/{n}/'); groups[c].append(e); newex[e['name']]=e
+    # README of the folder: the exercises new in the chapter and their answers, as for the 3rd edition
+    rows=[f'# {c}. '+dict((c_,t) for c_,t,_ in CH4)[c]+' (exercises new in the 4th edition)','',
+          '| **Exercise** | **Answers** | **Markdown** |','|:------------|:-----------|:-----------------|']
+    for k,n in enumerate(nm4,1):
+        a=f'{MD}/{d}/exercises/ex_{k}/answers'; fs=sorted(os.listdir(a)) if os.path.isdir(a) else []
+        st=[f"[authors' solution](exercises/ex_{k}/answers/authorsanswer.md)"]*('authorsanswer.md' in fs)
+        st+=[f'[community solution](exercises/ex_{k}/answers/communityanswer.md)']*('communityanswer.md' in fs)
+        rows.append(f"| {c}.{n} | {', '.join(st) or 'none yet'} | [`Question`](exercises/ex_{k}/question.md) |")
+    open(f'{MD}/{d}/README.md','w').write('\n'.join(rows)+'\n')
 
 CARD="""<br>
 <div class="card">
