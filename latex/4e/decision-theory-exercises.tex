@@ -1,0 +1,286 @@
+%%%% Exercises of chapter 16, Making Simple Decisions, that are new in the 4th edition:
+%%%% the questions of the authors' source, without the answers.
+
+%%%% 16.2: Utility Functions (4 exercises)
+%%%% =====================================
+
+\begin{exercise}{188-UTIL}
+Consider the following lotteries:
+\begin{itemize}
+\item $L_1 = [1, 1]$.
+\item $L_2 = [0.5, 2; 0.5, 0]$.
+\item $L_3 = [1, 2]$.
+\end{itemize}
+
+Four students have expressed their preferences over these lotteries
+as follows:
+\begin{itemize}
+\item Adam is indifferent between lottery $L_2$ and lottery $L_1$.
+\item Becky prefers lottery $L_1$ to lottery $L_2$.
+\item Charles is indifferent between lottery $L_3$ and lottery $L_2$.
+\item Diana prefers lottery $L_2$ to lottery $L_1$.
+\end{itemize}
+
+Match each student with a utility function that is
+consistent with their stated preferences. Each student has a different
+utility function.
+
+\begin{enumerate}
+    \item Which student has the utility function of $U(x)=x^2$
+    \item Which student has the utility function of $U(x)=x$
+    \item Which student has the utility function of $U(x)= \sqrt{x}$
+    \item Which student has the utility function of none of the ones above
+\end{enumerate}
+
+\end{exercise}
+% name=16.188-UTIL section=16.2
+
+\begin{exercise}{188-UTPR}
+True or False: Assume Agent 1 has a utility function $U_1$ and Agent 2 has a utility function $U_2$.  If $U_1 = k_1 U_2 + k_2$ with $k_1 > 0, k_2 > 0$ then Agent 1 and Agent 2 have the same preferences.
+
+\end{exercise}
+% name=16.188-UTPR section=16.2
+
+\begin{exercise}{188-PELL}
+
+%% Origin: \begin{verbatim}sp16_midterm_utilities\end{verbatim}
+
+PacLad and PacLass are arguing about the value of eating certain numbers of pellets. Neither knows their exact utility functions, but it is known that they are both rational and that PacLad prefers eating more pellets to eating fewer pellets. For any $n$, let $E_n$ be the event of eating $n$ pellets. So for PacLad, if $m \ge n$, then $E_m \succeq E_n$. For any $n$ and any $k < n$, let $L_{n \pm k}$ refer to a lottery between $E_{n-k}$ and $E_{n+k}$, each with probability $\frac12$. \\
+\emph{Reminder:} For events $A$ and $B$, $A \sim B$ denotes that the agent is indifferent between $A$ and $B$, while $A \succ B$ denotes that A is preferred to B. \\
+
+\begin{enumerate}
+\item
+Are the following statements guaranteed to be true?
+ \begin{enumerate}[(i)]
+\item Under PacLad's preferences, for any $n, k$, $L_{n \pm k} \sim E_n$.
+\item Under PacLad's preferences, for any $k$, if $m \ge n$, then $L_{m \pm k} \succeq L_{n \pm k}$
+\item Under PacLad's preferences, for any $k, l$, if $m \ge n$, then $L_{m \pm k} \succeq L_{n \pm l}$.
+\end{enumerate}
+
+\item
+To decouple from the previous part, suppose we are given now that under PacLad's preferences, for any $n$, $k$, $L_{n \pm k} \sim E_n$. Suppose PacLad's utility function in terms of the number of pellets eaten is $U_1$. For each of the following, suppose PacLass's utility function, $U_2$, is defined as given in terms of $U_1$. Choose \textbf{all} statements which are guaranteed to be true of PacLass's preferences under each definition. You should assume that all utilities are positive (greater than 0).
+\begin{enumerate}
+\item
+$U_2(n) = aU_1(n) + b$ for some positive integers $a, b$
+\begin{enumerate}[(A)]
+    \item $E_4 \succeq E_3$
+    \item $L_{4 \pm 1} \sim L_{4 \pm 2}$
+    \item $L_{4 \pm 1} \succ E_4$
+\end{enumerate}
+
+\item
+$U_2(n) = \frac1{U_1(n)}$
+\begin{enumerate}[(A)]
+    \item $E_4 \succeq E_3$
+    \item $L_{4 \pm 1} \sim L_{4 \pm 2}$
+    \item $L_{4 \pm 1} \succ E_4$
+\end{enumerate}
+
+\end{enumerate}
+
+\end{enumerate}
+\end{exercise}
+% name=16.188-PELL section=16.2
+
+\begin{exercise}{188-INSU}
+PacBaby just found a \$100 bill---it is the only thing she owns.  Ghosts are nice enough not to kill PacBaby, but when they find PacBaby they will steal all her money.  The probability of the ghosts finding PacBaby is 20\%. PacBaby's utility function is $U(x) = \log (1+x)$ (this is the natural logarithm, i.e., $\log e^x = x$), where $x$ is the total monetary value she owns.   When PacBaby gets to keep the \$100 (ghosts don't find her) her utility is $U(\$100) = \log (101)$.  When PacBaby loses the \$100 (per the ghosts taking it from her) her utility is $U(\$0) = \log(1 + 0) = 0$.
+
+\begin{enumerate}
+\item   What is the expected utility for PacBaby?
+
+\item  Pacgressive offers theft insurance: if PacBaby
+  pays an insurance premium of \$30, then they will reimburse PacBaby
+  \$70 if the ghosts steal all her money (after paying \$30 in
+  insurance, she would only have \$70 left).   What is the expected
+  utility for PacBaby if she takes insurance?   For PacBaby to maximize
+  her expected utility should she take this insurance?
+
+\item  In the above scenario, what is the expected
+  \emph{monetary} value of selling the insurance from Pacgressive's
+  point of view?
+\end{enumerate}
+\end{exercise}
+% name=16.188-INSU section=16.2
+
+%%%% 16.4: Decision Networks (1 exercise)
+%%%% ====================================
+
+\begin{exercise}{188-VALE}
+
+%% Origin: \begin{verbatim}su19_midterm2_decision_networks\end{verbatim}
+
+Valerie has just found a cookie on the ground. She is concerned that the cookie contains raisins, which she really dislikes but she still wants to eat the cookie. If she eats the cookie and it contains raisins she will receive a utility of $-100$ and if the cookie doesn't contain raisins she will receive a utility of 10. If she doesn't eat the cookie she will get 0 utility. The cookie contains raisins with probability 0.1.
+\begin{enumerate}
+\item
+We want to represent this decision network as an expectimax game tree. Draw this decision problem as an expectimax game tree, with the root node representing her maximizing choice, and give the value of every node.
+
+\item
+Should Valerie eat the cookie?
+
+\item
+Valerie can now smell the cookie to judge whether it has raisins before she eats it. However, since she dislikes raisins she does not have much experience with them and cannot recognize their smell well. As a result she will incorrectly identify raisins when there are no raisins with probability 0.2 and will incorrectly identify no raisins when there are raisins with probability 0.3. This decision network can be represented by the diagram below where E is her choice to eat, U is her utility earned, R is whether the cookie contains raisins, and S is her attempt at smelling.
+\vspace{0.5em}
+\begin{center}
+\begin{tikzpicture}[
+roundnode/.style={circle, draw=black!60, fill=white!5, very thick, minimum size=8mm},
+squarednode/.style={rectangle, draw=black!60, fill=white!5, very thick, minimum size=7mm},
+diamondnode/.style={diamond, draw=black!60, fill=white!5, very thick, minimum size=10mm}
+]
+\node[diamondnode]      (maintopic)                              {U};
+\node[squarednode]        (uppercircle)       [above=of maintopic] {E};
+\node[roundnode]      (rightsquare)       [right=of maintopic] {R};
+\node[roundnode]        (lowercircle)       [right=of rightsquare] {S};
+
+\draw[->] (uppercircle.south) -- (maintopic.north);
+\draw[<-] (maintopic.east) -- (rightsquare.west);
+\draw[->] (rightsquare.east) -- (lowercircle.west);
+
+\end{tikzpicture}
+\end{center}
+\vspace{0.5em}
+Valerie has just smelled the cookie and she thinks it doesn't have raisins. What is the probability $X$ that the cookie has raisins given that she smelled no raisins?
+
+\item
+What is her maximum expected utility $Y$ given that she smelled no raisins? You can answer in terms of $X$.
+
+\item
+What is the Value of Perfect Information (VPI) of smelling the cookie? You can answer in terms of $X$ and $Y$.
+
+\end{enumerate}
+\end{exercise}
+% name=16.188-VALE section=16.4
+
+%%%% 16.5: The Value of Information (4 exercises)
+%%%% ============================================
+
+\begin{exercise}{HUNT}%
+\figref{information-gathering-algorithm} shows a myopic \noprog{Information-Gathering-Agent} that chooses the next evidence variable
+to observe according to the ratio \(\J{VPI}(E_j) / \J{C}(E_j)\), where \(\J{C}(E_j)\) is the cost of observing
+\(E_j\). The optimal algorithm for the treasure-hunt problem ranks the prospects according to \(P(E_j) / \J{C}(E_j)\),
+where \(P(E_j)\) is the probability that the treasure is in location \(j\).
+\begin{enumerate}
+\item Calculate \(\J{VPI}(E_j)\), assuming the treasure is valued at \(v\).
+\item Determine if the two algorithms give the same behavior for the treasure-hunt problem.
+\item Does the value \(v\) matter? Explain how to incorporate it into the treasure-hunt algorithm
+and give a proof of optimality for the new algorithm.
+\end{enumerate}
+\end{exercise}
+% name=16.HUNT section=16.5
+
+\begin{exercise}{188-DSEP}
+Consider a decision network with the following structure, where node $U$ is the utility:
+
+\begin{tikzpicture}[x = 11ex, y= 11ex,
+        every node/.style={circle,draw, minimum size = 7ex },
+        every path/.style={->, thick, shorten >= .5ex }
+]
+  \node (A) at (1, 1) {$A$};
+  \node (B) at (0,  0) {$B$};
+  \node (C) at (2,  0) {$C$};
+  \node (D) at (3, 1) {$D$};
+  \node (E) at (3, 0) {$E$};
+  \node[style=diamond] (U) at (1, -1) {$U$};
+
+  \draw (A) -- (B);
+  \draw (A) -- (C);
+  \draw (B) -- (U);
+  \draw (C) -- (U);
+  \draw (A) -- (E);
+  \draw (D) -- (E);
+\end{tikzpicture}
+
+\begin{enumerate}
+    \item In the graph above, how do we know if a node is guaranteed to have $VPI = 0$?
+    \item Can any node be guaranteed to have $VPI > 0$? Why or why not?
+\end{enumerate}
+\end{exercise}
+% name=16.188-DSEP section=16.5
+
+\begin{exercise}{188-VEHI}
+%% Origin: \begin{verbatim}fa19_final_lindsay_vpi\end{verbatim}
+
+A vehicle is trying to identify the situation of the world around it using a set of sensors located around the vehicle. Each sensor reading is based off of an object's location (LOC) and an object's movement (MOVE). The sensor reading will then produce various values for its predicted location, predicted movement, and image rendered, which is then sent back to the user. The vehicle takes an action, and we assign some utility to the action based on the object's location and movement. Possible actions are MOVE TOWARDS, MOVE AWAY, and STOP.
+
+\begin{enumerate}
+\item For this part only, suppose the decision network faced by the vehicle is the following.
+
+\includegraphics[width=5in]{figures/fa19_final_VPI1.png}
+
+\begin{enumerate}
+    \item
+        Based on the diagram above, is it \textbf{possibly} true that $VPI (SMove, SRead) >VPI (SRead) $ ?
+    \item
+        Based on the diagram above, is it \textbf{necessarily} true that $VPI(SRead) = 0$?
+\end{enumerate}
+
+\item
+    For the remainder of this problem, let's assume that your startup has less money, so we use a simpler sensor network. One possible sensor network can be represented as follows.
+
+    \includegraphics[width=4in]{figures/fa19_final_VPI2.png}
+
+    You have distributions of $P(LOC)$, $P(MOVE)$, $P(SRead| LOC, MOVE)$, $P(SLoc | SRead)$ and utility values $U(ACTION, LOC, MOVE)$.
+     What is the equation for determining the expected utility for some ACTION $a$?
+
+\item
+    Your colleague Bob invented a new sensor to observe values of $SLoc$.
+
+\begin{enumerate}
+    \item
+         Suppose that your company had no sensors till this point. What is $VPI (SLoc)$ in terms of the given distributions?
+
+    \item
+         Gaagle, an established company, wants to sell your startup a device that gives you $SRead$. Given that you already have Bob's device (that gives you $SLoc$), what is the maximum amount of money you should pay for Gaagle's device? Suppose you value \$1 at 1 utility.
+
+\end{enumerate}
+
+\end{enumerate}
+\end{exercise}
+% name=16.188-VEHI section=16.5
+
+\begin{exercise}{188-MONT}
+
+%% Origin: \begin{verbatim}su16_midterm2_VPI\end{verbatim}
+
+	You are the latest contestant on Monty Hall's game show, which has undergone a few changes over the years. \\
+    In the game, there are $n$ closed doors: behind one door is a car ($U(car)=1000$), while the other $n - 1$ doors each have a goat behind them ($U(goat)=10$). You are permitted to open exactly one door and claim the prize behind it.
+
+    You begin by choosing a door uniformly at random.
+\begin{enumerate}
+    \item
+		What is your expected utility?
+
+    \item
+		After you choose a door but before you open it, Monty offers to open $k$ other doors, each of which is guaranteed to have a goat behind it. \\
+		If you accept this offer, should you keep your original choice of a door, or switch to a new door?
+
+    \item
+    	What is the value of the information that Monty is offering you?
+
+    \item
+	    Monty is changing his offer! \\
+        After you choose your initial door, you are given the offer to choose any other door and open this second door. If you do, after you see what is inside the other door, you may switch your initial choice (to the newly opened door) or keep your initial choice. \\
+        What is the value of this new offer?
+
+    \item
+    	Monty is generalizing his offer: you can pay \$$d^3$ to open $d$ doors as in the previous part. (Assume that $U(\$x)=x$.) You may now switch your choice to any of the open doors (or keep your initial choice). What is the largest value of $d$ for which it would be rational to accept the offer?
+
+\end{enumerate}
+\end{exercise}
+% name=16.188-MONT section=16.5
+
+%%%% 16.6: Unknown Preferences (1 exercise)
+%%%% ======================================
+
+\begin{exercise}{OFFS}%
+In the off-switch problem (\secref{off-switch-section}), we have assumed that Harriet acts rationally.
+Suppose instead that she is \term{Boltzmann-rational}, i.e., she follows a randomized policy that chooses action \(x\) with a softmax probability:
+\[
+  \pi(x) = \frac{e^{\beta U_x}}{\sum_{y} e^{\beta U_y}}\,.
+\]
+\begin{enumerate}
+\item Derive the general condition for Robbie to defer to Harriet, assuming that Robbie's prior for Harriet's utility
+for the immediate action \(a\) is \(P(u)\).
+\item Determine the minimum value of \(\beta\) such that Robbie defers to Harriet in the example of \figref{off-switch-figure}.
+\end{enumerate}
+\end{exercise}
+% name=16.OFFS section=16.6

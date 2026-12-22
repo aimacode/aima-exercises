@@ -2,15 +2,15 @@
 
 Consider a vocabulary with the following symbols:<br>
 
-> ${Occupation}(p,o)$: Predicate. Person $p$ has occupation $o$.
+> ${\mathit{Occupation}}(p,o)$: Predicate. Person $p$ has occupation $o$.
 
-> ${Customer}(p1,p2)$: Predicate. Person $p1$ is a customer of person $p2$.
+> ${\mathit{Customer}}(p1,p2)$: Predicate. Person $p1$ is a customer of person $p2$.
 
-> ${Boss}(p1,p2)$: Predicate. Person $p1$ is a boss of person $p2$.
+> ${\mathit{Boss}}(p1,p2)$: Predicate. Person $p1$ is a boss of person $p2$.
 
-> ${Doctor}$, $ {Surgeon}$, $ {Lawyer}$, $ {Actor}$: Constants denoting occupations.
+> ${\mathit{Doctor}}$, $ {\mathit{Surgeon}}$, $ {\mathit{Lawyer}}$, $ {\mathit{Actor}}$: Constants denoting occupations.
 
-> ${Emily}$, $ {Joe}$: Constants denoting people.
+> ${\mathit{Emily}}$, $ {\mathit{Joe}}$: Constants denoting people.
 
 Use these symbols to write the following assertions in first-order
 logic:<br>

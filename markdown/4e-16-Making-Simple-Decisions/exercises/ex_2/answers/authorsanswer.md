@@ -1,0 +1,1 @@
+True. For any $a,b$: $U_2(a) \gt U_2(b)$ is equivalent to $k_1 U_2(a) \gt k_1 U_2(b)$ since $k_1\gt 0$. Then we have $k_1 U_2(a) \gt k_1 U_2(b)$ equivalent to $k_1 U_2(a) + k_2 \gt k_1 U_2(b) + k_2$ for any $k_2$.

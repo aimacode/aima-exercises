@@ -22,9 +22,9 @@ positive and $n$ of the $N$ are negative.<br>
 4.  Write down the likelihood for the data including the attributes,
     using the following additional notation:<br>
 
-    -   $\alpha_i$ is $P(X_i=true \| Y=true)$.<br>
+    -   $\alpha_i$ is $P(X_i=true | Y=true)$.<br>
 
-    -   $\beta_i$ is $P(X_i=true \| Y=false)$.<br>
+    -   $\beta_i$ is $P(X_i=true | Y=false)$.<br>
 
     -   $p_i^+$ is the count of samples for which $X_i=true$
         and $Y=true$.<br>

@@ -1,0 +1,1 @@
+Consider a domain in which every state has a single successor, and there is a single goal at depth $n$. Then depth-first search will find the goal in $n$ steps, whereas iterative deepening search will take $1 + 2 + 3 + \cdots + n = O(n^2)$ steps.

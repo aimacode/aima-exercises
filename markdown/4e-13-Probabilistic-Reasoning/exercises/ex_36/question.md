@@ -1,0 +1,39 @@
+
+
+Assume we are running variable elimination, and we currently have the following three factors:<br>
+
+<table style="border-collapse:collapse; margin:0.5em auto">
+  <tr><td style="padding:2px 8px; text-align:center; border-left:1px solid; border-right:1px solid; border-top:1px solid">$A$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid; border-top:1px solid">$B$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid; border-top:1px solid">$f_1(A,B)$</td></tr>
+  <tr><td style="padding:2px 8px; text-align:center; border-left:1px solid; border-right:1px solid; border-top:1px solid">$\mathit{true}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid; border-top:1px solid">$\mathit{true}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid; border-top:1px solid">0.1</td></tr>
+  <tr><td style="padding:2px 8px; text-align:center; border-left:1px solid; border-right:1px solid">$\mathit{true}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid">$\mathit{false}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid">0.5</td></tr>
+  <tr><td style="padding:2px 8px; text-align:center; border-left:1px solid; border-right:1px solid">$\mathit{false}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid">$\mathit{true}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid">0.2</td></tr>
+  <tr><td style="padding:2px 8px; text-align:center; border-left:1px solid; border-right:1px solid; border-bottom:1px solid">$\mathit{false}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid; border-bottom:1px solid">$\mathit{false}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid; border-bottom:1px solid">0.5</td></tr>
+</table>
+
+<table style="border-collapse:collapse; margin:0.5em auto">
+  <tr><td style="padding:2px 8px; text-align:center; border-left:1px solid; border-right:1px solid; border-top:1px solid">$A$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid; border-top:1px solid">$C$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid; border-top:1px solid">$D$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid; border-top:1px solid">$f_2(A,C,D)$</td></tr>
+  <tr><td style="padding:2px 8px; text-align:center; border-left:1px solid; border-right:1px solid; border-top:1px solid">$\mathit{true}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid; border-top:1px solid">$\mathit{true}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid; border-top:1px solid">$\mathit{true}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid; border-top:1px solid">0.2</td></tr>
+  <tr><td style="padding:2px 8px; text-align:center; border-left:1px solid; border-right:1px solid">$\mathit{true}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid">$\mathit{true}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid">$\mathit{false}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid">0.1</td></tr>
+  <tr><td style="padding:2px 8px; text-align:center; border-left:1px solid; border-right:1px solid">$\mathit{true}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid">$\mathit{false}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid">$\mathit{true}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid">0.5</td></tr>
+  <tr><td style="padding:2px 8px; text-align:center; border-left:1px solid; border-right:1px solid">$\mathit{true}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid">$\mathit{false}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid">$\mathit{false}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid">0.1</td></tr>
+  <tr><td style="padding:2px 8px; text-align:center; border-left:1px solid; border-right:1px solid">$\mathit{false}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid">$\mathit{true}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid">$\mathit{true}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid">0.5</td></tr>
+  <tr><td style="padding:2px 8px; text-align:center; border-left:1px solid; border-right:1px solid">$\mathit{false}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid">$\mathit{true}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid">$\mathit{false}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid">0.2</td></tr>
+  <tr><td style="padding:2px 8px; text-align:center; border-left:1px solid; border-right:1px solid">$\mathit{false}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid">$\mathit{false}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid">$\mathit{true}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid">0.5</td></tr>
+  <tr><td style="padding:2px 8px; text-align:center; border-left:1px solid; border-right:1px solid; border-bottom:1px solid">$\mathit{false}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid; border-bottom:1px solid">$\mathit{false}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid; border-bottom:1px solid">$\mathit{false}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid; border-bottom:1px solid">0.2</td></tr>
+</table>
+
+<table style="border-collapse:collapse; margin:0.5em auto">
+  <tr><td style="padding:2px 8px; text-align:center; border-left:1px solid; border-right:1px solid; border-top:1px solid">$B$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid; border-top:1px solid">$D$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid; border-top:1px solid">$f_3(B, D)$</td></tr>
+  <tr><td style="padding:2px 8px; text-align:center; border-left:1px solid; border-right:1px solid; border-top:1px solid">$\mathit{true}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid; border-top:1px solid">$\mathit{true}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid; border-top:1px solid">0.2</td></tr>
+  <tr><td style="padding:2px 8px; text-align:center; border-left:1px solid; border-right:1px solid">$\mathit{true}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid">$\mathit{false}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid">0.2</td></tr>
+  <tr><td style="padding:2px 8px; text-align:center; border-left:1px solid; border-right:1px solid">$\mathit{false}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid">$\mathit{true}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid">0.5</td></tr>
+  <tr><td style="padding:2px 8px; text-align:center; border-left:1px solid; border-right:1px solid; border-bottom:1px solid">$\mathit{false}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid; border-bottom:1px solid">$\mathit{false}$</td><td style="padding:2px 8px; text-align:center; border-right:1px solid; border-bottom:1px solid">0.1</td></tr>
+</table>
+
+The next step in the variable elimination is to eliminate $B$.<br>
+
+1.  Which factors will participate in the elimination process of $B$?<br>
+
+2.  Perform the join over the factors that participate in the elimination of $B$. Your answer should be a table similar to the tables above, it is your job to figure out which variables participate and what the numerical entries are.<br>
+
+3.  Now perform the summation over $B$ for the factor you obtained from the join and show the factor that results.

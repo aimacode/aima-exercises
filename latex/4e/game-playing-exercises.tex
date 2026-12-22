@@ -1,0 +1,146 @@
+%%%% Exercises of chapter 5, Adversarial Search and Games, that are new in the 4th edition:
+%%%% the questions of the authors' source, without the answers.
+
+%%%% 5.2: Optimal Decisions in Games (1 exercise)
+%%%% ============================================
+
+\begin{exercise}{AKQP}
+Consider the simplified game of poker where there are exactly two players and three cards, ranked in the following order: Ace beats King and King beats Queen. Each player is dealt one of the three cards, which they view independently. Then the players simultaneously declare whether they are going to wager \$1. If both players wager \$1, then the player with the higher card takes all the money. If only one player wagers, then that player takes all the money regardless of the cards. If neither player bets, no money changes hands.
+\begin{enumerate}
+\item Which formalisms would work for this game? (a) expectiminimax search, (b) Greedy search, (c) CSP, (d) Minimax search?
+\item Under what conditions would $\alpha$--$\beta$ pruning work?
+\end{enumerate}
+\end{exercise}
+% name=5.AKQP section=5.2
+
+%%%% 5.3: Heuristic Alpha--Beta Tree Search (4 exercises)
+%%%% ====================================================
+
+\begin{exercise}{MMBD}
+In a full-depth minimax search of a tree with depth $D$ and branching factor $B$, with $\alpha-\beta$ pruning, what is the minimum number of leaves that must be explored to compute the best move?
+\end{exercise}
+% name=5.MMBD section=5.3
+
+\begin{exercise}{MMTD}
+In a minimax tree with a branching factor of 3 and depth 2 (one max layer, one min layer with 3 nodes, and a leaf layer with 9 total nodes)  what is the maximum number of nodes that can be pruned by alpha-beta pruning?
+\end{exercise}
+% name=5.MMTD section=5.3
+
+\begin{exercise}{ABTF}
+Which of the following statements about alpha-beta pruning are true or false?
+\begin{enumerate}
+\item Alpha-beta pruning may find an approximately optimal strategy, rather than the minimax optimal strategy.
+\item Alpha-beta prunes the same number of subtrees regardless of the order of child nodes.
+\item Alpha-beta generally requires more run-time than minimax on the same game tree.
+\end{enumerate}
+\end{exercise}
+% name=5.ABTF section=5.3
+
+\begin{exercise}{SUNF}
+The Sunfish project, \url{github.com/thomasahle/sunfish} describes a simple chess engine,
+a little over 100 lines of Python (plus some data files), that plays at an Expert level.
+Load the project, experiment with it, see what you can learn, and what you can improve.
+Suggestions:
+\begin{enumerate}
+    \item Improve the speed with a bitboard representation, parallel search, or a port to C or Rust.
+    \item Explain how the MTD search improves on alpha-beta without set bounds.
+    \item Add some endgame information.
+    \item Add extensions to search when the board is in a nonquiescent state.
+    \item Run experiments where you compare two versions of Sunfish, with and without a change,
+    and see which one wins more in a series of games.
+\end{enumerate}
+\end{exercise}
+% name=5.SUNF section=5.3
+
+%%%% 5.4: Monte Carlo Tree Search (3 exercises)
+%%%% ==========================================
+
+\begin{exercise}{MCTG}\prgex%
+Take one of the games (tic-tac-toe, Connect Four, Kalah, Othello, checkers, etc.) for which you implemented a move generator, and apply Monte Carlo tree search to the move generator. Compare the performance of an MCTS player to an alpha-beta player.
+\end{exercise}
+% name=5.MCTG section=5.4
+
+\begin{exercise}{KRIG}\prgex%
+Read the paper ``Monte Carlo Tree Search Techniques in the Game of Kriegspiel''
+by Paolo Ciancarini and Gian Piero Favini, and report on how well Monte Carlo tree search works
+in a game of imperfect information.
+Can you replicate the experiment, either for Kriegspiel or for another partially observable game?
+Can you improve on the techniques used in the paper?
+\end{exercise}
+% name=5.KRIG section=5.4
+
+\begin{exercise}{SGSM}
+Read {\it Monte Carlo Tree Search: A Review of Recent Modifications and Applications}, by Maciej Świechowski, Konrad Godlewski, Bartosz Sawicki, and Jacek Mańdziuk, arXiv:2103.04931. Report on one or more of the following ideas for MCTS. Is the idea more help for minimax search or for MCTS? For what kinds of applications is the idea good?
+\begin{enumerate}
+\item Transposition tables
+\item History heuristic
+\item Opening books
+\item Action reduction
+\item Early termination
+\end{enumerate}
+\end{exercise}
+% name=5.SGSM section=5.4
+
+%%%% 5.5: Stochastic Games (4 exercises)
+%%%% ===================================
+
+\begin{exercise}{EMXC}
+True or False: In expectiminimax search with two players, one max and the other chance, one can use pruning to reduce the search cost.
+\end{exercise}
+% name=5.EMXC section=5.5
+
+\begin{exercise}{EMXP}
+In each of the cases below, state whether a node can be pruned always, sometimes, or never. Assume that in the expectiminimax game that outcome values are bounded between $+1$ and $-1$.
+\begin{enumerate}
+\item In a \textbf{minimax} game, a leaf node that is the \textbf{first} child of its parent.
+\item In a \textbf{expectiminimax} game, a leaf node that is the \textbf{first} child of its parent.
+\item In a \textbf{minimax} game, a leaf node that is the \textbf{last} child of its parent.
+\item In a \textbf{expectiminimax} game, a leaf node that is the \textbf{last} child of its parent.
+\end{enumerate}
+\end{exercise}
+% name=5.EMXP section=5.5
+
+\begin{exercise}{SGEP}
+Consider a game in which three players, A, B, and C, are trying to solve an 8-puzzle. A player receives +1 for making the final move that solves the puzzle, --1 if another player does so.
+If the same state is repeated 3 times, the game ends with everyone receiving 0. But the players do not just alternate turns; instead before each turn a fair die roll determines whether A, B, or C will move. The die has been cast, it is A's turn to move, and A sees that the puzzle is two steps from being solved. To keep things simple, remember that in an 8-puzzle every move takes you either one step closer or one step further away from the goal (there is no possibility to stay the same distance from the goal), so each player has essentially two choices. Should A move towards the goal or away from it? Justify your answer {\em quantitatively}.
+\end{exercise}
+% name=5.SGEP section=5.5
+
+\begin{exercise}{MMXF}
+Players MAX and MIN are playing a game with a finite depth of possible moves. MAX calculates the minimax value of the root to be $M$. Assume that each player has at least 2 possible actions at every turn and that every distinct sequence of moves leads to a distinct score. Which of the following are true?
+\begin{enumerate}
+\item Assume MIN is playing suboptimally, and MAX {\bf
+      does not} know this. The outcome of the game can be better than $M$ (i.e.\ higher
+      for MAX).
+\item Assume MAX {\bf knows} player MIN is playing randomly. There exists a policy for MAX such that MAX can guarantee a better outcome than $M$.
+\item Assume MAX {\bf knows} MIN is playing suboptimally on every move and {\bf knows} the policy $\pi_{\mathrm{MIN}}$ that MIN is using
+      (MAX knows exactly how  MIN will play). There exists a policy for MAX such that MAX can guarantee a better outcome than $M$.
+\item Assume MAX {\bf knows} MIN is playing suboptimally at all
+      times but {\bf does not know} the policy $\pi_{\mathrm{MIN}}$ that MIN is
+      using (MAX knows MIN will choose a suboptimal action at each turn, but does not know which suboptimal action). There exists a policy for MAX such that MAX can guarantee a better outcome than $M$.
+\end{enumerate}
+\end{exercise}
+% name=5.MMXF section=5.5
+
+%%%% 5.7: Limitations of Game Search Algorithms (2 exercises)
+%%%% ========================================================
+
+\begin{exercise}{LIMG}
+\begin{enumerate}
+\item Implement a version of search (either alpha-beta or Monte Carlo) that cuts off the search early if it finds a move that is ``obviously'' best  (using Sunfish or some other game engine, or code of your own). Compare the performance of this version to the standard version.
+\item Do the same for a version that, when two moves are completely symmetric, considers only one of the two.
+\end{enumerate}
+\end{exercise}
+% name=5.LIMG section=5.7
+
+\begin{exercise}{MENA}
+Re-implement one of the first machine learning game-playing systems, a version of MENACE, the Machine Educable Noughts and Crosses (Tic-Tac-Toe) Engine (Michie, 1963). The original version was implemented with 304 matchboxes filled with colored beads. You might find it easier to use a computer.
+\begin{enumerate}
+\item Before it has learned anything, MENACE will play randomly: each possible move in each position has $n$ chances of being selected. On the very first move there are 9 possible moves, so each has a $n/(9n)$ chance of being selected. MENACE makes its moves against a player (it could be an optimal minimax opponent) who makes their move until the game ends.
+\item If MENACE has won, each of the moves it makes is rewarded by having 3 more chances added to its odds (i.e. an increase from $n$ to $n + 3$). If the game is a draw, 1 more chance is added, and if a loss, 1 chance is subtracted.
+\item Record MENACE's history of wins and losses over many games. How long does it take to reach equilibrium where it avoids losing?
+\item Experiment with different choices of values of $n$, and of the 3/1/-1 rewards. Which choices lead to faster winning performance?
+\item When your program has reached equilibrium, compare its policy to the optimal policy from a minimax algorithm. Report on the results.
+\end{enumerate}
+\end{exercise}
+% name=5.MENA section=5.7

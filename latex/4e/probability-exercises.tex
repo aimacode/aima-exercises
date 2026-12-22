@@ -1,0 +1,502 @@
+%%%% Exercises of chapter 12, Quantifying Uncertainty, that are new in the 4th edition:
+%%%% the questions of the authors' source, without the answers.
+
+%%%% 12.1: Acting under Uncertainty (1 exercise)
+%%%% ===========================================
+
+\begin{exercise}{UHIS}
+The chapter proposes probability theory as the basis for reasoning
+under uncertainty and provides one argument based on work by de
+Finetti. Compare and contrast de Finetti's argument with other
+arguments by Ramsey, Cox, Savage, Jeffrey, and Jaynes (see the
+historical and bibliographical notes for references). Also consider
+any rebuttals you can find.
+\end{exercise}
+% name=12.UHIS section=12.1
+
+%%%% 12.2: Basic Probability Notation (2 exercises)
+%%%% ==============================================
+
+\begin{exercise}{SUMO}%
+  \begin{enumerate}
+  \item Suppose a sample space is defined by the Cartesian product of the ranges of a set of
+    Boolean variables \(X_1,\ldots,X_n\), and let \(\phi\) be any
+    logical proposition expressed in terms of these variables. Prove
+    from first principles (including the basic axioms of probability,
+    \eqref{basic-probability-axiom-equation}) that
+    \eqref{proposition-probability-equation}, i.e.,
+    \(P(\phi) = \sum_{\omega\in\phi} P(\omega)\).
+    \item Now show that \(\sum_{x_i} P(X_i\eq x_i)\eq 1\) for any variable \(X_i\), i.e.,
+the distribution for each random variable must sum to 1.
+\end{enumerate}
+\end{exercise}
+% name=12.SUMO section=12.2
+
+\begin{exercise}{UBRV}
+
+%%% Origin: \begin{verbatim}su15_final_search_and_probability\end{verbatim}
+  In this question we consider conditional distributions for binary random variables,
+  expressed as tables.
+
+  \begin{enumerate}
+    \item
+\(A\), \(B\), \(C\), and \(D\) are binary random variables. How many
+entries are in the following conditional probability tables and what
+is the sum of the values in each table?
+\begin{enumerate}
+\item $\pv(A\given C)$
+\item $\pv(A,D\given B\eq \J{true},C\eq \J{true})$
+\item $\pv(B\given A\eq \J{true},C,D)$
+\end{enumerate}
+
+\item Consider the conditional distribution
+  \(\pv(X_1,\ldots,X_\ell \given Y_1,\ldots,Y_m,Z_1\eq z_1,\ldots,Z_n\eq z_n)\),
+  represented as a
+  complete table. Assuming that all variables are binary, derive
+  expressions for the {\em number} of the probabilities in the table
+  and their {\em sum}.
+
+\end{enumerate}
+\end{exercise}
+% name=12.UBRV section=12.2
+
+%%%% 12.4: Independence (9 exercises)
+%%%% ================================
+
+\begin{exercise}{UXYI}
+Find values for the probabilities $a$ and $b$ in joint probability table below so that the binary variables $X$ and $Y$ are independent.\\[8pt]
+\begin{center}
+\begin{tabular}{|c|c|c|}
+\hline
+$X$ & $Y$ & $P(X, Y)$ \\
+\hline
+$t$ & $t$ & $3/5$ \\
+\hline
+$t$ & $f$ & $1/5$ \\
+\hline
+$f$ & $t$ & $a$ \\
+\hline
+$f$ & $f$ & $b$ \\
+\hline
+\end{tabular}
+\end{center}
+
+\end{exercise}
+% name=12.UXYI section=12.4
+
+\begin{exercise}{UXYS}
+
+%%% Origin: \begin{verbatim}fa17_midterm2_probintro\end{verbatim}
+
+Suppose $X$ and $Y$ are {\em independent} random variables over the
+domain $\{1,2,3\}$ with $P(X\eq 3)=1/6$. Given the following partially
+specified joint distribution, what are the remaining values?
+
+\begin{center}
+\begin{tabular}{|c||c|c|c|}
+\hline
+$X\setminus Y$ & 1   & 2    & 3 \\
+\hline
+\hline
+1              & 1/4 & 1/16 &  \\
+\hline
+2              & 1/6 & 1/24 &  \\
+\hline
+3              &     &      &  \\
+\hline
+\end{tabular}
+\end{center}
+
+\end{exercise}
+% name=12.UXYS section=12.4
+
+\begin{exercise}{UAIB}
+
+%Origin: \begin{verbatim}sp14_final_bayesnets\end{verbatim}
+
+\begin{enumerate}
+\item
+Suppose $A \indep B$. Determine the missing entries $x$ and $y$ of the joint distribution $P(A,B)$, where $A$ and $B$ take values in $\{0,1\}$.
+\begin{eqnarray*}
+P(A=0,B=0) &=& 0.1\\
+P(A=0,B=1) &=& 0.3\\
+P(A=1,B=0) &=& x\\
+P(A=1,B=1) &=& y
+\end{eqnarray*}
+
+\item
+Suppose $B \indep C \ \given  \ A$. Determine the missing entries $x,y,z$ of the joint distribution $P(A,B,C)$.
+\begin{eqnarray*}
+P(A=0,B=0,C=0) &=& 0.01\\
+P(A=0,B=0,C=1) &=& 0.02\\
+P(A=0,B=1,C=0) &=& 0.03\\
+P(A=0,B=1,C=1) &=& x\\
+P(A=1,B=0,C=0) &=& 0.01\\
+P(A=1,B=0,C=1) &=& 0.1\\
+P(A=1,B=1,C=0) &=& y\\
+P(A=1,B=1,C=1) &=& z
+\end{eqnarray*}
+\end{enumerate}
+\end{exercise}
+% name=12.UAIB section=12.4
+
+\begin{exercise}{UTAB}
+  Consider the following probability distributions:
+\begin{center}
+  \begin{tabular}{ |c |c| } \hline
+    A & $P(A)$ \\ \hline
+    t & 0.8 \\ \hline
+    f & 0.2 \\ \hline
+  \end{tabular}
+  \qquad
+  \begin{tabular} {|c|c|c|} \hline
+    A & B & $P(B|A)$ \\ \hline
+    t & t & 0.9 \\ \hline
+    t & f & 0.1 \\ \hline
+    f & t & 0.6 \\ \hline
+    f & f & 0.4 \\ \hline
+  \end{tabular}
+  \qquad
+  \begin{tabular} {|c|c|c|} \hline
+    B & C & $P(C|B)$ \\ \hline
+    t & t & 0.8 \\ \hline
+    t & f & 0.2 \\ \hline
+    f & t & 0.8 \\ \hline
+    f & f & 0.2 \\ \hline
+  \end{tabular}
+  \qquad
+  \begin{tabular} {|c|c|c|} \hline
+    C & D & $P(D|C)$ \\ \hline
+    t & t & 0.25 \\ \hline
+    t & f & 0.75 \\ \hline
+    f & t & 0.5 \\ \hline
+    f & f & 0.5 \\ \hline
+  \end{tabular}\\
+
+\end{center}
+
+Given just these tables and no independence assumptions, calculate the
+following probabilities, showing your working. If it is impossible to calculate without more
+independence assumptions, specify instead a minimal set of independence assumptions
+that would allow you to answer the question.
+\begin{enumerate}
+\item $P(a, \lnot b)$.
+\item $P(b)$.
+\item $P(\lnot a, \lnot b, c)$.
+\item Now assume C is independent of A given B and D is independent of A and B given C. Calculate $P(a, \lnot b, c, d) $.
+
+\end{enumerate}
+\end{exercise}
+% name=12.UTAB section=12.4
+
+\begin{exercise}{UTFA}
+For each of the following assertions, say whether it is true or false and support your answer with arguments or counterexamples where appropriate.
+\begin{enumerate}
+
+\item $\pv(A,B) = \pv(A)\pv(B)$.
+\item $\pv(A\given B) = \pv(A)\pv(B)$.
+\item $\pv(A,B)  = \pv(A)\pv(B) - \pv(A\given B)$.
+\item $\pv(A,B,C) = \pv(A\given B,C)\pv(B\given C)\pv(C)$.
+\item $\pv(A,B,C) = \pv(C\given A,B)\pv(A)\pv(B)$ .
+\item $\pv(A,B,C) = \pv(A \given B)\pv(B \given C)\pv(C)$ .
+\item $\pv(A,B,C) = \pv(A \given B,C)\pv(B \given A,C)\pv(C \given A,B)$ .
+\item $\pv(A,B,C) = \pv(C,B \given A)\pv(A)$ .
+\item $\pv(A,B,C) = \pv(C \given A,B)\pv(A,B)$ .
+\item $\pv(A,B)   = \sum_{c}\pv(A\given B,C=c)\pv(B\given C=c)\pv(C=c)$.
+\item If $\pv(X,Y \given Z) = \pv(X \given Z)\pv(Y \given Z)$ then \(X\) is independent of \(Y\) given \(Z\).
+\item If $\pv(X,Y,Z) = \pv(X,Z)\pv(Y)$ then \(X\) is independent of \(Y\) given \(Z\).
+\item If $\pv(X,Y,Z) = \pv(X)\pv(Z)\pv(Y)$ then \(X\) is independent of \(Y\) given \(Z\).
+\end{enumerate}
+
+\end{exercise}
+% name=12.UTFA section=12.4
+
+\begin{exercise}{UABC}
+\begin{enumerate}
+
+\item
+Assuming that \(A\) is independent of \(B\) given \(C\) and that \(A\) and \(C\) are absolutely independent, what is the most factored representation of $\pv(A, B, C)$?
+
+\item
+Assuming that \(A\) is independent of \(B\) given \(C\), what is the most factored representation of \(\pv(A, B \given C)\)?
+
+\item
+Given no independence assumptions, what is the most factored representation of $\pv(A \given B, C)$?
+
+\item
+Assuming that \(A\) is independent of \(B\) given \(C\), what is the most factored representation of $\pv(A \given B, C)$?
+
+\item
+Assuming that \(A\) is absolutely independent of \(B\), what is the most factored representation of $\pv(A \given B, C)$?
+
+\item
+Assuming that \(A\) is independent of \(B\) given \(C\), write an expression equivalent to $\pv(A \given B)$ using \(A\), \(B\), and \(C\).
+
+\item
+Which of the following expressions are equal to $1$, given no independence assumptions?
+\begin{enumerate}
+  \item $\sum_a \pv(A=a \given B) $.
+  \item $\sum_b \pv(A \given B = b) $.
+  \item $\sum_a \sum_b P(A = a, B = b) $.
+  \item $\sum_a \sum_b P(A = a \given B = b) $.
+  \item $\sum_a \sum_b P(A = a)~P( B = b)$.
+\end{enumerate}
+
+\item
+  Which of the following expressions hold for  any distribution over four random variables $A$,~$B$,~$C$~and~$D$?
+  \begin{enumerate}
+    \item $\pv(A,B \given C, D) = \pv(A \given C, D) \pv(B \given A, C, D) $.
+    \item $\pv(A,B) = \pv(A, B \given C,D) \pv(C,D)$.
+    \item $\pv(A,B\given C, D) = \pv(A,B) \pv(C,D) \pv(C,D \given A, B)$.
+    \item $\pv(A,B\given C, D) = \pv(A,B) \pv(D) \pv(C,D \given A, B)$.
+  \end{enumerate}
+
+\end{enumerate}
+\end{exercise}
+% name=12.UABC section=12.4
+
+\begin{exercise}{UEQV}
+
+%%% Origin: \begin{verbatim}sp15_midterm2_probability\end{verbatim}
+
+  For each of the following expression, derive an equivalent expression in terms of {\em only} the given
+  conditional distributions, using the given conditional independence assumptions.
+ If it is not possible, say so.
+
+\begin{enumerate}
+\item Express $\pv(A, B \given C)$ in terms of
+$\pv(A), \pv(A \given C), \pv(B \given C), \pv(C \given A, B)$ given no conditional independence assumptions.
+
+\item Express $\pv(B \given A, C)$ in terms of
+$\pv(A), \pv(A \given C), \pv(B \given A), \pv(C \given A, B)$ and no conditional independence assumptions.
+
+\item Express $\pv(C)$ in terms of
+  $\pv(A \given B), \pv(B), \pv(B \given A,C), \pv(C \given A)$ given that \(A\) and \(B\) are absolutely independent.
+
+\item Express $\pv(A, B, C)$ in terms of
+$\pv(A \given B,C), \pv(B), \pv(B \given A, C), \pv(C \given B, A)$ given that \(A\) is conditionally independent of \(B\) given \(C\).
+
+\end{enumerate}
+\end{exercise}
+% name=12.UEQV section=12.4
+
+\begin{exercise}{USRV}
+
+%%% Origin: \begin{verbatim}sp15_midterm2_probability\end{verbatim}
+
+\begin{enumerate}
+\item Consider the following two assertions, where \(\U\), \(\V\), \(\W\), \(\X\), \(\Y\), and \(\Z\) are {\em sets} of random variables:
+  \begin{enumerate}
+    \item \(\U\) is independent of \(\V\) given \(\W\).
+    \item \(\X\) is independent of \(\Y\) given \(\Z\).
+  \end{enumerate}
+  Under what conditions, in terms of subset/superset relationships among \(\U\), \(\V\), \(\W\), \(\X\), \(\Y\), and \(\Z\),
+  can one say that (i) entails (ii)?
+
+\item We will say that a conditional independence assertion $C_1$  is \term{strictly weaker} than an assertion $C_2$
+  if $C_2$ entails $C_1$ and $C_1$ does not entail $C_2$. For each of the following equations, give the weakest conditional independence assertion required to make it true (if any).
+  \begin{enumerate}
+    \item $\pv(A, C) = \pv(A \given B)~\pv(C)$.
+    \item $\pv(A \given B, C) = \frac{\pv(A)~\pv(B \given A)~\pv(C \given A)}{\pv(B \given C)~\pv(C)}$
+    \item $\pv(A, B) = \sum_c \pv(A \given B, c)~\pv(B \given c)~\pv(c)$
+    \item $\pv(A, B \given C, D) = \pv(A \given C, D)~\pv(B \given A, C, D)$
+    \item $\pv(A,B,C,D) = \pv(A \given B, C)\pv(D \given B, C)\pv(B)\pv(C \given B)$
+      \item $\pv(A,B,C,D) = \pv(B)\pv(C)\pv(A \given B, C)\pv(D \given A, B, C)$
+  \end{enumerate}
+\end{enumerate}
+\end{exercise}
+% name=12.USRV section=12.4
+
+\begin{exercise}{USPT}
+
+%%% Origin: \begin{verbatim}fa15_final_probability\end{verbatim}
+
+Simplify each of the following expressions down to a single probability term, without making any independence assumptions:
+\begin{enumerate}
+\item $\sum_{a'} \pv(a' \given D)\pv(b \given a', D)$.
+\item $\sum_{b',c',d'} \pv(A)\pv(b' \given A)\pv(c' \given A, b')\pv(d' \given A, b', c')$.
+\item $\frac{\sum_{b'}\pv(A \given b', D) \pv(b' \given D) \pv(D)}{\sum_{a',b'}\pv(a' \given b', D) \pv(b' \given D) \pv(D)}$.
+\end{enumerate}
+\end{exercise}
+% name=12.USPT section=12.4
+
+%%%% 12.5: Bayes' Rule and Its Use (3 exercises)
+%%%% ===========================================
+
+\begin{exercise}{UFPM}
+
+%%% Origin: \begin{verbatim}fa10_final_probability\end{verbatim}
+
+Formulate each of the following as probability models, stating all
+your assumptions, and use the probability model to answer the
+questions.
+\begin{enumerate}
+\item Extraterrestrials  can be friendly or not; 75\% are friendly. Friendly
+  extraterrestrials arrive during the day 90\% of the time, while unfriendly ones
+  always arrive at night. If an extraterrestrial arrives at night, how likely is it to be
+  friendly?
+
+\item  Half of all monsters live in attics, while the rest live in basements. While 80\% of all monsters are fuzzy,
+  {\em all} attic-living monsters are fuzzy.  What is the probability that a basement-living monster is fuzzy?
+\end{enumerate}
+
+\end{exercise}
+% name=12.UFPM section=12.5
+
+\begin{exercise}{UBRV2}
+
+%%% Origin: \begin{verbatim}sp11_midterm_prob\end{verbatim}
+
+  Let $A$ and $B$ be Boolean random variables. You are given the following
+  quantities:
+
+  \begin{center}
+    \begin{tabular}{rcl}
+      $P(A \eq \J{true})$                          &=& $\frac{1}{2}$\\
+      $P(B \eq \J{true} \given A \eq \J{true})$   &=& 1\\
+      $P(B \eq \J{true})$                          &=& $\frac{3}{4}$\\
+    \end{tabular}
+  \end{center}
+
+  What is $P(B \eq \J{true} \given A \eq \J{false})$?
+\end{exercise}
+% name=12.UBRV2 section=12.5
+
+\begin{exercise}{UHHT}
+
+%%% Origin: \begin{verbatim}fa17_midterm2_probintro\end{verbatim}
+
+You have three coins in your pocket:
+\begin{itemize}
+\item Coin 1 is a fair coin that comes up heads with probability $1/2$.
+\item Coin 2 is a biased coin that comes up heads with probability $1/4$.
+\item Coin 3 is a biased coin that comes up heads with probability $3/4$.
+\end{itemize}
+Suppose you pick one of the coins uniformly at random and flip it three times. If you observe the sequence $HHT$ (where $H$ stands for heads and $T$ stands for tails), what is the probability that you chose Coin 3?
+
+\end{exercise}
+% name=12.UHHT section=12.5
+
+%%%% 12.6: Naive Bayes Models (3 exercises)
+%%%% ======================================
+
+\begin{exercise}{NBPC}
+Consider a model with one binary class variable \(Y\) and \(n\) \(k\)-ary features
+$F_{1},F_{2},\ldots,F_{n}$.
+\begin{enumerate}
+\item How many parameters are required to represent the full joint
+distribution \(\pv(Y,F_{1},F_{2},\ldots,F_{n})\) in tabular form, given no conditional independence properties?
+\item How many are needed when the naive Bayes model is applicable?
+\end{enumerate}
+\end{exercise}
+% name=12.NBPC section=12.6
+
+\begin{figure}[h]
+    \centering
+    \tikz{
+        \node[latent] (F) {$F$};
+        \node[latent, below = of F] (C) {$C$};
+        \node[latent, right = of C] (R) {$R$};
+        \node[latent, left = of C] (W) {$W$};
+        \edge{F}{R}
+        \edge{F}{C}
+        \edge{F}{W}
+}
+\scaption{A naive Bayes model for fishing.}
+\label{fish-figure}
+\end{figure}
+
+\begin{exercise}{FISH}
+
+%%% Origin: \begin{verbatim}sp19_final_nb_katie\end{verbatim}
+
+A non-angler, curious to know what counts as a good day of fishing
+(\(F\)) at the lake and puzzled by the phenomenon that it can
+sometimes be a good day even when no fish are caught, decides to
+create a naive Bayes model with \(F\) as the Boolean class variable
+and three features: whether it rained (\(R\)), how many fish were
+caught (\(C\)) with values \(\{\J{none},\J{some},\J{lots}\}\), and
+whether it was windy (\(W\)). A naive Bayes net is shown in \sfigref{fish-figure}.
+
+\begin{enumerate}
+\item
+  Here are some plausible probability tables estimated from (entirely made up) data:
+
+\medskip
+
+\begin{tabular}{|c|c|}
+    \hline
+    $P(F\eq \J{false})$ & $P(F\eq \J{true})$ \\ \hline
+    0.9                & 0.1                 \\ \hline
+\end{tabular}
+
+\medskip
+
+\begin{tabular}{|c||c|c|}
+    \hline
+    $F$ & $P(W\eq \J{false}\given F)$ & $P(W\eq \J{true}\given F)$ \\ \hline
+    $\J{false}$ & 0.5 & 0.5 \\ \hline
+    $\J{true}$  & 0.8 & 0.2 \\ \hline
+\end{tabular}
+
+\medskip
+
+\begin{tabular}{|c||c|c|c|}
+    \hline
+    $F$ & $P(C\eq \J{none}\given F)$ & $P(C\eq \J{some}\given F)$ & $P(C\eq \J{lots}\given F)$ \\ \hline
+    $\J{false}$ & 0.7 & 0.2 & 0.1 \\ \hline
+    $\J{true}$  & 0.3 & 0.4 & 0.3 \\ \hline
+\end{tabular}
+
+\medskip
+
+\begin{tabular}{|c||c|c|}
+    \hline
+    $F$ & $P(R\eq \J{false}\given F)$ & $P(R\eq \J{true}\given F)$ \\ \hline
+    $\J{false}$ & 0.6 & 0.4 \\ \hline
+    $\J{true}$  & 0.9 & 0.1 \\ \hline
+\end{tabular}
+
+\medskip
+
+\noindent Given this model, calculate the following probabilities:
+
+\begin{enumerate}
+  \item $P(F\eq \J{true} \given R \eq \J{true}, C\eq \J{none}, W\eq \J{true})$.
+  \item $P(F\eq \J{true} \given R \eq \J{false}, C\eq \J{lots}, W\eq \J{false})$.
+  \item $P(F\eq \J{true} \given R \eq \J{true}, C\eq \J{some}, W\eq \J{false})$.
+\end{enumerate}
+
+\item Derive symbolic expressions for the following probabilities in
+terms of $\pv(R\given F)$, $\pv(C\given F)$, $\pv(W\given F)$, and $\pv(F)$:
+\begin{enumerate}
+\item $\pv(R)$.
+\item $\pv(R\given C,W)$.
+\item $\pv(R,C,W\given F)$.
+\end{enumerate}
+
+\item Comment on the plausibility of the conditional independence assumptions made by the naive Bayes model.
+
+\end{enumerate}
+\end{exercise}
+% name=12.FISH section=12.6
+
+\begin{figure}[h]
+\begin{center}
+\includegraphics[width=0.30\textwidth]{figures/fa12_midterm2_FA12-MT2-ML-nb1.pdf} \hfill
+\includegraphics[width=0.30\textwidth]{figures/fa12_midterm2_FA12-MT2-ML-nb3.pdf} \hfill \\
+\includegraphics[width=0.30\textwidth]{figures/fa12_midterm2_FA12-MT2-ML-nb4.pdf} \hfill
+\includegraphics[width=0.30\textwidth]{figures/fa12_midterm2_FA12-MT2-ML-nb5.pdf} \hfill \\
+\includegraphics[width=0.30\textwidth]{figures/fa12_midterm2_FA12-MT2-ML-nb6.pdf} \hfill
+\includegraphics[width=0.30\textwidth]{figures/fa12_midterm2_FA12-MT2-ML-nb2.pdf} \hfill \\
+\end{center}
+\scaption{Six data sets that may or may not satisfy the naive Bayes assumption.}
+\label{nbds-figure}
+\end{figure}
+
+\begin{exercise}{UREC}
+
+You are given points from 2 classes, shown as rectangles and dots in \sfigref{nbds-figure}.  For each of the following sets of points, decide whether the set satisfies or fails to satisfy all the Na\"ive Bayes modelling assumptions. Note that in (c), 4 rectangles overlap with 4 dots.
+
+\end{exercise}
+% name=12.UREC section=12.6

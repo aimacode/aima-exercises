@@ -1,0 +1,1 @@
+It is equivalent in the first case, by the argument given above. However, if there are two or more copies of the same schema in a plan it is different: all actions will have the same nondeterministic effect: if $R$ is true both will result in $P$, otherwise both result in $Q$. To allow copies of the same schema to differ we need one random variable per copy.

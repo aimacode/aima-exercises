@@ -12,7 +12,7 @@ $m$ of a random mutation flipping the handedness.<br>
 
 1.  Which of the three networks in
     Figure <a class="insideExercisesFigRef" href="#handedness-figure">handedness-figure</a> claim that
-    $ {\textbf{P}}(G_{father},G_{mother},G_{child}) = {\textbf{P}}(G_{father}){\textbf{P}}(G_{mother}){\textbf{P}}(G_{child})$?<br>
+    $ {\textbf{P}}(G_{\mathit{father}},G_{\mathit{mother}},G_{\mathit{child}}) = {\textbf{P}}(G_{\mathit{father}}){\textbf{P}}(G_{\mathit{mother}}){\textbf{P}}(G_{\mathit{child}})$?<br>
 
 2.  Which of the three networks make independence claims that are
     consistent with the hypothesis about the inheritance of handedness?<br>
@@ -20,12 +20,12 @@ $m$ of a random mutation flipping the handedness.<br>
 3.  Which of the three networks is the best description of the
     hypothesis?<br>
 
-4.  Write down the CPT for the $G_{child}$ node in network (a), in
+4.  Write down the CPT for the $G_{\mathit{child}}$ node in network (a), in
     terms of $s$ and $m$.<br>
 
 5.  Suppose that
-    $P(G_{father}{ {\,=\,}}l)=P(G_{mother}{ {\,=\,}}l)=q$. In
-    network (a), derive an expression for $P(G_{child}{ {\,=\,}}l)$
+    $P(G_{\mathit{father}}{ {\,=\,}}l)=P(G_{\mathit{mother}}{ {\,=\,}}l)=q$. In
+    network (a), derive an expression for $P(G_{\mathit{child}}{ {\,=\,}}l)$
     in terms of $m$ and $q$ only, by conditioning on its parent nodes.<br>
 
 6.  Under conditions of genetic equilibrium, we expect the distribution

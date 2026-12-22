@@ -1,0 +1,1 @@
+We can use cutset conditioning to reduce the circle to a tree structure, which can be efficiently solved without backtracking by one backward arc-enforcing pass and one forward value-setting pass. In other words, pick any variable $X$, set it to some value $v$ from the domain, and execute the efficient tree-solving procedure. Repeat for all values in the domain.

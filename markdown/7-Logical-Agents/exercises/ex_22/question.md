@@ -9,4 +9,4 @@ Prove each of the following assertions:<br>
     (after factoring) the clause $(\lnot P \lor \lnot Q)$.<br>
 
 3.  If a propositional clause $C$ can be resolved with a copy of itself,
-    it must be logically equivalent to $ True $.<br>
+    it must be logically equivalent to ${\mathit{True}}$.<br>

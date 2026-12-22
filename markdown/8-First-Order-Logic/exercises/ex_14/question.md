@@ -2,7 +2,7 @@
 
 True or false? Explain.<br>
 
-1.  ${\exists\,x\;\;} x{ {\,=\,}}{Rumpelstiltskin}$ is a valid
+1.  ${\exists\,x\;\;} x{ {\,=\,}}{\mathit{Rumpelstiltskin}}$ is a valid
     (necessarily true) sentence of first-order logic.<br>
 
 2.  Every existentially quantified sentence in first-order logic is true

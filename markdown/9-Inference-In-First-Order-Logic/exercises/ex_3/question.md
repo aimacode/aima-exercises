@@ -1,12 +1,12 @@
 
 
 Suppose a knowledge base contains just one sentence,
-$\exists\,x\ {AsHighAs}(x,{Everest})$. Which of the following are
+$\exists\,x\ {\mathit{AsHighAs}}(x,{\mathit{Everest}})$. Which of the following are
 legitimate results of applying Existential Instantiation?<br>
 
-1.  ${AsHighAs}({Everest},{Everest})$.<br>
+1.  ${\mathit{AsHighAs}}({\mathit{Everest}},{\mathit{Everest}})$.<br>
 
-2.  ${AsHighAs}({Kilimanjaro},{Everest})$.<br>
+2.  ${\mathit{AsHighAs}}({\mathit{Kilimanjaro}},{\mathit{Everest}})$.<br>
 
-3.  ${AsHighAs}({Kilimanjaro},{Everest}) \land {AsHighAs}({BenNevis},{Everest})$\
+3.  ${\mathit{AsHighAs}}({\mathit{Kilimanjaro}},{\mathit{Everest}}) \land {\mathit{AsHighAs}}({\mathit{BenNevis}},{\mathit{Everest}})$\
     (after two applications).<br>

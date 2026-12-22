@@ -5,6 +5,11 @@ path between two points on a plane that has convex polygonal obstacles
 as shown in Figure <a class="insideBookFigRef" target="_blank" href="https://aimacode.github.io/aima-exercises/figures/geometric-scene-figure.png">geometric-scene-figure</a>. This is an idealization of the problem that a robot has to
 solve to navigate in a crowded environment.<br>
 
+<figure class="citedfig" style="text-align:center">
+  <img src="https://aimacode.github.io/aima-exercises/figures/geometric-scene-figure.png" alt="geometric-scene-figure" style="max-width:70%">
+  <figcaption><small>Figure <a class="insideBookFigRef" href="https://aimacode.github.io/aima-exercises/figures/geometric-scene-figure.png">geometric-scene-figure</a></small></figcaption>
+</figure>
+
 1.  Suppose the state space consists of all positions $(x,y)$ in
     the plane. How many states are there? How many paths are there to
     the goal?<br>

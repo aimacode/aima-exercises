@@ -1,0 +1,737 @@
+%%%% Exercises of chapter 20, Learning Probabilistic Models, that are new in the 4th edition:
+%%%% the questions of the authors' source, without the answers.
+
+%%%% 20.2: Learning with Complete Data (11 exercises)
+%%%% ================================================
+
+\begin{exercise}{MISC.A}
+You have classification data with classes $Y \in \{+1,-1\}$ and features $F_i \in \{+1,-1\}$ for $i \in \{1, \ldots, K\}$.  Say you duplicate each feature, so now each example has $2K$ features, with $F_{K+i} = F_i$ for $i \in \{1, \ldots, K\}$.  Compare the \emph{original} feature set with the \emph{doubled} one and indicate whether the below statements are true or false for Na\"ive Bayes. You may assume that in the case of ties, class $+1$ is always chosen. Assume that there are equal numbers of training examples in each class.
+
+\begin{enumerate}[(i)]
+    \item The test accuracy could be higher with the original features.
+    \item The test accuracy could be higher with the doubled features.
+    \item The test accuracy will be the same with either feature set.
+    \item On a given training instance, the conditional probability $P(Y|F_1,\ldots)$ on a training instance could be more extreme (i.e.~closer to 0 or 1) with the original features.
+    \item On a given training instance, the conditional probability $P(Y|F_1,\ldots)$ on a training instance could be more extreme (i.e.~closer to 0 or 1) with the doubled features.
+    \item On a given training instance, the conditional probability $P(Y|F_1,\ldots)$ on a training instance will be the same with either feature set.
+\end{enumerate}
+\end{exercise}
+% name=20.MISC.A section=20.2
+
+\begin{exercise}{MISC.F}
+Consider training the Naive Bayes model shown on the left with the training data provided in the table on the right.\\
+
+\hfill\tikz[baseline=-.6cm]{
+\node[latent] (Y) {Y};
+\node[latent, yshift =-1.5cm, xshift= -1cm] (F1) {$F_1$};
+\node[latent, yshift =-1.7cm, xshift= 0cm] (F2) {$F_2$};
+\node[latent, yshift =-1.5cm, xshift= 1cm] (F3) {$F_3$};
+\draw [-to] (Y) -- (F1);
+\draw [-to] (Y) -- (F2);
+\draw [-to] (Y) -- (F3);
+}\hfill
+\hfill\begin{tabular}{| l || c | c | c | c | c | c | c | c |}
+    \hline
+    $F_1$ &0&0&1&0&1&1&1&1 \\ \hline
+    $F_2$ &0&1&0&1&1&0&1&1 \\ \hline
+    $F_3$ &1&1&1&0&0&1&1&0 \\ \hline
+    $Y$   &0&0&0&1&1&0&0&1 \\
+    \hline
+  \end{tabular}\hfill\hfill\\\\
+
+Calculate the maximum likelihood estimate of $P(F_1 = 1 \mid Y = 0)$.
+\end{exercise}
+% name=20.MISC.F section=20.2
+
+\begin{exercise}{NBSP}
+
+%Origin: \begin{verbatim}sp10_final_bayes\end{verbatim}
+
+Your friend claims that he can write an effective Naive Bayes spam detector with only three features: the hour of the day that the email was received ($H\in \{1, 2, \dots, 24\}$), whether it contains the words ``free money'' ($W\in\{\textrm{yes},\textrm{no}\}$),  and whether the email address of the sender is Known in his address book, Seen before in his inbox, or Unseen before ($E\in\{\textrm{K}, \textrm{S}, \textrm{U}\})$.
+
+\begin{enumerate}
+\item
+Flesh out the following information about this Bayes net:
+
+\begin{enumerate}
+    \item Graph structure.
+    \item Parameters.
+    \item Size of the set of parameters.
+\end{enumerate}
+
+Suppose now that you labeled three of the emails in your mailbox to test this idea:
+\\
+\begin{center}
+\begin{tabular}{|l|l|l|l|}
+\hline
+spam or ham? & $H$ & $W$ & $E$ \\
+\hline
+spam & 3 & yes & S \\
+ham & 14 & no & K \\
+ham & 15 & no & K \\
+\hline
+\end{tabular}
+\end{center}
+
+\item
+Use the three instances to estimate the maximum likelihood estimate of the parameters.
+
+\item
+Using the maximum likelihood parameters, find the predicted class of a new datapoint with $H = 3$, $W =
+\mathrm{no}$, $E = U$.
+
+\item
+You observe that you tend to receive spam emails in batches.  In particular, if you receive one spam message, the next
+message is more likely to be a spam message as well.  Describe a new graphical model that most naturally captures this phenomenon.
+
+\begin{enumerate}
+    \item Graph structure.
+    \item Parameters.
+    \item Size of the set of parameters.
+\end{enumerate}
+
+\end{enumerate}
+\end{exercise}
+% name=20.NBSP section=20.2
+
+\begin{exercise}{STOP}
+
+%Origin: \begin{verbatim}fa10_final_nb\end{verbatim}
+
+Stoplights $S_1$ and $S_2$ can each be in one of two states: green ($g$) or red ($r$). Additionally, the machinery behind both stoplights ($W$) can be in one of two states: working ($w$) or broken ($b$). We collect data by observing the stoplights and the state of their machinery on seven different days. Here is a Na\"ive Bayes graphical model for the stoplights:\\
+
+\begin{minipage}[t]{0.55\linewidth}
+\textbf{Data:\\ \\}
+\begin{tabular}{|c|ccc|}
+\hline
+Day & $S_1$ & $S_2$ & $W$ \\
+\hline
+$1$ & $g$ & $r$ & $w$ \\
+$2$ & $g$ & $r$ & $w$ \\
+$3$ & $g$ & $r$ & $w$ \\
+$4$ & $r$ & $g$ & $w$ \\
+$5$ & $r$ & $g$ & $w$ \\
+$6$ & $r$ & $g$ & $w$ \\
+$7$ & $r$ & $r$ & $b$ \\
+\hline
+\end{tabular}
+\end{minipage}
+\begin{minipage}[t]{.45\linewidth}
+    \textbf{Model:\\ \\}
+    \begin{tikzpicture} [
+        vertex/.style = {shape=circle,draw,minimum size=2em},
+        shaded/.style = {shape=circle,draw,fill=black!30,minimum size=2em},
+        edge/.style = {->,-Latex},
+      ]
+    \node[vertex] (W) at (1,    3)    {$W$};
+    \node[vertex] (S1) at  (0,     1.5)   {$S_1$};
+    \node[vertex] (S2) at (2,    1.5)    {$S_2$};
+    \foreach \from/\to in {W/S1, W/S2}
+        \draw[->,thick] (\from) -- (\to);
+
+    \end{tikzpicture}
+\end{minipage}
+
+\begin{enumerate}
+    \item  Write the probability tables for $P(W)$, $P(S_1|W)$, $P(S_2|W)$ with the naive Bayes joint distribution that assigns highest probability to the data we observed.
+   \item  What's the posterior probability $P(W=b | S_1=r, S_2=r)$?
+   \item Instead of Na\"ive Bayes, we use the following graphical model and fill in probability tables with estimates that assign highest probability to the data we observed:
+\begin{center}
+\begin{tikzpicture} [
+        vertex/.style = {shape=circle,draw,minimum size=2em},
+        shaded/.style = {shape=circle,draw,fill=black!30,minimum size=2em},
+        edge/.style = {->,-Latex},
+      ]
+    \node[vertex] (W) at (1,    3)    {$W$};
+    \node[vertex] (S1) at  (0,     1.5)   {$S_1$};
+    \node[vertex] (S2) at (2,    1.5)    {$S_2$};
+    \foreach \from/\to in {W/S1, W/S2, S1/S2}
+        \draw[->,thick] (\from) -- (\to);
+
+    \end{tikzpicture}
+\end{center}
+\begin{enumerate}
+    \item  What's the posterior probability $P(W=b | S_1=r, S_2=r)$? (Hint: you should not have to do a lot of work.)
+    \item  What is it about the problem that makes the second graphical model more suitable than the first?
+\end{enumerate}
+
+\end{enumerate}
+
+\end{exercise}
+% name=20.STOP section=20.2
+
+\begin{exercise}{BNSL}
+
+%Origin: \begin{verbatim}sp12_final_learning-bayes-nets\end{verbatim}
+
+You want to learn a Bayes' net over the random variables $A, B, C$.  You decide you want to learn not only the Bayes' net parameters, but also the structure from the data.   You are willing to consider the 8 structures shown below.  First you use your training data to perform maximum likelihood estimation of the parameters of each of the Bayes' nets.  Then for each of the learned Bayes' nets, you evaluate the likelihood of the training data ($l^{\rm train}$), and the likelihood of your cross-validation data ($l^{\rm cross}$).  Both likelihoods are shown below each structure.
+
+\vspace{0.2in}
+
+\begin{tabular}{ccccc}
+&
+\begin{tikzpicture} [
+        vertex/.style = {shape=circle,draw,minimum size=1em},
+        shaded/.style = {shape=circle,draw,fill=black!30,minimum size=1em},
+        edge/.style = {->,-Latex},
+      ]
+    \node[vertex] (A) at (0.75,    1.5)    {$A$};
+    \node[vertex] (B) at  (0,    0)   {$B$};
+    \node[vertex] (C) at (1.5,    0)    {$C$};
+    \foreach \from/\to in {}
+        \draw[->,thick] (\from) -- (\to);
+\end{tikzpicture}
+&
+\begin{tikzpicture} [
+        vertex/.style = {shape=circle,draw,minimum size=1em},
+        shaded/.style = {shape=circle,draw,fill=black!30,minimum size=1em},
+        edge/.style = {->,-Latex},
+      ]
+    \node[vertex] (A) at (0.75,    1.5)    {$A$};
+    \node[vertex] (B) at  (0,    0)   {$B$};
+    \node[vertex] (C) at (1.5,    0)    {$C$};
+    \foreach \from/\to in {A/B}
+        \draw[->,thick] (\from) -- (\to);
+\end{tikzpicture}
+&
+\begin{tikzpicture} [
+        vertex/.style = {shape=circle,draw,minimum size=1em},
+        shaded/.style = {shape=circle,draw,fill=black!30,minimum size=1em},
+        edge/.style = {->,-Latex},
+      ]
+    \node[vertex] (A) at (0.75,    1.5)    {$A$};
+    \node[vertex] (B) at  (0,    0)   {$B$};
+    \node[vertex] (C) at (1.5,    0)    {$C$};
+    \foreach \from/\to in {A/B, A/C}
+        \draw[->,thick] (\from) -- (\to);
+\end{tikzpicture}
+&
+\begin{tikzpicture} [
+        vertex/.style = {shape=circle,draw,minimum size=1em},
+        shaded/.style = {shape=circle,draw,fill=black!30,minimum size=1em},
+        edge/.style = {->,-Latex},
+      ]
+    \node[vertex] (A) at (0.75,    1.5)    {$A$};
+    \node[vertex] (B) at  (0,    0)   {$B$};
+    \node[vertex] (C) at (1.5,    0)    {$C$};
+    \foreach \from/\to in {A/B, A/C, B/C}
+        \draw[->,thick] (\from) -- (\to);
+\end{tikzpicture}
+\\
+& & & & \\
+$l^{\rm train}$ &  0.0001  &  0.0005 & 0.0015 & 0.0100  \\
+$l^{\rm cross}$ & 0.0001   & 0.0004 & 0.0011 & 0.0009\\
+& (a) & (b) & (c) & (d) \\
+& & & & \\
+&
+\begin{tikzpicture} [
+        vertex/.style = {shape=circle,draw,minimum size=1em},
+        shaded/.style = {shape=circle,draw,fill=black!30,minimum size=1em},
+        edge/.style = {->,-Latex},
+      ]
+    \node[vertex] (A) at (0.75,    1.5)    {$A$};
+    \node[vertex] (B) at  (0,    0)   {$B$};
+    \node[vertex] (C) at (1.5,    0)    {$C$};
+    \foreach \from/\to in {A/C}
+        \draw[->,thick] (\from) -- (\to);
+\end{tikzpicture}
+&
+\begin{tikzpicture} [
+        vertex/.style = {shape=circle,draw,minimum size=1em},
+        shaded/.style = {shape=circle,draw,fill=black!30,minimum size=1em},
+        edge/.style = {->,-Latex},
+      ]
+    \node[vertex] (A) at (0.75,    1.5)    {$A$};
+    \node[vertex] (B) at  (0,    0)   {$B$};
+    \node[vertex] (C) at (1.5,    0)    {$C$};
+    \foreach \from/\to in {B/A, A/C}
+        \draw[->,thick] (\from) -- (\to);
+\end{tikzpicture}
+&
+\begin{tikzpicture} [
+        vertex/.style = {shape=circle,draw,minimum size=1em},
+        shaded/.style = {shape=circle,draw,fill=black!30,minimum size=1em},
+        edge/.style = {->,-Latex},
+      ]
+    \node[vertex] (A) at (0.75,    1.5)    {$A$};
+    \node[vertex] (B) at  (0,    0)   {$B$};
+    \node[vertex] (C) at (1.5,    0)    {$C$};
+    \foreach \from/\to in {B/A, C/A}
+        \draw[->,thick] (\from) -- (\to);
+\end{tikzpicture}
+&
+\begin{tikzpicture} [
+        vertex/.style = {shape=circle,draw,minimum size=1em},
+        shaded/.style = {shape=circle,draw,fill=black!30,minimum size=1em},
+        edge/.style = {->,-Latex},
+      ]
+    \node[vertex] (A) at (0.75,    1.5)    {$A$};
+    \node[vertex] (B) at  (0,    0)   {$B$};
+    \node[vertex] (C) at (1.5,    0)    {$C$};
+    \foreach \from/\to in {A/B, A/C, C/B}
+        \draw[->,thick] (\from) -- (\to);
+\end{tikzpicture}
+\\
+& & & & \\
+$l^{\rm train}$ &  0.0008  & 0.0015 &  0.0020 & 0.0100 \\
+$l^{\rm cross}$ &  0.0006  & 0.0011 & 0.0010  & 0.0009 \\
+ & (e) & (f) & (g) & (h)\\
+& & & & \\
+& & & &
+\end{tabular}
+
+\begin{enumerate}
+\item   Which Bayes' net structure will (on expectation) perform best on test-data?  (If there is a tie, list all Bayes' nets that are tied for the top spot.) Justify your answer.
+\item   Two pairs of the learned Bayes' nets have identical likelihoods.  Explain why this is the case.
+\item   For every two structures $S_1$ and $S_2$, where $S_2$ can be obtained from $S_1$ by adding one or more edges, $l^{\rm train}$ is higher for $S_2$ than for $S_1$.  Explain why this is the case.
+
+\end{enumerate}
+
+\end{exercise}
+% name=20.BNSL section=20.2
+
+\begin{exercise}{BOWS}
+
+%Origin: \begin{verbatim}fa13_final_naive_bayes\end{verbatim}
+
+The Na\"ive Bayes model has been famously used for classifying spam.
+We will use it in the ``bag-of-words'' model:
+
+\begin{itemize}
+\item Each email has binary label $Y$ which takes values in $\{\text{spam}, \text{ham}\}$.
+\item Each word $w$ of an email, no matter where in the email it occurs, is assumed to have probability $P(W = w \mid Y)$, where $W$ takes on words in a pre-determined dictionary. Punctuation is ignored.
+\item Take an email with $K$ words $w_1, \dots, w_K$. For instance: email ``\texttt{hi hi you}'' has $w_1 = \text{hi}, w_2 = \text{hi}, w_3 = \text{you}$. Its label is given by:\\ $\underset{y}{\arg\max}\ P(Y = y \mid w_1, \dots, w_K) = \underset{y}{\arg\max}\ P(Y = y) \prod_{i=1}^K P(W = w_i \mid Y = y)$.
+\end{itemize}
+
+\begin{enumerate}
+\item  You are in possession of a bag of words spam classifier trained on a large corpus of emails.
+Below is a table of some estimated word probabilities.
+
+\begin{minipage}[b]{1\linewidth}
+\centering
+\begin{tabular}{c|ccccc}
+$W$                         & note &    to &    self &  become & perfect \\\hline
+$P(W \mid Y = \text{spam})$ & $1/6$ &  $1/8$ & $1/4$ & $1/4$ &  $1/8$ \\
+$P(W \mid Y = \text{ham})$  & $1/8$ &   $1/3$ & $1/4$ & $1/12$ & $1/12$ \\
+\end{tabular}
+\end{minipage}
+
+You are given a new email to classify, with only two words:
+
+\hspace{1em}\texttt{perfect note}
+
+For what threshold value, $c$, in the expression $P(Y = \text{spam}) > c$, will the bag of words model predict the label ``spam'' as the most likely label?
+
+\item  You are given only three emails as a training set:
+
+\begin{description}
+\item[(Spam)] \texttt{dear sir, I write to you in hope of recovering my gold watch.}
+\item[(Ham)] \texttt{hey, lunch at 12?}
+\item[(Ham)] \texttt{fine, watch it tomorrow night.}
+\end{description}
+
+Given the training set, what are the probability estimates for:
+\begin{enumerate}
+    \item $P(W = \text{sir} \mid Y = \text{spam)}$
+    \item $P(W = \text{watch} \mid Y = \text{ham)}$
+    \item $P(W = \text{gauntlet} \mid Y = \text{ham)}$
+    \item $P(Y = \text{ham)}$
+\end{enumerate}
+
+\item \textbf{Becoming less na\"ive}
+
+\begin{minipage}[t]{.55\linewidth}
+We are now going to improve the representational capacity of the model.
+Presence of word $w_i$ will be modeled not by $P(W = w_i \mid Y)$, where it is only dependent on the label, but by $P(W = w_i \mid Y,\, W_{i-1})$, where it is also dependent on the previous word.
+The corresponding model for an email of only four words is given on the right.
+\end{minipage}%
+\begin{minipage}[t]{.45\linewidth}
+    \mbox{}\\[-\baselineskip]
+    \centering
+    \begin{tikzpicture}
+        [every node/.style={circle,draw}]
+        \node (Y) at  (2,     2)   {$Y$};
+        \node (W1) at (0,    0)    {$W_1$};
+        \node (W2) at (1.5,    0)  {$W_2$};
+        \node (W3) at (3,    0)    {$W_3$};
+        \node (W4) at (4.5,    0)  {$W_4$};
+        \foreach \from/\to in {Y/W1,Y/W2,Y/W3,Y/W4,W1/W2,W2/W3,W3/W4}
+            \draw[->,thick] (\from) -- (\to);
+    \end{tikzpicture}
+\end{minipage}
+
+\begin{enumerate}
+\item
+With a vocabulary consisting of $V$ words, what is the \emph{minimal} number of conditional \textbf{word} probabilities that need to be estimated for this model?
+
+\item
+Which of the following are expected effects of using the new model instead of the old one, if both are trained with a very large set of emails (equal number of spam and ham examples)?
+
+\begin{enumerate}
+    \item The entropy of the posterior $P(Y | W)$ should on average be lower with the new model. (In other words, the model will tend to be more confident in its answers.)
+    \item The accuracy on the \textbf{training} data should be higher with the new model.
+    \item The accuracy on the \textbf{held-out} data should be higher with the new model.
+\end{enumerate}
+
+\end{enumerate}
+
+\end{enumerate}
+\end{exercise}
+% name=20.BOWS section=20.2
+
+\begin{exercise}{SPBN}
+
+%Origin: \begin{verbatim}sp14_midterm2_naivebayes\end{verbatim}
+
+Abhishek has been getting a lot of spam recently and is not
+satisfied with his email client's Naive Bayes spam
+classifier. Thankfully, he knows about Bayes Nets and has decided to
+implement his own spam classifier. It is your job to help him model
+his Bayes Nets and train them. The following are 4 Bayes Nets he is
+considering.  Each variable can take on the values \{0, 1\}.
+\begin{center}
+
+\begin{tabular}{cccc}
+\begin{tikzpicture} [
+        vertex/.style = {shape=circle,draw,minimum size=1em},
+        shaded/.style = {shape=circle,draw,fill=black!30,minimum size=1em},
+        every edge/.style = {->,-Latex},
+        every node/.style={circle, draw, scale=0.6}
+      ]
+    \node[vertex] (Y) at (1,    1.5)    {$Y$};
+    \node[vertex] (X1) at  (0,    0)   {$X_1$};
+    \node[vertex] (X2) at (1,    0)    {$X_2$};
+    \node[vertex] (X3) at (2,    0)    {$X_3$};
+    \foreach \from/\to in {Y/X1, Y/X2, Y/X3}
+        \draw[->,thick] (\from) -- (\to);
+    \foreach \from/\to in {}
+        \draw[->,thick] (\from) edge [bend right]  (\to);
+\end{tikzpicture}
+&
+\begin{tikzpicture} [
+        vertex/.style = {shape=circle,draw,minimum size=1em},
+        shaded/.style = {shape=circle,draw,fill=black!30,minimum size=1em},
+        every edge/.style = {->,-Latex},
+        every node/.style={circle, draw, scale=0.6}
+      ]
+    \node[vertex] (Y) at (1,    1.5)    {$Y$};
+    \node[vertex] (X1) at  (0,    0)   {$X_1$};
+    \node[vertex] (X2) at (1,    0)    {$X_2$};
+    \node[vertex] (X3) at (2,    0)    {$X_3$};
+    \foreach \from/\to in {X1/Y, X2/Y, X3/Y}
+        \draw[->,thick] (\from) -- (\to);
+    \foreach \from/\to in {}
+        \draw[->,thick] (\from) edge [bend right]  (\to);
+\end{tikzpicture}
+&
+\begin{tikzpicture} [
+        vertex/.style = {shape=circle,draw,minimum size=1em},
+        shaded/.style = {shape=circle,draw,fill=black!30,minimum size=1em},
+        every edge/.style = {->,-Latex},
+        every node/.style={circle, draw, scale=0.6}
+      ]
+    \node[vertex] (Y) at (1,    1.5)    {$Y$};
+    \node[vertex] (X1) at  (0,    0)   {$X_1$};
+    \node[vertex] (X2) at (1,    0)    {$X_2$};
+    \node[vertex] (X3) at (2,    0)    {$X_3$};
+    \foreach \from/\to in {Y/X1,Y/X2,Y/X3,X1/X2,X2/X3}
+        \draw[->,thick] (\from) -- (\to);
+    \foreach \from/\to in {}
+        \draw[->,thick] (\from) edge [bend right]  (\to);
+\end{tikzpicture}
+&
+\begin{tikzpicture} [
+        vertex/.style = {shape=circle,draw,minimum size=1em},
+        shaded/.style = {shape=circle,draw,fill=black!30,minimum size=1em},
+        edge/.style = {->,-Latex},
+        every node/.style={circle, draw, scale=0.6}
+      ]
+    \node[vertex] (Y) at (1,    1.5)    {$Y$};
+    \node[vertex] (X1) at  (0,    0)   {$X_1$};
+    \node[vertex] (X2) at (1,    0)    {$X_2$};
+    \node[vertex] (X3) at (2,    0)    {$X_3$};
+    \foreach \from/\to in {Y/X1,Y/X2,Y/X3,X1/X2,X2/X3}
+        \draw[->,thick] (\from) -- (\to);
+    \foreach \from/\to in {X1/X3}
+        \draw[->,thick] (\from) edge [bend right]  (\to);
+\end{tikzpicture}
+\\
+(a) & (b) & (c) & (d) \\
+\end{tabular}
+\end{center}
+\begin{enumerate}
+\item
+  Abhishek wants to know how much memory he needs to store each of
+  these Bayes Nets on disk. The amount of memory depends on the number of values he would need to store in the CPTs for that Bayes Net. For each of the nets above give the \textbf{least} number of parameters he would need to store to completely specify the Bayes Net.
+
+\item
+  It's now time to train the Bayes Nets. Abhishek has training datasets
+  $D_{l},D_{m}, D_s$ and a test dataset $D_t$. The number of training examples in each set vary as $|D_{l}| > |D_{m}| > |D_s|$. $e_{tr}$ and $e_{te}$ represent train and test errors and their arguments represent which dataset a model was trained on. For example, $e_{tr}(A,D_l)$ refers to the training error of model A on dataset $D_l$.
+
+\begin{enumerate}
+  \item Abhishek tries a bunch of experiments using model $D$. In a typical scenario (where train and test data are sampled from the same underlying distribution), order the following errors by their expected value.
+    \begin{enumerate}
+        \item Order $e_{tr}(D, D_l), e_{tr}(D, D_m), e_{tr}(D,D_s)$
+        \item Order $e_{te}(D, D_l), e_{te}(D, D_m), e_{te}(D, D_s)$
+        \item Order $e_{tr}(D, D_l), e_{te}(D, D_l)$
+        \item Order $e_{tr}(D, D_s), e_{te}(D, D_s)$
+    \end{enumerate}
+
+\item Abhishek is now trying to compare performance across different models. Order the following errors by their expected value:
+    \begin{enumerate}
+        \item $e_{tr}(A,D_l), e_{tr}(B,D_l), e_{tr}(D,D_l)$
+        \item $e_{te}(A,D_l), e_{te}(B,D_l), e_{te}(D,D_l)$
+    \end{enumerate}
+
+\end{enumerate}
+\end{enumerate}
+
+\end{exercise}
+% name=20.SPBN section=20.2
+
+\begin{exercise}{HNBM}
+
+%Origin: \begin{verbatim}sp16_final_naive_bayes\end{verbatim}
+
+You are given a model with two distinct label variables $Y_1, Y_2$, and there is a super label $Z$ which conditions all of these labels, thus giving us this hierarchical na\"{\i}ve Bayes model. The conditional probabilities for the model are parametrized by $p_1$, $p_2$, $q_0$, $q_1$ and $r$.
+
+\begin{minipage}[t]{.3\linewidth}
+    \mbox{}\\[-\baselineskip]
+    \centering
+    \vskip.1in
+    \begin{tikzpicture} [
+        vertex/.style = {shape=circle,draw,minimum size=2em},
+        shaded/.style = {shape=circle,draw,fill=black!30,minimum size=2em},
+        edge/.style = {->,-Latex},
+        every node/.style = {scale=0.6},
+      ]
+        \node[vertex] (Z) at (1.5,    3)    {$Z$};
+        \node[vertex] (Y1) at  (0.5,     1.5)   {$Y_1$};
+        \node[vertex] (Y2) at (2.5,    1.5)    {$Y_2$};
+        \node[vertex] (X11) at  (0,     0)   {$X_1^1$};
+        \node[vertex] (X21) at (1,    0)    {$X_2^1$};
+        \node[vertex] (X12) at (2,    0)  {$X_1^2$};
+        \node[vertex] (X22) at (3,    0)  {$X_2^2$};
+        \foreach \from/\to in {Z/Y1, Z/Y2, Y1/X11, Y1/X21, Y2/X12, Y2/X22}
+            \draw[->,thick] (\from) -- (\to);
+
+    \end{tikzpicture}
+\end{minipage}
+\begin{minipage}[t]{.3\linewidth}
+    \begin{tabular}{|c|c|c|}
+        \hline
+        $X_1^i$ & $Y_i$ & $P(X_1^i \mid Y_i)$ \\ \hline
+        0 & 0 & $p_1$ \\ \hline
+        1 & 0 & $1 - p_1$ \\ \hline
+        0 & 1 & $1 - p_1$ \\ \hline
+        1 & 1 & $p_1$ \\ \hline
+    \end{tabular}
+
+    \begin{tabular}{|c|c|c|}
+        \hline
+        $X_2^i$ & $Y_i$ & $P(X_2^i \mid Y_i)$ \\ \hline
+        0 & 0 & $p_2$ \\ \hline
+        1 & 0 & $1 - p_2$ \\ \hline
+        0 & 1 & $1 - p_2$ \\ \hline
+        1 & 1 & $p_2$ \\ \hline
+    \end{tabular}
+\end{minipage}
+\begin{minipage}[t]{.3\linewidth}
+    \begin{tabular}{|c|c|c|}
+        \hline
+        $Y_i$ & $Z$ & $P(Y_i \mid Z)$ \\ \hline
+        0 & 0 & $1 - q_0$ \\ \hline
+        1 & 0 & $q_0$ \\ \hline
+        0 & 1 & $1 - q_1$ \\ \hline
+        1 & 1 & $q_1$ \\ \hline
+    \end{tabular}
+
+    \begin{tabular}{|c|c|}
+        \hline
+        $Z$ & $P(Z)$ \\ \hline
+        0 & $1 - r$ \\ \hline
+        1 & $r$ \\ \hline
+    \end{tabular}
+\end{minipage}
+
+The data for training the model is the following.
+\begin{center}
+    \def\arraystretch{1.1}
+    \begin{tabular}{ | r | p{2mm} p{2mm} p{2mm} p{2mm} p{2mm} p{2mm} p{2mm} p{2mm} p{2mm} p{3mm} | }
+        \hline
+    	sample number
+        & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 \\
+        \hline
+        $X_1^1$ & 0 & 1 & 1 & 0 & 1 & 0 & 1 & 1 & 1 & 0 \\
+        \hline
+        $X_1^2$ & 0 & 0 & 0 & 1 & 1 & 1 & 0 & 1 & 0 & 0 \\
+        \hline
+        $X_2^1$ & 0 & 0 & 0 & 0 & 0 & 0 & 1 & 0 & 0 & 0 \\
+        \hline
+        $X_2^2$ & 0 & 0 & 0 & 0 & 0 & 1 & 0 & 0 & 0 & 0 \\
+        \hline
+        $Y_1$ & 0 & 0 & 0 & 0 & 1 & 1 & 1 & 1 & 1 & 0 \\
+        \hline
+        $Y_2$ & 0 & 0 & 0 & 1 & 1 & 1 & 1 & 1 & 0 & 0 \\
+        \hline
+        $Z$ & 0 & 0 & 0 & 0 & 1 & 1 & 1 & 1 & 0 & 0 \\
+        \hline
+    \end{tabular}
+\end{center}
+\vspace{5mm}
+
+\begin{enumerate}
+\item
+Compute the maximum likelihood estimate of $p_1, p_2, q_0, q_1$ and $r$.
+
+\item
+Now we are given a partial data point with $X_1^2=1, X_2^2=1, Y_1=1$. Find the probability that $Y_2 = 1$ in terms of the parameters $p_1, p_2, q_0, q_1$ and $r$ (you might not need all of them).
+
+\end{enumerate}
+
+\end{exercise}
+% name=20.HNBM section=20.2
+
+\begin{exercise}{MISC.B}
+Consider the geometric distribution, which has $P(X = k) =
+(1-\theta)^{k-1} \theta$.  Assume in our training data $X$ took on the
+values 4, 2, 7, and 9.
+
+\begin{enumerate}
+    \item Write an expression for the log-likelihood of the data as a function of the parameter $\theta$.
+    \item What is the value of
+    $\theta$ that maximizes the log-likelihood, i.e., what is the maximum
+    likelihood estimate for $\theta$?
+\end{enumerate}
+\end{exercise}
+% name=20.MISC.B section=20.2
+
+\begin{exercise}{TWIN}
+
+%Origin: \begin{verbatim}fa13_midterm2_maximum_likelihood\end{verbatim}
+
+Identical twins are rare, but just how \textit{un}likely are they? With the help of the sociology department, you have a representative sample of twins to help you answer the question. The twins data gives the following observations (a twin refers to one pair of two people):
+\begin{itemize}
+  \item $m_i$ = number of identical male twins and $f_i$ = number of identical female twins
+  \item $m_f$ = number of fraternal male twins and $f_f$ = number of fraternal female twins
+  \item $b$ = number of fraternal opposite gender twins
+\end{itemize}
+
+To model this data, we choose these distributions and parameters:
+
+\begin{itemize}
+  \item Twins are identical with probability $\theta$.
+  \item Given identical twins, the twins are male with probability $p$.
+  \item Given fraternal twins, the probability of male twins is $q^2$, probability of female twins is $(1-q)^2$ and probability of oppsite gender twins is $2q(1-q)$.
+\end{itemize}
+
+\begin{enumerate}
+\item
+Write expressions for the likelihood of the data as a function of the parameters $\theta$, $p$, and $q$ for the observations $m_i,~ f_i,~ m_f,~ f_f ,~ b$.
+\vspace{0.2 cm}
+
+\item
+ What are the maximum likelihood estimates for $\theta$, $p$ and $q$?
+
+\end{enumerate}
+\end{exercise}
+% name=20.TWIN section=20.2
+
+\begin{exercise}{NBLP}
+
+%Origin: \begin{verbatim}sp15_midterm2_naiveBayesMLE\end{verbatim}
+
+Consider a naive Bayes classifier with two features, shown below.
+We have prior information that the probability model can be parameterized by $\lambda$ and $p$, as shown below:
+Note that $P(X_1 = 0 | Y = 0) = P(X_1 = 1 | Y = 1) = p$ and
+$P(X_1 | Y) = P(X_2 | Y)$ (they share the parameter $p$).
+Call this model M1.
+
+        \begin{minipage}[c]{0.4\linewidth}
+            \centering
+                \tikz{
+                \node[latent] (Y) {$Y$};%
+                \node[latent, xshift=-1cm, yshift=-2cm] ($X_1$) {$X_1$};%
+                \node[latent, xshift=1cm,  yshift=-2cm] ($X_2$) {$X_2$};%
+                \edge{Y}{$X_1$};%
+                \edge{Y}{$X_2$};%
+                }
+        \end{minipage}
+        \begin{minipage}[c]{0.3\linewidth}
+            \centering
+                \begin{tabular}{|c|c|}
+                     \hline
+                     $Y$ & $P(Y)$ \\
+                     \hline
+                     $0$ & $\lambda$\\
+                     \hline
+                     $1$ & 1 - $\lambda$\\
+                     \hline
+                \end{tabular}\\
+       \vspace{0.5cm}
+       \begin{tabular}{|c|c|c|}
+          \hline
+          $X_1$ & $Y$ & $P(X_1 | Y)$ \\
+          \hline
+          $0$ & $0$ & $p$ \\
+         \hline
+         $1$ & $0$ & $1 - p$ \\
+         \hline
+          $0$ & $1$ & $1 - p$ \\
+         \hline
+         $1$ & $1$ &  $p$ \\
+         \hline
+        \end{tabular}
+      \end{minipage}
+     \begin{minipage}[c]{0.2\linewidth}
+        \centering
+       \vspace{0.5cm}
+       \begin{tabular}{|c|c|c|}
+          \hline
+          $X_2$ & $Y$ & $P(X_2 | Y)$ \\
+          \hline
+          $0$ & $0$ & $p$ \\
+         \hline
+         $1$ & $0$ & $1 - p$ \\
+         \hline
+          $0$ & $1$ & $1 - p$ \\
+         \hline
+         $1$ & $1$ &  $p$ \\
+         \hline
+        \end{tabular}
+      \end{minipage}
+
+We have a training set that contains all of the following:
+\begin{itemize}
+    \item $n_{000}$ examples with $X_1 = 0$, $X_2 = 0$, $Y = 0$
+    \item $n_{010}$ examples with $X_1 = 0$, $X_2 = 1$, $Y = 0$
+    \item $n_{100}$ examples with $X_1 = 1$, $X_2 = 0$, $Y = 0$
+    \item $n_{110}$ examples with $X_1 = 1$, $X_2 = 1$, $Y = 0$
+    \item $n_{001}$ examples with $X_1 = 0$, $X_2 = 0$, $Y = 1$
+    \item $n_{011}$ examples with $X_1 = 0$, $X_2 = 1$, $Y = 1$
+    \item $n_{101}$ examples with $X_1 = 1$, $X_2 = 0$, $Y = 1$
+    \item $n_{111}$ examples with $X_1 = 1$, $X_2 = 1$, $Y = 1$
+\end{itemize}
+
+\begin{enumerate}
+\item
+Solve for the maximum likelihood estimate (MLE) of the parameter $p$ with respect
+to $n_{000}, n_{100}, n_{010}, n_{110}, n_{001}, n_{101}, n_{011}$, and $n_{111}$.
+
+\item For each of the following values of $\lambda$, $p$, $X_1$, and $X_2$, classify the value of $Y$
+    \begin{enumerate}
+        \item $(\lambda = \frac{3}{4}, p = \frac{5}{8}, X_1 = 0, X_2 = 0)$
+        \item $(\lambda = \frac{3}{5}, p = \frac{3}{7}, X_1 = 0, X_2 = 0)$
+    \end{enumerate}
+
+\vspace{-.5em}
+\item
+    Now let's consider a new model M2, which has the same Bayes' Net structure as M1, but
+    where we have a $p_1$ value for $P(X_1 = 0 \mid Y = 0) = P(X_1 = 1 \mid Y = 1) = p_1$ and
+    a separate $p_2$ value for $P(X_2 = 0 \mid Y = 0) = P(X_2 = 1 \mid Y = 1) = p_2$, and we don't constrain $p_1 = p_2$.
+    Let $L_{M1}$ be the likelihood of the training data under model M1 with the maximum likelihood parameters for M1.
+    Let $L_{M2}$ be the likelihood of the training data under model M2 with the maximum likelihood parameters for M2. Are we guaranteed to have $L_{M1} \leq L_{M2}$?
+
+\end{enumerate}
+\end{exercise}
+% name=20.NBLP section=20.2

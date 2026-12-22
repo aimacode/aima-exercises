@@ -31,6 +31,38 @@ comments: true
     </div>
 </div>
 <br>
+{% assign ex_dir = page.path | remove: '/index.md' %}{% capture q4e_path %}/{{ ex_dir }}/question4e.md{% endcapture %}{% assign q4e = site.static_files | where: "path", q4e_path | first %}
+{% if q4e %}
+<div class="card">
+    <div class="card-header p-2">
+        <a href="#" class="p-2">4th Edition Text{% if e4.names.size > 0 %} (Exercise {{ e4.names | join: " = " }}){% endif %}</a>
+                <button type="button" class="btn btn-dark float-right" title="View the text of the 4th edition" style="margin-left:10px; margin-right:10px;" onclick="var b=document.getElementById('hideandview4etext'); b.style.display=getComputedStyle(b).display==='none'?'block':'none';">
+                <i class="fas fa-bars" style="color:white"></i>
+                </button>
+          </div>
+          <div class="card-body" id="hideandview4etext">
+            <p class="card-text">{% include_relative question4e.md %}</p>
+          </div>
+          </div>
+<br>
+{% endif %}
+{% capture authors_path %}/{{ ex_dir }}/answers/authorsanswer.md{% endcapture %}{% assign authors = site.static_files | where: "path", authors_path | first %}
+{% if authors %}
+<div class="card">
+    <div class="card-header p-2">
+        <a href="#" class="p-2">Authors' Solution</a>
+                <a class="viewauthorssolution" id="viewauthorssolution">
+                <button type="button" class="btn btn-dark float-right" title="View the solution of the book's authors" style="margin-left:10px; margin-right:10px;" onclick="toggleAuthorsSolution()" href="#">
+                <i class="fas fa-bars" style="color:white"></i>
+                </button>
+                </a>
+          </div>
+          <div class="card-body" id="hideandviewauthorssolution">
+            <div id="authorssolution" data-src="{{ site.baseurl }}{{ authors_path }}"></div>
+          </div>
+          </div>
+<br>
+{% endif %}
 <div class="card">
     <div class="card-header p-2">
         <a href="#" class="p-2">Community Solution</a>

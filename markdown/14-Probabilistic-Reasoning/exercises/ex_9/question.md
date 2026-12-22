@@ -3,8 +3,8 @@
 Consider the network for car diagnosis shown in
 Figure <a class="insideExercisesFigRef" href="#car-starts-figure">car-starts-figure</a>.<br>
 
-1.  Extend the network with the Boolean variables ${IcyWeather}$ and
-    ${StarterMotor}$.<br>
+1.  Extend the network with the Boolean variables ${\mathit{IcyWeather}}$ and
+    ${\mathit{StarterMotor}}$.<br>
 
 2.  Give reasonable conditional probability tables for all the nodes.<br>
 
@@ -15,7 +15,7 @@ Figure <a class="insideExercisesFigRef" href="#car-starts-figure">car-starts-fi
 4.  How many independent probability values do your network tables
     contain?<br>
 
-5.  The conditional distribution for ${Starts}$ could be described as
+5.  The conditional distribution for ${\mathit{Starts}}$ could be described as
     a <b>noisy-AND</b> distribution. Define this
     family in general and relate it to the noisy-OR distribution.
 

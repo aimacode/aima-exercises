@@ -9,5 +9,5 @@ to verify that it is in fact correct.
 
 <figure>
   <img src="https://aimacode.github.io/aima-exercises/figures/4bit-adder.svg" alt="4bit-adder-figure" id="4bit-adder-figure" style="width:100%">
-  <figcaption><center><b>A four-bit adder. Each ${Ad}_i$ is a one-bit adder, as in figure <a class="insideBookFigRef" target="_blank" href="#">adder-figure</a> on page <a class="pageRef" title="" href="#">adder-figure</a></b></center></figcaption>
+  <figcaption><center><b>A four-bit adder. Each ${\mathit{Ad}}_i$ is a one-bit adder, as in figure <a class="insideBookFigRef" target="_blank" href="#">adder-figure</a> on page <a class="pageRef" title="" href="#">adder-figure</a></b></center></figcaption>
 </figure>

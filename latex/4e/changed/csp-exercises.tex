@@ -1,0 +1,50 @@
+%%%% Exercises of chapter 6 of the 4th edition that the site has from the 3rd edition, with a
+%%%% different text: the questions of the authors' source, without the answers.
+
+\begin{exercise}{AUSM}
+How many solutions are there for the three-color map-coloring problem in \figref{australia-figure}?
+How many solutions if four colors are allowed?  Two colors?
+\end{exercise}
+% name=6.AUSM section=6.1 page=6.1
+
+\begin{exercise}{XWRD}%
+Consider the problem of constructing (not solving) crossword\index{crossword
+puzzle} puzzles: fitting words into a rectangular grid.
+The grid, which is given as part of the problem, specifies which squares are
+blank and which are shaded.  Assume that a list of words (i.e., a
+dictionary) is provided and that the task is to fill in the blank squares
+by using any subset of the word list.  Formulate this problem precisely in two ways:
+\begin{enumerate}
+\item As a general search problem. Choose an appropriate search algorithm
+and specify a heuristic function.  Is it better to fill in blanks one letter at a time or one word
+at a time?
+\item As a constraint satisfaction problem. Should the variables be words or
+letters?
+\end{enumerate}
+Which formulation do you think will be better?  Why?
+\end{exercise}
+% name=6.XWRD section=6.1 page=6.3
+
+\begin{exercise}{CRYP}
+Solve the cryptarithmetic problem in \figref{cryptarithmetic-figure} by hand,
+using the strategy of backtracking with forward checking and the MRV
+and least-constraining-value heuristics. Show the trace of each variable choice and assignment.
+\end{exercise}
+% name=6.CRYP section=6.1 page=6.5
+
+\begin{exercise}{GRAE}%
+Consider the graph with 8 nodes \(A_1\), \(A_2\), \(A_3\), \(A_4\), \(H\), \(T\),
+\(F_1\), \(F_2\).  \(A_i\) is connected to \(A_{i+1}\) for all \(i\), each \(A_i\)
+is connected to \(H\), \(H\) is connected to \(T\), and \(T\) is connected to
+each \(F_i\).  Find a 3-coloring of this graph by hand using the following strategy:
+backtracking with conflict-directed backjumping, the variable order \(A_1\),
+\(H\), \(A_4\), \(F_1\), \(A_2\), \(F_2\), \(A_3\), \(T\), and the value order \(R\),
+\(G\), \(B\).
+\end{exercise}
+% name=6.GRAE section=6.2 page=6.8
+
+\begin{exercise}{CSPE}%
+Define in your own words the terms constraint, commutativity, backtracking search, arc consistency,
+backjumping, min-conflicts, and cycle cutset.
+\end{exercise}
+% name=6.CSPE section=6.5 page=6.17

@@ -1,0 +1,109 @@
+%%%% Exercises of chapter 13 of the 4th edition that the site has from the 3rd edition, with a
+%%%% different text: the questions of the authors' source, without the answers.
+
+\begin{figure}[btp]
+\epsfxsize=3.5in
+\figboxnew{figures/car-starts.eps}
+\scaption{Car network for \exref{13.DCAR}.}
+\label{car-starts-figure}
+\end{figure}
+
+\begin{exercise}{DCAR}
+Consider the network for car diagnosis shown in \sfigref{car-starts-figure}.
+\begin{enumerate}
+\item Extend the network with the Boolean variables \(\J{IcyWeather}\) and
+\(\J{StarterMotor}\).
+\item Give reasonable conditional probability tables for all the nodes.
+\item How many independent values are contained in the joint
+probability distribution for eight Boolean nodes, assuming that  no conditional
+independence relations are known to hold among them?
+\item How many independent probability values do your network tables contain?
+\item The conditional distribution for \(\J{Starts}\) could be described
+as a \termi{noisy-AND} distribution. Define this family in general and relate it to
+the noisy-OR distribution.
+\end{enumerate}
+\end{exercise}
+% name=13.DCAR section=13.2 page=14.9
+
+\begin{figure}[tbph]
+\figboxnew{figures/politics.eps}
+\scaption{A Bayesian network for \exref{13.BATF}.}
+\label{politics-figure}
+\end{figure}
+
+\begin{exercise}{BATF}
+Consider the Bayes net shown in \sfigref{politics-figure}.
+\begin{enumerate}
+\item Which of the following are asserted by the network {\em structure}?
+\begin{enumerate}
+\item \(\pv(B,I,M) = \pv(B)\pv(I)\pv(M)\).
+\item \(\pv(J\given G) = \pv(J\given G,I)\).
+\item \(\pv(M\given G,B,I) = \pv(M\given G,B,I,J)\).
+\end{enumerate}
+\item Calculate the value of \(P(b,i,m,\lnot g,j)\).
+\item Calculate the value of \(P(b,i,\lnot m,g,j)\).
+\item Calculate the probability that someone goes to jail given that they
+broke the law, have been indicted, and face a politically motivated prosecutor.
+\item A \term{context-specific independence}\tindex{independence!context-specific} (see \pgref{CSI-page})
+allows a variable to be independent of some of its parents given certain values of others. In addition to the usual
+conditional independences given by the graph structure, what context-specific independences
+exist in the Bayes net in \sfigref{politics-figure}?
+\item Suppose we want to add the variable \(P\eq \J{PresidentialPardon}\)
+to the network; draw the new network and
+briefly explain any links you add.
+\end{enumerate}
+\end{exercise}
+% name=13.BATF section=13.2 page=14.16
+
+\tikzstyle{invis} = [minimum size=1.3cm]
+\tikzstyle{hid} = [circle, draw, minimum size=1.3cm]
+\tikzstyle{obs} = [circle, draw, fill=lightgray, minimum size=1.3cm]
+\tikzstyle{plate} = [rectangle,inner sep=0.2cm, rounded corners=5mm, draw]
+\tikzstyle{invis} = [minimum size=1.3cm]
+\tikzstyle{hid} = [circle, draw, minimum size=.75cm]
+\tikzstyle{plate} = [rectangle,inner sep=0.2cm, draw]
+\tikzstyle{invis} = [minimum size=1.3cm]
+\tikzstyle{hid} = [circle, draw, minimum size=.75cm]
+\tikzstyle{plate} = [rectangle,inner sep=0.2cm, draw]
+\def\tanb{\textsc{Tanb}}
+\def\nb{\textsc{Nb}}
+
+\begin{exercise}{NUKE}
+In your local nuclear\index{nuclear power} power station, there is an
+alarm that senses when a temperature gauge exceeds a given
+threshold. The gauge measures the temperature of the core.  Consider the
+Boolean variables \(A\) (alarm sounds), \(F_A\) (alarm is faulty), and
+\(F_G\) (gauge is faulty) and the multivalued nodes \(G\) (gauge reading)
+and \(T\) (actual core temperature).
+\begin{enumerate}
+\item Draw a Bayesian network for this domain, given that the gauge is more likely to
+fail when the core temperature gets too high.
+
+\item Is your network a polytree? Why or why not?
+
+\item Suppose there are just two possible actual and measured
+temperatures, normal and high; the probability that the gauge gives
+the correct temperature is \(x\) when it is working, but \(y\) when it is
+faulty. Give the conditional probability table associated with \(G\).
+
+\item  Suppose the alarm works correctly unless it is faulty, in which case it
+never sounds. Give the conditional probability table associated with \(A\).
+
+\item  Suppose the alarm and gauge are working and the alarm
+sounds. Calculate an expression for
+the probability that the temperature of the core is too high, in terms of
+the various conditional probabilities in the network.
+
+\end{enumerate}
+\end{exercise}
+% name=13.NUKE section=13.3 page=14.13
+
+\begin{exercise}{TELC}
+Consider the network shown in \sfigref{telescope-nets-figure}(ii),
+and assume that the two telescopes work identically.
+\(N\elt\{1,2,3\}\) and \(M_1,M_2\elt\{0,1,2,3,4\}\),
+with the symbolic CPTs as described in \exref{telescope-exercise}.
+Using the enumeration algorithm (\figref{enumeration-algorithm} on \pgref{enumeration-algorithm}), calculate the probability
+distribution \(\pv(N\given M_1\eq 2,M_2\eq 2)\).
+\end{exercise}
+% name=13.TELC section=13.3 page=14.15

@@ -1,0 +1,3 @@
+
+
+Define in your own words the following terms: rationality, autonomy, reflex agent, model-based agent, goal-based agent, utility-based agent, learning agent.

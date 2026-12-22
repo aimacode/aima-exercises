@@ -2,7 +2,7 @@ Consider a modified version of the
 vacuum environment in Exercise <a class="exerciseRef" href="{{ site.baseurl }}/agents-exercises/ex_11/">vacuum-start-exercise</a>,
 in which the geography of the environment—its extent, boundaries, and
 obstacles—is unknown, as is the initial dirt configuration. (The agent
-can go Up and Down as well as Left and Right.)<br>
+can go $\mathit{Up}$ and $\mathit{Down}$ as well as $\mathit{Left}$ and $\mathit{Right}$.)<br>
 
 1.  Can a simple reflex agent be perfectly rational for this
     environment? Explain.<br>

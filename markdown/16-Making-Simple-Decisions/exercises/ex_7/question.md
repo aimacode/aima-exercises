@@ -14,6 +14,11 @@ Now you, the customer, have just bought a Surprise candy at the store
 but have not yet opened the box. Consider the three Bayes nets in
 Figure <a class="insideExercisesFigRef"  href="#3candy-figure">3candy-figure</a>.<br>
 
+<figure class="citedfig" style="text-align:center">
+  <img src="https://aimacode.github.io/aima-exercises/figures/3candy.svg" alt="3candy-figure" style="max-width:70%">
+  <figcaption><small>Figure <a class="insideExercisesFigRef" href="https://aimacode.github.io/aima-exercises/figures/3candy.svg">3candy-figure</a></small></figcaption>
+</figure>
+
 1.  Which network(s) can correctly represent
     ${\textbf{P}}(Flavor,Wrapper,Shape)$?<br>
 

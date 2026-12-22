@@ -16,8 +16,8 @@ CSPs.<br>
     solutions to a SAT CSP of the type given in (a). (To find
     <i>all</i> solutions to a CSP, we simply modify the basic
     algorithm so it continues searching after each solution is found.)
-    Assume that variables are ordered $X_1,\ldots,X_n$ and ${false}$
-    is ordered before ${true}$. How much time will the algorithm take
+    Assume that variables are ordered $X_1,\ldots,X_n$ and ${\mathit{false}}$
+    is ordered before ${\mathit{true}}$. How much time will the algorithm take
     to terminate? (Write an $O(\cdot)$ expression as a function of $n$.)<br>
 
 4.  We know that SAT problems in Horn form can be solved in linear time

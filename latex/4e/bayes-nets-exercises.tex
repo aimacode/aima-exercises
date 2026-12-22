@@ -1,0 +1,2855 @@
+%%%% Exercises of chapter 13, Probabilistic Reasoning, that are new in the 4th edition:
+%%%% the questions of the authors' source, without the answers.
+
+%%%% 13.1: Representing Knowledge in an Uncertain Domain (1 exercise)
+%%%% ================================================================
+
+\begin{exercise}{MRFS}
+In this chapter we present Bayesian networks, originally called belief
+networks, for the representation of uncertainty but other types of graphical
+models may also be used. Consider, {\bf Markov networks}, also called
+Markov random fields, cited in the bibliographical and historical notes.
+What differentiates Markov and Bayesian networks? What are advantages and
+disadvantages of each? What is a domain in which each network might be more
+suitable than the other?
+\end{exercise}
+% name=13.MRFS section=13.1
+
+%%%% 13.2: The Semantics of Bayesian Networks (21 exercises)
+%%%% =======================================================
+
+\begin{figure}[h]
+\begin{center}
+\includegraphics[height=3in]{figures/fa12_midterm2_bayes_nets.pdf}
+\end{center}
+\scaption{Six directed acyclic graphs.}
+\label{dags-figure}
+\end{figure}
+
+\begin{exercise}{DAGS}
+%Origin: \begin{verbatim}fa12_midterm2_d_separation\end{verbatim}
+Recall that any directed acyclic graph $G$ has an associated family of probability
+distributions, which consists of all probability distributions that
+can be represented by a Bayes net with structure $G$. Consider the six directed
+acyclic graphs in \sfigref{dags-figure}.
+
+\begin{enumerate}
+\item Assume all we know about the joint distribution $P(A,B,C)$ is that it
+  can be represented by the product $P(A\given B,C) P(B\given C) P(C)$.  Which of the six graphs are
+  guaranteed to be able to represent  $P(A, B, C)$?
+\item Now assume all we know about the joint distribution $P(A,B,C)$ is that it
+can be represented by the product $P(C\given B) P(B\given A) P(A)$.  Which of the six graphs are
+  guaranteed to be able to represent  $P(A, B, C)$?
+\end{enumerate}
+\end{exercise}
+% name=13.DAGS section=13.2
+
+\begin{figure}[h]
+\begin{center}
+  \includegraphics[height=1.5in]{figures/fa12_midterm2_bayes_marg.pdf}\end{center}
+\scaption{A Bayes net over the random variables $A, B, C, D, E$.}
+\label{abde-figure}
+\end{figure}
+
+\begin{exercise}{ABDE}
+
+%Origin: \begin{verbatim}fa12_midterm2_d_separation\end{verbatim}
+
+Consider a Bayes net over the random variables $A, B, C, D, E$ with
+the structure shown in \sfigref{abde-figure}, with full joint distribution $P(A,B,C,D,E)$.
+
+\begin{enumerate}
+\item
+Consider the marginal distribution $P(A, B, D, E) = \sum_c P(A, B, c, D, E)$,
+where $C$ was eliminated. Draw the minimal Bayes net that is guaranteed to be able to represent this distribution.
+
+\item Assume we are given an observation: $A\eq a$.
+Draw the minimal Bayes net that is guaranteed to be able to represent the distribution $P'(B,C,D,E) \eq P(B,C,D,E \given A\eq a)$.
+
+\item Assume we are given two observations: $D\eq d, E\eq e$.
+Draw the minimal Bayes net that is guaranteed to be able to represent the distribution $P''(A,B,C) \eq P(A,B,C \given D\eq d, E=e)$.
+
+\end{enumerate}
+\end{exercise}
+% name=13.ABDE section=13.2
+
+\begin{figure}[ht]
+\twofigboxnewstretch{.4}{figures/su15_final_independence2.pdf}{.4}{figures/su15_final_independence1.pdf}
+\scaption{Two Bayes nets, each with the independence relations that must hold once some of its edges are removed.}
+\label{rmve-figure}
+\end{figure}
+
+\begin{exercise}{RMVE}
+
+%Origin: \begin{verbatim}su15_final_bayes_net_independence\end{verbatim}
+
+For the graphs in \sfigref{rmve-figure}, what is the minimal set of edges that must be removed such that the corresponding independence relations are guaranteed to be true?
+
+\end{exercise}
+% name=13.RMVE section=13.2
+
+\begin{figure}[ht]
+\onebythreefigboxnewstretch{.7}{figures/fa12_final_bayes_nets_single}{figures/fa12_final_bayes_nets_common_effect}{figures/fa12_final_bayes_nets_complex}
+\scaption{Pairs of Bayes nets: the original network on the left, and on the right the reversed network, with every arrow reversed.}
+\label{revb-figure}
+\end{figure}
+
+\begin{exercise}{REVB}
+%Origin: \begin{verbatim}fa12_final_bayes_nets\end{verbatim}
+
+\sfigref{revb-figure} shows pairs of Bayes nets.
+In each, the \textbf{original} network is shown on the left.
+The \textbf{reversed} network, shown on the right, has all the arrows reversed.
+Therefore, the reversed network may not be able to represent all of the distributions that the original network is able to represent.
+
+For each pair, add the \emph{minimal} number of arrows to the \textbf{reversed} network such that it is guaranteed to be able to represent all the distributions that the \textbf{original} network is able to represent.
+\end{exercise}
+% name=13.REVB section=13.2
+
+\begin{figure}[ht]
+\twofigboxnew{figures/fa12_final_bayes_nets_empty_3}{figures/fa12_final_bayes_nets_empty}
+\scaption{The nodes of two Bayes nets, (a) and (b), before any arrow is added.}
+\label{minb-figure}
+\end{figure}
+
+\begin{exercise}{MINB}
+
+%Origin: \begin{verbatim}fa12_final_bayes_nets\end{verbatim}
+For the following Bayes nets, add the \emph{minimal} number of arrows such that the resulting structure is able to represent all distributions that satisfy the stated independence and non-independence constraints
+(note these are constraints on the Bayes net {\em structure}, so each non-independence constraint should be interpreted as disallowing all structures that make the given independence assumption).
+If no arrows are needed, write ``none needed.''
+If no such Bayes net is possible, write ``not possible.''
+
+\begin{enumerate}
+\item See \sfigref{minb-figure} (a). \textbf{Constraints:}
+  \begin{itemize}
+    \item $A \indep B$
+    \item not $A \indep B \given \{C\}$
+  \end{itemize}
+
+\item See \sfigref{minb-figure} (b). \textbf{Constraints:}
+      \begin{itemize}
+      \item $A \indep D \given \{C\}$
+      \item $A \indep B$
+      \item $B \indep C$
+      \item not $A \indep B \given \{D\}$
+      \end{itemize}
+
+\item See \sfigref{minb-figure} (b).  \textbf{Constraints:}
+    \begin{itemize}
+      \item $A \indep B$
+      \item $C \indep D \given \{A, B\}$
+      \item not $C \indep D \given \{A\}$
+      \item not $C \indep D \given \{B\}$
+    \end{itemize}
+
+\end{enumerate}
+\end{exercise}
+% name=13.MINB section=13.2
+
+\begin{figure}[ht]
+    \centering
+    \tikz{
+        \node[latent] (F) {$F$};
+        \node[latent, below = of F] (C) {$C$};
+        \node[latent, right = of C] (R) {$R$};
+        \node[latent, left = of C] (W) {$W$};
+        \edge{F}{R}
+        \edge{F}{C}
+        \edge{F}{W}
+}
+\scaption{A naive Bayes model for fishing.}
+\label{bfsh-figure}
+\end{figure}
+
+\begin{figure}[ht]
+\begin{minipage}{.4\textwidth}
+\begin{center}
+
+\resizebox{100pt}{!}{
+        \begin{tikzpicture}[x = 10ex, y= 8ex,
+            every node/.style={circle, draw, minimum size = 7ex, inner sep=1pt},
+            every path/.style={->, thick}
+    ]
+        \node (W) at (0,0) {$W$};
+        \node (C) at (2,0) {$C$};
+        \node (F) at (1,1.5) {$F$};
+        \node (R) at (0,-1.5) {$R$};
+
+        \draw (F) -- (W);
+        \draw (F) -- (C);
+        \draw (W) -- (R);
+    \end{tikzpicture}
+    }
+\end{center}
+\end{minipage}
+\begin{minipage}{.4\textwidth}
+\begin{center}
+
+\resizebox{100pt}{!}{
+    \begin{tikzpicture}[x = 10ex, y= 8ex,
+            every node/.style={circle, draw, minimum size = 7ex, inner sep=1pt},
+            every path/.style={->, thick}
+    ]
+        \node (W) at (0,-1.5) {$W$};
+        \node (R) at (1.25,-1.5) {$R$};
+        \node (F) at (1,1.5) {$F$};
+        \node (C) at (2.25,-1.5) {$C$};
+        \node (A) at (0, 0) {$A$};
+        \node (B) at (1.75, 0) {$B$};
+
+        \draw (F) -- (A);
+        \draw (F) -- (B);
+        \draw (A) -- (W);
+        \draw (B) -- (R);
+        \draw (B) -- (C);
+    \end{tikzpicture}
+    }
+\end{center}
+\end{minipage}
+\vspace{5pt}%
+\twolabel
+\scaption{Two true distributions for \exref{13.BFSH}.}
+\label{bfsh-figure-2}
+\end{figure}
+
+\begin{exercise}{BFSH}
+
+%%% Origin: \begin{verbatim}sp19_final_nb_katie\end{verbatim}
+
+\exref{12.FISH} introduced the naive Bayes model in \sfigref{bfsh-figure},
+where \(F\) is true iff today was a good day of fishing.
+There are three features: whether it rained (\(R\)), how many fish were
+caught (\(C\)) with values \(\{\J{none},\J{some},\J{lots}\}\), and
+whether it was windy (\(W\)).
+
+For each of the true distributions in \sfigref{bfsh-figure-2}, determine whether the Naive Bayes modeling assumption holds and
+whether the naive Bayes model is guaranteed to be able to represent the
+true conditional probability, $\pv(F \given W, C, R)$.
+
+\end{exercise}
+% name=13.BFSH section=13.2
+
+\begin{exercise}{MRBL}
+Suppose that in a Bayesian network containing an unobserved variable \(Y\), all the
+variables in the Markov blanket \(\J{MB}(Y)\) have been observed.
+Suppose we now remove the node \(Y\) from the network.
+  $Y$'s parents lose a child, and $Y$'s children lose a parent. The CPTs for $Y$'s children given their now-reduced sets of parents are reset to {\em arbitrary} values.
+Prove that the posterior distribution $Q(X_i|mb(Y))$ for any other unobserved variable $X_i$ in the new network is identical to $P(X_i|mb(Y))$ in the original network.
+\end{exercise}
+% name=13.MRBL section=13.2
+
+\begin{exercise}{BNTF}
+Which of the following are true, and which are false?
+\begin{enumerate}
+\item Bayes nets are organized into layers with connections only between adjacent layers.
+\item The topology of a Bayes net can assert that some variables are {\em not} conditionally independent.
+\item Some Bayes nets require as many parameters as the explicitly tabulated full joint distribution.
+\item In any Bayes net, the parents of a single child are always conditionally independent of each other given the child.
+\end{enumerate}
+\end{exercise}
+% name=13.BNTF section=13.2
+
+\begin{figure}[tbph]
+\figboxnewstretch{.3}{figures/sp10_final_bayesNet.pdf}
+\scaption{A Bayesian network for \exref{13.BNCI}.}
+\label{bnci-figure}
+\end{figure}
+
+\begin{exercise}{BNCI}
+In the Bayes net in \sfigref{bnci-figure}, state whether each of the following assertions is necessarily true, necessarily false, or undetermined.
+\begin{enumerate}
+\item $A$ is absolutely independent of $E$.
+\item $B$ is conditionally independent of $C$ given $A$.
+\item $F$ is conditionally independent of $C$ given $A$.
+\item $B$ is conditionally independent of $C$ given $A$ and $E$.
+\end{enumerate}
+\end{exercise}
+% name=13.BNCI section=13.2
+
+\begin{figure}[tbph]
+\figboxnewstretch{.3}{figures/sp11_final_bayes.pdf}
+\scaption{A Bayesian network for \exref{13.CIBN}.}
+\label{cibn-figure}
+\end{figure}
+
+\begin{exercise}{CIBN}
+In the Bayes net in \sfigref{cibn-figure}, state whether each of the following assertions is necessarily true, necessarily false, or undetermined.
+\begin{enumerate}
+\item $B$ is absolutely independent of $C$.
+\item $B$ is conditionally independent of $C$ given $G$.
+\item $B$ is conditionally independent of $C$ given $H$.
+\item $A$ is conditionally independent of $D$ given $G$.
+\item $A$ is conditionally independent of $D$ given $H$.
+\item $B$ is conditionally independent of $C$ given $A$, $F$.
+\item $F$ is conditionally independent of $B$ given $D$, $A$.
+\item $F$ is conditionally independent of $B$ given $D$, $C$.
+\end{enumerate}
+\end{exercise}
+% name=13.CIBN section=13.2
+
+\begin{figure}[tbph]
+\figboxnewstretch{.3}{figures/sp12_final_bayes-net-d-sep.png}
+\scaption{A Bayesian network for \exref{13.TFBN}.}
+\label{tfbn-figure}
+\end{figure}
+
+\begin{exercise}{TFBN}
+In the Bayes net in \sfigref{tfbn-figure}, state whether each of the following assertions is necessarily true, necessarily false, or undetermined.
+\begin{enumerate}
+\item $A$ is absolutely independent of $C$.
+\item $A$ is conditionally independent of $C$ given $E$.
+\item $A$ is conditionally independent of $C$ given $G$.
+\item $A$ is absolutely independent of $K$.
+\item $A$ is conditionally independent of $G$ given $D$, $E$, $F$.
+\item $A$ is conditionally independent of $B$ given $D$, $E$, $F$.
+\item $A$ is conditionally independent of $C$ given $D$, $F$, $K$.
+\item $A$ is conditionally independent of $G$ given $D$.
+\end{enumerate}
+\end{exercise}
+% name=13.TFBN section=13.2
+
+\begin{figure}[tbph]
+\figboxnewstretch{.3}{figures/fa10_midterm_mcbayes.pdf}
+\scaption{A Bayesian network for \exref{13.BNNT}.}
+\label{bnnt-figure}
+\end{figure}
+
+\begin{exercise}{BNNT}
+In the Bayes net in \sfigref{bnnt-figure}, which of the following are {\em necessarily} true?
+\begin{enumerate}
+\item $P(X,Y,Z)=P(X)P(Y|X)P(Z|X,Y)$.
+\item $P(X,Y,Z)=P(X)P(Y|X)P(Z|Y)$.
+\item $P(X,Y,Z)=P(X)P(Y|Z)P(Z|X)$.
+\item $P(X,Y,Z)=P(Z)P(Y|Z)P(X|Y,Z)$.
+\item $P(X,Y,Z)=P(Z)P(Y|Z)P(X|Y)$.
+\end{enumerate}
+\end{exercise}
+% name=13.BNNT section=13.2
+
+\begin{exercise}{PRRV}
+  Let $P$ be a probability distribution over random variables $A$, $B$, $C$.
+  Let $Q$ be another probability distribution over the same variables, defined by a Bayes net in which
+  $B$ and $C$ are conditionally independent given $A$. We are given that $Q(A) = P(A)$, $Q(B|A) = P(B|A)$, and
+  $Q(C|A) = P(C|A)$.  Which of the following can be deduced? Explain.
+  \begin{enumerate}
+    \item $Q(B)=P(B)$.
+    \item $Q(C)=P(C)$.
+    \item $Q(A,B,C)=P(A,B,C)$.
+  \end{enumerate}
+\end{exercise}
+% name=13.PRRV section=13.2
+
+\begin{figure}
+ \begin{multicols}{3}
+      \begin{center}
+        \bayesNet{
+          \node (X) at (0,0) {X};
+          \node (W) at (2,0)  {W};
+          \node (Y) at (0,-2) {Y};
+          \node (Z) at (2,-2) {Z};
+          \foreach \from/\to in {X/Y,Y/Z} \draw (\from) -- (\to);
+          }\vspace{0.5cm}
+          \bayesNet{
+          \node (X) at (0,0) {X};
+          \node (W) at (2,0)  {W};
+          \node (Y) at (0,-2) {Y};
+          \node (Z) at (2,-2) {Z};
+          \foreach \from/\to in {Y/X, W/X, Z/W} \draw (\from) -- (\to);
+        }\vspace{0.5cm}
+        \bayesNet{
+          \node (X) at (0,0) {X};
+          \node (W) at (2,0)  {W};
+          \node (Y) at (0,-2) {Y};
+          \node (Z) at (2,-2) {Z};
+          \foreach \from/\to in {X/Z, W/Y} \draw (\from) -- (\to);
+        } \vspace{0.5cm}
+
+        \bayesNet{
+          \node (X) at (0,0) {X};
+          \node (W) at (2,0)  {W};
+          \node (Y) at (0,-2) {Y};
+          \node (Z) at (2,-2) {Z};
+          \foreach \from/\to in {Z/W, X/Y} \draw (\from) -- (\to);
+        }
+        \vspace{0.5cm}
+        \bayesNet{
+          \node (X) at (0,0) {X};
+          \node (W) at (2,0)  {W};
+          \node (Y) at (0,-2) {Y};
+          \node (Z) at (2,-2) {Z};
+          \foreach \from/\to in {X/Y,Z/Y,W/Y} \draw (\from) -- (\to);
+          }\vspace{0.5cm}
+
+        \bayesNet{
+          \node (X) at (0,0) {X};
+          \node (W) at (2,0)  {W};
+          \node (Y) at (0,-2) {Y};
+          \node (Z) at (2,-2) {Z};
+          \foreach \from/\to in {X/Y,W/Z} \draw (\from) -- (\to);
+        }
+      \end{center}
+      \end{multicols}
+
+\scaption{Bayes nets for \exref{13.CDBV}}
+\label{cbdv-figure}
+\end{figure}
+
+\begin{exercise}{CDBV}
+You are given the following conditional distributions that connect the binary variables $W$, $X$, $Y$, $Z$:
+
+\begin{center}
+  \begin{tabular}{ |c |c| } \hline
+    X & $P(X)$ \\ \hline
+    0 & 0.75 \\ \hline
+    1 & 0.25 \\ \hline
+  \end{tabular}
+  \begin{tabular} {|c|c|c|} \hline
+    X & W & $P(W|X)$ \\ \hline
+    0 & 0 & 0.4 \\ \hline
+    0 & 1 & 0.6 \\ \hline
+    1 & 0 & 0.4 \\ \hline
+    1 & 1 & 0.6 \\ \hline
+  \end{tabular}
+  \begin{tabular} {|c|c|c|} \hline
+    X & Y & $P(Y|X)$ \\ \hline
+    0 & 0 & 0.3 \\ \hline
+    0 & 1 & 0.7 \\ \hline
+    1 & 0 & 0.1 \\ \hline
+    1 & 1 & 0.9 \\ \hline
+  \end{tabular}
+  \begin{tabular} {|c|c|c|} \hline
+    Z & W & $P(W|Z)$ \\ \hline
+    0 & 0 & 0.2 \\ \hline
+    0 & 1 & 0.8 \\ \hline
+    1 & 0 & 0.8 \\ \hline
+    1 & 1 & 0.2 \\ \hline
+  \end{tabular}\\
+\end{center}
+
+Which of the Bayes nets in \sfigref{cbdv-figure} can represent a joint distribution that is consistent with these conditional distributions?
+Of those, which are minimal, in the sense that no edge can be removed while retaining the property?
+\end{exercise}
+% name=13.CDBV section=13.2
+
+\begin{figure}
+	    \begin{tikzpicture}[x = 10ex, y= 10ex,
+        every node/.style={circle,draw, minimum size = 6ex, font=\small}, every path/.style={->, thick}]
+            \node (A) at (0, -2) {};
+            \node (B) at (2, 0) {};
+            \node (C) at (0, 0) {};
+            \node (D) at (2, -2) {$D$};
+            \node (E) at (1, -1) {};
+
+            \draw  (D) to (A);
+        	\draw  (A) to (C);
+        	\draw  (E) to (B);
+        	\draw  (E) to (A);
+        	\draw  (B) to (C);
+        	\draw  (B) to (D);
+        \end{tikzpicture}
+\label{abce-figure}
+\scaption{Bayes net for \exref{13.ABCE}.}
+\end{figure}
+
+\begin{exercise}{ABCE}
+Label the blank nodes in the Bayes net of \sfigref{abce-figure} with the variables $\{A, B, C, E\}$ such that the following independence assertions are true:
+	\begin{itemize}
+		\item $A$ is conditionally independent of $B$ given $D$, $E$;
+		\item $E$ is conditionally independent of $D$ given $B$;
+		\item $E$ is conditionally independent of $C$ given $A$, $B$;
+		\item $C$ is conditionally independent of $D$ given $A$, $B$;
+	\end{itemize}
+\end{exercise}
+% name=13.ABCE section=13.2
+
+\begin{figure}[ht]
+\figboxnewstretch{.45}{figures/fa10_final_dsep.png}
+\scaption{A Bayes net over the variables $A$ to $G$.}
+\label{dsep-figure}
+\end{figure}
+
+\begin{exercise}{DSEP}
+%Origin: \begin{verbatim}fa10_final_dsep\end{verbatim}
+
+\begin{enumerate}
+\item  Consider the Bayes net in \sfigref{dsep-figure}.
+
+\begin{enumerate}
+\item Given B, what variable(s) is E guaranteed to be independent of?
+\item Given B and F, what variable(s) is G guaranteed to be independent of?
+\end{enumerate}
+
+\item  Now we'd like to formulate d-separation as a search problem. Specifically,
+you're given a variable X and a variable Y, a Bayes net G, and a set of observed
+variables E. You're also given $E^+$, which is the set of variables that are the
+parents or ancestors of evidence variables. Given this information, define a
+search problem that finds Y if X and Y are not d-separated, and does
+not find a goal otherwise. You may find the notation $W \to U \in G$ meaning ``an
+arc from $W$ to $U$ is in the Bayes net'' helpful. Your formulation should
+have a minimal state space.
+
+\item  Give a non-trivial consistent heuristic for this problem.
+\end{enumerate}
+\end{exercise}
+% name=13.DSEP section=13.2
+
+\begin{figure}[ht]
+\figboxnewstretch{.7}{figures/fa11_midterm_basic_net-crop.pdf}
+\scaption{A Bayes net for the mumps, with the variables $I$ (immunity), $R$ (roommate has the mumps), and $M$ (you have the mumps), and its conditional probability tables.}
+\label{mump-figure}
+\end{figure}
+
+\begin{figure}[ht]
+\figboxnewstretch{.4}{figures/fa11_midterm_big_net-crop.pdf}
+\scaption{The Bayes net of \sfigref{mump-figure} extended with the variables $V$ (right vaccine) and $F$ (someone at the party had the mumps).}
+\label{mump-figure-2}
+\end{figure}
+
+\begin{exercise}{MUMP}
+
+%Origin: \begin{verbatim}fa11_midterm_BNs\end{verbatim}
+
+There has been an outbreak of mumps in your college. You feel
+fine, but you're worried that you might already be infected.
+You decide to use Bayes nets to analyze the probability that you've
+contracted the mumps.
+
+You first think about the following two factors:
+\begin{itemize}
+\item You think you have immunity from the mumps ($+i$) due to being vaccinated recently, but the vaccine is not completely effective, so you might not be immune ($-i$).
+\item Your roommate didn't feel well yesterday, and though you aren't sure yet, you suspect they might have the mumps ($+r$).
+\end{itemize}
+Denote these random variables by $I$ and $R$. Let the random variable $M$ take the value $+m$ if you have the mumps, and $-m$ if you do not. You write down the Bayes net in \sfigref{mump-figure} to describe your chances of being sick:
+\begin{enumerate}
+
+\item  Compute the joint distribution $P(I,R,M)$ over $I$, $R$, and $M$, giving all eight of its entries.
+
+\item  What is the marginal probability $P(+m)$ that you have the mumps?
+
+\item Assuming you do have the mumps, you're concerned that your
+  roommate may have the disease as well. What is the probability
+  $P(+r\given +m)$ that your roommate has the mumps given that you
+  have the mumps? Note that you still don't know whether or not you
+  have immunity.
+
+\item You're still not sure if you have enough information about your
+chances of having the mumps, so you decide to include two new
+variables in the Bayes net. Your roommate went to a party over
+the weekend, and there's some chance another person at the party had
+the mumps ($+f$). Furthermore, both you and your roommate were
+vaccinated at a clinic that reported a vaccine mix-up.  Whether or not
+you got the right vaccine ($+v$ or $-v$) has ramifications for both
+your immunity ($I$) and the probability that your roommate has since
+contracted the disease ($R$). Accounting for these, you draw the
+modified Bayes net shown in \sfigref{mump-figure-2}.
+Which of the following statements are \emph{guaranteed} to be true for this Bayes net?
+  \begin{enumerate}
+  \item $V \indep M\given I,\ R$
+  \item $V \indep M\given R$
+  \item $M \indep F\given R$
+  \item $V \indep F$
+  \item $V \indep F\given M$
+  \item $V \indep F\given I$
+\end{enumerate}
+
+\end{enumerate}
+\end{exercise}
+% name=13.MUMP section=13.2
+
+\tikzstyle{invis} = [minimum size=1.3cm]
+\tikzstyle{hid} = [circle, draw, minimum size=1.3cm]
+\tikzstyle{obs} = [circle, draw, fill=lightgray, minimum size=1.3cm]
+\tikzstyle{plate} = [rectangle,inner sep=0.2cm, rounded corners=5mm, draw]
+
+\begin{figure}
+
+\tikzstyle{invis} = [minimum size=1.3cm]
+\tikzstyle{hid} = [circle, draw, minimum size=1.3cm]
+\tikzstyle{obs} = [circle, draw, fill=lightgray, minimum size=1.3cm]
+\tikzstyle{plate} = [rectangle,inner sep=0.2cm, rounded corners=5mm, draw]
+
+\begin{tikzpicture}
+
+\matrix[row sep=1cm,column sep=1cm]{
+&\node (X11) [hid] {$X_{1,1}$};
+&\node (X12) [hid] {$X_{1,2}$};
+&\node (X13) [hid] {$X_{1,3}$};
+\\
+&\node (X21) [hid] {$X_{2,1}$};
+&\node (X22) [hid] {$X_{2,2}$};
+&\node (X23) [hid] {$X_{2,3}$};
+\\
+&\node (X31) [hid] {$X_{3,1}$};
+&\node (X32) [hid] {$X_{3,2}$};
+&\node (X33) [hid] {$X_{3,3}$};
+\\
+};
+\draw [->] (X11) -- (X12);
+\draw [->] (X12) -- (X13);
+\draw [->] (X21) -- (X22);
+\draw [->] (X22) -- (X23);
+\draw [->] (X31) -- (X32);
+\draw [->] (X32) -- (X33);
+\draw [->] (X11) -- (X21);
+\draw [->] (X21) -- (X31);
+\draw [->] (X12) -- (X22);
+\draw [->] (X22) -- (X32);
+\draw [->] (X13) -- (X23);
+\draw [->] (X23) -- (X33);
+
+\end{tikzpicture}
+\scaption{A Bayes net with nine variables arranged in a $3\times 3$ grid.}
+\label{nine-figure}
+\end{figure}
+
+\begin{exercise}{NINE}
+
+%Origin: \begin{verbatim}sp14_final_bayesnets\end{verbatim}
+
+Consider the Bayes net with $9$ variables in \sfigref{nine-figure}.
+
+\begin{enumerate}
+\item Which random variables are independent of $X_{3,1}$?
+\item Which random variables are conditionally independent of $X_{3,1}$ \emph{given} $X_{1,1}$?
+\item Which random variables are conditionally independent of $X_{3,1}$ \emph{given} $X_{1,1}$ and $X_{3,3}$?
+\end{enumerate}
+\end{exercise}
+% name=13.NINE section=13.2
+
+\tikzstyle{invis} = [minimum size=1.3cm]
+\tikzstyle{hid} = [circle, draw, minimum size=.75cm]
+\tikzstyle{plate} = [rectangle,inner sep=0.2cm, draw]
+\tikzstyle{invis} = [minimum size=1.3cm]
+\tikzstyle{hid} = [circle, draw, minimum size=.75cm]
+\tikzstyle{plate} = [rectangle,inner sep=0.2cm, draw]
+
+\begin{figure}
+\tikzstyle{invis} = [minimum size=1.3cm]
+\tikzstyle{hid} = [circle, draw, minimum size=.75cm]
+\tikzstyle{plate} = [rectangle,inner sep=0.2cm, draw]
+
+\begin{tikzpicture}
+\matrix[row sep=1.5cm,column sep=1.5cm]{
+&&
+\node (D) [hid, minimum size=1.3cm] {$D$};
+&
+\\
+\node (A) [hid, minimum size=1.3cm] {$A$};
+&
+\node (B) [hid, minimum size=1.3cm] {$B$};
+&
+\node (C) [hid, minimum size=1.3cm] {$C$};
+&
+\node (E) [hid, minimum size=1.3cm] {$E$};
+\\
+&
+\node (F) [hid, minimum size=1.3cm] {$F$};
+&
+\node (G) [hid, minimum size=1.3cm] {$G$};
+&
+\node (H) [hid, minimum size=1.3cm] {$H$};
+\\
+};
+\draw [-] (A) -- (B);
+\draw [-] (B) -- (C);
+\draw [-] (C) -- (D);
+\draw [-] (C) -- (E);
+\draw [-] (B) -- (F);
+\draw [-] (F) -- (G);
+\draw [-] (G) -- (H);
+\end{tikzpicture}
+
+\label{edgd-figure-a}
+
+\scaption{Figure (a) for \exref{13.EDGD}.}
+\end{figure}
+
+\begin{figure}
+\tikzstyle{invis} = [minimum size=1.3cm]
+\tikzstyle{hid} = [circle, draw, minimum size=.75cm]
+\tikzstyle{plate} = [rectangle,inner sep=0.2cm, draw]
+
+\begin{tikzpicture}
+\matrix[row sep=1.5cm,column sep=1.5cm]{
+&&
+\node (D) [hid, minimum size=1.3cm] {$D$};
+&
+\\
+\node (A) [hid, minimum size=1.3cm] {$A$};
+&
+\node (B) [hid, minimum size=1.3cm] {$B$};
+&
+\node (C) [hid, minimum size=1.3cm] {$C$};
+&
+\node (E) [hid, minimum size=1.3cm] {$E$};
+\\
+&
+\node (F) [hid, minimum size=1.3cm] {$F$};
+&
+\node (G) [hid, minimum size=1.3cm] {$G$};
+&
+\\
+};
+\draw [-] (B) -- (C);
+\draw [-] (C) -- (D);
+\draw [-] (C) -- (E);
+\draw [-] (B) -- (F);
+\draw [-] (F) -- (G);
+\draw [-] (G) -- (C);
+\end{tikzpicture}
+
+\label{edgd-figure-b}
+
+\scaption{Figure (b) for \exref{13.EDGD}.}
+\end{figure}
+
+\begin{exercise}{EDGD}
+
+%Origin: \begin{verbatim}sp14_final_bayes_csp\end{verbatim}
+
+For the Bayes net structures in \sfigref{edgd-figure-a} and \sfigref{edgd-figure-b} that are
+  missing a direction on their edges, assign a direction to each edge
+  such that the Bayes net structure implies the stated
+  conditional independences and does not imply the conditional independences stated not to hold.
+
+\begin{enumerate}
+\item
+\textbf{Constraints:}
+\begin{itemize}
+\item $D \indep G$
+\item not $D \indep A$
+\item $D \indep E$
+\item $H \indep F$
+\end{itemize}
+
+\item \textbf{Constraints:}
+\begin{itemize}
+\item $D \indep F$
+\item not $D \indep G$
+\item $D \indep E$
+\item Bayes net has no directed cycles
+\end{itemize}
+
+\end{enumerate}
+\end{exercise}
+% name=13.EDGD section=13.2
+
+\begin{figure}[tbph]
+\figboxnewstretch{.9}{figures/su14_final_prob_bayes.pdf}
+\scaption{A Bayesian network for \exref{13.PABC}.}
+\label{pabc-figure}
+\end{figure}
+
+\begin{exercise}{PABC}
+
+%Origin: \begin{verbatim}su14_final_probability\end{verbatim}
+
+In which of the Bayes nets in \sfigref{pabc-figure} does the equation $P(A, B) P(C) = P(A) P(B, C)$  {\em necessarily} hold?
+
+\end{exercise}
+% name=13.PABC section=13.2
+
+\begin{figure}
+
+\begin{minipage}[t]{.17\linewidth}
+    \centering
+    \begin{tikzpicture}
+        [every node/.style={circle,draw}]
+        \node (A) at (-0.75, 1.3)    {A};
+        \node (B) at (0.75, 1.3)      {B};
+        \node (C) at (0, 0)      {C};
+        \foreach \from/\to in {}
+            \draw[->,thick] (\from) -- (\to);
+    \end{tikzpicture}\\
+    $\mathbf{G_1}$
+    \vspace{1em}
+\end{minipage}
+\begin{minipage}[t]{.17\linewidth}
+    \centering
+    \begin{tikzpicture}
+        [every node/.style={circle,draw}]
+        \node (A) at (-0.75, 1.3)    {A};
+        \node (B) at (0.75, 1.3)      {B};
+        \node (C) at (0, 0)      {C};
+        \foreach \from/\to in {A/B}
+            \draw[->,thick] (\from) -- (\to);
+    \end{tikzpicture}\\
+    $\mathbf{G_2}$
+    \vspace{1em}
+\end{minipage}
+\begin{minipage}[t]{.17\linewidth}
+    \centering
+    \begin{tikzpicture}
+        [every node/.style={circle,draw}]
+        \node (A) at (-0.75, 1.3)    {A};
+        \node (B) at (0.75, 1.3)      {B};
+        \node (C) at (0, 0)      {C};
+        \foreach \from/\to in {B/C}
+            \draw[->,thick] (\from) -- (\to);
+    \end{tikzpicture}\\
+    $\mathbf{G_3}$
+    \vspace{1em}
+\end{minipage}
+\begin{minipage}[t]{.17\linewidth}
+    \centering
+    \begin{tikzpicture}
+        [every node/.style={circle,draw}]
+        \node (A) at (-0.75, 1.3)    {A};
+        \node (B) at (0.75, 1.3)      {B};
+        \node (C) at (0, 0)      {C};
+        \foreach \from/\to in {A/C,B/C}
+            \draw[->,thick] (\from) -- (\to);
+    \end{tikzpicture}\\
+    $\mathbf{G_4}$
+    \vspace{1em}
+\end{minipage}
+\begin{minipage}[t]{.17\linewidth}
+    \centering
+    \begin{tikzpicture}
+        [every node/.style={circle,draw}]
+        \node (A) at (-0.75, 1.3)    {A};
+        \node (B) at (0.75, 1.3)      {B};
+        \node (C) at (0, 0)      {C};
+        \foreach \from/\to in {C/A,C/B}
+            \draw[->,thick] (\from) -- (\to);
+    \end{tikzpicture}\\
+    $\mathbf{G_5}$
+    \vspace{1em}
+\end{minipage}
+
+\begin{minipage}[t]{.17\linewidth}
+    \centering
+    \begin{tikzpicture}
+        [every node/.style={circle,draw}]
+        \node (A) at (-0.75, 1.3)    {A};
+        \node (B) at (0.75, 1.3)      {B};
+        \node (C) at (0, 0)      {C};
+        \foreach \from/\to in {B/A,B/C}
+            \draw[->,thick] (\from) -- (\to);
+    \end{tikzpicture}\\
+    $\mathbf{G_6}$
+    \vspace{1em}
+\end{minipage}
+\begin{minipage}[t]{.17\linewidth}
+    \centering
+    \begin{tikzpicture}
+        [every node/.style={circle,draw}]
+        \node (A) at (-0.75, 1.3)    {A};
+        \node (B) at (0.75, 1.3)      {B};
+        \node (C) at (0, 0)      {C};
+        \foreach \from/\to in {C/A,A/B}
+            \draw[->,thick] (\from) -- (\to);
+    \end{tikzpicture}\\
+    $\mathbf{G_7}$
+    \vspace{1em}
+\end{minipage}
+\begin{minipage}[t]{.17\linewidth}
+    \centering
+    \begin{tikzpicture}
+        [every node/.style={circle,draw}]
+        \node (A) at (-0.75, 1.3)    {A};
+        \node (B) at (0.75, 1.3)      {B};
+        \node (C) at (0, 0)      {C};
+        \foreach \from/\to in {C/B, B/A}
+            \draw[->,thick] (\from) -- (\to);
+    \end{tikzpicture}\\
+    $\mathbf{G_8}$
+    \vspace{1em}
+\end{minipage}
+\begin{minipage}[t]{.17\linewidth}
+    \centering
+    \begin{tikzpicture}
+        [every node/.style={circle,draw}]
+        \node (A) at (-0.75, 1.3)    {A};
+        \node (B) at (0.75, 1.3)      {B};
+        \node (C) at (0, 0)      {C};
+        \foreach \from/\to in {A/B,A/C,B/C}
+            \draw[->,thick] (\from) -- (\to);
+    \end{tikzpicture}\\
+    $\mathbf{G_9}$
+    \vspace{1em}
+\end{minipage}
+\begin{minipage}[t]{.17\linewidth}
+    \centering
+    \begin{tikzpicture}
+        [every node/.style={circle,draw}]
+        \node (A) at (-0.75, 1.3)    {A};
+        \node (B) at (0.75, 1.3)      {B};
+        \node (C) at (0, 0)      {C};
+        \foreach \from/\to in {B/A,C/A,B/C}
+            \draw[->,thick] (\from) -- (\to);
+    \end{tikzpicture}\\
+    $\mathbf{G_{10}}$
+    \vspace{1em}
+\end{minipage}\\
+
+\scaption{Ten Bayes nets for \exref{13.GTEN}.}
+\label{gten-figure}
+\end{figure}
+
+\begin{figure}
+\begin{minipage}[t]{.32\linewidth}
+    \centering
+    \begin{tikzpicture}
+        [every node/.style={circle,draw}]
+        \node (A) at (-0.75, 1.3)    {A};
+        \node (B) at (0.75, 1.3)      {B};
+        \node (C) at (0, 0)      {C};
+        \foreach \from/\to in {C/A}
+            \draw[->,thick] (\from) -- (\to);
+    \end{tikzpicture}\\
+    $\mathbf{B_1}$
+    \vspace{1em}
+\end{minipage}%
+\begin{minipage}[t]{.32\linewidth}
+    \centering
+    \begin{tikzpicture}
+        [every node/.style={circle,draw}]
+        \node (A) at (-0.75, 1.3)    {A};
+        \node (B) at (0.75, 1.3)      {B};
+        \node (C) at (0, 0)      {C};
+        \foreach \from/\to in {A/B,B/C}
+            \draw[->,thick] (\from) -- (\to);
+    \end{tikzpicture}\\
+    $\mathbf{B_2}$
+    \vspace{1em}
+\end{minipage}
+\begin{minipage}[t]{.32\linewidth}
+    \centering
+    \begin{tikzpicture}
+        [every node/.style={circle,draw}]
+        \node (A) at (-0.75, 1.3)    {A};
+        \node (B) at (0.75, 1.3)      {B};
+        \node (C) at (0, 0)      {C};
+        \foreach \from/\to in {A/B,C/B}
+            \draw[->,thick] (\from) -- (\to);
+    \end{tikzpicture}\\
+    $\mathbf{B_3}$
+    \vspace{1em}
+\end{minipage}
+
+\scaption{Three Bayes nets for \exref{13.GTEN}.}
+\label{gten-figure-3}
+\end{figure}
+
+\begin{exercise}{GTEN}
+
+%Origin: \begin{verbatim}sp15_midterm2_bn_representation\end{verbatim}
+
+Assume we are given the ten Bayes nets in \sfigref{gten-figure}, labeled $\mathbf{G_1}$ to $\mathbf{G_{10}}$.
+
+Assume we are also given the three Bayes nets in \sfigref{gten-figure-3}, labeled $\mathbf{B_1}$ to $\mathbf{B_3}$.
+
+\begin{enumerate}
+\item
+   Assume we know that a joint distribution $\mathbf{d_1}$ (over $\mathbf{A,B,C}$) can be
+   represented by Bayes net $\mathbf{B_1}$. Which of $\mathbf{G_{1}}$ through $\mathbf{G_{10}}$ are
+   guaranteed to be able to represent $\mathbf{d_1}$?
+\item
+   Assume we know that a joint distribution $\mathbf{d_2}$ (over $\mathbf{A,B,C}$) can be
+   represented by Bayes net $\mathbf{B_2}$. Which of $\mathbf{G_{1}}$ through $\mathbf{G_{10}}$ are
+   guaranteed to be able to represent $\mathbf{d_2}$?
+\item
+   Assume we know that a joint distribution $\mathbf{d_3}$ (over $\mathbf{A,B,C}$) \emph{\textbf{cannot}} be represented
+   by Bayes net $\mathbf{B_3}$. Which of $\mathbf{G_{1}}$ through $\mathbf{G_{10}}$ are
+   guaranteed to be able to represent $\mathbf{d_3}$?
+
+\item
+   Assume we know that a joint distribution $\mathbf{d_4}$ (over $\mathbf{A,B,C}$) can be represented
+   by Bayes nets $\mathbf{B_1}$, $\mathbf{B_2}$, and $\mathbf{B_3}$. Which of $\mathbf{G_{1}}$ through $\mathbf{G_{10}}$ are
+   guaranteed to be able to represent $\mathbf{d_4}$?
+
+\end{enumerate}
+\end{exercise}
+% name=13.GTEN section=13.2
+
+%%%% 13.3: Exact Inference in Bayesian Networks (18 exercises)
+%%%% =========================================================
+
+\begin{figure}[tbp]
+     \begin{minipage}[c]{0.3\linewidth}
+        \centering
+       \begin{tabular}{|c|c|}
+         \hline
+         \multicolumn{2}{|c|}{$P(E)$}\\
+         \hline
+         $+e$ & 0.4\\
+         \hline
+         $-e$ & 0.6\\
+         \hline
+       \end{tabular}\\
+       \vspace{0.5cm}
+        \begin{tabular}{|c|c|c|c|}
+          \hline
+          \multicolumn{4}{|c|}{$P(S \given  E, M)$}\\
+          \hline
+          $+e$ & $+m$ & $+s$ & 1.0\\
+         \hline
+         $+e$ & $+m$ & $-s$ & 0.0\\
+         \hline
+         $+e$ & $-m$ & $+s$ & 0.8\\
+         \hline
+         $+e$ & $-m$ & $-s$ & 0.2\\
+         \hline
+          $-e$ & $+m$ & $+s$ & 0.3\\
+         \hline
+         $-e$ & $+m$ & $-s$ & 0.7\\
+         \hline
+         $-e$ & $-m$ & $+s$ & 0.1\\
+         \hline
+         $-e$ & $-m$ & $-s$ & 0.9\\
+         \hline
+       \end{tabular}
+      \end{minipage}
+        \begin{minipage}[c]{0.3\linewidth}
+        \centering
+         \includegraphics[width=0.85\linewidth,trim=1in 5in 5in 1in]{figures/fa12_midterm2_bayesnet.pdf}
+       \end{minipage}
+     \begin{minipage}[c]{0.3\linewidth}
+        \centering
+        \begin{tabular}{|c|c|}
+         \hline
+         \multicolumn{2}{|c|}{$P(M)$}\\
+         \hline
+         $+m$ & 0.1\\
+         \hline
+         $-m$ & 0.9\\
+         \hline
+       \end{tabular}\\
+\vspace{0.5cm}
+       \begin{tabular}{|c|c|c|}
+          \hline
+          \multicolumn{3}{|c|}{$P(B\given M)$}\\
+          \hline
+          $+m$ & $+b$ & 1.0 \\
+         \hline
+         $+m$ & $-b$ & 0.0 \\
+         \hline
+          $-m$ & $+b$ & 0.1 \\
+         \hline
+         $-m$ & $-b$ &  0.9 \\
+         \hline
+        \end{tabular}
+      \end{minipage}
+
+\scaption{A Bayes net for the end of the world.}
+\label{doom-figure}
+\end{figure}
+
+\begin{exercise}{DOOM}
+
+%Origin: \begin{verbatim}fa12_midterm2_bayesnet\end{verbatim}
+
+A smell of sulphur ($S$) can be caused either by rotten
+eggs ($E$) or as a sign of the doom brought by the Mayan Apocalypse ($M$). The Mayan
+Apocalypse also causes the oceans to boil ($B$). The
+Bayesian network and corresponding conditional probability tables for this
+situation are shown in \sfigref{doom-figure}.
+\begin{enumerate}
+   \item  Compute the joint probability $P(-e, -s, -m, -b)$.
+   \item  What is the probability that the oceans boil?
+   \item  What is the probability that the Mayan Apocalypse is occurring, given that the oceans are boiling?
+   \item  What is the probability that the Mayan Apocalypse is occurring, given that there is a smell of sulphur, the oceans are boiling, and there are rotten eggs?
+   \item  What is the probability that rotten eggs are present, given that the Mayan Apocalypse is occurring?
+\end{enumerate}
+\end{exercise}
+% name=13.DOOM section=13.3
+
+\begin{figure}[tbp]
+     \begin{minipage}[c]{0.3\linewidth}
+        \centering
+        \begin{tabular}{|c|c|}
+         \hline
+         \multicolumn{2}{|c|}{$\P(G)$}\\
+         \hline
+         $+g$ & 0.1\\
+         \hline
+         $-g$ & 0.9\\
+         \hline
+       \end{tabular}\\
+\vspace{0.5cm}
+       \begin{tabular}{|c|c|c|}
+          \hline
+          \multicolumn{3}{|c|}{$\P(A\given G)$}\\
+          \hline
+          $+g$ & $+a$ & 1.0 \\
+         \hline
+         $+g$ & $-a$ & 0.0 \\
+         \hline
+          $-g$ & $+a$ & 0.1 \\
+         \hline
+         $-g$ & $-a$ &  0.9 \\
+         \hline
+        \end{tabular}
+      \end{minipage}
+        \begin{minipage}[c]{0.3\linewidth}
+        \centering
+         \includegraphics[width=0.75\linewidth]{figures/sp12_midterm2_bayesnet.pdf}
+       \end{minipage}
+     \begin{minipage}[c]{0.3\linewidth}
+        \centering
+       \begin{tabular}{|c|c|}
+         \hline
+         \multicolumn{2}{|c|}{$\P(B)$}\\
+         \hline
+         $+b$ & 0.4\\
+         \hline
+         $-b$ & 0.6\\
+         \hline
+       \end{tabular}\\
+       \vspace{0.5cm}
+        \begin{tabular}{|c|c|c|c|}
+          \hline
+          \multicolumn{4}{|c|}{$\P(S \given  A, B)$}\\
+          \hline
+          $+a$ & $+b$ & $+s$ & 1.0\\
+         \hline
+         $+a$ & $+b$ & $-s$ & 0.0\\
+         \hline
+         $+a$ & $-b$ & $+s$ & 0.9\\
+         \hline
+         $+a$ & $-b$ & $-s$ & 0.1\\
+         \hline
+          $-a$ & $+b$ & $+s$ & 0.8\\
+         \hline
+         $-a$ & $+b$ & $-s$ & 0.2\\
+         \hline
+         $-a$ & $-b$ & $+s$ & 0.1\\
+         \hline
+         $-a$ & $-b$ & $-s$ & 0.9\\
+         \hline
+       \end{tabular}
+      \end{minipage}
+\scaption{A Bayes net for genetic disease.}
+\label{bgen-figure}
+    \end{figure}
+
+\begin{exercise}{BGEN}
+
+%Origin: \begin{verbatim}sp12_midterm2_bayesnet\end{verbatim}
+
+  Suppose that a patient can have a symptom ($S$) that can be caused
+  by two different diseases ($A$ and $B$).   It is
+  known that the variation of gene $G$ plays a big role in the
+  occurrence of disease $A$.    The Bayes net and corresponding
+  conditional probability tables for this situation are in \sfigref{bgen-figure}.
+\begin{enumerate}
+   \item  Compute the joint probability $\P(+g, +a, +b, +s)$.
+   \item  What is the probability that a patient has disease $A$?
+   \item  What is the probability that a patient has disease $A$ given that they have disease $B$?
+   \item  What is the probability that a patient has disease $A$ given that they have symptom $S$ and disease $B$?
+   \item  What is the probability that a patient has the disease-carrying gene variation $G$ given that they have disease $A$?
+   \item  What is the probability that a patient has the disease-carrying gene variation $G$ given that they have disease $B$?
+\end{enumerate}
+\end{exercise}
+% name=13.BGEN section=13.3
+
+\begin{figure}[tbp]
+      \centering
+      \begin{minipage}[c]{0.2\linewidth}
+        \centering
+        \begin{tabular}{|c|c|}
+          \hline
+          \multicolumn{2}{|c|}{$\P (A)$}\\
+          \hline
+          $+a$ & 0.1\\
+          \hline
+          $-a$ & 0.9\\
+          \hline
+        \end{tabular}
+      \end{minipage}
+      \hspace{0.5cm}
+      \begin{minipage}[c]{0.3\linewidth}
+        \centering
+        \includegraphics[width=0.75\linewidth]{figures/fa10_midterm_bayesnet_2.pdf}
+      \end{minipage}
+      \hspace{0.5cm}
+      \begin{minipage}[c]{0.2\linewidth}
+        \centering
+        \begin{tabular}{|c|c|}
+          \hline
+          \multicolumn{2}{|c|}{$\P (B)$}\\
+          \hline
+          $+b$ & 0.5 \\
+          \hline
+          $-b$ & 0.5 \\
+          \hline
+        \end{tabular}
+      \end{minipage}\\
+      \centering
+      \begin{minipage}[c]{0.3\linewidth}
+        \centering
+        \begin{tabular}{|c|c|c|}
+          \hline
+          \multicolumn{3}{|c|}{$\P (T\given A)$}\\
+          \hline
+          $+a$ & $+t$ & 1\\
+          \hline
+          $+a$ & $-t$ & 0\\
+          \hline
+          $-a$ & $+t$ & 0.2\\
+          \hline
+          $-a$ & $-t$ & 0.8\\
+          \hline
+        \end{tabular}
+      \end{minipage}
+      \hspace{0.5cm}
+      \begin{minipage}[c]{0.3\linewidth}
+      \end{minipage}
+      \hspace{0.5cm}
+      \begin{minipage}[c]{0.3\linewidth}
+        \centering
+        \begin{tabular}{|c|c|c|c|}
+          \hline
+          \multicolumn{4}{|c|}{$\P (S\given A,B)$}\\
+          \hline
+          $+a$ & $+b$ & $+s$ & 1 \\
+          \hline
+          $+a$ & $+b$ & $-s$ & 0 \\
+          \hline
+          $+a$ & $-b$ & $+s$ & 0.80\\
+          \hline
+          $+a$ & $-b$ & $-s$ & 0.20\\
+          \hline
+          $-a$ & $+b$ & $+s$ & 1 \\
+          \hline
+          $-a$ & $+b$ & $-s$ & 0 \\
+          \hline
+          $-a$ & $-b$ & $+s$ & 0  \\
+          \hline
+          $-a$ & $-b$ & $-s$ & 1  \\
+          \hline
+        \end{tabular}
+      \end{minipage}\\
+\scaption{A Bayes net with a test for disease.}
+\label{btst-figure}
+   \end{figure}
+
+\begin{figure}[tbp]
+    \centering
+    \includegraphics[width=0.30\linewidth]{figures/fa10_midterm_bayesnet_3.pdf}
+    \scaption{A simple Bayes net.}
+    \label{btst2-figure}
+  \end{figure}
+
+\begin{exercise}{BTST}
+
+%Origin: \begin{verbatim}fa10_midterm_bayesnet\end{verbatim}
+
+Suppose that a patient can have a symptom ($S$) that can be caused by
+two different diseases ($A$ and $B$). Disease $A$ is much rarer, but
+there is a test $T$ that tests for the presence of $A$. The Bayes net
+and corresponding conditional probability tables for this situation
+are shown in \sfigref{btst-figure}.
+    \begin{enumerate}
+    \item  Compute the entry $\P (-a, -t, +b, +s)$ from the joint distribution.
+    \item  What is the probability that a patient has disease $A$ given that they have disease $B$?
+    \item  What is the probability that a patient has disease $A$ given that they have symptom $S$, disease $B$, and test $T$ returns positive?
+    \item  What is the probability that a patient has disease $A$ given that they have symptom $S$ and test $T$ returns positive?
+    \item Suppose that both diseases $A$ and $B$ become more likely as
+      a person ages. Add any necessary variables and/or arcs to the
+      Bayes net to represent this change. For any variables you add,
+      {\em briefly} (one sentence or less) state what they
+      represent. Also, state one independence or conditional
+      independence assertion that is \textit{removed} due to your
+      changes.
+  \item  Based only on the structure of the (new) Bayes net given in \sfigref{btst2-figure}, decide whether the following conditional independence assertions are guaranteed to be true, guaranteed to be false, or cannot be determined by the structure alone.\\
+
+    \begin{enumerate}
+        \item $V \indep W$
+        \item $V \indep W \mid U$
+        \item $V \indep W \mid U,Y$
+        \item $V \indep Z \mid U, X$
+        \item $X \indep Z \mid W$
+    \end{enumerate}
+  \end{enumerate}
+
+\end{exercise}
+% name=13.BTST section=13.3
+
+\begin{figure}[tbph]
+\figboxnewstretch{.8}{figures/sp11_midterm_bayes-net.pdf}
+\scaption{A Bayesian network for \exref{13.BJNT}.}
+\label{bjnt-figure}
+\end{figure}
+
+\begin{exercise}{BJNT}
+
+%Origin: \begin{verbatim}sp11_midterm_prob\end{verbatim}
+
+\begin{enumerate}
+\item Express the joint probability distribution $\pv(A,B,C)$ induced by the Bayes net in \sfigref{bjnt-figure} in terms of the associated conditional probability distributions.\\[8pt]
+Compute the values of the following probabilities:
+
+\item $P(C\eq \J{true})$.
+
+\item $P(A\eq \J{true},B\eq \J{true})$.
+
+\item $P(A\eq \J{true},B\eq \J{true} \given C\eq \J{true})$.
+
+\end{enumerate}
+\end{exercise}
+% name=13.BJNT section=13.3
+
+\begin{figure}[tbph]
+\figboxnewstretch{.8}{figures/sp12_final_bayes-net-representation.pdf}
+\scaption{A Bayesian network for \exref{13.BJTW}.}
+\label{bjtw-figure}
+\end{figure}
+
+\begin{exercise}{BJTW}
+Consider the joint distribution $P(A, B, C, D)$ defined by the Bayes
+net in \sfigref{bjtw-figure}.
+
+\noindent Compute the values of the following quantities:
+ \begin{enumerate}
+   \item $P(A \eq \J{true})$.
+   \item $P(A \eq \J{true}, B\eq \J{false} , C\eq \J{false} , D\eq \J{true} ) $.
+   \item $P(A \eq \J{true} \given B\eq \J{false}, C\eq \J{false}, D\eq \J{true})$.
+ \end{enumerate}
+\end{exercise}
+% name=13.BJTW section=13.3
+
+\begin{figure}[tbph]
+\figboxnewstretch{.8}{figures/fa09_midterm_pacman_tpp_bn.pdf}
+\scaption{A Bayesian network for \exref{13.PACL}.}
+\label{pacl-figure}
+\end{figure}
+
+\begin{figure}[tbph]
+\centering
+\begin{tabular}{|c|c|c|c|l|}
+\hline
+\multicolumn{5}{|c|}{\bf{$\qquad P(M,P,W,B) \qquad$}} \\
+\hline
+$+m$ & $+p$ & $+w$ & $+b$ & 0.0600 \\
+\hline
+$+m$ & $+p$ & $+w$ & $-b$ & 0.0150 \\
+\hline
+$+m$ & $+p$ & $-w$ & $+b$ & 0.0400 \\
+\hline
+$+m$ & $+p$ & $-w$ & $-b$ & 0.0100 \\
+\hline
+$+m$ & $-p$ & $+w$ & $+b$ & 0.0150 \\
+\hline
+$+m$ & $-p$ & $+w$ & $-b$ & 0.0225 \\
+\hline
+$+m$ & $-p$ & $-w$ & $+b$ & 0.1350 \\
+\hline
+$+m$ & $-p$ & $-w$ & $-b$ & 0.2025 \\
+\hline
+\end{tabular}
+
+\scaption{A table for \exref{13.PACL}.}
+\label{pacl-figure-table}
+\end{figure}
+
+\begin{exercise}{PACL}
+
+%Origin: \begin{verbatim}fa09_midterm_probability\end{verbatim}
+
+\noindent PacLabs has just created a new type of mini power pellet that is small enough for Pacman to carry around with him when he's running around mazes.  Unfortunately, these mini-pellets don't guarantee that Pacman will win all his fights with ghosts, and they look just like the regular dots Pacman carries around to snack on.
+\\\\
+\noindent Pacman just ate a snack ($P$), which was either a mini-pellet ($+p$), or a regular dot ($-p$), and is about to get into a fight ($W$), which he can win ($+w$) or lose ($-w$).  Both these variables are unknown, but fortunately, Pacman is a master of probability.  He knows that his bag of snacks has 5 mini-pellets and 15 regular dots.  He also knows that if he ate a mini-pellet, he has a 70\% chance of winning, but if he ate a regular dot, he only has a 20\% chance.
+
+\begin{enumerate}
+
+\item  What is $P(+w)$, the marginal probability that Pacman will win?
+
+\item  Pacman won!  Hooray!  What is the conditional probability $P(+p \given +w)$ that the food he ate was a mini-pellet, given that he won?
+
+\noindent Pacman can make better probability estimates if he takes more information into account.  First, Pacman's breath, $B$, can be bad ($+b$) or fresh ($-b$).  Second, there are two types of ghost ($M$): mean ($+m$) and nice ($-m$).  Pacman has encoded his knowledge about the situation in the Bayes net in \sfigref{pacl-figure}.
+
+\item  What is the probability of the atomic event $(-m, +p, +w, -b)$, where Pacman eats a mini-pellet and has fresh breath before winning a fight against a nice ghost?
+
+\item  Which of the following conditional independence statements are guaranteed to be true by the Bayes net graph structure?
+
+\begin{enumerate}
+\item $W \indep B $
+\item $W \indep B \given  P$
+\item $M \indep P $
+\item $M \indep P \given  W$
+\item $M \indep B $
+\item $M \indep B \given  P$
+\item $M \indep B \given  W$
+
+\end{enumerate}
+
+\noindent For the remainder of this question, use the half of the joint probability table that has been computed for you in \sfigref{pacl-figure-table}.
+
+\item  What is the marginal probability, $P(+m, +b)$ that Pacman encounters a mean ghost and has bad breath?
+
+\item  Pacman observes that he has bad breath and that the ghost he's facing is mean.  What is the conditional probability, $P(+w \given +m, +b)$, that he will win the fight, given his observations?
+
+\item  Pacman's utility is +10 for winning a fight, -5 for losing a fight, and -1 for running away from a fight.  Pacman wants to maximize his expected utility.  Given that he has bad breath and is facing a mean ghost, should he stay and fight, or run away?  Justify your answer numerically!
+
+\end{enumerate}
+
+\end{exercise}
+% name=13.PACL section=13.3
+
+\begin{exercise}{VETF}
+Which of the following are true assertions about the variable elimination algorithm, and which are false?
+\begin{enumerate}
+\item When changing a Bayes net by removing a parent from a variable, the maximum factor size (where size is the number of
+  non-fixed variables involved in the factor) generated during the optimally ordered variable elimination is reduced by
+  at most $1$.
+\item  The ordering of variables in variable elimination affects the maximum factor size generated by at most a factor of   two.
+\item The size of factors generated during variable elimination is upper-bounded by twice the size of the largest
+  conditional probability table in the original Bayes net.
+\item The size of factors generated during variable elimination is the same if we exactly reverse the elimination ordering.
+\item During variable elimination, the ordering of elimination does not affect the final answer.
+\end{enumerate}
+\end{exercise}
+% name=13.VETF section=13.3
+
+\begin{figure}[tbph]
+\figboxnewstretch{.6}{figures/fa12_final_FA12-MT2-Elimination3V3.pdf}
+\scaption{A Bayesian network for \exref{13.ELIM}.}
+\label{elim-figure}
+\end{figure}
+
+\begin{exercise}{ELIM}
+
+%Origin: \begin{verbatim}fa12_final_elimination3\end{verbatim}
+
+Consider the Bayes net in \sfigref{elim-figure} with the query $P(Q\given +e)$.
+
+\begin{enumerate}
+\item Which variables can be ignored when computing the answer to the query?
+\item Prove a general result concerning the irrelevance of variables in computing the posterior distribution of
+  set of query variables given a set of evidence variables.
+\end{enumerate}
+\end{exercise}
+% name=13.ELIM section=13.3
+
+\begin{figure}[tbph]
+\figboxnewstretch{.4}{figures/sp12_midterm2_bayesnet_VE.png}
+\scaption{A Bayesian network for \exref{13.ELMU}.}
+\label{elmu-figure}
+\end{figure}
+
+\begin{exercise}{ELMU}
+
+%Origin: \begin{verbatim}sp12_midterm2_variable_elimination\end{verbatim}
+
+\begin{enumerate}
+\item
+For the Bayes net in \sfigref{elmu-figure}, we are given the query $P(Z \given +y)$.
+All variables are Boolean.  Assume we run variable elimination to compute the answer to this query,
+with the following variable elimination ordering: $U$, $V$, $W$, $T$,
+$X$.
+
+After inserting evidence, we have the following factors to start out
+with:
+\[
+   P(U), P(V), P(W \given  U, V), P(X\given V), P(T\given V), P(+y \given  W, X), P(Z \given  T)\ .
+\]
+When eliminating $U$ we generate a new factor $f_1$ as follows:
+\[
+   f_1(V, W) = \sum_u P(u) P(W \given  u, V)\ .
+\]
+This leaves us with the factors:
+\[
+   P(V), P(X\given V), P(T\given V), P(+y \given  W,X), P(Z\given T), f_1(V, W)\ .
+\]
+Now complete the remaining steps: for each of $V$, $W$, $T$, and $X$, in this order, give the new factor ($f_2$, $f_3$, $f_4$, and $f_5$) generated when it is eliminated, with the expression that defines it, and the factors that remain afterwards.
+
+\item Briefly explain how $P(Z \given +y)$ can be computed from $f_5$.
+
+\item Amongst $f_1, f_2, \ldots, f_5$, which is the largest factor
+generated?  How large is this factor?
+
+\item
+Find a variable elimination ordering for the same query, i.e., for
+$P(Z \given y)$, for which the maximum size
+factor generated along the way is smallest.  Hint: the maximum size
+factor generated in your solution should have only 2 variables, for a size of
+$2^2=4$ entries.
+\end{enumerate}
+\end{exercise}
+% name=13.ELMU section=13.3
+
+\begin{figure}[tbph]
+\figboxnewstretch{.8}{figures/sp12_final_seq}
+\scaption{A Bayesian network for \exref{13.SEQE}.}
+\label{seqe-figure}
+\end{figure}
+
+\begin{exercise}{SEQE}
+
+%Origin: \begin{verbatim}sp12_final_search-ve\end{verbatim}
+
+Consider the sequence of graphs in \sfigref{seqe-figure} and the application of variable elimination to each in order to compute $\pv(X)$. For each, regardless of the elimination
+ordering, the largest factor produced in computing $\pv(X)$ will have a
+table with $2^2$ entries, assuming that all variables are Boolean.
+
+Now draw a sequence of graphs such that, if you used the best elimination
+ordering for each graph, the largest factor table produced in variable
+elimination would have a constant number of entries, but if you used the
+worst elimination ordering for each graph, the number of entries in the
+largest factor table would grow exponentially as you move down the
+sequence.  Provide (i) the sequence of graphs, (ii) the sequence of queries for
+which variable elimination is done, (iii) the best ordering, (iv) the
+worst ordering.
+
+\end{exercise}
+% name=13.SEQE section=13.3
+
+\begin{figure}[tbph]
+\figboxnewstretch{.2}{figures/sp12_final_search-ve-bayes-net.pdf}
+\scaption{A Bayesian network for \exref{13.ELMO}.}
+\label{elmo-figure}
+\end{figure}
+
+\begin{exercise}{ELMO}
+
+%Origin: \begin{verbatim}fa09_final_variable_elimination\end{verbatim}
+%Origin: \begin{verbatim}sp12_final_search-ve\end{verbatim}
+
+In this question, we consider the efficiency of variable elimination as a function of the elimination ordering.
+For any variable, $X$, let $|X|$ denote the size of $X$'s range (the number of values it can take).
+At any stage in the variable elimination process, there will be a set of factors $\mathcal{F} =
+\{F_1, \ldots F_n \}$.  Each factor $F_i$ can be written as
+$P(L_i \given R_i)$, where $L_i$ and $R_i$ are both sets of variables
+(for simplicity, assume that there is no evidence).  For any variable
+$X$, we define $I(X)$ to be the set of indices of factors that
+include $X$: $I(X) = \{i~|~X \in (L_i \cup R_i)\}$.
+
+When eliminating a specific variable, $Y$, we start by joining the
+appropriate factors from $\mathcal{F}$ to create a single joined
+factor, called $\J{join}(Y, \mathcal{F})$.  Note that $\J{join}(Y, \mathcal{F})$ is created \emph{before} performing the elimination
+step, so it still includes $Y$.
+
+\begin{enumerate}
+
+\item  For a given factor, $F$, we use $\J{size}(F)$ to denote the size of the table needed to represent $F$.  Give a precise general expression for $\J{size}(\J{join}(Y, \mathcal{F}))$, using the notation above.
+
+\item Consider a generic Bayes net with variables $X \in V$ that encodes a set of initial factors $\mathcal{F}_0$,
+  where the query is to compute the marginal $\pv(Q)$.  Formulate a standard search problem (as in \chapref{search-chapter}) that determines the optimal
+variable elimination ordering, where cost is measured by the sum of
+the sizes of the tables created during elimination.  Note that for
+this problem we are only concerned with the sum of the sizes of the
+tables created by the \emph{join} step, not the smaller tables that
+are subsequently created by the \emph{eliminate} step.
+(You may also find it helpful to use the notation
+$\J{eliminate}(X, F)$ to denote the result of
+summing over values of a variable $X$ to eliminate $X$ from factor $F$.)
+
+\item Let $W$ be the set of variables remaining to be eliminated and let \(parents(X)\) and \(children(X)\) denote the sets containing all of X's parents/children in the Bayes net.  Which of the following are admissible heuristics for the search problem you defined in part (b)?
+\begin{enumerate}[(i)]
+\item $|W|$
+\item $|\mathcal{F}|$
+\item $\sum_{\text{X} \in W} |\text{X}|$
+\item $\prod_{\text{X} \in W} |\text{X}|$
+\item $\sum_{\text{X} \in W} \left(|\text{X}| \prod_{\text{Y} \in \text{parents(X)}} |\text{Y}| \right)$
+\item $\sum_{\text{X} \in W} \left(|\text{X}| \prod_{\text{Y} \in \text{children(X)}} |\text{Y}| \right)$
+\end{enumerate}
+
+\item  Consider the query $P(D \given  +e, +c)$ on the Bayes net given in \sfigref{elmo-figure}.  Draw the complete search tree for
+finding the optimal elimination order for this problem.  Annotate nodes with states, and annotate costs and actions
+on the edges.  Hint: the start state is $ ( \{ P(A), P(B\given A), P(+c\given B),
+P(D\given B), P(+e\given +c, D) \}, \{ A, B \} )$, and your tree should have five nodes in all.
+What is the optimal plan and what is its cost?
+
+\end{enumerate}
+
+\end{exercise}
+% name=13.ELMO section=13.3
+
+\def\tanb{\textsc{Tanb}}
+\def\nb{\textsc{Nb}}
+
+\begin{figure}[tbph]
+\figboxnewstretch{.4}{figures/sp11_final_tanb.pdf}
+\scaption{A \tanb{} network for \exref{13.TANB}.}
+\label{tanb-figure}
+\end{figure}
+
+\begin{exercise}{TANB}
+
+%Origin: \begin{verbatim}sp11_final_tanb\end{verbatim}
+
+A tree-augmented Naive Bayes model (\tanb) is
+    identical to a Naive Bayes model, except the features are no longer
+    assumed conditionally independent given the class $Y$. Specifically, if
+    $(X_1, X_2, \ldots, X_n)$ are the observable features,
+    a \tanb\ allows $X_1, \ldots, X_n$ to be in a
+    tree-structured Bayes net in addition to having $Y$ as a parent. An example is given in \sfigref{tanb-figure}:
+
+\begin{enumerate}
+\item
+  Suppose we observe no variables as evidence in the \tanb\ above. What
+  is the classification rule for the \tanb? Write the formula in
+  terms of the conditional distributions in the \tanb.
+
+\item
+  Assume we observe all the variables $X_1 = x_1, X_2 = x_2, \ldots, X_6 =
+  x_6$ in the \tanb\ above. Write the classification rule for the
+  \tanb\ in
+  terms of the conditional distributions.
+
+\item
+  Specify an elimination order that is efficient for variable elimination applied to the query $\P(Y \mid X_5
+  = x_5)$ in the \tanb\ above (the query variable $Y$ should not be included in your ordering).  How many
+  variables are in the biggest factor (there may be more than one; if so, list
+  only one of the largest) induced by variable elimination with your ordering?
+  Which variables are they?
+
+\item
+  Specify an elimination order that is efficient for the query $P(X_3 \mid X_5
+  = x_5)$ in the \tanb\ above (including $X_3$ in your ordering).  How many
+  variables are in the biggest factor (there may be more than one; if so, list
+  only one of the largest) induced by variable elimination with your ordering?
+  Which variables are they?
+
+\item
+  Does it make sense to run Gibbs sampling to do inference in a \tanb? In
+  two or fewer sentences, justify your answer.
+
+\end{enumerate}
+\end{exercise}
+% name=13.TANB section=13.3
+
+\begin{exercise}{CHEA}
+
+%Origin: \begin{verbatim}sp10_midterm_cheating\end{verbatim}
+
+  Cheating dealers have become a serious problem at the
+  mini-Blackjack tables.  A mini-Blackjack deck has 3 card types
+  (5,10,11) and an honest dealer is equally
+  likely to deal each of the 3 cards. When a player holds 11, cheating
+  dealers deal a 5 with probability $\frac{1}{4}$, 10 with probability $\frac{1}{2}$, and 11 with probability $\frac{1}{4}$. You estimate that $\frac{4}{5}$
+  of the dealers in your casino are honest ($H\eq \J{true}$) while $\frac{1}{5}$ are
+  cheating ($H\eq \J{false}$).
+
+\begin{enumerate}
+\item
+  You see a dealer deal an 11 to a player holding 11. What
+  is the probability that the dealer is cheating?
+
+\medskip
+
+The casino has decided to install a camera to observe its
+dealers. Cheating dealers are observed doing suspicious things on
+camera ($C\eq \J{true}$) $\frac{4}{5}$ of the time, while honest dealers are observed doing
+suspicious things $\frac{1}{4}$ of the time.
+
+\item
+  Draw a Bayes net with the variables $H$ (honest dealer), $D$ (card
+  dealt to a player holding 11), and $C$ (suspicious behavior on
+  camera). Write the conditional probability tables.
+
+\item List all conditional independence assertions made by your Bayes net.
+
+\item
+  What is the probability that a dealer is honest given that he deals
+  a 10 to a player holding 11 and is observed doing something
+  suspicious?
+
+\medskip
+
+You can either arrest dealers or let them continue working. If you
+arrest a dealer and he turns out to be cheating, you will earn a \$4
+bonus. However, if you arrest the dealer and he turns out to be
+innocent, he will sue you for \$10 (a payoff of $-10$). Allowing the cheater to continue
+working will cost you \$2 (a payoff of $-2$), while allowing an honest dealer to
+continue working will get you \$1. Assume a linear utility function
+$U(x)=x$.
+
+\item
+  You observe a dealer doing something suspicious ($C$) and also
+  observe that he deals a 10 to a player holding 11. Should you arrest
+  the dealer?
+
+\item
+  A private investigator approaches you and offers to investigate the
+  dealer from the previous part. If you hire him, he will tell you
+  with 100\% certainty whether the dealer is cheating or honest, and
+  you can then make a decision about whether to arrest him or not. How
+  much would you be willing to pay for this information?
+
+\end{enumerate}
+\end{exercise}
+% name=13.CHEA section=13.3
+
+\begin{exercise}{VELT}
+Assume we are running variable elimination, and we currently have the following three factors:
+
+\begin{tabular}{|c|c|c|}
+\hline
+$A$ & $B$ & $f_1(A,B)$ \\
+\hline
+$\J{true}$ & $\J{true}$ & 0.1 \\
+$\J{true}$ & $\J{false}$ & 0.5 \\
+$\J{false}$ & $\J{true}$ & 0.2 \\
+$\J{false}$ & $\J{false}$ & 0.5 \\
+\hline
+\end{tabular}
+\begin{tabular}{|c|c|c|c|}
+\hline
+$A$ & $C$ & $D$ & $f_2(A,C,D)$ \\
+\hline
+$\J{true}$ & $\J{true}$ & $\J{true}$ & 0.2 \\
+$\J{true}$ & $\J{true}$ & $\J{false}$ & 0.1 \\
+$\J{true}$ & $\J{false}$ & $\J{true}$ & 0.5 \\
+$\J{true}$ & $\J{false}$ & $\J{false}$ & 0.1 \\
+$\J{false}$ & $\J{true}$ & $\J{true}$ & 0.5 \\
+$\J{false}$ & $\J{true}$ & $\J{false}$ & 0.2 \\
+$\J{false}$ & $\J{false}$ & $\J{true}$ & 0.5 \\
+$\J{false}$ & $\J{false}$ & $\J{false}$ & 0.2 \\
+\hline
+\end{tabular}
+\begin{tabular}{|c|c|c|}
+\hline
+$B$ & $D$ & $f_3(B, D)$ \\
+\hline
+$\J{true}$ & $\J{true}$ & 0.2 \\
+$\J{true}$ & $\J{false}$ & 0.2 \\
+$\J{false}$ & $\J{true}$ & 0.5 \\
+$\J{false}$ & $\J{false}$ & 0.1 \\
+\hline
+\end{tabular}
+
+\noindent The next step in the variable elimination is to eliminate $B$.
+\begin{enumerate}
+\item Which factors will participate in the elimination process
+of $B$?
+
+\item Perform the join over the factors that participate in the elimination
+of $B$.  Your answer should be a table similar to the tables above, it
+is your job to figure out which variables participate and what the
+numerical entries are.
+
+\item Now perform the summation over $B$ for the factor you obtained from the
+join and show the factor that results.
+
+\end{enumerate}
+\end{exercise}
+% name=13.VELT section=13.3
+
+\begin{figure}[tbph]
+\figboxnewstretch{.4}{figures/sp12_final_bayes-net-ve.pdf}
+\scaption{A Bayes network for \exref{13.BPAH}.}
+\label{bpah-figure}
+\end{figure}
+
+\begin{exercise}{BPAH}
+For the Bayes net shown in \sfigref{bpah-figure}, consider the query $P(A | h)$,
+and the variable elimination ordering $B, E, C, F, D$.
+
+\begin{enumerate}
+\item   Before any variable is eliminated, the factors are $P(A)$, $P(B)$, $P(C)$, $P(D|A)$, $P(E|B)$, $P(F|C)$, and $P(h | D, E, F)$.
+Eliminating $B$ generates the factor $f_1(E)$ and leaves the factors $P(A)$, $P(C)$, $P(D|A)$, $P(F|C)$, $P(h | D, E, F)$, and $f_1(E)$.
+For each of the following steps ($E$, $C$, $F$, $D$), give the factor generated and the factors that remain.
+
+\item
+Which is the largest factor generated?   Assuming all variables are
+binary, how many entries does the corresponding table have?
+
+\end{enumerate}
+\end{exercise}
+% name=13.BPAH section=13.3
+
+\begin{figure}[tbph]
+\figboxnewstretch{.5}{figures/fa17_midterm2_bayes_net_lattice}
+\scaption{A Bayes network for \exref{13.LATT}.}
+\label{latt-figure}
+\end{figure}
+
+\begin{exercise}{LATT}
+
+%Origin: \begin{verbatim}fa17_midterm2_bayes_elim\end{verbatim}
+
+Consider doing inference in an $m \times n$ lattice Bayes net, as shown in \sfigref{latt-figure}. The network consists of $mn$ binary variables $V_{i,j}$, and you have observed that $V_{m,n} = +v_{m,n}$.
+
+You wish to calculate $P(V_{1,1}\given +v_{m,n})$ using variable elimination. To maximize computational efficiency, you wish to use a variable elimination ordering for which the size of the largest generated factor is as small as possible.
+
+\begin{enumerate}
+\item
+First consider the special case where $m=4$ and $n=5$. What is the optimal elimination order?
+
+\item
+Now consider the general case (assume $m>2$ and $n>2$). What is the size of the largest factor generated under the most efficient elimination ordering?
+
+\end{enumerate}
+\end{exercise}
+% name=13.LATT section=13.3
+
+\begin{figure}
+
+\begin{minipage}[t]{.3\linewidth}
+    \centering
+    \begin{tikzpicture}
+      [every node/.style={circle,draw}]
+      \node (nA) at (1,3) {A};
+      \node (nB) at (0,2) {B};
+      \node (nC) at (1,2) {C};
+      \node (nD) at (2,2) {D};
+      \node (nE) at (0,1) {E};
+      \node[fill = black!16] (nF) at (1,1) {F};
+      \node (nG) at (2,1) {G};
+      \node (nH) at (1,0) {H};
+      \foreach \from/\to in
+      {nA/nB,nA/nC,nA/nD,nA/nE,nA/nG,
+       nB/nE,nC/nF,nD/nG,
+       nE/nH,nF/nH,nG/nH}
+       \draw[->,thick] (\from) -- (\to);
+    \end{tikzpicture}
+    \\
+    $\mathbf{N}$
+\end{minipage}
+\begin{minipage}[t]{.3\linewidth}
+    \centering
+    \begin{tikzpicture}
+      [every node/.style={circle,draw}]
+      \node (nB) at (0,2) {B};
+      \node (nC) at (1,2) {C};
+      \node (nD) at (2,2) {D};
+      \node (nE) at (0,1) {E};
+      \node[fill = black!16] (nF) at (1,1) {F};
+      \node (nG) at (2,1) {G};
+      \node (nH) at (1,0) {H};
+      \foreach \from/\to in
+      {nB/nE,nC/nF,nD/nG,
+       nE/nH,nF/nH,nG/nH}
+       \draw[->,thick] (\from) -- (\to);
+    \end{tikzpicture}
+    \\
+    $\mathbf{N'}$
+\end{minipage}
+
+    \scaption{Bayes nets for \exref{13.CUTS}.}
+    \label{cuts-figure}
+\end{figure}
+
+\begin{exercise}{CUTS}
+
+%Origin: \begin{verbatim}fa13_final_ve_instantiate\end{verbatim}
+
+\begin{enumerate}
+\item Consider answering $P( H \given +f)$ by variable elimination in the Bayes nets $N$ and $N'$ shown in \sfigref{cuts-figure}, where
+  the elimination order is alphabetical and all variables are binary. How large are the largest factors made
+  during variable elimination for $N$ and $N'$?
+
+\item Borrowing an idea from \term{cutset conditioning} in \chapref{csp-chapter},
+  we may be able to simplify variable elimination in $N$ by instantiating some variables. Let's pick
+  an \term{instantiation set} to pretend to observe, and then do variable
+  elimination with these additional instantiations.
+
+  Consider the original query $P(H \given +f)$, but let $A$ be the instantiation
+  set so $A\eq a$ is observed. Now the query is $H$ with observations $F \eq +f, A \eq a$.
+  \begin{enumerate}
+  \item
+    What is the size of the largest factor made during variable elimination with the $A \eq a$ instantiation?
+  \item
+    Given a Bayes net over $n$ binary variables with $k$ variables chosen for the
+    instantiation set, how many instantiations of the set are there?
+\end{enumerate}
+
+\item Let's answer $P(H \given  +f)$ by variable elimination with the instantiations of $A$.
+\begin{enumerate}
+  \item
+    What quantity does variable elimination for $P(H \given  +f)$ with the $A \eq +a$
+    instantiation compute \textit{without normalization}? That is, what is
+    the last factor made by elimination?
+  \item
+    Let $I_+(H) \eq  F(H,+a,+f)$ and $I_-(H) \eq  F(H,-a,+f)$ be the last factors
+    made by variable elimination with instantiations $A \eq  +a$ and $A \eq  -a$.
+    How do we calculate the desired answer $P(+h \given +f)$?
+\end{enumerate}
+
+\item What is the time complexity of instantiated elimination, expressed in terms of $n$ (the number of variables), $k$ (the instantiation set size), $f$ (the dimension of the largest
+  factor made by elimination without instantiation), and $i$ (the dimension of the largest factor made by elimination with instantiation)?
+
+\end{enumerate}
+\end{exercise}
+% name=13.CUTS section=13.3
+
+\begin{exercise}{WMCX}
+The idea behind weighted model counting (WMC) is to use the machinery of SAT-solvers to perform probabilistic inference.
+As noted in \eqref{enumeration-equation}, the answer to a probabilistic query \(\pv(X\given \e)\eq \alpha \pv(X,\e)\) is obtained by normalizing a sum of joint probabilities
+of the form \(P(x,\e, \y)\) where \(\y\) denotes values of the hidden variables. Because \(X\), \(\E\), and \(\Y\) together constitute
+all the variables in the Bayes net, the probabilities \(P(x,\e, \y)\) for the possible worlds \(x,\e,\y\) are just products of conditional probabilities from the network.
+
+A WMC algorithm is a particular kind of SAT-solver that, given a CNF sentence \(S\) with weights \(W(l)\) associated with each literal \(l\),
+computes the sum of the weights of all satisfying assignments of \(S\), where the weight of an assignment is the product of the weights of its constituent literals.
+
+\begin{enumerate}
+\item Suppose \(S\eq [(A\lor B)\land (\lnot B \lor \lnot C)\land (\lnot B \lor C)]\), \(W(A)\eq W(B)\eq W(C)\eq 0.7\), and \(W(\lnot A)\eq W(\lnot B)\eq W(\lnot C)\eq 0.3\).
+  Show that a WMC solver, given \(S\) and \(W\) as inputs, returns 0.21.
+
+  \item In order to use the WMC algorithm for inference, you will need to develop a translation from a Bayes net model to a weighted CNF representation.
+For the purposes of this exercise, you may assume that all variables in the Bayes net are Boolean, so they can be mapped directly into propositional variables in the CNF sentence.
+In addition, for every variable \(V\) with parents \(\U\), introduce a Boolean variable \(R_{v|\smbf{u}}\) for each possible value \(v\) of \(V\) and every
+combination of values \(\u\) for \(\U\). Now, given a query variable \(X\) and evidence \(\e\), show how to
+define a CNF sentence \(S\) and weights \(W(l)\) such that the WMC solver, given \(S\) and \(W\), returns a number equal to \(P(X\eq true,\e)\).
+Prove that your definition yields the correct answer.
+  \item Implementation project:
+    \begin{enumerate}
+      \item Identify a suitable Bayes net input format from one of the standard Bayes net packages,
+        and find an efficient WMC solver.
+      \item Implement the translation algorithm to convert any given Boolean-variable Bayes net, evidence set, and query into weighted CNF.
+      \item Compare the computation time and memory requirements of exact inference in the Bayes net package versus running the WMC solver, for a range of
+        networks, evidence sets, and queries. Comment on your results.
+    \end{enumerate}
+\end{enumerate}
+\end{exercise}
+% name=13.WMCX section=13.3
+
+%%%% 13.4: Approximate Inference for Bayesian Networks (9 exercises)
+%%%% ===============================================================
+
+\tikzstyle{invis} = [minimum size=1.3cm]
+\tikzstyle{hid} = [circle, draw, minimum size=1.3cm]
+\tikzstyle{obs} = [circle, draw, fill=lightgray, minimum size=1.3cm]
+\tikzstyle{plate} = [rectangle,inner sep=0.2cm, rounded corners=5mm, draw]
+
+\begin{figure}
+
+\tikzstyle{invis} = [minimum size=1.3cm]
+\tikzstyle{hid} = [circle, draw, minimum size=1.3cm]
+\tikzstyle{obs} = [circle, draw, fill=lightgray, minimum size=1.3cm]
+\tikzstyle{plate} = [rectangle,inner sep=0.2cm, rounded corners=5mm, draw]
+
+\begin{tikzpicture}
+\matrix[row sep=1cm,column sep=1cm]{
+\node(A) [hid] {$A$};
+&&
+\node (B) [hid] {$B$};
+&&
+\node (C) [hid] {$C$};
+&&
+\node (D) [hid] {$D$};
+\\
+&
+\node(E) [hid] {$E$};
+&&
+\node (F) [hid] {$F$};
+&&
+\node (G) [hid] {$G$};
+&
+\\
+\node(H) [hid] {$H$};
+&&
+\node (I) [hid] {$I$};
+&&
+\node (J) [hid] {$J$};
+&&
+\node (K) [hid] {$K$};
+\\
+};
+\draw [->] (A) -- (E);
+\draw [->] (A) -- (B);
+\draw [->] (B) -- (C);
+\draw [->] (B) -- (E);
+\draw [->] (B) -- (F);
+\draw [->] (B) -- (I);
+\draw [->] (C) -- (D);
+\draw [->] (C) -- (F);
+\draw [->] (C) -- (G);
+\draw [->] (D) -- (G);
+\draw [->] (D) -- (K);
+\draw [->] (E) -- (H);
+\draw [->] (E) -- (I);
+\draw [->] (F) -- (G);
+\draw [->] (F) -- (I);
+\draw [->] (F) -- (J);
+\draw [->] (G) -- (J);
+\draw [->] (G) -- (K);
+\end{tikzpicture}
+    \scaption{Bayes net for \exref{13.BLNK}.}
+    \label{blnk-figure}
+\end{figure}
+
+\begin{exercise}{BLNK}
+
+%Origin: \begin{verbatim}su15_midterm2_moral-graph\end{verbatim}
+
+In the network in \sfigref{blnk-figure}, identify the Markov blanket of each variable.
+
+\end{exercise}
+% name=13.BLNK section=13.4
+
+\begin{figure}
+
+\begin{center}
+\includegraphics[scale = 0.13]{figures/fa10_final_sampling.png}
+\end{center}
+
+\begin{centering}
+     \begin{minipage}[c]{0.3\linewidth}
+       \centering
+       \begin{tabular}{|c|c|}
+         \hline
+         $X$ & $\P(X)$\\
+         \hline
+         \hline
+         $+x$ & $2/5$\\
+         \hline
+         $-x$ & $3/5$\\
+         \hline
+       \end{tabular}
+     \end{minipage}
+     \begin{minipage}[c]{0.3\linewidth}
+       \centering
+       \begin{tabular}{|c|c|c|}
+         \hline
+         $Y$ & $X$   & $\P(Y \given  X)$\\
+         \hline
+         \hline
+         $+y$ & $+x$ & 2/3 \\
+         \hline
+         $-y$ & $+x$ & 1/3 \\
+         \hline
+         $+y$ & $-x$ & 3/4 \\
+         \hline
+         $-y$ & $-x$ & 1/4 \\
+         \hline
+       \end{tabular}
+     \end{minipage}
+     \centering
+    \begin{minipage}[c]{0.3\linewidth}
+       \centering
+       \begin{tabular}{|c|c|c|}
+         \hline
+         $Z$ & $Y$   & $\P(Z \given  Y)$\\
+         \hline
+         \hline
+         $+z$ & $+y$ & 1/3 \\
+         \hline
+         $-z$ & $+y$ & 2/3 \\
+         \hline
+         $+z$ & $-y$ & 1/5 \\
+         \hline
+         $-z$ & $-y$ & 4/5 \\
+         \hline
+       \end{tabular}
+     \end{minipage}
+   \end{centering}
+  \scaption{Bayes net and distributions for \exref{13.XYZS}.}
+    \label{xyzs-figure}
+\end{figure}
+
+\begin{exercise}{XYZS}
+
+%Origin: \begin{verbatim}fa10_final_sampling\end{verbatim}
+
+Assume the Bayes net, and the corresponding distributions over the variables in the Bayes net from \sfigref{xyzs-figure}.
+
+\begin{enumerate}
+\item  Your task is now to estimate $\P(+y \given  +x, +z)$ using rejection sampling. Below are some samples that have been produced by prior sampling (that is, the rejection stage in rejection sampling hasn't happened yet). Which of the following samples would be rejected by rejection sampling?
+\begin{enumerate}
+\item $+x$, $+y$, $+z$
+\item $-x$, $+y$, $+z$
+\item $-x$, $-y$, $+z$
+\item $+x$, $-y$, $-z$
+\item $+x$, $-y$, $+z$
+\end{enumerate}
+
+\item  Using rejection sampling, give an estimate of $\P(+y \given  +x, +z)$ from the five prior samples, or state why it cannot be computed.
+
+\item  Using the following samples (which were generated using likelihood weighting), estimate \\$\P(+y \given  +x, +z)$ using likelihood weighting, or state why it cannot be computed.
+\begin{enumerate}
+\item $+x$, $+y$, $+z$
+\item $+x$, $-y$, $+z$
+\item $+x$, $+y$, $+z$
+\end{enumerate}
+
+\item  Given a sequence of samples, each specifying a value for all the variables in the network, how can one tell if the sequence {\em could} have been generated by Gibbs sampling?
+
+\end{enumerate}
+\end{exercise}
+% name=13.XYZS section=13.4
+
+\tikzstyle{invis} = [minimum size=1.3cm]
+\tikzstyle{hid} = [circle, draw, minimum size=1.3cm]
+\tikzstyle{obs} = [circle, draw, fill=lightgray, minimum size=1.3cm]
+\tikzstyle{plate} = [rectangle,inner sep=0.2cm, rounded corners=5mm, draw]
+
+\begin{figure}
+
+\tikzstyle{invis} = [minimum size=1.3cm]
+\tikzstyle{hid} = [circle, draw, minimum size=1.3cm]
+\tikzstyle{obs} = [circle, draw, fill=lightgray, minimum size=1.3cm]
+\tikzstyle{plate} = [rectangle,inner sep=0.2cm, rounded corners=5mm, draw]
+
+\begin{tikzpicture}
+\matrix[row sep=1cm,column sep=1cm]{
+\node(A) [hid] {$A$};
+&&
+\node (B) [hid] {$B$};
+&&
+\node (C) [hid] {$C$};
+&&
+\node (D) [hid] {$D$};
+\\
+&
+\node(E) [hid] {$E$};
+&&
+\node (F) [hid] {$F$};
+&&
+\node (G) [hid] {$G$};
+&
+\\
+\node(H) [hid] {$H$};
+&&
+\node (I) [hid] {$I$};
+&&
+\node (J) [hid] {$J$};
+&&
+\node (K) [hid] {$K$};
+\\
+};
+\draw [->] (A) -- (E);
+\draw [->] (B) -- (E);
+\draw [->] (B) -- (F);
+\draw [->] (C) -- (F);
+\draw [->] (C) -- (G);
+\draw [->] (D) -- (G);
+\draw [->] (E) -- (H);
+\draw [->] (E) -- (I);
+\draw [->] (F) -- (I);
+\draw [->] (F) -- (J);
+\draw [->] (G) -- (J);
+\draw [->] (G) -- (K);
+\end{tikzpicture}
+    \scaption{Bayes net for \exref{13.HIJK}}
+    \label{hijk-figure}
+\end{figure}
+
+\begin{exercise}{HIJK}
+
+%Origin: \begin{verbatim}sp14_final_bayesnets\end{verbatim}
+
+We are running Gibbs sampling in the Bayes net shown in \sfigref{hijk-figure} for the query $P(B, C \given +h, +i, +j)$.  The current state is $+a, +b,
++c, +d, +e, +f, +g, +h, +i, +j, +k$.  Write out an expression for the Gibbs sampling distribution
+for each of $A$, $F$, and $K$ in terms of   conditional probabilities available in the network.
+
+\end{exercise}
+% name=13.HIJK section=13.4
+
+\begin{figure}[tbph]
+
+\begin{minipage}{0.3\linewidth}
+\begin{center}
+	\hspace{10mm}
+\includegraphics[width=4cm]{figures/fa11_midterm_sampling_bn}
+\end{center}
+\end{minipage}
+\begin{minipage}{0.3\linewidth}
+\begin{center}
+	\begin{tabular}[t]{|c|c|c|c|c|}
+		\hline
+		S & C & M & N & D \\
+		\hline
+		$-s$ & $+c$ & $+m$ & $-n$ & $+d$ \\
+		$+s$ & $+c$ & $-m$ & $-n$ & $-d$ \\
+		$+s$ & $-c$ & $-m$ & $+n$ & $-d$ \\
+		$+s$ & $+c$ & $+m$ & $-n$ & $+d$ \\
+		$+s$ & $+c$ & $-m$ & $+n$ & $+d$ \\
+		$+s$ & $-c$ & $-m$ & $+n$ & $-d$ \\
+		$+s$ & $-c$ & $-m$ & $-n$ & $-d$ \\
+		$+s$ & $+c$ & $+m$ & $+n$ & $+d$ \\
+		$+s$ & $+c$ & $-m$ & $+n$ & $-d$ \\
+		$-s$ & $-c$ & $-m$ & $-n$ & $-d$ \\
+		\hline
+	\end{tabular}
+\end{center}
+\end{minipage}
+\begin{minipage}{0.3\linewidth}
+\begin{center}
+	\begin{tabular}[t]{|c|c|c|c|c|}
+		\hline
+		S & C & M & N & D \\
+		\hline
+		$-s$ & $+c$ & $+m$ & $+n$ & $-d$ \\
+		\hline
+		$-s$ & $+c$ & $-m$ & $-n$ & $-d$ \\
+		\hline
+		$-s$ & $-c$ & $-m$ & $+n$ & $-d$ \\
+		\hline
+		$-s$ & $+c$ & $+m$ & $+n$ & $-d$ \\
+		\hline
+	\end{tabular}
+\end{center}
+\end{minipage}
+\scaption{The Bayes net for dancing aliens, ten samples drawn by prior sampling (middle), and four samples drawn by likelihood weighting (right).}
+\label{danc-figure-1}
+\end{figure}
+
+\begin{figure}[tbp]
+\begin{center}
+\hspace{1.5cm}
+	\begin{minipage}{0.4\linewidth}
+		\begin{tabular}[t]{c|c|c|c|c}
+			C & M & N & D & P( D $\given $ C , M , N ) \\
+			\hline
+			$+c$ & $+m$ & $+n$ & $+d$ & 0.9 \\
+			$+c$ & $+m$ & $+n$ & $-d$ & 0.1 \\
+			$+c$ & $+m$ & $-n$ & $+d$ & 0.8 \\
+			$+c$ & $+m$ & $-n$ & $-d$ & 0.2 \\
+			$+c$ & $-m$ & $+n$ & $+d$ & 0.8 \\
+			$+c$ & $-m$ & $+n$ & $-d$ & 0.2 \\
+			$+c$ & $-m$ & $-n$ & $+d$ & 0.2 \\
+			$+c$ & $-m$ & $-n$ & $-d$ & 0.8 \\
+			$-c$ & $+m$ & $+n$ & $+d$ & 0.8 \\
+			$-c$ & $+m$ & $+n$ & $-d$ & 0.2 \\
+			$-c$ & $+m$ & $-n$ & $+d$ & 0.5 \\
+			$-c$ & $+m$ & $-n$ & $-d$ & 0.5 \\
+			$-c$ & $-m$ & $+n$ & $+d$ & 0.6 \\
+			$-c$ & $-m$ & $+n$ & $-d$ & 0.4 \\
+			$-c$ & $-m$ & $-n$ & $+d$ & 0.1 \\
+			$-c$ & $-m$ & $-n$ & $-d$ & 0.9 \\
+		\end{tabular}
+	\end{minipage}
+	\begin{minipage}{0.25\linewidth}
+		\begin{tabular}[t]{|c|c|c|}
+			\hline
+			S & M & P( M $\given $ S ) \\
+			\hline
+			$+s$ & $+m$ & 0.8 \\
+			$+s$ & $-m$ & 0.2 \\
+			$-s$ & $+m$ & 0.1 \\
+			$-s$ & $-m$ & 0.9 \\
+			\hline
+		\end{tabular}
+
+		\vspace{1cm}
+		\begin{tabular}[t]{|c|c|c|}
+			\hline
+			S & N & P( N $\given $ S ) \\
+			\hline
+			$+s$ & $+n$ & 0.7 \\
+			$+s$ & $-n$ & 0.3 \\
+			$-s$ & $+n$ & 0.9 \\
+			$-s$ & $-n$ & 0.1 \\
+			\hline
+		\end{tabular}
+	\end{minipage}
+	\begin{minipage}{0.2\linewidth}
+		\begin{tabular}[t]{|c|c|}
+			\hline
+			S & P( S ) \\
+			\hline
+			$+s$ & 0.9 \\
+			$-s$ & 0.1 \\
+			\hline
+		\end{tabular}
+
+		\vspace{1cm}
+		\begin{tabular}[t]{|c|c|}
+			\hline
+			C & P( C ) \\
+			\hline
+			$+c$ & 0.5 \\
+			$-c$ & 0.5 \\
+			\hline
+		\end{tabular}
+	\end{minipage}
+\end{center}
+\scaption{CPTs for dancing aliens.}
+\label{danc-figure}
+\end{figure}
+
+\begin{exercise}{DANC}
+
+%Origin: \begin{verbatim}fa11_midterm_sampling\end{verbatim}
+
+You are an exobiologist, studying the wide range of life in the universe.  You
+are also an avid dancer and have an excellent model of the way species invent
+dancing.  The key variables are:\\
+
+Sound sensing (S): Whether or not a species has the ability to sense
+	sound \\
+Cold climate (C): Whether or not the native planet of the species has
+	cold weather \\
+Music (M): Whether or not the species invented music \\
+Non-verbal communication (N): Whether or not the species has any form of
+	non-verbal communication
+
+You model the relationships between these variables and \textbf{dancing (D)}
+using the Bayes net specified in \sfigref{danc-figure-1}.
+
+You want to know how likely it is for a dancing, sound-sensing species to invent music, according to this Bayes net.  You decide to do inference via sampling.
+You use prior sampling to draw the ten samples in the middle of \sfigref{danc-figure-1}.
+
+\begin{enumerate}
+
+\item  Based on rejection sampling using these samples, what is the answer to your query $P(-m \mid +d, +s)$?
+
+\item While your sampling method has worked fairly well in many cases, for
+rare cases (like species that can't sense sound) your results are less
+accurate as rejection sampling rejects almost all of the data.  You
+decide to use likelihood weighting instead.  The conditional
+probabilities of the Bayes net are listed in \sfigref{danc-figure}.
+You now wish to compute the probability that a species that has no sound-sensing ($-s$) or dancing ($-d$) nonetheless has music ($+m$), using likelihood weighting.  I.e., you want $P(+m \mid -s,-d)$.
+You draw the four samples on the right of \sfigref{danc-figure-1}, using likelihood weighting.  For each of these samples, indicate its weight.
+
+\item  Compute the answer to your query, $P(+m \mid -s,-d)$, using likelihood weighting with these samples.
+
+\end{enumerate}
+
+\end{exercise}
+% name=13.DANC section=13.4
+
+\begin{exercise}{MONY}
+
+%Origin: \begin{verbatim}su14_final_bayes_nets_sampling\end{verbatim}
+
+Alice, Bob, Carol, and Dave are being given some money, but they have to share it in a very particular way:
+  \begin{itemize}
+    \item First, Alice will be given an integer number of dollars $A$, chosen uniformly at random between 1 and 100 (inclusive).
+    \item Then Bob receives from Alice an integer number of dollars $B$, chosen uniformly at random between 1 and $A$ (inclusive).
+    \item Then Carol receives from Bob an integer number of dollars $C$, chosen uniformly at random between 1 and $B$ (inclusive).
+    \item Then Dave receives from Carol an integer number of dollars $D$, chosen uniformly at random between 1 and $C$ (inclusive).
+  \end{itemize}
+
+  \begin{enumerate}
+  \item Draw the Bayes net with variables $A$, $B$, $C$, $D$ that corresponds to this process.
+  \item Write down an exact formula for $P(B\eq b)$, the probability that Bob receives $b$ dollars. (Your answer may contain a summation.)
+    \item Show that $P(A\eq a\given B\eq b)$ is proportional to $1/a$.
+    \item Suppose Dave receives \$5 from Carol. You would like to estimate the probability $P(A>50 \given D\eq 5)$.
+      Your first attempt uses rejection sampling, generating the following samples from the prior:
+\begin{center}
+$(A \eq  52, B \eq  21, C \eq  10, D \eq  5)$\\
+$(A \eq  34, B \eq  21, C \eq  6, D \eq  3)$\\
+$(A \eq  96, B \eq  48, C \eq  12, D \eq  2)$\\
+$(A \eq  13, B \eq  12, C \eq  10, D \eq  1)$\\
+$(A \eq  54, B \eq  12, C \eq  11, D \eq  6)$\\
+$(A \eq  91, B \eq  32, C \eq  31, D \eq  29)$
+\end{center}
+What is the estimated probability for the query based on these samples?
+
+\item
+Your next attempt uses likelihood weighting, generating the following samples:
+\begin{center}
+  $(A \eq  52, B \eq  21, C \eq  10, D \eq  5)$\\
+  $(A \eq  34, B \eq  21, C \eq  4, D \eq  5)$\\
+  $(A \eq  87, B \eq  12, C \eq  10, D \eq  5)$\\
+  $(A \eq  41, B \eq  12, C \eq  5, D \eq  5)$\\
+  $(A \eq  91, B \eq  32, C \eq  4, D \eq  5)$
+\end{center}
+
+Calculate the weights for each sample and find the estimated value for the query.
+
+\end{enumerate}
+\end{exercise}
+% name=13.MONY section=13.4
+
+\begin{figure}[tbp]
+ \includegraphics[width=0.8\textwidth]{figures/su16_midterm2_sampling_bn.png}
+ \scaption{A Bayes net and CPTs for sampling.}
+ \label{smpl-figure}
+\end{figure}
+
+\begin{exercise}{SMPL}
+Consider the Bayes net and corresponding probability tables shown in \sfigref{smpl-figure}.
+
+For each of the two samples $(+r, +e, -w, +m, +f)$ and $(+r, -e, +w, -m, +f)$, give the probability of drawing it with each of the following sampling techniques: prior sampling, rejection sampling, and likelihood weighting. For rejection sampling, we say that a sample has been drawn only if it is not rejected. You may leave your answer in the form of an expression such as $.8 \cdot .4$ without multiplying it out. (Hint: $P(f,m) = .181$)
+\end{exercise}
+% name=13.SMPL section=13.4
+
+\begin{exercise}{RMVY}
+  \exref{13.MRBL} asks you to prove that removing an
+  unobserved variable $Y$ from a Bayes net has no effect on the
+  posterior distribution of any variable $X$ that is outside $Y$'s
+  Markov blanket, provided that every variable in $Y$'s Markov blanket
+  is observed. In this question, we consider the effect of removing $Y$ on
+  inference algorithms that estimate the posterior for $X$ from samples.
+What is the effect of removing \(Y\) on (i) rejection
+  sampling and (ii) likelihood weighting? Consider both correctness and efficiency.
+\end{exercise}
+% name=13.RMVY section=13.4
+
+\begin{figure}[htbp]
+\begin{tabular}{c c c c c}
+\multirow{2}{*}{
+\tikz{
+\node[latent] (A) {$A$};%
+\node[latent, yshift=-2cm] (B) {$B$};%
+\node[latent, xshift=2cm, yshift=-1cm] (C) {$C$};%
+\node[latent, xshift=4cm, yshift=-1cm] (D) {$D$};%
+\edge{A}{C};%
+\edge{B}{C};%
+\edge{C}{D};
+}
+}
+&
+\begin{tabular}{|c |c|}
+\hline
+\multicolumn{2}{|c|}{$P(A)$} \\
+\hline
++a & $0.1$\\
+\hline
+-a & $0.9$\\
+\hline
+\end{tabular}
+&
+\begin{tabular}{|c | c|}
+\hline
+\multicolumn{2}{|c|}{$P(B)$} \\
+\hline
++b & .7 \\
+\hline
+-b & .3 \\
+\hline
+\end{tabular}
+&
+\begin{tabular}{| c | c | c | c |}
+\hline
+\multicolumn{4}{|c|}{$P(C \given  A, B)$}\\
+\hline
++c & +a & +b & .25 \\
+\hline
+-c & +a & +b & .75 \\
+\hline
++c & -a & +b & .6\\
+\hline
+-c & -a & +b & .4\\
+\hline
++c & +a & -b & .5\\
+\hline
+-c & +a & -b & .5\\
+\hline
++c & -a & -b & .2\\
+\hline
+-c & -a & -b & .8\\
+\hline
+\end{tabular}
+&
+\begin{tabular}{| c | c | c |}
+\hline
+\multicolumn{3}{|c|}{$P(D\given C)$}\\
+\hline
++d & +c & .5\\
+\hline
+-d & +c & .5\\
+\hline
++d & -c & .8\\
+\hline
+-d & -c & .2\\
+\hline
+\end{tabular}
+\\
+\end{tabular}
+\scaption{A Bayes net for sampling}
+\label{smp2-figure}
+\end{figure}
+
+\begin{exercise}{SMP2}
+
+%Origin: \begin{verbatim}sp13_midterm2_sampling\end{verbatim}
+
+Assume you are given the Bayes net and the corresponding CPTs shown in \sfigref{smp2-figure}.
+
+\vspace{0.5cm}
+
+\begin{enumerate}
+\item
+Assume we receive evidence that $A\eq +a$. If we were to draw samples using rejection sampling, what is the expected fraction of samples that will be {\bf rejected}?
+
+\item
+Next, assume we observed both $A\eq +a$ and $D\eq +d$. What are the weights for the following samples under likelihood weighting sampling?
+\begin{enumerate}
+\item $(+a, -b, +c, +d)$
+\item $(+a, -b, -c, +d)$
+  \item $(+a, +b, -c, +d)$
+\end{enumerate}
+
+\item
+Given the samples in the previous question, estimate $P(-b \given  +a, +d)$.
+
+\item
+Assume we need to (approximately) answer two different inference
+queries for this graph: $P(C \given  +a)$ and $P(C \given  +d)$.  You are required
+to answer one query using likelihood weighting and one query using
+Gibbs sampling.   Which query would you answer with which algorithm?
+Justify your answer.
+
+\end{enumerate}
+\end{exercise}
+% name=13.SMP2 section=13.4
+
+\begin{figure}[htbp]
+\centerline{\includegraphics[width=3in]{figures/fa14_final_bayesnet.pdf}}
+\scaption{A 3-zigzag Bayes net.}
+\label{zgzg-figure}
+\end{figure}
+
+\begin{exercise}{ZGZG}
+
+%Origin: \begin{verbatim}fa14_final_bn1\end{verbatim}
+
+A $k$-{\em zigzag} network has $k$ Boolean root variables and $k+1$ Boolean leaf variables,
+where root $i$ is connected to leaves $i$ and $i+1$. \sfigref{zgzg-figure} shows an example for $k\eq 3$, where each $D_i$ represents a Boolean disease variable
+and each $S_j$ is a Boolean symptom variable.
+
+\begin{enumerate}
+
+\item  Does having symptom $S_4$ affect the probability of disease $D_1$? Why or why not?
+
+\item  Using only conditional probabilities from the model, express the probability of having symptom $S_1$ but not symptom $S_2$, given disease $D_1$.
+
+\item  Can exact inference in a $k$-zigzag net be done in time $O(k)$? Explain.
+
+\item  Suppose the values of all the symptom variables have been observed, and you would like to do Gibbs sampling on the disease variables (i.e., sample each variable given its Markov blanket).
+What is the largest number of non-evidence variables that have to be considered when sampling any particular disease variable? Explain your answer.
+
+\item  Suppose $k\eq 50$. You would like to run Gibbs sampling for 1 million samples. Is it a good idea to precompute all the sampling distributions,
+so that when generating each individual sample no arithmetic operations are needed? Explain.
+
+\item  A $k$-zigzag++ network is a $k$-zigzag network with two extra variables: one is a root connected to all the leaves
+and one is a leaf to which all the roots are connected. You would like
+to run Gibbs sampling for 1 million samples in a 50-zigzag++
+network. Is it a good idea to precompute all the sampling
+distributions? Explain.
+
+\item  Returning to the $k$-zigzag network, let us assume that in every case the values of all symptom and disease variables are observed. This means that we can consider training a neural net to predict diseases from symptoms
+  directly (rather than using a Bayes net and probabilistic inference), where the symptoms are inputs to the neural net and the diseases are the outputs. The issue is the internal connectivity of the neural net:
+  to which diseases should the symptoms be connected? A neural-net expert opines that we can simply reverse the arrows in the figure, so that
+  $D_1$ is predicted only as a function $f_1(S_1,S_2)$ and so on. (The functions $f_i$ will be learned from data, but their representation and the learning algorithm are not relevant here.)
+  The expert argues that because $D_1$ doesn't affect $S_3$ and $S_4$, they are not needed for predicting $D_1$. Is the expert right? Explain.
+
+\end{enumerate}
+
+\end{exercise}
+% name=13.ZGZG section=13.4
+
+%%%% 13.5: Causal Networks (3 exercises)
+%%%% ===================================
+
+\begin{exercise}{DMND}
+In this problem, we will play economist. Consider four variables, price $(P)$, demand $(Q)$, income  $(I)$,
+and wages $(W)$. More specifically, where $Q$ is the quantity of household demand for a product $A$, $P$ is the unit price of product $A$, $I$ is household income, $W$ is the wage rate for producing product $A$. Assume that income and wages are modeled separately (are independent). This example comes from \citex{Pearl (2000)}{Pearl:2000}.
+\begin{enumerate}
+\item Using your background knowledge of which variables influence each other when changed, express this problem as a causal network. Include terms for unmodeled variables.
+\item Express this problem as a system of structural equations.
+
+\item Suppose we now change the price of the item, we $do(p = x)$. What is the new joint distribution, $P(I, Q, W \given do(p = x))$?
+\end{enumerate}
+
+\end{exercise}
+% name=13.DMND section=13.5
+
+\begin{exercise}{EFCT}
+Prove that if there is no directed path from $X$ to $Y$ in a causal network, then $X$ has no causal effect on $Y$.
+\end{exercise}
+% name=13.EFCT section=13.5
+
+\tikzstyle{hid} = [circle, draw]
+\tikzstyle{obs} = [circle, draw, fill=lightgray]
+
+\begin{figure}[tbp!]
+\tikzstyle{hid} = [circle, draw]%
+\tikzstyle{obs} = [circle, draw, fill=lightgray]%
+
+\begin{minipage}[t]{.3\linewidth}
+    \centering
+    \begin{tikzpicture}
+        [every node/.style={hid}]
+        \node[obs] (X) at (-0.75, 0)    {X};
+        \node (Y) at (0.75, 0)      {Y};
+        \node (Z) at (0, 1.3)      {Z};
+        \foreach \from/\to in {Z/X, Z/Y, X/Y}
+            \draw[->,thick] (\from) -- (\to);
+        \foreach \from/\to in {}
+            \draw[->, dotted] (\from) -- (\to);
+    \end{tikzpicture}\\
+    $\mathbf{D_1}$
+    \vspace{1em}
+\end{minipage}
+\begin{minipage}[t]{.3\linewidth}
+    \centering
+    \begin{tikzpicture}
+        [every node/.style={hid}]
+        \node (U) at (.75, 1.3) {U};
+        \node[obs] (X) at (-0.75, 0) {X};
+        \node (Y) at (0.75, 0) {Y};
+        \node (Z) at (-.75, 1.3) {Z};
+        \foreach \from/\to in {Z/X, X/Y}
+            \draw[->,thick] (\from) -- (\to);
+        \foreach \from/\to in {U/Z, U/Y}
+            \draw[->, dotted] (\from) -- (\to);
+    \end{tikzpicture}\\
+    $\mathbf{D_2}$
+    \vspace{1em}
+\end{minipage}
+\begin{minipage}[t]{.3\linewidth}
+    \centering
+    \begin{tikzpicture}
+        [every node/.style={hid}]
+        \node (Z) at (.75, 1.3) {Z};
+        \node[obs] (X) at (-0.75, 0) {X};
+        \node (Y) at (0.75, 0) {Y};
+        \node (U) at (-.75, 1.3) {U};
+        \foreach \from/\to in {Z/Y, X/Y}
+            \draw[->,thick] (\from) -- (\to);
+        \foreach \from/\to in {U/Z, U/X}
+            \draw[->, dotted] (\from) -- (\to);
+    \end{tikzpicture}\\
+    $\mathbf{D_3}$
+    \vspace{1em}
+\end{minipage}
+
+\begin{minipage}[t]{.3\linewidth}
+    \centering
+    \begin{tikzpicture}
+        [every node/.style={hid}]
+        \node[obs] (X) at (-0.75, 0) {X};
+        \node (A) at (0.75, 0) {A};
+        \node (Z) at (0, 1.3) {Z};
+        \node (Y) at (2.25, 0) {Y};
+        \foreach \from/\to in {Z/X, Z/A, X/A, A/Y}
+            \draw[->,thick] (\from) -- (\to);
+        \foreach \from/\to in {}
+            \draw[->, dotted] (\from) -- (\to);
+    \end{tikzpicture}\\
+    $\mathbf{D_4}$
+    \vspace{1em}
+\end{minipage}
+\begin{minipage}[t]{.3\linewidth}
+    \centering
+    \begin{tikzpicture}
+        [every node/.style={hid}]
+        \node (U) at (.75, 1.3) {U};
+        \node[obs] (X) at (-0.75, 0) {X};
+        \node (A) at (0.75, 0) {A};
+        \node (Z) at (-.75, 1.3) {Z};
+        \node (Y) at (2.25, 0) {Y};
+        \foreach \from/\to in {Z/X, X/A, A/Y}
+            \draw[->,thick] (\from) -- (\to);
+        \foreach \from/\to in {U/Z, U/A}
+            \draw[->, dotted] (\from) -- (\to);
+    \end{tikzpicture}\\
+    $\mathbf{D_5}$
+    \vspace{1em}
+\end{minipage}
+\begin{minipage}[t]{.3\linewidth}
+    \centering
+    \begin{tikzpicture}
+        [every node/.style={hid}]
+        \node (Z) at (.75, 1.3) {Z};
+        \node[obs] (X) at (-0.75, 0) {X};
+        \node (A) at (0.75, 0) {A};
+        \node (U) at (-.75, 1.3) {U};
+        \node (Y) at (2.25, 0) {Y};
+        \foreach \from/\to in {Z/A, X/A, A/Y}
+            \draw[->,thick] (\from) -- (\to);
+        \foreach \from/\to in {U/Z, U/X}
+            \draw[->, dotted] (\from) -- (\to);
+    \end{tikzpicture}\\
+    $\mathbf{D_6}$
+    \vspace{1em}
+\end{minipage}
+
+\begin{minipage}[t]{.3\linewidth}
+    \centering
+    \begin{tikzpicture}
+        [every node/.style={hid}]
+        \node (Z) at (.75, 1.3) {Z};
+        \node[obs] (X) at (-0.75, 0) {X};
+        \node (U2) at (2.25, 1.3) {U'};
+        \node (U1) at (-.75, 1.3) {U};
+        \node (Y) at (2.25, 0) {Y};
+        \foreach \from/\to in {X/Y}
+            \draw[->,thick] (\from) -- (\to);
+        \foreach \from/\to in {U1/Z, U2/Z, U1/X, U2/Y}
+            \draw[->, dotted] (\from) -- (\to);
+    \end{tikzpicture}\\
+    $\mathbf{D_7}$
+    \vspace{1em}
+\end{minipage}
+\begin{minipage}[t]{.3\linewidth}
+    \centering
+    \begin{tikzpicture}
+        [every node/.style={hid}]
+        \node[obs] (X) at (-0.75, 0)    {X};
+        \node (Y) at (0.75, 0)      {Y};
+        \node (Z) at (0, 1.3)      {Z};
+        \foreach \from/\to in {Z/Y, X/Y}
+            \draw[->,thick] (\from) -- (\to);
+        \foreach \from/\to in {}
+            \draw[->, dotted] (\from) -- (\to);
+    \end{tikzpicture}\\
+    $\mathbf{D_8}$
+    \vspace{1em}
+\end{minipage}
+\begin{minipage}[t]{.3\linewidth}
+    \centering
+    \begin{tikzpicture}
+        [every node/.style={hid}]
+        \node[obs] (X) at (-0.75, 0)    {X};
+        \node (Y) at (0.75, 0)      {Y};
+        \node (Z) at (0, 1.3)      {Z};
+        \foreach \from/\to in {Z/X, X/Y}
+            \draw[->,thick] (\from) -- (\to);
+        \foreach \from/\to in {}
+            \draw[->, dotted] (\from) -- (\to);
+    \end{tikzpicture}\\
+    $\mathbf{D_9}$
+    \vspace{1em}
+\end{minipage}
+
+\begin{minipage}[t]{.3\linewidth}
+    \centering
+    \begin{tikzpicture}
+        [every node/.style={hid}]
+        \node (U) at (.75, 1.3) {U};
+        \node[obs] (X) at (-0.75, 0) {X};
+        \node (Y) at (0.75, 0) {Y};
+        \node (Z) at (-.75, 1.3) {Z};
+        \foreach \from/\to in {Z/X, X/Y}
+            \draw[->,thick] (\from) -- (\to);
+        \foreach \from/\to in {U/X, U/Y}
+            \draw[->, dotted] (\from) -- (\to);
+    \end{tikzpicture}\\
+    $\mathbf{D_{10}}$
+    \vspace{1em}
+\end{minipage}
+\begin{minipage}[t]{.3\linewidth}
+    \centering
+    \begin{tikzpicture}
+        [every node/.style={hid}]
+        \node[obs] (X) at (-0.75, 0) {X};
+        \node (Z) at (0.75, 0) {Z};
+        \node (Y) at (2.25, 0) {Y};
+        \foreach \from/\to in {Z/Y, X/Z}
+            \draw[->,thick] (\from) -- (\to);
+        \foreach \from/\to in {}
+            \draw[->, dotted] (\from) -- (\to);
+    \end{tikzpicture}\\
+    $\mathbf{D_{11}}$
+    \vspace{1em}
+\end{minipage}
+\begin{minipage}[t]{.3\linewidth}
+    \centering
+    \begin{tikzpicture}
+        [every node/.style={hid}]
+        \node[obs] (X) at (-0.75, 0) {X};
+        \node (A) at (0.75, 0) {A};
+        \node (Z) at (0.75, -1.3) {Z};
+        \node (Y) at (2.25, 0) {Y};
+        \foreach \from/\to in {A/Z, X/A, A/Y}
+            \draw[->,thick] (\from) -- (\to);
+        \foreach \from/\to in {}
+            \draw[->, dotted] (\from) -- (\to);
+    \end{tikzpicture}\\
+    $\mathbf{D_{12}}$
+    \vspace{1em}
+\end{minipage}
+
+\begin{minipage}[t]{.3\linewidth}
+    \centering
+    \begin{tikzpicture}
+        [every node/.style={hid}]
+        \node[obs] (X) at (-0.75, 0) {X};
+        \node (A) at (0.75, 0) {A};
+        \node (Z) at (0.75, 1.3) {Z};
+        \node (Y) at (2.25, 0) {Y};
+        \foreach \from/\to in {Z/A, X/A, A/Y}
+            \draw[->,thick] (\from) -- (\to);
+        \foreach \from/\to in {}
+            \draw[->, dotted] (\from) -- (\to);
+    \end{tikzpicture}\\
+    $\mathbf{D_{13}}$
+    \vspace{1em}
+\end{minipage}
+\begin{minipage}[t]{.3\linewidth}
+    \centering
+    \begin{tikzpicture}
+        [every node/.style={hid}]
+        \node[obs] (X) at (-0.75, 0)    {X};
+        \node (Y) at (0.75, 0)      {Y};
+        \node (Z) at (0, 1.3)      {Z};
+        \foreach \from/\to in {X/Z, X/Y}
+            \draw[->,thick] (\from) -- (\to);
+        \foreach \from/\to in {}
+            \draw[->, dotted] (\from) -- (\to);
+    \end{tikzpicture}\\
+    $\mathbf{D_{14}}$
+    \vspace{1em}
+\end{minipage}
+\begin{minipage}[t]{.3\linewidth}
+    \centering
+    \begin{tikzpicture}
+        [every node/.style={hid}]
+        \node[obs] (X) at (-0.75, 0) {X};
+        \node (Y) at (2.25, 0) {Y};
+        \node (Z) at (-.75, 1.3) {Z};
+        \node (A) at (.75, 1.3) {A};
+        \node (U) at (2.25, 1.3) {U};
+        \foreach \from/\to in {X/Z, Z/A, X/Y}
+            \draw[->,thick] (\from) -- (\to);
+        \foreach \from/\to in {U/A, U/Y}
+            \draw[->, dotted] (\from) -- (\to);
+    \end{tikzpicture}\\
+    $\mathbf{D_{15}}$
+    \vspace{1em}
+\end{minipage}
+
+\begin{minipage}[t]{.3\linewidth}
+    \centering
+    \begin{tikzpicture}
+        [every node/.style={hid}]
+        \node[obs] (X) at (-0.75, 0) {X};
+        \node (Y) at (0.75, 0) {Y};
+        \node (Z) at (-.75, 1.3) {Z};
+        \node (U) at (.75, 1.3) {U};
+        \foreach \from/\to in {X/Z, X/Y}
+            \draw[->,thick] (\from) -- (\to);
+        \foreach \from/\to in {U/Z, U/Y}
+            \draw[->, dotted] (\from) -- (\to);
+    \end{tikzpicture}\\
+    $\mathbf{D_{16}}$
+    \vspace{1em}
+\end{minipage}
+\begin{minipage}[t]{.3\linewidth}
+    \centering
+    \begin{tikzpicture}
+        [every node/.style={hid}]
+        \node[obs] (X) at (-0.75, 0)    {X};
+        \node (Y) at (0.75, 0)      {Y};
+        \node (Z) at (0, 1.3)      {Z};
+        \foreach \from/\to in {X/Z, Y/Z, X/Y}
+            \draw[->,thick] (\from) -- (\to);
+        \foreach \from/\to in {}
+            \draw[->, dotted] (\from) -- (\to);
+    \end{tikzpicture}\\
+    $\mathbf{D_{17}}$
+    \vspace{1em}
+\end{minipage}
+\begin{minipage}[t]{.3\linewidth}
+    \centering
+    \begin{tikzpicture}
+        [every node/.style={hid}]
+        \node[obs] (X) at (-0.75, 0)    {X};
+        \node (Y) at (0.75, 0)      {Y};
+        \node (Z) at (0, 1.3)      {Z};
+        \foreach \from/\to in {Y/Z, X/Y}
+            \draw[->,thick] (\from) -- (\to);
+        \foreach \from/\to in {}
+            \draw[->, dotted] (\from) -- (\to);
+    \end{tikzpicture}\\
+    $\mathbf{D_{18}}$
+    \vspace{1em}
+\end{minipage}
+
+    \scaption{Causal networks for \exref{13.DOOR}. The grey circled nodes are observed treatments. Unmodeled variables, $U$, are shown to influence others with dotted lines.}
+    \label{door-figure}
+\end{figure}
+
+\begin{exercise}{DOOR}
+
+Scientific inquiry investigates the causal relation of variables; scientists study the effects of interventions. Causal networks provide a framework for such analysis by exactly specifying variables' putative relations. These networks, drawing on the work of \citex{Cinelli et al.\ (2021)}{Cinelli+al:2021}, can show us which treatments (the variable, $X$) we can expect to measure the effect of (on the variable, $Y$) when controlling for others. In particular, we're interested in whether a variable (here, $Z$) would serve as a good, bad, or neutral control over the influence of $X$ on $Y$ in an observational setting (we have not intervened, as in a randomized control trial, to $do(X)$); whether its inclusion in a regression analysis, for example, would reduce bias (close a confounding path; a good control), increase bias (open a confounding path; a bad control), or keep bias the same (neither open nor close a path; a neutral control).
+
+That is, we want to measure the effect of $X$ on $Y$. Thus, in which cases ($\mathbf{D_1}$ through $\mathbf{D_{18}}$) would keeping track of $Z$ as well tell us more (good), less (bad), or nothing (neutral) about their relation? One way to measure this is the back-door criterion: does $Z$ d-separate $X$ from $Y$? (\citex{Pearl (2000)}{Pearl:2000} goes more in depth on the specifics of the back-door criterion.)
+
+\begin{enumerate}
+\item For each of the networks in \sfigref{door-figure}, state whether $Z$ would serve as a good, bad, or neutral control. If a good or bad control state the reason (which confounding path was opened or closed or otherwise).
+\item Now consider the networks in \sfigref{door-figure} in an experimental setting, in which we $do(X)$. Is $Z$ a good, bad, or neutral control? Why?
+\end{enumerate}
+
+\end{exercise}
+% name=13.DOOR section=13.5

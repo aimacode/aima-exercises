@@ -4,15 +4,11 @@ Consider a robot whose operation is described by the following PDDL
 operators:<br>
 
 $$
-Op({Go(x,y)},{At(Robot,x)},{\lnot At(Robot,x) \land At(Robot,y)})
-$$
-
-$$
-Op({Pick(o)},{At(Robot,x)\land At(o,x)},{\lnot At(o,x) \land Holding(o)})
-$$
-
-$$
-Op({Drop(o)},{At(Robot,x)\land Holding(o)},{At(o,x) \land \lnot Holding(o)}
+\begin{array}{l}
+Op(\text{Action: }Go(x,y),\text{Precond: }At(Robot,x),\text{Effect: }\lnot At(Robot,x) \land At(Robot,y))\\
+Op(\text{Action: }Pick(o),\text{Precond: }At(Robot,x)\land At(o,x),\text{Effect: }\lnot At(o,x) \land Holding(o))\\
+Op(\text{Action: }Drop(o),\text{Precond: }At(Robot,x)\land Holding(o),\text{Effect: }At(o,x) \land \lnot Holding(o))
+\end{array}
 $$
 
 1.  The operators allow the robot to hold more than one object. Show how

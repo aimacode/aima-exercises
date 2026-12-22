@@ -1,0 +1,7 @@
+We want to show that any sentence of the form $\forall\,v\;{\alpha}$ entails any universal instantiation of the sentence. The sentence $\forall\,v\;{\alpha}$ asserts that $\alpha$ is true in all possible extended interpretations. For any model specifying the referent of ground term $g$, the truth of $\text{Subst}(\{v/g\},\alpha)$ must be identical to the truth value of some extended interpretation in which $v$ is assigned to an object, and in all such interpretations $\alpha$ is true.
+
+EI states: for any sentence $\alpha$, variable $v$, and constant symbol $k$ that does not appear elsewhere in the knowledge base,
+
+$$\frac{\exists\,v\; \alpha}{\text{Subst}(\{v/k\},\alpha)}\ .$$
+
+If the knowledge base with the original existentially quantified sentence is $KB$ and the result of EI is $KB'$, then we need to prove that $KB$ is satisfiable iff $KB'$ is satisfiable. Forward: if $KB$ is satisfiable, it has a model $M$ for which an extended interpretation assigning $v$ to some object $o$ renders $\alpha$ true. Hence, we can construct a model $M'$ that satisfies $KB'$ by assigning $k$ to refer to $o$; since $k$ does not appear elsewhere, the truth values of all other sentences are unaffected. Backward: if $KB'$ is satisfiable, it has a model $M'$ with an assignment for $k$ to some object $o$. Hence, we can construct a model $M$ that satisfies $KB$ with an extended interpretation assigning $v$ to $o$; since $k$ does not appear elsewhere, removing it from the model leaves the truth values of all other sentences unaffected.

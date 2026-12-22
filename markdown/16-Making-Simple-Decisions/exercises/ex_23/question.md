@@ -22,9 +22,9 @@ estimate is that $c_1$ has a 70% chance of being in good shape.<br>
     fail the test given that the car is in good or bad shape. We have
     the following information:<br>
 
-    $P({pass}(c_1,t_1) | q^+(c_1)) = {0.8}$<br>
+    $P({\mathit{pass}}(c_1,t_1) | q^+(c_1)) = {0.8}$<br>
 
-    $P({pass}(c_1,t_1) | q^-(c_1)) = {0.35}$<br>
+    $P({\mathit{pass}}(c_1,t_1) | q^-(c_1)) = {0.35}$<br>
 
     Use Bayes’ theorem to calculate the probability that the car will pass (or fail) its test and hence the probability that it is in good (or bad) shape given each possible test outcome.<br>
 

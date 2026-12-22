@@ -1,0 +1,7 @@
+**a.** The pure symbols are B and C, and the values assigned are false and true, respectively.
+
+**b.** The pure-symbols heuristic is equivalent to least-constraining-value. Assigning a value to a pure literal can only cause clauses to become true, so it will impose 0 additional constraints on the remaining literals. Notice that a pure symbol (except in a unit clause) can still take on either value, so this is not an MRV choice.
+
+The unit-clauses heuristic is equivalent to minimum-remaining-values. A variable in a unit clause can only be assigned to a single value in a satisfying assignment, otherwise that clause would be false. Thus, there is only 1 remaining value for such literals.
+
+**c.** In the backtracking CSP algorithm in Chapter 6, early termination is triggered whenever the domain for a variable is empty. This is exactly the case when a clause has been reduced to false, so failure-detection is an application of this technique to SAT. Early detection of success is possible in SAT because if *any* literal in a clause is true, the clause is satisfied, and no further assignments to the other variables can unsatisfy it. This is *not* true in general CSPs: a partial assignment may not violate any constraints, but it is never (in general) certain to become a solution because further assignments may violate some constraints. Hence early success detection is not possible in general CSPs.

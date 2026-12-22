@@ -1,0 +1,3 @@
+
+
+Consider an HMM with $T$ timesteps, hidden state variables $X_1, \ldots X_T$, and observed variables $E_1, \ldots E_T$. Let $S$ be the number of possible states for each hidden state variable $X$. We want to compute (with the forward algorithm) or estimate (with particle filtering) $P(X_T \mid E_1=e_1, \ldots E_T=e_T)$. How many particles, in terms of $S$ and $T$, would it take for particle filtering to have the same time complexity as the forward algorithm? You can assume that, in particle filtering, each sampling step can be done in constant time for a single particle (though this is not necessarily the case in reality).

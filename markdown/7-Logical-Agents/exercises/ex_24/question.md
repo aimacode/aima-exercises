@@ -22,11 +22,13 @@ is in DNF.<br>
 4.  Apply the algorithms in (b) and (c) to the following set of
     sentences:<br>
 
-    $A {\Rightarrow} B$<br>
-
-    $B {\Rightarrow} C$<br>
-
-    $C {\Rightarrow} \lnot A$<br>
+    $$
+    \begin{array}{l}
+    A {\:\;{\Rightarrow}\:\;}B \\
+    B {\:\;{\Rightarrow}\:\;}C \\
+    C {\:\;{\Rightarrow}\:\;}\lnot A\ .
+    \end{array}
+    $$
 
 5.  Since the algorithm in (b) is very similar to the algorithm for
     conversion to CNF, and since the algorithm in (c) is much simpler

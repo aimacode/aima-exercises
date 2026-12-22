@@ -1,0 +1,84 @@
+%%%% Exercises of chapter 5 of the 4th edition that the site has from the 3rd edition, with a
+%%%% different text: the questions of the authors' source, without the answers.
+
+\begin{exercise}{TEPZ}%
+Consider the problem of solving two 8-puzzles: there are two 8-puzzle boards, you can make a move on either one, and the goal is to solve both.
+\begin{enumerate}
+\item Give a complete problem formulation.
+\item How large is the reachable state space? Give an exact numerical expression.
+\item Suppose we make the problem adversarial as follows: two players
+take turns moving; a coin is flipped to determine the puzzle on which to make a move in that turn: heads puzzle one; tails puzzle two.
+The winner is the first to solve either puzzle.
+Which algorithm can be used to choose a move in this setting?
+\item In the adversarial problem, will one player eventually win if both play perfectly?
+\end{enumerate}
+\end{exercise}
+% name=5.TEPZ section=5.1 page=5.2
+
+\begin{exercise}{PUEV}%
+Imagine that the problem in \exref{3.ROMF}, in which two friends try to meet up on
+the map of Romania, is modified so that one of the friends
+wants to avoid the other. The problem then becomes a two-player
+\term{pursuit--evasion} game\ntindex{game!pursuit--evasion}. We
+assume now that the players take turns moving.  The game ends only
+when the players are on the same node; the terminal payoff to the
+pursuer is minus the total time taken. (The evader ``wins'' by never
+losing.)  An example is shown in \figref{pursuit-evasion-game-figure}.
+\begin{enumerate}
+\item Copy the game tree and mark the values of the terminal nodes.
+\item Next to each internal node, write the strongest fact you can infer about its value (a number, one or more inequalities such as ``\(\geq 14\)'', or a ``?'').
+\item Beneath each question mark, write the name of the node reached by that branch.
+\item Explain how a bound on the value of the nodes in (c) can be derived from consideration of shortest-path lengths on the map, and derive such bounds for these nodes.
+Remember the cost to get to each leaf as well as the cost to solve it.
+\item Now suppose that the tree as given, with the leaf bounds from (d), is evaluated from left to right.
+Circle those ``?'' nodes that would {\em not} need to be expanded further, given the bounds from part (d), and cross out those that need not be
+considered at all.
+\item Can you prove anything in general about who wins the game on a map that is a tree?
+\end{enumerate}
+\end{exercise}
+% name=5.PUEV section=5.1 page=5.3
+
+\begin{exercise}{GAME}%
+Describe and implement state descriptions, move generators, terminal
+tests, utility functions, and evaluation functions for one or more of
+the following stochastic games: Monopoly, Scrabble, bridge play with a given contract, or Texas hold 'em poker.
+\end{exercise}
+% name=5.GAME section=5.1 page=5.4
+
+\begin{exercise}{GMTR}
+Consider the two-player game described in \figref{line-game4-figure}.
+\begin{enumerate}
+\item Draw the complete game tree, using the following conventions:
+\begin{itemize}
+\item Write each state as \((s_A,s_B)\), where \(s_A\) and \(s_B\) denote the token locations.
+\item Put each terminal state in a square box and write its game value in a circle.
+\item Put {\em loop states} (states that already appear on the path to the root) in double square boxes.
+Since their value is unclear, annotate
+each with a ``?'' in a circle.
+\end{itemize}
+\item Now mark each node with its backed-up minimax value (also in
+a circle). Explain how you handled the ``?'' values and why.
+\item Explain why the standard minimax algorithm would fail on this game tree
+and briefly sketch how you might fix it, drawing on your answer to
+(b). Does your modified algorithm give optimal decisions for all games with loops?
+\item This 4-square game can be generalized to \(n\) squares for any \(n > 2\).
+Prove that \(A\) wins if \(n\) is even and loses if \(n\) is odd.
+\end{enumerate}
+\end{exercise}
+% name=5.GMTR section=5.2 page=5.8
+
+\begin{exercise}{ABPT}%
+Prove that alpha--beta pruning takes time \(O(2^{m/2})\) with optimal
+move ordering, where \(m\) is the maximum depth of the game tree.
+\end{exercise}
+% name=5.ABPT section=5.3 page=5.15
+
+\begin{exercise}{CHET}
+Suppose you have a chess program that can evaluate 5 million nodes
+per second. Decide on a compact representation of a game
+state for storage in a transposition table.  About how many entries can
+you fit in a 32-gigabyte in-memory table? Will that be enough for the three minutes
+of search allocated for one move? Can you estimate how many table lookups can you do in
+the time it would take to do one evaluation?
+\end{exercise}
+% name=5.CHET section=5.3 page=5.16

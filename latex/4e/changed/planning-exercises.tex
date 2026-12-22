@@ -1,0 +1,42 @@
+%%%% Exercises of chapter 11 of the 4th edition that the site has from the 3rd edition, with a
+%%%% different text: the questions of the authors' source, without the answers.
+
+\begin{exercise}{ARST}%
+Given the action schemas and initial state from \figref{airport-pddl-algorithm},
+what are all the applicable concrete instances of \(\J{Fly}(p,\J{from},\J{to})\)
+in the state described by
+\begin{formula}\zt
+ \J{At}(P_{1}, \JFK) \land \J{At}(P_{2}, \SFO) \land \J{Plane}(P_1) \land \J{Plane}(P_2) \\\zt
+ \qquad {} \land \J{Airport}(\JFK) \land \J{Airport}(\SFO)\ ?
+\end{formula}
+\end{exercise}
+% name=11.ARST section=11.1 page=10.3
+
+\begin{exercise}{SUSS}%
+\figref{sussman-anomaly-figure} (\pgref{sussman-anomaly-figure}) shows a blocks-world  problem
+that is known as the \term{Sussman anomaly}.
+The problem was considered
+anomalous because the noninterleaved planners
+of the early 1970s could not solve it.  Write a definition of the
+problem and solve it, either by hand or with a
+planning program.  A noninterleaved planner is a planner that, when
+given two subgoals \(G_{1}\) and \(G_{2}\), produces either a plan for \(G_{1}\)
+concatenated with a plan for \(G_{2}\), or vice versa.  Explain why a
+noninterleaved planner\ntindex{planning!non-interleaved} cannot solve this
+problem.
+\end{exercise}
+% name=11.SUSS section=11.2 page=10.8
+
+\begin{exercise}{HLAU}%
+Suppose that a high-level action has exactly one implementation as a
+sequence of primitive actions.  Give an algorithm for computing its
+preconditions and effects, given the complete refinement hierarchy and
+schemas for the primitive actions.
+\end{exercise}
+% name=11.HLAU section=11.4 page=11.3
+
+\begin{exercise}{HLAP}%
+Write an algorithm that takes an initial state (specified by a set of propositional literals) and a sequence of HLAs (each defined by preconditions and angelic specifications of optimistic and pessimistic reachable sets)
+and computes optimistic and pessimistic descriptions of the reachable set of the sequence.
+\end{exercise}
+% name=11.HLAP section=11.4 page=11.5

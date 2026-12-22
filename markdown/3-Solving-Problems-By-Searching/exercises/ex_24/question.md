@@ -2,6 +2,11 @@
 
 Consider the vacuum-world problem defined in Figure <a class="insideBookFigRef" target="_blank" href="https://aimacode.github.io/aima-exercises/figures/vacuum-world-figure.png">vacuum-world-figure</a>.<br>
 
+<figure class="citedfig" style="text-align:center">
+  <img src="https://aimacode.github.io/aima-exercises/figures/vacuum-world-figure.png" alt="vacuum-world-figure" style="max-width:70%">
+  <figcaption><small>Figure <a class="insideBookFigRef" href="https://aimacode.github.io/aima-exercises/figures/vacuum-world-figure.png">vacuum-world-figure</a></small></figcaption>
+</figure>
+
 1.  Which of the algorithms defined in this chapter would be appropriate
     for this problem? Should the algorithm use tree search or graph
     search?<br>

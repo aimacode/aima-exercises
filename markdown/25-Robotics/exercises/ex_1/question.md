@@ -15,10 +15,10 @@ characterized by the following conditional probabilities:<br>
 
 
 $$\begin{aligned}
-P(z | x_1) = 0.8 \qquad\qquad P(\lnot z | x_1) = 0.2  \\
-P(z | x_2) = 0.4 \qquad\qquad P(\lnot z | x_2) = 0.6  \\
-P(z | x_3) = 0.1 \qquad\qquad P(\lnot z | x_3) = 0.9  \\
-P(z | x_4) = 0.1 \qquad\qquad P(\lnot z | x_4) = 0.9 
+P(z\mid x_1) &= 0.8 \qquad\qquad P(\lnot z\mid x_1)\;\;=\;\;0.2 \\
+P(z\mid x_2) &= 0.4 \qquad\qquad P(\lnot z\mid x_2)\;\;=\;\;0.6 \\
+P(z\mid x_3) &= 0.1 \qquad\qquad P(\lnot z\mid x_3)\;\;=\;\;0.9 \\
+P(z\mid x_4) &= 0.1 \qquad\qquad P(\lnot z\mid x_4)\;\;=\;\;0.9\ .
 \end{aligned}$$
 
 
@@ -38,7 +38,7 @@ probability distribution over $X$.<br>
 2.  The difference between two probability distributions $P$ and $Q$ can
     be measured by the KL divergence, which is defined as
 
-    $${KL}(P,Q) = \sum_i P(x_i)\log\frac{P(x_i)}{Q(x_i)}\ .$$
+    $${\mathit{KL}}(P,Q) = \sum_i P(x_i)\log\frac{P(x_i)}{Q(x_i)}\ .$$
 
     What are
     the KL divergences between the distributions in (a) and the true

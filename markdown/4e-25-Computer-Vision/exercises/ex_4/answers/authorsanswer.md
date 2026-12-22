@@ -1,0 +1,1 @@
+For each scene patch, a smaller lens gathers less light. But the smaller lens has a smaller focal length to achieve the same scene, so the light is concentrated into a smaller area on the sensor. Thus the amount of light per unit area is the same.

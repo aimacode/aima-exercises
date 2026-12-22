@@ -1,0 +1,148 @@
+%%%% Exercises of chapter 6, Constraint Satisfaction Problems, that are new in the 4th edition:
+%%%% the questions of the authors' source, without the answers.
+
+%%%% 6.1: Defining Constraint Satisfaction Problems (1 exercise)
+%%%% ===========================================================
+
+\begin{exercise}{MDBS}
+Mom, Dad, Baby, Student, Teacher, and Guide  are lining up next to each other in six linear spots labeled 1 to 6, one to a spot.  Baby needs to line up between Mom and Dad. Student and Teacher need to be next to each other. Guide needs to be at one end, in spot 1 or 6.
+Formulate this problem as a CSP: list the variables, their
+domains, and the constraints.  Encode unary constraints as a
+constraint rather than pruning the domain.  (No need to solve the problem, just
+provide variables, domains and constraints.)
+\end{exercise}
+% name=6.MDBS section=6.1
+
+%%%% 6.2: Constraint Propagation: Inference in CSPs (3 exercises)
+%%%% ============================================================
+
+\begin{exercise}{XYAC}
+	Consider a CSP with variables $X, Y$ with domains $\{1, 2, 3, 4, 5,
+	6\}$ for $X$ and $\{2, 4, 6\}$ for $Y$, and constraints $X < Y$ and $X
+	+ Y > 8$.   List the values that will remain in the domain of $X$
+	after enforcing arc consistency for the arc $X \rightarrow Y$ (which prunes
+	the domain of $X$, not $Y$).
+\end{exercise}
+% name=6.XYAC section=6.2
+
+\begin{exercise}{CPTF}
+	Are the following statements true or false?
+\begin{enumerate}
+\item  Running forward checking after the assignment of a variable in backtracking search will ensure that every variable is arc consistent with every other variable.
+\item  In a CSP constraint graph, a link (edge) between any two variables implies that those two variables may not take on the same values.
+\item For any particular CSP constraint graph, there exists exactly one minimal cutset.
+\item Two different CSP search algorithms may give different results on the same
+  constraint satisfaction problem.
+\item A CSP can only have unary and binary constraints.
+\item If forward checking eliminates an inconsistent value, enforcing arc consistency would eliminate it as well.
+\item If enforcing arc consistency eliminates an inconsistent value, forward checking would eliminate it as well.
+\item When enforcing arc consistency in a CSP, the set of values which remain when the algorithm terminates depends on the order in which arcs are processed from the queue.
+\end{enumerate}
+\end{exercise}
+% name=6.CPTF section=6.2
+
+\begin{exercise}{FUTO}
+\begin{multicols}{2}
+Futoshiki is a Sudoku-like Japanese logic puzzle that is very simple, but can be quite challenging. You are given an $n$ x $n$ grid, and must place the numbers $1, \ldots n$ in the grid such that every row and column has exactly one of each. Additionally, the assignment must satisfy the inequalities placed between some adjacent squares. The
+inequalities apply only to the two adjacent squares,
+and do not directly constrain other squares in the row or column.\\
+\\
+To the right is an instance of this problem, for size $n=4$. Some of the squares have known values.  \\
+
+\centerline{\includegraphics[width=0.68\columnwidth]{figures/fa15_final_futoshiki.pdf}}
+\end{multicols}
+
+Let's formulate this puzzle as a CSP. We will use $4^2$ variables, one for each cell, with $X_{ij}$ as the variable for the cell in the $i$th row and $j$th column.
+The only unary constraints will be those assigning the known initial values to their respective squares (e.g. $X_{34} = 3$).
+
+\begin{enumerate}
+\item Complete the formulation of the CSP. Describe the domains of the variables, the two unary constraints, and all binary constraints you think are necessary. You can describe the constraints using concise mathematical notation. Do not use general $n$-ary constraints (such as {\em alldiff}).
+
+\item After enforcing unary constraints, consider the binary constraints relating $X_{14}$ and $X_{24}$. Enforce arc consistency on just these constraints and state the resulting domains for the two variables.
+
+\item Suppose we enforced unary constraints and ran arc consistency on this CSP, pruning the domains of all variables as much as possible. After this, what is the maximum possible domain size for any variable? {\em Hint}: consider the least constrained variable(s); you should {\em not} have to run every step of arc consistency to answer this.
+
+\item Suppose we enforced unary constraints and ran arc consistency on the initial CSP in the figure above. What is the maximum possible domain size for a variable adjacent to an inequality?
+
+\item By inspection of column $2$, we find it is necessary that $X_{32}=1$, despite not having found an assignment to any of the other cells in that column. Would running arc consistency find this requirement? Explain why or why not.
+\end{enumerate}
+\end{exercise}
+% name=6.FUTO section=6.2
+
+%%%% 6.3: Backtracking Search for CSPs (1 exercise)
+%%%% ==============================================
+
+\begin{exercise}{ABCT}
+Consider a CSP with three variables: $A$, $B$, and $C$. Each of the three variables can take on one of two values: either $1$ or $2$. There are three constraints: $A \neq B$, $B \neq C$, and $A \neq C$. What values for what variables would be eliminated by enforcing \emph{arc-consistency}? Explain your answer.
+\end{exercise}
+% name=6.ABCT section=6.3
+
+%%%% 6.4: Local Search for CSPs (3 exercises)
+%%%% ========================================
+
+\begin{exercise}{CSLS}
+Suppose we are solving a CSP with local search. The problem has $N$ variables, each of which has a domain with $d$ values (for example, in Sudoku, $N=81$ and $d=9$). We are interested in the successors of any state in the local search: from a given assignment to variables, what other assignments will we consider, from which we will choose the one with the minimal conflicts. Using $O()$ notation, describe the computational complexity in terms of $N$ and $d$ for each of the following approaches to generating successors:
+\begin{enumerate}
+\item Randomly choose a variable, then consider all assignments to that variable.
+\item For the variable with the most conflicts, consider all assignments to it.
+\item Consider all states that differ by the assignment to exactly one variable.
+\item Consider all states that differ by the assignment to one or two variables. (This can be useful to escape from plateaus).
+\end{enumerate}
+\end{exercise}
+% name=6.CSLS section=6.4
+
+\begin{exercise}{RCSP}
+Using a CSP solver program and another program to generate random problem instances of CSPs,
+report on the time to solve the problem as a function of the ratio of the number of constraints to the number of variables.
+\end{exercise}
+% name=6.RCSP section=6.4
+
+\begin{exercise}{BCTA}
+	Ali, Bo, Cleo, and Dallas are picking their entrees at a restaurant. The choices are pasta, quesadillas, risotto, and sushi. They have some strict dietary preferences:
+
+	\begin{itemize}
+		\item Cleo will not order sushi.
+		\item Ali and Bo want to steal each other's food, so they will order different dishes.
+		\item Bo likes carbs, so he will only order pasta or risotto.
+		\item Cleo likes to be unique in her food orders and will not order the same dish as anybody else, with one exception: Ali and Cleo are actually twins, and always order the same dish as each other.
+		\item Dallas really dislikes quesadillas and will not order them.
+	\end{itemize}
+Answer the following questions for this situation:
+\begin{enumerate}
+\item If we formulate this as a CSP with variables $\{A, B, C, D\}$, each with domain $\{P, Q, R, S\}$, what are the constraints?
+\item We will run basic backtracking search to solve this CSP and make sure that every person (variable) is matched with their dream dish (value). We will select unassigned variables in alphabetical order, and we will also iterate over values in alphabetical order. What assignment will backtracking search return?
+\item Now assume that no values have been assigned to the variables and we will run one iteration of forward checking.  What value(s) will be eliminated for which variables if we assign ``pasta'' to Ali?
+\item Now assume we will solve the problem with local search using the min-conflicts algorithm. Assume we start with the initial assignment $\{A=P, B=P, C=P, D=P\}$ and  choose $B$ as the variable to change. How many conflicts does the current value of $B$ pose? What value for $B$ would minimize the number of conflicts?
+\end{enumerate}
+\end{exercise}
+% name=6.BCTA section=6.4
+
+%%%% 6.5: The Structure of Problems (3 exercises)
+%%%% ============================================
+
+\begin{exercise}{CGCS}
+Consider a CSP with a constraint graph consisting of $n$ variables arranged in a circle, where each variable has two constraints, one with each neighbor on either side. Explain how to solve this class of CSPs efficiently, in time $O(n)$.
+\end{exercise}
+% name=6.CGCS section=6.5
+
+\begin{exercise}{BCSP}
+In a general constraint satisfaction problem with $N$ binary-valued variables, what is the
+minimum, and the maximum number of times that backtracking search will backtrack,
+expressed in $O()$ notation (i.e. $O(1), O(N^2)$, etc.).
+\end{exercise}
+% name=6.BCSP section=6.5
+
+\begin{exercise}{SPCS}
+	Suppose you have a state-space search problem defined by the usual components:
+	\begin{itemize}
+	\item a set of states $s$;
+	\item an initial state $s_0$;
+	\item a set of actions $A$ including the $NoOp$ action that has no effect;
+	\item a transition model $Result(s, a)$;
+	\item a set of goal states $G$.
+	\end{itemize}
+	Unfortunately, you have no search algorithms! All you have is a CSP solver.
+	How could you reformulate this as a CSP? You may assume that you  are given the
+	maximum number of steps, $T$ that any plan can have. Make sure that your formulation makes it easy to see what the plan is.
+\end{exercise}
+% name=6.SPCS section=6.5

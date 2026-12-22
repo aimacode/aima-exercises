@@ -30,5 +30,5 @@ consistent vocabulary (which you must define):<br>
     can fool all of the people some of the time, but they can’t fool all
     of the people all of the time.<br>
 
-11. All Greeks speak the same language. (Use ${Speaks}(x,l)$ to mean
+11. All Greeks speak the same language. (Use ${\mathit{Speaks}}(x,l)$ to mean
     that person $x$ speaks language $l$.)<br>

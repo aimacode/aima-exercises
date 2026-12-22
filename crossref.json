@@ -3,6 +3,8 @@ layout: null
 ---
 {
     "paperRef":[
+      {"label": "Carter+al:2020", "value": "Carter, B., Jain, S., Mueller, J., and Gifford, D. (2020). Overinterpretation reveals image classification model pathologies. arXiv:2003.08907."},
+      {"label": "DAmour+al:2020", "value": "D'Amour, A., Heller, K., Moldovan, D., et al. (2020). Underspecification presents challenges for credibility in modern machine learning. arXiv:2011.03395."},
       {"label": "Turing:1950", "value": "Turing, A. (1950). Computing machinery and intelligence. Mind, 59, 433–460."},
       {"label": "Berlekamp+al:1982", "value": "Berlekamp, E. R., Conway, J. H., and Guy, R. K. (1982). Winning Ways, For Your Mathematical Plays. Academic Press. (3rd edition bibliography)"},
       {"label": "Amarel:1968", "value": "Amarel, S. (1968). On representations of problems of reasoning about actions. In Michie, D. (Ed.), Machine Intelligence 3, Vol. 3. Elsevier."},
@@ -119,7 +121,11 @@ layout: null
       {"label": "passive-rl-section", "value": "22.2"},
       {"label": "map-coloring-section", "value": "6.1.1"},
       {"label": "basic-networks-section", "value": "21.1"},
-      {"label": "back-propagation-section", "value": "21.4.1"}
+      {"label": "back-propagation-section", "value": "21.4.1"},
+      {"label": "hmm-section", "value": "14.3"},
+      {"label": "mcts-section", "value": "5.4"},
+      {"label": "off-switch-section", "value": "16.7.2"},
+      {"label": "autonomous-weapons-section", "value": "27.3.1"}
     ],
     "exerciseRef":[
       {"label": "vacuum-start-exercise", "value": "2.11", "link": "{{site.baseurl}}/agents-exercises/ex_11"},
@@ -310,7 +316,54 @@ layout: null
       {"label": "subsumption-exercise", "value": "25.11", "link": "{{site.baseurl}}/robotics-exercises/ex_11"},
       {"label": "human-robot-exercise", "value": "25.12", "link": "{{site.baseurl}}/robotics-exercises/ex_12"},
       {"label": "brain-prosthesis-exercise", "value": "26.5", "link": "{{site.baseurl}}/philosophy-exercises/ex_5"},
-      {"label": "assessment-exercise", "value": "16.11", "link": "{{site.baseurl}}/decision-theory-exercises/ex_11"}
+      {"label": "assessment-exercise", "value": "16.11", "link": "{{site.baseurl}}/decision-theory-exercises/ex_11"},
+      {"label": "12.FISH", "value": "12.FISH", "link": "{{site.baseurl}}/4e/12/FISH/"},
+      {"label": "13.ABCE", "value": "13.ABCE", "link": "{{site.baseurl}}/4e/13/ABCE/"},
+      {"label": "13.BFSH", "value": "13.BFSH", "link": "{{site.baseurl}}/4e/13/BFSH/"},
+      {"label": "13.BJNT", "value": "13.BJNT", "link": "{{site.baseurl}}/4e/13/BJNT/"},
+      {"label": "13.BJTW", "value": "13.BJTW", "link": "{{site.baseurl}}/4e/13/BJTW/"},
+      {"label": "13.BLNK", "value": "13.BLNK", "link": "{{site.baseurl}}/4e/13/BLNK/"},
+      {"label": "13.BNCI", "value": "13.BNCI", "link": "{{site.baseurl}}/4e/13/BNCI/"},
+      {"label": "13.BNNT", "value": "13.BNNT", "link": "{{site.baseurl}}/4e/13/BNNT/"},
+      {"label": "13.BPAH", "value": "13.BPAH", "link": "{{site.baseurl}}/4e/13/BPAH/"},
+      {"label": "13.CDBV", "value": "13.CDBV", "link": "{{site.baseurl}}/4e/13/CDBV/"},
+      {"label": "13.CIBN", "value": "13.CIBN", "link": "{{site.baseurl}}/4e/13/CIBN/"},
+      {"label": "13.CUTS", "value": "13.CUTS", "link": "{{site.baseurl}}/4e/13/CUTS/"},
+      {"label": "13.DANC", "value": "13.DANC", "link": "{{site.baseurl}}/4e/13/DANC/"},
+      {"label": "13.DOOR", "value": "13.DOOR", "link": "{{site.baseurl}}/4e/13/DOOR/"},
+      {"label": "13.EDGD", "value": "13.EDGD", "link": "{{site.baseurl}}/4e/13/EDGD/"},
+      {"label": "13.ELIM", "value": "13.ELIM", "link": "{{site.baseurl}}/4e/13/ELIM/"},
+      {"label": "13.ELMO", "value": "13.ELMO", "link": "{{site.baseurl}}/4e/13/ELMO/"},
+      {"label": "13.ELMU", "value": "13.ELMU", "link": "{{site.baseurl}}/4e/13/ELMU/"},
+      {"label": "13.GTEN", "value": "13.GTEN", "link": "{{site.baseurl}}/4e/13/GTEN/"},
+      {"label": "13.HIJK", "value": "13.HIJK", "link": "{{site.baseurl}}/4e/13/HIJK/"},
+      {"label": "13.LATT", "value": "13.LATT", "link": "{{site.baseurl}}/4e/13/LATT/"},
+      {"label": "13.MINB", "value": "13.MINB", "link": "{{site.baseurl}}/4e/13/MINB/"},
+      {"label": "13.MRBL", "value": "13.MRBL", "link": "{{site.baseurl}}/4e/13/MRBL/"},
+      {"label": "13.MUMP", "value": "13.MUMP", "link": "{{site.baseurl}}/4e/13/MUMP/"},
+      {"label": "13.PABC", "value": "13.PABC", "link": "{{site.baseurl}}/4e/13/PABC/"},
+      {"label": "13.PACL", "value": "13.PACL", "link": "{{site.baseurl}}/4e/13/PACL/"},
+      {"label": "13.REVB", "value": "13.REVB", "link": "{{site.baseurl}}/4e/13/REVB/"},
+      {"label": "13.RMVE", "value": "13.RMVE", "link": "{{site.baseurl}}/4e/13/RMVE/"},
+      {"label": "13.SEQE", "value": "13.SEQE", "link": "{{site.baseurl}}/4e/13/SEQE/"},
+      {"label": "13.TANB", "value": "13.TANB", "link": "{{site.baseurl}}/4e/13/TANB/"},
+      {"label": "13.TFBN", "value": "13.TFBN", "link": "{{site.baseurl}}/4e/13/TFBN/"},
+      {"label": "13.XYZS", "value": "13.XYZS", "link": "{{site.baseurl}}/4e/13/XYZS/"},
+      {"label": "14.ELEV", "value": "14.ELEV", "link": "{{site.baseurl}}/4e/14/ELEV/"},
+      {"label": "14.PFDP", "value": "14.PFDP", "link": "{{site.baseurl}}/4e/14/PFDP/"},
+      {"label": "14.TRFC", "value": "14.TRFC", "link": "{{site.baseurl}}/4e/14/TRFC/"},
+      {"label": "17.DLR", "value": "17.DLR", "link": "{{site.baseurl}}/4e/17/DLR/"},
+      {"label": "17.GMDP", "value": "17.GMDP", "link": "{{site.baseurl}}/4e/17/GMDP/"},
+      {"label": "13.BATF", "value": "13.BATF", "link": "{{site.baseurl}}/bayes-nets-exercises/ex_16/"},
+      {"label": "13.DCAR", "value": "13.DCAR", "link": "{{site.baseurl}}/bayes-nets-exercises/ex_9/"},
+      {"label": "14.HMMR", "value": "14.HMMR", "link": "{{site.baseurl}}/dbn-exercises/ex_7/"},
+      {"label": "14.ROOM", "value": "14.ROOM", "link": "{{site.baseurl}}/dbn-exercises/ex_8/"},
+      {"label": "16.ASSU", "value": "16.ASSU", "link": "{{site.baseurl}}/decision-theory-exercises/ex_11/"},
+      {"label": "23.TXUN", "value": "23.TXUN", "link": "{{site.baseurl}}/nlp-english-exercises/ex_1/"},
+      {"label": "3.ROMF", "value": "3.ROMF", "link": "{{site.baseurl}}/search-exercises/ex_5/"},
+      {"label": "14.SLEP", "value": "14.SLEP", "link": "{{site.baseurl}}/dbn-exercises/ex_15/"},
+      {"label": "19.LLAN", "value": "19.LLAN", "link": "{{site.baseurl}}/concept-learning-exercises/ex_1/"},
+      {"label": "20.BAYC", "value": "20.BAYC", "link": "{{site.baseurl}}/bayesian-learning-exercises/ex_1/"}
     ],
     "insideBookFigRef":[
       {"label": "computer-brain-table", "value": "1.2"},
@@ -365,7 +418,13 @@ layout: null
       {"label": "graph-separation-property-figure", "value": "3.6"},
       {"label": "kernel-machine-figure", "value": "19.22"},
       {"label": "romania-distances-figure", "value": "3.1"},
-      {"label": "network-graph-figure", "value": "21.3"}
+      {"label": "network-graph-figure", "value": "21.3"},
+      {"label": "dbn-examples-figure", "value": "14.13"},
+      {"label": "gittins-figure", "value": "17.13"},
+      {"label": "off-switch-figure", "value": "16.11"},
+      {"label": "tetris-figure", "value": "17.5"},
+      {"label": "vacuum-dbn-figure", "value": "14.20"},
+      {"label": "information-gathering-algorithm", "value": "16.9"}
     ],
     "chapterRef":[
       {"label": "search-chapter", "value": "3"},
@@ -420,7 +479,8 @@ layout: null
       {"label": "nn-output-weight-gradient-equation", "value": "21.4"},
       {"label": "nn-hidden-weight-gradient-equation", "value": "21.5"},
       {"label": "back-prop-incoming-equation", "value": "21.11"},
-      {"label": "back-prop-outgoing-equation", "value": "21.12"}
+      {"label": "back-prop-outgoing-equation", "value": "21.12"},
+      {"label": "enumeration-equation", "value": "12.9"}
     ],
     "insideExerciseFigRef":[
       {"label": "line-game4-figure", "value": "5.17 (3rd edition)", "link": "{{site.baseurl}}/game-playing-exercises/#line-game4-figure"},

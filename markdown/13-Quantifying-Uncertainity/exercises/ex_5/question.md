@@ -13,10 +13,10 @@ exactly one model.<br>
 
 1.  Prove, for the case of $n$ Boolean variables, that any two distinct
     atomic events are mutually exclusive; that is, their conjunction is
-    equivalent to ${false}$.<br>
+    equivalent to ${\mathit{false}}$.<br>
 
 2.  Prove that the disjunction of all possible atomic events is
-    logically equivalent to ${true}$.<br>
+    logically equivalent to ${\mathit{true}}$.<br>
 
 3.  Prove that any proposition is logically equivalent to the
     disjunction of the atomic events that entail its truth.<br>

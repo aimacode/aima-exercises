@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="350" viewBox="0 0 340 350" font-family="Helvetica,Arial,sans-serif" font-size="11">
+<defs><pattern id="h" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="black" stroke-width="1"/></pattern></defs>
+<rect width="340" height="350" fill="white"/>
+<rect x="40" y="40" width="260" height="260" fill="url(#h)" stroke="black"/>
+<rect x="53" y="53" width="234" height="234" fill="white" stroke="black"/>
+<rect x="144" y="144" width="52" height="52" fill="url(#h)" stroke="black"/>
+<text x="170" y="98.5" text-anchor="middle">Feasible region</text>
+<text x="170" y="136.2" text-anchor="middle">Excluded region</text>
+<text x="199.9" y="148">x = y = 2</text>
+<text x="144" y="209" text-anchor="end">x = y = −2</text>
+<text x="284" y="66" text-anchor="end">x = y = 9</text>
+<text x="56" y="282">x = y = −9</text>
+<text x="170" y="318" text-anchor="middle">x (center of A)</text>
+<text x="32" y="170" text-anchor="middle" transform="rotate(-90 32 170)">y (center of B)</text>
+</svg>

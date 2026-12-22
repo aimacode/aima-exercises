@@ -1,0 +1,3 @@
+
+
+Apply an RNN to the task of <b>part of speech tagging</b>. Run a notebook (such as <a href="https://www.kaggle.com/tanyadayanand/pos-tagging-using-rnn">www.kaggle.com/tanyadayanand/pos-tagging-using-rnn</a> or <a href="https://github.com/roemmele/keras-rnn-notebooks/tree/master/pos_tagging">github.com/roemmele/keras-rnn-notebooks/tree/master/pos_tagging</a>), train the model on some tagged sentences, and evaluate it on some test data. Compare the results to a non-recurrent POS tagger, such as <a href="https://librarycarpentry.org/lc-tdm/13-part-of-speech-tagging-text/index.html">librarycarpentry.org/lc-tdm/13-part-of-speech-tagging-text/index.html</a>.)

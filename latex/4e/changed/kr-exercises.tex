@@ -1,0 +1,62 @@
+%%%% Exercises of chapter 10 of the 4th edition that the site has from the 3rd edition, with a
+%%%% different text: the questions of the authors' source, without the answers.
+
+\begin{exercise}{WATR}
+Represent the following seven sentences using and extending
+the representations developed in the chapter:
+\begin{enumerate}
+\item Water is a liquid between 0 and 100 degrees.
+\item Water boils at 100 degrees.
+\item The water in John's water bottle is frozen.
+\item Perrier is a kind of water.
+\item John has Perrier in his water bottle.
+\item All liquids have a freezing point.
+\item A liter of water weighs more than a liter of alcohol.
+\end{enumerate}
+\end{exercise}
+% name=10.WATR section=10.2 page=12.9
+
+\begin{exercise}{DECM}%
+Write definitions for the following:
+\begin{enumerate}
+\item \(\J{ExhaustivePartDecomposition}\)
+\item \(\J{PartPartition}\)
+\item \(\J{PartwiseDisjoint}\)
+\end{enumerate}
+These should be analogous to the definitions for
+\(\J{ExhaustiveDecomposition}\), \(\J{Partition}\), and \(\J{Disjoint}\).
+Is it the case that \(\J{PartPartition}(s,\J{BunchOf}(s))\)?
+If so, prove it; if not, give a counterexample and
+define sufficient conditions under which it does hold.
+\end{exercise}
+% name=10.DECM section=10.2 page=12.10
+
+\begin{exercise}{SMKG}%
+A complete solution to the problem of inexact matches to the buyer's
+description in shopping is very difficult and requires a full array of
+natural language processing and information retrieval techniques. (See
+Chapters~\ref{nlp1-chapter}
+and~\ref{nlp-english-chapter}.)  One small step is to allow the user
+to specify minimum and maximum values for various attributes.
+The buyer must use the following grammar for product descriptions:
+\begin{formula}\zt
+	\bnf{Description} & \bnfeq & \bnf{Category} \bl [\bnf{Connector} \bl \bnf{Modifier}]* \\\zt
+	\bnf{Connector} & \bnfeq & \qt{with} \bnfor \qt{and} \bnfor \qt{,} \\\zt
+	\bnf{Modifier} & \bnfeq & \bnf{Attribute}
+		 \bnfor	 \bnf{Attribute} \bl \bnf{Op} \bl \bnf{Value} \\\zt
+	\bnf{Op} &\zt  \bnfeq &\zt  \qt{=} \bnfor \qt{>} \bnfor \qt{<}
+\end{formula}
+Here, \(\J{Category}\) names a product category, \(\J{Attribute}\) is some feature
+such as ``CPU'' or ``price,'' and \(\J{Value}\) is the target value for the
+attribute.  So the query ``computer with at least a 2.5 GHz CPU for
+under {\DollarSign}500'' must be re-expressed as ``computer with CPU \(>\) 2.5 GHz
+and price \(<\) {\DollarSign}500.''  Implement a shopping agent that accepts
+descriptions in this language.
+\end{exercise}
+% name=10.SMKG section=10.2 page=12.29
+
+\begin{exercise}{FIXD}%
+Define the predicate \(\J{Fixed}\), where \(\J{Fixed}(\J{Location}(x))\) means that
+the location of object \(x\) is fixed over time.
+\end{exercise}
+% name=10.FIXD section=10.3 page=12.19

@@ -21,7 +21,7 @@ clauses in the order given in the KB. Which of the following are true?<br>
 3.  If FC has failed to infer a given literal, then it is not entailed
     by the KB.<br>
 
-4.  BC will return ${true}$ given the query $P(B)$.<br>
+4.  BC will return ${\mathit{true}}$ given the query $P(B)$.<br>
 
-5.  If BC does not return ${true}$ given a query literal, then it is
+5.  If BC does not return ${\mathit{true}}$ given a query literal, then it is
     not entailed by the KB.<br>

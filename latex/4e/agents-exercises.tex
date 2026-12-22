@@ -1,0 +1,94 @@
+%%%% Exercises of chapter 2, Intelligent Agents, that are new in the 4th edition:
+%%%% the questions of the authors' source, without the answers.
+
+%%%% 2.1: Agents and Environments (2 exercises)
+%%%% ==========================================
+
+\begin{exercise}{DFAG}
+  Define in your own words the following terms: agent, environment,
+  sensor, actuator, percept, agent function, agent program.
+\end{exercise}
+% name=2.DFAG section=2.1
+
+\begin{exercise}{AGEX}
+  For each of the following agents, specify the sensors, actuators, and environment: microwave oven, chess program, autonomous supply delivery plane.
+\end{exercise}
+% name=2.AGEX section=2.1
+
+%%%% 2.2: Good Behavior: The Concept of Rationality (1 exercise)
+%%%% ===========================================================
+
+\begin{exercise}{KPER}
+Describe three different task environments in which the performance measure is easy to specify completely and correctly, and three in which it is not.
+\end{exercise}
+% name=2.KPER section=2.2
+
+%%%% 2.3: The Nature of Environments (1 exercise)
+%%%% ============================================
+
+\begin{exercise}{ENVP}
+For each of the following task environment properties, rank the
+example task environments from most to least according to how well
+the environment satisfies the property. Lay out any assumptions you
+make to reach your conclusions.
+\begin{enumerate}
+  \item {\em Fully Observable}: driving; document classification;
+    tutoring a high-school student in calculus; skin cancer diagnosis from images.
+
+\item {\em Continuous}: driving; spoken conversation; written
+  conversation; climate engineering by stratospheric aerosol injection.
+
+\item {\em Stochastic}: driving; sudoku; poker; soccer.
+
+\item {\em Static}: chat room; checkers; tax planning; tennis.
+\end{enumerate}
+\end{exercise}
+% name=2.ENVP section=2.3
+
+%%%% 2.4: The Structure of Agents (1 exercise)
+%%%% =========================================
+
+\begin{exercise}{AGPR}
+Here is pseudocode for three agent programs A, B, C:\\[8pt]
+\begin{tabular}{lll}
+\framebox{%
+\begin{minipage}{1.3in}
+{\bf function} A(percept)\\
+\ \ \ {\bf return} $f_A$()
+\end{minipage}}
+\hspace*{0.05in}
+&
+\framebox{%
+\begin{minipage}{1.3in}
+{\bf function} B(percept)\\
+\ \ \ {\bf return} $f_B$(percept)
+\end{minipage}}
+\hspace*{0.05in}
+&
+\framebox{%
+\begin{minipage}{2.2in}
+{\bf function} C(percept)\\
+\ \ \ {\bf persistent}: percepts, initially []\\[3pt]
+\ \ \ percepts $\leftarrow$ {\bf push}(percept,percepts)\\
+\ \ \ {\bf return} $f_C$(percepts)
+\end{minipage}}
+\end{tabular}
+
+\medskip
+
+\noindent In each of these agents, the function $f$ is some arbitrary, possibly randomized, function of its inputs with no internal state of its own;
+the agent program runs on a computer with unbounded memory but finite clock speed.
+We'll assume also that the environment and its performance measure are computable.
+\begin{enumerate}
+\item  Suppose the environment is fully observable, deterministic, discrete, single-agent, and static.
+For which agents, if any, is it the case that, for {\em every} such environment, there is {\em some} way to choose $f$ such that the agent is perfectly rational?
+
+\item  Suppose the environment is {\em partially} observable, deterministic, discrete, single-agent, and static.
+For which agents, if any, is it the case that, for {\em every} such environment, there is {\em some} way to choose $f$ such that the agent is perfectly rational?
+
+\item  Suppose the environment is partially observable, {\em stochastic}, discrete, single-agent, and {\em dynamic}.
+For which agents, if any, is it the case that, for {\em every} such environment, there is {\em some} way to choose $f$ such that the agent is perfectly rational?
+
+\end{enumerate}
+\end{exercise}
+% name=2.AGPR section=2.4

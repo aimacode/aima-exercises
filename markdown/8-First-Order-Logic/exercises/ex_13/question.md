@@ -3,18 +3,22 @@
 Complete the following exercises
 about logical sentences:<br>
 
-1.  Translate into *good, natural* English (no $x$s or $y$s!):<br>
+1.  Translate into <i>good, natural</i> English (no $x$s or $y$s!):<br>
 
     $$
-    {\forall\,x,y,l\;\;} SpeaksLanguage(x, l) \land SpeaksLanguage(y, l)
-    \implies Understands(x, y) \land Understands(y,x).
+    \begin{array}{l}
+    {\forall\,x,y,l\;\;} {\mathit{SpeaksLanguage}}(x,l) \land {\mathit{SpeaksLanguage}}(y,l)\\
+    \qquad\qquad {\:\;{\Rightarrow}\:\;}{\mathit{Understands}}(x,y) \land {\mathit{Understands}}(y,x).
+    \end{array}
     $$
 
 2.  Explain why this sentence is entailed by the sentence<br>
 
     $$
-    {\forall\,x,y,l\;\;} SpeaksLanguage(x, l) \land SpeaksLanguage(y, l)
-    \implies Understands(x, y).
+    \begin{array}{l}
+    {\forall\,x,y,l\;\;} {\mathit{SpeaksLanguage}}(x,l) \land {\mathit{SpeaksLanguage}}(y,l)\\
+    \qquad\qquad {\:\;{\Rightarrow}\:\;}{\mathit{Understands}}(x,y).
+    \end{array}
     $$
 
 3.  Translate into first-order logic the following sentences:<br>

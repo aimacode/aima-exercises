@@ -13,8 +13,8 @@ you win $2^n$ dollars.<br>
 3.  Nicolas’s cousin Daniel Bernoulli resolved the apparent paradox in
     1738 by suggesting that the utility of money is measured on a
     logarithmic scale (i.e., $U(S_{n}) = a\log_2 n +b$, where $S_n$ is
-    the state of having $n$). What is the expected utility of the game
+    the state of having \$$n$). What is the expected utility of the game
     under this assumption?<br>
 
 4.  What is the maximum amount that it would be rational to pay to play
-    the game, assuming that one’s initial wealth is $k$?<br>
+    the game, assuming that one’s initial wealth is \$$k$?<br>

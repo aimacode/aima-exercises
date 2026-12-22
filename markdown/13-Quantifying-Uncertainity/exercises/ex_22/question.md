@@ -13,7 +13,7 @@ on the other, whereas one coin is a fake, with heads on both sides. <br>
     probability that you picked the fake coin? <br>
 
 3.  Suppose you wanted to decide whether the chosen coin was fake by
-    flipping it $k$ times. The decision procedure returns ${fake}$ if
-    all $k$ flips come up heads; otherwise it returns ${normal}$. What
+    flipping it $k$ times. The decision procedure returns ${\mathit{fake}}$ if
+    all $k$ flips come up heads; otherwise it returns ${\mathit{normal}}$. What
     is the (unconditional) probability that this procedure makes an
     error?
