@@ -10,6 +10,6 @@
 | 20.BOWS | none yet | [`Question`](exercises/ex_6/question.md) |
 | 20.SPBN | [authors' solution](exercises/ex_7/answers/authorsanswer.md) | [`Question`](exercises/ex_7/question.md) |
 | 20.HNBM | none yet | [`Question`](exercises/ex_8/question.md) |
-| 20.MISC.B | [authors' solution](exercises/ex_9/answers/authorsanswer.md) | [`Question`](exercises/ex_9/question.md) |
-| 20.TWIN | none yet | [`Question`](exercises/ex_10/question.md) |
-| 20.NBLP | [authors' solution](exercises/ex_11/answers/authorsanswer.md) | [`Question`](exercises/ex_11/question.md) |
+| 20.MISC.B | none yet | [`Question`](exercises/ex_9/question.md) |
+| 20.TWIN | [authors' solution](exercises/ex_10/answers/authorsanswer.md) | [`Question`](exercises/ex_10/question.md) |
+| 20.NBLP | none yet | [`Question`](exercises/ex_11/question.md) |
