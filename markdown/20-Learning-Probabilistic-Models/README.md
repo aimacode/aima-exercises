@@ -8,8 +8,8 @@
 | 4 | [community solution](exercises/ex_4/answers/communityanswer.md) | [`Question`](exercises/ex_4/question.md) |
 | 5 | [authors' solution](exercises/ex_5/answers/authorsanswer.md), [community solution](exercises/ex_5/answers/communityanswer.md) | [`Question`](exercises/ex_5/question.md), [`4th edition`](exercises/ex_5/question4e.md) |
 | 6 | [community solution](exercises/ex_6/answers/communityanswer.md) | [`Question`](exercises/ex_6/question.md) |
-| 7 | [community solution](exercises/ex_7/answers/communityanswer.md) | [`Question`](exercises/ex_7/question.md) |
-| 8 | [authors' solution](exercises/ex_8/answers/authorsanswer.md), [community solution](exercises/ex_8/answers/communityanswer.md) | [`Question`](exercises/ex_8/question.md) |
-| 9 | [community solution](exercises/ex_9/answers/communityanswer.md) | [`Question`](exercises/ex_9/question.md) |
-| 10 | [authors' solution](exercises/ex_10/answers/authorsanswer.md), [community solution](exercises/ex_10/answers/communityanswer.md) | [`Question`](exercises/ex_10/question.md) |
-| 11 | [community solution](exercises/ex_11/answers/communityanswer.md) | [`Question`](exercises/ex_11/question.md) |
+| 7 | [authors' solution](exercises/ex_7/answers/authorsanswer.md), [community solution](exercises/ex_7/answers/communityanswer.md) | [`Question`](exercises/ex_7/question.md) |
+| 8 | [community solution](exercises/ex_8/answers/communityanswer.md) | [`Question`](exercises/ex_8/question.md) |
+| 9 | [authors' solution](exercises/ex_9/answers/authorsanswer.md), [community solution](exercises/ex_9/answers/communityanswer.md) | [`Question`](exercises/ex_9/question.md) |
+| 10 | [community solution](exercises/ex_10/answers/communityanswer.md) | [`Question`](exercises/ex_10/question.md) |
+| 11 | [authors' solution](exercises/ex_11/answers/authorsanswer.md), [community solution](exercises/ex_11/answers/communityanswer.md) | [`Question`](exercises/ex_11/question.md) |
