@@ -40,6 +40,17 @@ NOT_FORM = CANNOT + ("it doesn't have the fields of the answer form (Exercise, "
 BAD_EXERCISE = CANNOT + ("the Exercise field doesn't name an exercise of this "
                          "site. Use the Submit button on the exercise page.")
 NO_ANSWER = CANNOT + "the Answer field is empty."
+NOT_ENGLISH = CANNOT + ("the answers on this site are in English. Edit the "
+                        "issue with the answer in English and the pull "
+                        "request opens by itself.")
+
+
+def mostly_latin(text):
+    """True when at least half of the letters of text are Latin, the test
+    for an answer in English (the formulas are LaTeX, so Latin too)."""
+    letters = [c for c in text if c.isalpha()]
+    latin = sum(unicodedata.name(c, '').startswith('LATIN') for c in letters)
+    return 2 * latin >= len(letters)
 
 
 def exercises():
@@ -97,6 +108,8 @@ def main():
     answer = m['answer'].strip('\n').rstrip()
     if answer.strip() in ('', NO_RESPONSE):
         return invalid(NO_ANSWER)
+    if not mostly_latin(answer):
+        return invalid(NOT_ENGLISH)
     folder, title, permalink = ex
     name = display_name(m['name'], login)
 
