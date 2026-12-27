@@ -6,7 +6,9 @@
 # through env and is read by tools/answer_from_issue.py, never by the shell.
 # It needs the label "answer" in the repository (the form cannot apply a label
 # that does not exist) and the setting "Allow GitHub Actions to create and
-# approve pull requests" (Settings > Actions > General).
+# approve pull requests" (Settings > Actions > General). Answers that are not
+# in English get no pull request, and neither does a new answer of someone who
+# already has MAX_OPEN answers waiting for review: that issue is closed.
 name: Answer from issue
 
 on:
@@ -38,13 +40,35 @@ jobs:
       GH_REPO: ${{ github.repository }}
       ISSUE_NUMBER: ${{ github.event.issue.number }}
       BRANCH: answer/issue-${{ github.event.issue.number }}
+      MAX_OPEN: 3
     steps:
+      # The pull requests of the bot name the author in the first line of
+      # their body; the pull request of this issue, if any, does not count, so
+      # editing the issue still updates it.
+      - name: Count the answers of the author waiting for review
+        id: limit
+        env:
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+        run: |
+          open=$(gh pr list --state open --limit 500 --json headRefName,body \
+            --jq "[.[] | select((.headRefName | startswith(\"answer/issue-\"))
+                                and .headRefName != env.BRANCH
+                                and (.body | startswith(\"Adds the answer of @\" + env.ISSUE_AUTHOR + \" \")))] | length")
+          echo "$ISSUE_AUTHOR has $open answers waiting for review."
+          if [ "$open" -ge "$MAX_OPEN" ]; then
+            gh issue close "$ISSUE_NUMBER" --reason "not planned" --comment \
+              "Thanks! You already have $open answers waiting for review: please submit this one again once they are reviewed."
+            echo "over=1" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: steps.limit.outputs.over != '1'
         with:
           ref: master
 
       - name: Write the answer file
         id: answer
+        if: steps.limit.outputs.over != '1'
         env:
           ISSUE_BODY: ${{ github.event.issue.body }}
           ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
