@@ -46,11 +46,14 @@ NOT_ENGLISH = CANNOT + ("the answers on this site are in English. Please "
 
 
 def mostly_latin(text):
-    """True when at least half of the letters of text are Latin, the test
-    for an answer in English (the formulas are LaTeX, so Latin too)."""
+    """True when at most 10% of the letters of text are neither Latin nor
+    Greek, the test for an answer in English: formulas and code are Latin
+    (or Greek), so prose in another script shows even next to much code. The
+    answers already on the site stay under 5%."""
     letters = [c for c in text if c.isalpha()]
-    latin = sum(unicodedata.name(c, '').startswith('LATIN') for c in letters)
-    return 2 * latin >= len(letters)
+    other = sum(not unicodedata.name(c, '').startswith(('LATIN', 'GREEK'))
+                for c in letters)
+    return 10 * other <= len(letters)
 
 
 def exercises():
