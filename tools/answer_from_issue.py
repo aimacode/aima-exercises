@@ -7,7 +7,8 @@ answer-<login>-<issue>.md if the first name is taken, for the workflow
 The issue comes from the environment: ISSUE_BODY, ISSUE_NUMBER and
 ISSUE_AUTHOR (the login of who opened it). The script writes to OUTDIR
 pr-body.md when the issue is valid, or comment.md, which says why it is not,
-and prints result=ok|invalid, with path and title (of the commit and the pull
+and prints result=ok|invalid, with close=1 when the issue is to be closed
+(an answer not in English), with path and title (of the commit and the pull
 request) when ok, as key=value lines, to $GITHUB_OUTPUT if set, else stdout.
 
 usage: python3 -I tools/answer_from_issue.py OUTDIR"""
@@ -40,9 +41,8 @@ NOT_FORM = CANNOT + ("it doesn't have the fields of the answer form (Exercise, "
 BAD_EXERCISE = CANNOT + ("the Exercise field doesn't name an exercise of this "
                          "site. Use the Submit button on the exercise page.")
 NO_ANSWER = CANNOT + "the Answer field is empty."
-NOT_ENGLISH = CANNOT + ("the answers on this site are in English. Edit the "
-                        "issue with the answer in English and the pull "
-                        "request opens by itself.")
+NOT_ENGLISH = CANNOT + ("the answers on this site are in English. Please "
+                        "submit it again with the answer in English.")
 
 
 def mostly_latin(text):
@@ -94,10 +94,10 @@ def main():
     login = os.environ['ISSUE_AUTHOR']
     assert LOGIN.match(login), login
 
-    def invalid(why):
+    def invalid(why, close=False):
         with open(os.path.join(outdir, 'comment.md'), 'w', encoding='utf-8') as f:
             f.write(why + '\n')
-        return {'result': 'invalid'}
+        return {'result': 'invalid', **({'close': '1'} if close else {})}
 
     m = FORM.match(body)
     if not m:
@@ -109,7 +109,7 @@ def main():
     if answer.strip() in ('', NO_RESPONSE):
         return invalid(NO_ANSWER)
     if not mostly_latin(answer):
-        return invalid(NOT_ENGLISH)
+        return invalid(NOT_ENGLISH, close=True)
     folder, title, permalink = ex
     name = display_name(m['name'], login)
 
