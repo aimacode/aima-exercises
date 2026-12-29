@@ -6,9 +6,9 @@
 # through env and is read by tools/answer_from_issue.py, never by the shell.
 # It needs the label "answer" in the repository (the form cannot apply a label
 # that does not exist) and the setting "Allow GitHub Actions to create and
-# approve pull requests" (Settings > Actions > General). Answers that are not
-# in English get no pull request, and neither does a new answer of someone who
-# already has MAX_OPEN answers waiting for review: that issue is closed.
+# approve pull requests" (Settings > Actions > General). The issue is closed
+# with no pull request when the answer is not in English, or when its author
+# already has MAX_OPEN answers waiting for review.
 name: Answer from issue
 
 on:
@@ -78,11 +78,16 @@ jobs:
       # workflow twice, and an edit may leave the same problem.
       - name: Say why there is no pull request
         if: steps.answer.outputs.result == 'invalid'
+        env:
+          CLOSE: ${{ steps.answer.outputs.close }}
         run: |
           last=$(gh api "repos/$GH_REPO/issues/$ISSUE_NUMBER/comments?per_page=100" \
             --jq '[.[] | select(.user.login == "github-actions[bot]")] | last | .body // ""')
           if [ "$last" != "$(cat "$RUNNER_TEMP/comment.md")" ]; then
             gh issue comment "$ISSUE_NUMBER" --body-file "$RUNNER_TEMP/comment.md"
+          fi
+          if [ "$CLOSE" = 1 ]; then
+            gh issue close "$ISSUE_NUMBER" --reason "not planned"
           fi
 
       - name: Commit, push and open the pull request
