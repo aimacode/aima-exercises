@@ -14,5 +14,10 @@ $c(x_1-a)^2 + d(x_2-b)^2 - 1 { {\,=\,}}0$.
     feature space $(x_1, x_2, x_1^2, x_2^2)$. Explain why this means
     that any circle is linearly separable in this space.<br>
 
+<figure class="citedfig" style="text-align:center">
+  <img src="https://aimacode.github.io/aima-exercises/figures/kernel-machine-figure.svg" alt="kernel-machine-figure" style="max-width:70%">
+  <figcaption><small>Figure <a class="insideBookFigRef" href="https://aimacode.github.io/aima-exercises/figures/kernel-machine-figure.svg">kernel-machine-figure</a></small></figcaption>
+</figure>
+
 2.  Do the same for ellipses in the five-dimensional feature space
     $(x_1, x_2, x_1^2, x_2^2, x_1 x_2)$.

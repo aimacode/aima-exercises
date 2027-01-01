@@ -48,8 +48,10 @@ def inline(t,defs):
             src=image_of(label,attrs,defs)
             if not src or label in done or os.path.basename(src) in shown: continue
             done.add(label); shown.add(os.path.basename(src))
+            # pseudocode is text: it takes the whole width, to stay readable
+            width='100%' if label.endswith('-algorithm') else '70%'
             figs.append(f'<figure class="citedfig" style="text-align:center">\n'
-                        f'  <img src="{src}" alt="{label}" style="max-width:70%">\n'
+                        f'  <img src="{src}" alt="{label}" style="max-width:{width}">\n'
                         f'  <figcaption><small>Figure <a class="{cls}" href="{src}">{label}</a></small></figcaption>\n'
                         f'</figure>')
         if figs:

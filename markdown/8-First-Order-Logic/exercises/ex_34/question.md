@@ -22,6 +22,11 @@ would use to verify the designs. What kinds of queries are
 Section <a class="sectionRef" title="" href="#">circuits-section</a>?
 
 <figure class="citedfig" style="text-align:center">
+  <img src="https://aimacode.github.io/aima-exercises/figures/adder-figure.svg" alt="adder-figure" style="max-width:70%">
+  <figcaption><small>Figure <a class="insideBookFigRef" href="https://aimacode.github.io/aima-exercises/figures/adder-figure.svg">adder-figure</a></small></figcaption>
+</figure>
+
+<figure class="citedfig" style="text-align:center">
   <img src="https://aimacode.github.io/aima-exercises/figures/4bit-adder.svg" alt="4bit-adder-figure" style="max-width:70%">
   <figcaption><small>Figure <a class="insideExercisesFigRef" href="https://aimacode.github.io/aima-exercises/figures/4bit-adder.svg">4bit-adder-figure</a></small></figcaption>
 </figure>

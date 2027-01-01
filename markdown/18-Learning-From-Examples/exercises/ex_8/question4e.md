@@ -14,6 +14,6 @@ Consider the following data set comprised of three binary input attributes ($A_1
 Use the algorithm in Figure <a class="insideBookFigRef" title="" href="#">DTL-algorithm</a> (page <a class="pageRef" title="" href="#">DTL-algorithm</a>) to learn a decision tree for these data. Show the computations made to determine the attribute to split at each node.
 
 <figure class="citedfig" style="text-align:center">
-  <img src="https://aimacode.github.io/aima-exercises/figures/DTL-algorithm.png" alt="DTL-algorithm" style="max-width:70%">
+  <img src="https://aimacode.github.io/aima-exercises/figures/DTL-algorithm.png" alt="DTL-algorithm" style="max-width:100%">
   <figcaption><small>Figure <a class="insideBookFigRef" href="https://aimacode.github.io/aima-exercises/figures/DTL-algorithm.png">DTL-algorithm</a></small></figcaption>
 </figure>

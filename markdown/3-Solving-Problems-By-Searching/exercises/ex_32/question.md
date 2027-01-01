@@ -3,6 +3,11 @@
 Consider the unbounded version of the regular 2D grid shown in Figure <a class="insideBookFigRef" target="_blank" href="#">graph-separation-property-figure</a>. The
 start state is at the origin, (0,0), and the goal state is at $(x,y)$.<br>
 
+<figure class="citedfig" style="text-align:center">
+  <img src="https://aimacode.github.io/aima-exercises/figures/graph-separation-property-figure.svg" alt="graph-separation-property-figure" style="max-width:70%">
+  <figcaption><small>Figure <a class="insideBookFigRef" href="https://aimacode.github.io/aima-exercises/figures/graph-separation-property-figure.svg">graph-separation-property-figure</a></small></figcaption>
+</figure>
+
 1.  What is the branching factor $b$ in this state space?<br>
 
 2.  How many distinct states are there at depth $k$ (for $k>0$)?<br>

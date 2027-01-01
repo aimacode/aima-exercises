@@ -8,6 +8,6 @@ Consider the network shown in Figure <a class="insideExerciseFigRef" title="" hr
 </figure>
 
 <figure class="citedfig" style="text-align:center">
-  <img src="https://aimacode.github.io/aima-exercises/figures/enumeration-algorithm.png" alt="enumeration-algorithm" style="max-width:70%">
+  <img src="https://aimacode.github.io/aima-exercises/figures/enumeration-algorithm.png" alt="enumeration-algorithm" style="max-width:100%">
   <figcaption><small>Figure <a class="insideBookFigRef" href="https://aimacode.github.io/aima-exercises/figures/enumeration-algorithm.png">enumeration-algorithm</a></small></figcaption>
 </figure>

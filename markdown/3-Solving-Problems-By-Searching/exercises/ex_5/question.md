@@ -9,6 +9,11 @@ friend that arrives first must wait until the other one arrives (and
 calls the first on his/her cell phone) before the next turn can begin.
 We want the two friends to meet as quickly as possible.<br>
 
+<figure class="citedfig" style="text-align:center">
+  <img src="https://aimacode.github.io/aima-exercises/figures/romania-distances-figure.png" alt="romania-distances-figure" style="max-width:70%">
+  <figcaption><small>Figure <a class="insideBookFigRef" href="https://aimacode.github.io/aima-exercises/figures/romania-distances-figure.png">romania-distances-figure</a></small></figcaption>
+</figure>
+
 1.  Write a detailed formulation for this search problem. (You will find
     it helpful to define some formal notation here.)<br>
 
