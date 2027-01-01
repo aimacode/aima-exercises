@@ -850,3 +850,9 @@ display: none;
 #content li, #content2 li {
   list-style: inherit;
 }
+
+/* poole.css makes every img a left-aligned block: center the figures */
+figure > img {
+  margin-left: auto;
+  margin-right: auto;
+}

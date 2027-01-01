@@ -4,7 +4,7 @@ Consider the variable elimination algorithm in
 Figure <a class="insideBookFigRef" target="_blank" href="https://aimacode.github.io/aima-exercises/figures/elimination-ask-algorithm.png">elimination-ask-algorithm</a> (page <a class="pageRef" title="" href="#">elimination-ask-algorithm</a>).<br>
 
 <figure class="citedfig" style="text-align:center">
-  <img src="https://aimacode.github.io/aima-exercises/figures/elimination-ask-algorithm.png" alt="elimination-ask-algorithm" style="max-width:70%">
+  <img src="https://aimacode.github.io/aima-exercises/figures/elimination-ask-algorithm.png" alt="elimination-ask-algorithm" style="max-width:100%">
   <figcaption><small>Figure <a class="insideBookFigRef" href="https://aimacode.github.io/aima-exercises/figures/elimination-ask-algorithm.png">elimination-ask-algorithm</a></small></figcaption>
 </figure>
 

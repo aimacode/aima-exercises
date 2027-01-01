@@ -11,3 +11,8 @@ why your controller is efficient, in that it does not unnecessarily
 waste energy (e.g., by sliding legs), and in that it propels the robot
 at reasonably high speeds. Prove that your controller satisfies the
 dynamic stability condition given on page <a class="pageRef" title="" href="#">polygon-stability-condition-page</a>.
+
+<figure class="citedfig" style="text-align:center">
+  <img src="https://aimacode.github.io/aima-exercises/figures/Fig5.svg" alt="Fig5" style="max-width:70%">
+  <figcaption><small>Figure <a class="insideBookFigRef" href="https://aimacode.github.io/aima-exercises/figures/Fig5.svg">Fig5</a></small></figcaption>
+</figure>

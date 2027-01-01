@@ -8,7 +8,7 @@ satisfiability algorithm is called only once, with the goal
 $g^0 \vee g^1 \vee \cdots \vee g^{T_{\mathrm{max}}}$. <br>
 
 <figure class="citedfig" style="text-align:center">
-  <img src="https://aimacode.github.io/aima-exercises/figures/satplan-agent-algorithm.png" alt="satplan-agent-algorithm" style="max-width:70%">
+  <img src="https://aimacode.github.io/aima-exercises/figures/satplan-agent-algorithm.png" alt="satplan-agent-algorithm" style="max-width:100%">
   <figcaption><small>Figure <a class="insideBookFigRef" href="https://aimacode.github.io/aima-exercises/figures/satplan-agent-algorithm.png">satplan-agent-algorithm</a></small></figcaption>
 </figure>
 

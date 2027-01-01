@@ -20,6 +20,6 @@ Use the algorithm in Figure <a class="insideBookFigRef" target="_blank" href="h
 computations made to determine the attribute to split at each node.
 
 <figure class="citedfig" style="text-align:center">
-  <img src="https://aimacode.github.io/aima-exercises/figures/DTL-algorithm.png" alt="DTL-algorithm" style="max-width:70%">
+  <img src="https://aimacode.github.io/aima-exercises/figures/DTL-algorithm.png" alt="DTL-algorithm" style="max-width:100%">
   <figcaption><small>Figure <a class="insideBookFigRef" href="https://aimacode.github.io/aima-exercises/figures/DTL-algorithm.png">DTL-algorithm</a></small></figcaption>
 </figure>

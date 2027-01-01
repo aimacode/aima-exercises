@@ -11,6 +11,6 @@ $$
 $$
 
 <figure class="citedfig" style="text-align:center">
-  <img src="https://aimacode.github.io/aima-exercises/figures/airport-pddl-algorithm.png" alt="airport-pddl-algorithm" style="max-width:70%">
+  <img src="https://aimacode.github.io/aima-exercises/figures/airport-pddl-algorithm.png" alt="airport-pddl-algorithm" style="max-width:100%">
   <figcaption><small>Figure <a class="insideBookFigRef" href="https://aimacode.github.io/aima-exercises/figures/airport-pddl-algorithm.png">airport-pddl-algorithm</a></small></figcaption>
 </figure>

@@ -15,6 +15,11 @@ as defined in Section <a class="sectionRef" title="" href="#">cyclic-plan-secti
 having multiple copies of subplans.
 
 <figure class="citedfig" style="text-align:center">
-  <img src="https://aimacode.github.io/aima-exercises/figures/and-or-graph-search-algorithm.png" alt="and-or-graph-search-algorithm" style="max-width:70%">
+  <img src="https://aimacode.github.io/aima-exercises/figures/and-or-graph-search-algorithm.png" alt="and-or-graph-search-algorithm" style="max-width:100%">
   <figcaption><small>Figure <a class="insideBookFigRef" href="https://aimacode.github.io/aima-exercises/figures/and-or-graph-search-algorithm.png">and-or-graph-search-algorithm</a></small></figcaption>
+</figure>
+
+<figure class="citedfig" style="text-align:center">
+  <img src="https://aimacode.github.io/aima-exercises/figures/breadth-first-search-algorithm.svg" alt="breadth-first-search-algorithm" style="max-width:100%">
+  <figcaption><small>Figure <a class="insideBookFigRef" href="https://aimacode.github.io/aima-exercises/figures/breadth-first-search-algorithm.svg">breadth-first-search-algorithm</a></small></figcaption>
 </figure>
