@@ -527,7 +527,10 @@ class Conv:
             b=body
             if name.startswith('eqnarray'):
                 rows=[r.split('&') for r in split_top(b,'\\\\')]
-                b='\\\\'.join(r[0]+'&'+r[1]+' '+'&'.join(r[2:]) if len(r)==3 else '&'.join(r) for r in rows)
+                # a \lefteqn head goes at the left, the rows after it are indented
+                head=any(len(r)==1 and '\\lefteqn' in r[0] for r in rows)
+                b='\\\\'.join('&'+r[0].replace('\\lefteqn','') if len(r)==1 and '\\lefteqn' in r[0] else
+                              r[0]+'&'+('\\quad ' if head else '')+r[1]+' '+'&'.join(r[2:]) if len(r)==3 else '&'.join(r) for r in rows)
                 b='\\begin{aligned}'+b+'\\end{aligned}'
             elif name.startswith('align'): b='\\begin{aligned}'+b+'\\end{aligned}'
             elif name.startswith('gather') or name.startswith('multline'): b='\\begin{gathered}'+b+'\\end{gathered}'

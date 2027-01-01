@@ -19,8 +19,8 @@ function toggleAuthorsSolution() {
     }
     node.textContent = "";
     var div = document.createElement("div");
-    renderMarkdownMath(request.responseText, div);
     node.appendChild(div);
+    renderMarkdownMath(request.responseText, div);
   };
   request.send();
 }
