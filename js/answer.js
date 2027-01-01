@@ -39,8 +39,8 @@ document.addEventListener("DOMContentLoaded", function(event) {
       node.setAttribute("id", "answeridstyle");
       node.setAttribute("markdown","1");
       node.setAttribute("onclick","myFunc()");
-      renderMarkdownMath(data, node)
       contentArea.appendChild(node);
+      renderMarkdownMath(data, node)
       
     }
     

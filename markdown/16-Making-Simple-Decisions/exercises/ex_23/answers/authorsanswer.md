@@ -18,11 +18,11 @@ This question is a simple exercise in sequential decision making, and helps in m
 
 4.  If the car passes the test, the expected value of buying is
 
-    $$\begin{aligned} P(q^+|Pass)(2000-1500) + P(q^-|Pass)(2000-2200) \\ & = 0.8421\times 500 + 0.1579 \times (-200) = 389.47 \end{aligned}$$
+    $$\begin{aligned} & P(q^+|Pass)(2000-1500) + P(q^-|Pass)(2000-2200) \\ & \quad = 0.8421\times 500 + 0.1579 \times (-200) = 389.47 \end{aligned}$$
 
     Thus buying is the best decision given a pass. If the car fails the test, the expected value of buying is
 
-    $$\begin{aligned} P(q^+|\lnot Pass)(2000-1500) + P(q^-|\lnot Pass)(2000-2200) \\ & = 0.4179\times 500 + 0.5821 \times (-200) = 92.53 \end{aligned}$$
+    $$\begin{aligned} & P(q^+|\lnot Pass)(2000-1500) + P(q^-|\lnot Pass)(2000-2200) \\ & \quad = 0.4179\times 500 + 0.5821 \times (-200) = 92.53 \end{aligned}$$
 
     Buying is again the best decision.
 

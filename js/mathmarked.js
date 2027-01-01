@@ -1,7 +1,8 @@
 // Renders markdown with TeX math: the math, and every \$ (a dollar sign), is
 // taken out before marked (which would eat their backslashes and underscores),
 // put back after, and typeset by MathJax, since the answers are loaded after
-// the page.
+// the page. The node must already be in the page: MathJax cannot measure a
+// detached node, and its aligned blocks then fail with a Math Processing Error.
 // Anyone can submit an answer, and marked keeps raw HTML and javascript:
 // links, so the HTML goes through DOMPurify; without it the answer shows as
 // plain text.

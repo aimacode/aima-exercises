@@ -50,8 +50,8 @@ document.addEventListener("DOMContentLoaded", function(event) {
       contentArea = document.getElementById("content2");
       
       var node = document.createElement("div");// Create a <div> node
-      renderMarkdownMath(data, node)
       contentArea.appendChild(node);
+      renderMarkdownMath(data, node)
       
     }
     function httpGetAsync(theUrl, callback){
